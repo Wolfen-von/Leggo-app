@@ -1,0 +1,60 @@
+name: Compila APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installa le dipendenze
+        run: npm ci
+
+      - name: Copia l'app web nel progetto Android
+        run: npx cap sync android
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Controlla che l'app resti 100% offline
+        run: |
+          if grep -q 'android.permission.INTERNET' android/app/src/main/AndroidManifest.xml; then echo "Permesso INTERNET trovato"; exit 1; fi
+          if grep -Eq 'fetch\("https?:|https?://(api|www)\.' www/index.html; then echo "Indirizzo di rete trovato nel codice"; exit 1; fi
+
+      - name: Compila l'APK firmato
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon
+
+      - name: Rinomina l'APK
+        run: cp android/app/build/outputs/apk/release/app-release.apk "Leggo-1.1.${{ github.run_number }}.apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Leggo-apk
+          path: Leggo-1.1.${{ github.run_number }}.apk
+
+      - name: Pubblica la release (download diretto dal telefono)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.1.${{ github.run_number }}
+          name: Leggo 1.1.${{ github.run_number }}
+          files: Leggo-1.1.${{ github.run_number }}.apk
+          make_latest: true
