@@ -1,0 +1,160 @@
+kafkiana		15e9:2
+kafkiane		15e9:4
+kafkiani		15e9:3
+kafkianissima		15e9:7
+kafkianissime		15e9:8
+kafkianissimi		15e9:6
+kafkianissimo		15e9:5
+kafkiano		15e9:1
+kalashnikov	42626	5051:49
+kamikaze	20497	15ea:b;5052:49;5052:48
+kannada		15eb:b;5053:27
+kantiana		15ec:2
+kantiane		15ec:4
+kantiani		15ec:3
+kantianissima		15ec:7
+kantianissime		15ec:8
+kantianissimi		15ec:6
+kantianissimo		15ec:5
+kantiano		15ec:1
+karakalpaka		702:2;3a42:44
+karakalpake		702:4;3a42:45
+karakalpaki		702:3;3a42:26
+karakalpako		702:1;3a42:27
+karaoke	10876	5054:49
+karate	9865	5055:27
+karateka		5056:48
+kashmira		15ed:2;5057:44
+kashmire		15ed:4;5057:45
+kashmiri		15ed:3;15ee:b;5057:26;5058:27
+kashmiro		15ed:1;5057:27
+kayak	29280	5059:49
+kazaca		15ef:2;505a:44
+kazache		15ef:4;505a:45
+kazachi		15ef:3;505a:26
+kazaco		15ef:1;505a:27
+kazaka		15f0:2;505b:44
+kazake		15f0:4;505b:45
+kazaki		15f0:3;505b:26
+kazako		15f0:1;505b:27
+kb		7:0;505c:4b
+kebab	20467	505d:49
+kefiah		505e:46
+keniana		15f1:2;505f:44
+keniane		15f1:4;505f:45
+keniani		15f1:3;505f:26
+kenianissima		15f1:7
+kenianissime		15f1:8
+kenianissimi		15f1:6
+kenianissimo		15f1:5
+keniano		15f1:1;505f:27
+keniota		15f2:1;15f2:2;5060:27;5060:44
+keniote		15f2:4;5060:45
+kenioti		15f2:3;5060:26
+kennedyana		15f3:2
+kennedyane		15f3:4
+kennedyani		15f3:3
+kennedyanissima		15f3:7
+kennedyanissime		15f3:8
+kennedyanissimi		15f3:6
+kennedyanissimo		15f3:5
+kennedyano		15f3:1
+kentuckiana		15f4:2
+kentuckiane		15f4:4
+kentuckiani		15f4:3
+kentuckianissima		15f4:7
+kentuckianissime		15f4:8
+kentuckianissimi		15f4:6
+kentuckianissimo		15f4:5
+kentuckiano		15f4:1
+kenyana		15f5:2;5061:44
+kenyane		15f5:4;5061:45
+kenyani		15f5:3;5061:26
+kenyanissima		15f5:7
+kenyanissime		15f5:8
+kenyanissimi		15f5:6
+kenyanissimo		15f5:5
+kenyano		15f5:1;5061:27
+kermesse		5062:46
+kerosene		5063:49
+keynesiana		15f6:2;5064:44
+keynesiane		15f6:4;5064:45
+keynesiani		15f6:3;5064:26
+keynesianissima		15f6:7
+keynesianissime		15f6:8
+keynesianissimi		15f6:6
+keynesianissimo		15f6:5
+keynesiano		15f6:1;5064:27
+kg	8187	8:0;5065:49;5065:4b
+kgb	12715	5066:47
+khan	7717	5067:49
+khanati		5068:26
+khanato		5068:27
+khanti		15f7:b;5069:48
+khatamista		15f8:1;15f8:2
+khatamiste		15f8:4
+khatamisti		15f8:3
+khmer	48367	15f9:b;506a:48
+khoisan		15fa:b
+khomeinismi		506b:26
+khomeinismo		506b:27
+khomeinista		15fb:1;15fb:2;506c:27;506c:44
+khomeiniste		15fb:4;506c:45
+khomeinisti		15fb:3;506c:26
+khz		506d:4b;506d:49
+kibbutz		8c58:49
+kibbuz		8c58:49
+kikongo		15fc:b;506e:27
+killer	2057	506f:48
+kilo	35596	7bd5:5c
+kilobit		5070:49
+kilobyte		5071:49
+kilovolt		5072:49
+kilowatt		5073:49
+kilowattora		5074:27
+kilowattore		5074:26
+kimono	20316	5075:49
+kirghiza		15fd:2;5076:44
+kirghize		15fd:4;5076:45
+kirghizi		15fd:3;5076:26
+kirghizo		15fd:1;5076:27
+kit	4803	5077:49
+kitsch	46400	15fe:b
+kiwi	33050	5078:49
+kj		5079:4b
+km	2784	9:0;507a:4b
+km/h		a:0;507b:4b
+km2		507c:4b
+know-how		507d:49
+ko	10936	507e:49
+koala	30982	507f:49
+koinè		5080:46
+koiné		5081:46
+kolossal		15ff:b
+komi		1600:b;5082:48
+kosher	25082	1601:b
+kosovara		1602:2;5083:44
+kosovare		1602:4;5083:45
+kosovari		1602:3;5083:26
+kosovaro		1602:1;5083:27
+kripton		5084:27
+kurchatovio		5085:27
+kurciatovio		5086:27
+kurda		1603:2;5087:44
+kurde		1603:4;5087:45
+kurdi		1603:3;5087:26
+kurdissima		1603:7
+kurdissime		1603:8
+kurdissimi		1603:6
+kurdissimo		1603:5
+kurdo		1603:1;5087:27
+kurhaus		5088:49
+kursaal		5089:49
+kuwaitiana		1604:2;508a:44
+kuwaitiane		1604:4;508a:45
+kuwaitiani		1604:3;508a:26
+kuwaitiano		1604:1;508a:27
+kv		508b:4b
+kva		508c:4b
+kw		508d:4b
+kwh		508e:4b

@@ -1,0 +1,7051 @@
+babbana		553:2;35f6:44
+babbane		553:4;35f6:45
+babbani		553:3;35f6:26
+babbano		553:1;35f6:27
+babbei	36534	35f7:26
+babbeo	17597	35f7:27
+babbi	48547	35f5:26
+babbo	2757	35f5:27
+babbuini	49117	35f8:26
+babbuino	34132	35f8:27
+babilonese		554:9;35f9:16
+babilonesi		554:a;35f9:15
+babilonica		555:2
+babiloniche		555:4
+babilonici		555:3
+babilonicissima		555:7
+babilonicissime		555:8
+babilonicissimi		555:6
+babilonicissimo		555:5
+babilonico		555:1
+baby	2397	35fa:46
+baby-gang		35fb:46
+baby-sitter	14324	35fc:46
+baca		7e90:a5;7e90:be
+bacai		7e90:9e
+bacammo		7e90:9d
+bacan		7e90:bd
+bacando		7e90:9c
+bacano		7e90:bd
+bacar		7e90:a8
+bacare		7e90:a8
+bacaron		7e90:a1
+bacarono		7e90:a1
+bacasse		7e90:b4
+bacasser		7e90:b3
+bacassero		7e90:b3
+bacassi		7e90:b0;7e90:b2
+bacassimo		7e90:af
+bacaste		7e90:9f;7e90:b1
+bacasti		7e90:a0
+bacata		7e90:b6
+bacate		7e90:a4;7e90:b5;7e90:bb
+bacati		7e90:b7
+bacato		7e90:b8
+bacava		7e90:ae
+bacavamo		7e90:a9
+bacavan		7e90:ad
+bacavano		7e90:ad
+bacavate		7e90:ab
+bacavi		7e90:ac
+bacavo		7e90:aa
+bacca	41805	35fd:44
+baccalà	44461	35fe:49
+baccanale		3600:27
+baccanali		3600:26
+baccani		35ff:26
+baccano	15764	35ff:27
+bacche	14800	35fd:45
+bacchetta	9971	3601:44
+bacchette	20032	3601:45
+bacchettone		3602:27
+bacchettoni		3602:26
+bacerai	42754	7e8f:99
+baceran		7e8f:9a
+baceranno		7e8f:9a
+bacerebbe		7e8f:95
+bacerebber		7e8f:94
+bacerebbero		7e8f:94
+bacerei	38999	7e8f:91
+baceremmo		7e8f:90
+baceremo		7e8f:96
+bacereste		7e8f:92
+baceresti		7e8f:93
+bacerete		7e8f:98
+bacerà		7e8f:9b
+bacerò	37447	7e8f:97
+bacetti		3603:26
+bacetto	20545	3603:27
+bachata		3604:44
+bacherai		7e90:99
+bacheran		7e90:9a
+bacheranno		7e90:9a
+bacherebbe		7e90:95
+bacherebber		7e90:94
+bacherebbero		7e90:94
+bacherei		7e90:91
+bacheremmo		7e90:90
+bacheremo		7e90:96
+bachereste		7e90:92
+bacheresti		7e90:93
+bacherete		7e90:98
+bacherà		7e90:9b
+bacherò		7e90:97
+bachi		7e90:a7;7e90:bc;7e90:c0;7e90:c2;7e90:c4
+bachiamo		7e90:a3;7e90:b9;7e90:bf
+bachiate		7e90:c1
+bachin		7e90:a6;7e90:c3
+bachino		7e90:a6;7e90:c3
+baci	4267	3605:26;7e8f:a7;7e8f:bc;7e8f:c0;7e8f:c2;7e8f:c4
+bacia	9888	7e8f:a5;7e8f:be
+baciai		7e8f:9e
+baciamano		3606:49
+baciammo		7e8f:9d
+baciamo	25266	7e8f:a3;7e8f:b9;7e8f:bf
+bacian		7e8f:bd
+baciando	16641	7e8f:9c
+baciano	20453	7e8f:bd
+baciar		7e8f:a8
+baciare	4859	7e8f:a8
+baciaron		7e8f:a1
+baciarono		7e8f:a1
+baciasse		7e8f:b4
+baciasser		7e8f:b3
+baciassero		7e8f:b3
+baciassi	40308	7e8f:b0;7e8f:b2
+baciassimo		7e8f:af
+baciaste		7e8f:9f;7e8f:b1
+baciasti		7e8f:a0
+baciata	9129	7e8f:b6
+baciate	29626	7e8f:a4;7e8f:b5;7e8f:bb;7e8f:c1
+baciati	10993	7e8f:b7
+baciato	4595	7e8f:b8
+baciava	31167	7e8f:ae
+baciavamo		7e8f:a9
+baciavan		7e8f:ad
+baciavano		7e8f:ad
+baciavate		7e8f:ab
+baciavi		7e8f:ac
+baciavo		7e8f:aa
+bacillare		556:9
+bacillari		556:a
+bacillarissima		556:7
+bacillarissime		556:8
+bacillarissimi		556:6
+bacillarissimo		556:5
+bacilli		3607:26
+bacillo		3607:27
+bacin		7e8f:a6;7e8f:c3
+bacinella	41474	3609:44
+bacinelle		3609:45
+bacini	35389	3608:26
+bacino	8520	3608:27;7e8f:a6;7e8f:c3
+bacio	1654	3605:27;7e8f:ba
+baciò		7e8f:a2
+background	34328	360a:46
+baco		7e90:ba
+bacò		7e90:a2
+bada	5557	7e91:a5;7e91:be
+badai		7e91:9e
+badammo		7e91:9d
+badan		7e91:bd
+badando	36943	7e91:9c
+badano		7e91:bd
+badante	28990	360b:16
+badanti		360b:15
+badar		7e91:a8
+badare	4023	7e91:a8
+badaron		7e91:a1
+badarono		7e91:a1
+badasse		7e91:b4
+badasser		7e91:b3
+badassero		7e91:b3
+badassi		7e91:b0;7e91:b2
+badassimo		7e91:af
+badaste		7e91:9f;7e91:b1
+badasti		7e91:a0
+badata		7e91:b6
+badate	21099	7e91:a4;7e91:b5;7e91:bb
+badati		7e91:b7
+badato	19682	7e91:b8
+badava		7e91:ae
+badavamo		7e91:a9
+badavan		7e91:ad
+badavano		7e91:ad
+badavate		7e91:ab
+badavi		7e91:ac
+badavo		7e91:aa
+baderai		7e91:99
+baderan		7e91:9a
+baderanno		7e91:9a
+baderebbe		7e91:95
+baderebber		7e91:94
+baderebbero		7e91:94
+baderei		7e91:91
+baderemmo		7e91:90
+baderemo		7e91:96
+badereste		7e91:92
+baderesti		7e91:93
+baderete		7e91:98
+baderà		7e91:9b
+baderò		7e91:97
+badi	16034	7e91:a7;7e91:bc;7e91:c0;7e91:c2;7e91:c4
+badiale		557:9
+badiali		557:a
+badialissima		557:7
+badialissime		557:8
+badialissimi		557:6
+badialissimo		557:5
+badiamo		7e91:a3;7e91:b9;7e91:bf
+badiate		7e91:c1
+badile		360c:27
+badili		360c:26
+badin		7e91:c3
+badino		7e91:a6;7e91:c3
+badminton	46058	8f29:49
+bado	28911	7e91:ba
+badò		7e91:a2
+baffetti	35274	360e:26
+baffetto		360e:27
+baffi	5592	360d:26
+baffo	29040	360d:27
+baffone		360f:27
+baffoni		360f:26
+baffuta		558:2
+baffute		558:4
+baffuti		558:3
+baffutissima		558:7
+baffutissime		558:8
+baffutissimi		558:6
+baffutissimo		558:5
+baffuto		558:1
+bagagli	3880	3610:26
+bagagliai		3611:26
+bagagliaio	5435	3611:27
+bagaglinesca		559:2
+bagaglinesche		559:4
+bagaglineschi		559:3
+bagaglineschissima		559:7
+bagaglineschissime		559:8
+bagaglineschissimi		559:6
+bagaglineschissimo		559:5
+bagaglinesco		559:1
+bagaglio	9394	3610:27
+bagarini		3612:26
+bagarino		3612:27
+bagattella		3613:44
+bagattelle		3613:45
+baglie		3614:27
+baglii		3614:26
+bagliore	17956	55a:9
+bagliori		55a:a
+bagliorissima		55a:7
+bagliorissime		55a:8
+bagliorissimi		55a:6
+bagliorissimo		55a:5
+bagna	27492	7e92:a5;7e92:be
+bagnai		7e92:9e
+bagnammo		7e92:9d
+bagnan		7e92:bd
+bagnando	44490	7e92:9c
+bagnano		7e92:bd
+bagnante		55b:9;3616:16
+bagnanti		55b:a;3616:15
+bagnantissima		55b:7
+bagnantissime		55b:8
+bagnantissimi		55b:6
+bagnantissimo		55b:5
+bagnar		7e92:a8
+bagnare	22240	7e92:a8
+bagnaron		7e92:a1
+bagnarono		7e92:a1
+bagnasse		7e92:b4
+bagnasser		7e92:b3
+bagnassero		7e92:b3
+bagnassi		7e92:b0;7e92:b2
+bagnassimo		7e92:af
+bagnaste		7e92:9f;7e92:b1
+bagnasti		7e92:a0
+bagnata	8964	55c:2;7e92:b6
+bagnate	21842	55c:4;7e92:a4;7e92:b5;7e92:bb
+bagnati	14197	55c:3;7e92:b7
+bagnatissima		55c:7
+bagnatissime		55c:8
+bagnatissimi		55c:6
+bagnatissimo		55c:5
+bagnato	6479	55c:1;7e92:b8
+bagnava		7e92:ae
+bagnavamo		7e92:a9
+bagnavan		7e92:ad
+bagnavano		7e92:ad
+bagnavate		7e92:ab
+bagnavi		7e92:ac
+bagnavo		7e92:aa
+bagnerai		7e92:99
+bagneran		7e92:9a
+bagneranno		7e92:9a
+bagnerebbe		7e92:95
+bagnerebber		7e92:94
+bagnerebbero		7e92:94
+bagnerei		7e92:91
+bagneremmo		7e92:90
+bagneremo		7e92:96
+bagnereste		7e92:92
+bagneresti		7e92:93
+bagnerete		7e92:98
+bagnerà		7e92:9b
+bagnerò		7e92:97
+bagni	5948	3615:26;7e92:a7;7e92:bc;7e92:c0;7e92:c2;7e92:c4
+bagniamo		7e92:a3;7e92:b9;7e92:bf
+bagniate		7e92:c1
+bagnin		7e92:c3
+bagnina		3617:44
+bagnine		3617:45
+bagnini		3617:26
+bagnino	22565	3617:27;7e92:a6;7e92:c3
+bagno	720	3615:27;7e92:ba
+bagnò		7e92:a2
+bahamiana		55d:2;3618:44
+bahamiane		55d:4;3618:45
+bahamiani		55d:3;3618:26
+bahamiano		55d:1;3618:27
+bahiana		55e:2
+bahiane		55e:4
+bahiani		55e:3
+bahianissima		55e:7
+bahianissime		55e:8
+bahianissimi		55e:6
+bahianissimo		55e:5
+bahiano		55e:1
+bahrainita		55f:1;55f:2;3619:27;3619:44
+bahrainite		55f:4;3619:45
+bahrainiti		55f:3;3619:26
+bahreinita		560:1;560:2;361a:27;361a:44
+bahreinite		560:4;361a:45
+bahreiniti		560:3;361a:26
+bai	34471	561:3;361b:26
+baia	8475	561:2;361c:44
+baie		561:4;361c:45
+baio		561:1;361b:27
+baionetta	29116	361d:44
+baionette	37001	361d:45
+balalaica		361e:44
+balalaiche		361e:45
+balalaika		361f:44
+balalaike		361f:45
+balaustra	46669	3620:44
+balaustre		3620:45
+balba		562:2
+balbe		562:4
+balbetta	46357	7e93:a5;7e93:be
+balbettai		7e93:9e
+balbettamenti		3621:26
+balbettamento		3621:27
+balbettammo		7e93:9d
+balbettan		7e93:bd
+balbettando	37042	7e93:9c
+balbettano		7e93:bd
+balbettar		7e93:a8
+balbettare	40812	7e93:a8
+balbettaron		7e93:a1
+balbettarono		7e93:a1
+balbettasse		7e93:b4
+balbettasser		7e93:b3
+balbettassero		7e93:b3
+balbettassi		7e93:b0;7e93:b2
+balbettassimo		7e93:af
+balbettaste		7e93:9f;7e93:b1
+balbettasti		7e93:a0
+balbettata		7e93:b6
+balbettate		7e93:a4;7e93:b5;7e93:bb
+balbettati		7e93:b7
+balbettato		7e93:b8
+balbettava		7e93:ae
+balbettavamo		7e93:a9
+balbettavan		7e93:ad
+balbettavano		7e93:ad
+balbettavate		7e93:ab
+balbettavi		7e93:ac
+balbettavo		7e93:aa
+balbetterai		7e93:99
+balbetteran		7e93:9a
+balbetteranno		7e93:9a
+balbetterebbe		7e93:95
+balbetterebber		7e93:94
+balbetterebbero		7e93:94
+balbetterei		7e93:91
+balbetteremmo		7e93:90
+balbetteremo		7e93:96
+balbettereste		7e93:92
+balbetteresti		7e93:93
+balbetterete		7e93:98
+balbetterà		7e93:9b
+balbetterò		7e93:97
+balbetti		7e93:a7;7e93:bc;7e93:c0;7e93:c2;7e93:c4
+balbettiamo		7e93:a3;7e93:b9;7e93:bf
+balbettiate		7e93:c1
+balbettii		3622:26
+balbettin		7e93:c3
+balbettino		7e93:a6;7e93:c3
+balbettio		3622:27
+balbetto		7e93:ba
+balbettò		7e93:a2
+balbi		562:3
+balbissima		562:7
+balbissime		562:8
+balbissimi		562:6
+balbissimo		562:5
+balbo		562:1
+balbuzie	48860	3623:46
+balbuziente	47151	563:9
+balbuzienti		563:a
+balbuzientissima		563:7
+balbuzientissime		563:8
+balbuzientissimi		563:6
+balbuzientissimo		563:5
+balcanica		564:2
+balcaniche		564:4
+balcanici		564:3
+balcanicissima		564:7
+balcanicissime		564:8
+balcanicissimi		564:6
+balcanicissimo		564:5
+balcanico		564:1
+balcanizzazione		3624:44
+balcanizzazioni		3624:45
+balconcini		3626:26
+balconcino		3626:27
+balcone	8974	3625:27
+balconi		3625:26
+balda		565:2
+baldacchini		3627:26
+baldacchino		3627:27
+baldanzosa		566:2
+baldanzose		566:4
+baldanzosi		566:3
+baldanzosissima		566:7
+baldanzosissime		566:8
+baldanzosissimi		566:6
+baldanzosissimo		566:5
+baldanzoso		566:1
+balde		565:4
+baldi		565:3
+baldissima		565:7
+baldissime		565:8
+baldissimi		565:6
+baldissimo		565:5
+baldo		565:1
+balearica		567:2
+baleariche		567:4
+balearici		567:3
+balearicissima		567:7
+balearicissime		567:8
+balearicissimi		567:6
+balearicissimo		567:5
+balearico		567:1
+balena	8792	3629:44
+balene	12149	3629:45
+baleni		3628:26
+baleniera		568:2;362b:44
+baleniere		568:4;362a:27;362b:45
+balenieri		568:3;362a:26
+balenierissima		568:7
+balenierissime		568:8
+balenierissimi		568:6
+balenierissimo		568:5
+baleniero		568:1
+baleno	23975	3628:27
+balenottera		362c:44
+balenottere		362c:45
+balestra	22887	362d:44
+balestre		362d:45
+balia	11353	362e:44
+balie		362e:45
+balistica	13507	569:2;362f:44
+balistiche		569:4;362f:45
+balistici	36978	569:3
+balistico	29342	569:1
+balla	4581	3630:44;7e94:a5;7e94:be
+ballabile		56a:9
+ballabili		56a:a
+ballabilissima		56a:7
+ballabilissime		56a:8
+ballabilissimi		56a:6
+ballabilissimo		56a:5
+ballad		3632:46
+ballai		7e94:9e
+ballammo		7e94:9d
+ballan		7e94:bd
+ballando	9579	7e94:9c
+ballano	15855	7e94:bd
+ballar		7e94:a8
+ballare	1653	7e94:a8
+ballaron		7e94:a1
+ballarono		7e94:a1
+ballasse		7e94:b4
+ballasser		7e94:b3
+ballassero		7e94:b3
+ballassi		7e94:b0;7e94:b2
+ballassimo		7e94:af
+ballaste		7e94:9f;7e94:b1
+ballasti		7e94:a0
+ballata	31025	3633:44;7e94:b6
+ballate	18330	3633:45;7e94:a4;7e94:b5;7e94:bb
+ballati		7e94:b7
+ballato	10762	7e94:b8
+ballava	22676	7e94:ae
+ballavamo	46084	7e94:a9
+ballavan		7e94:ad
+ballavano	43180	7e94:ad
+ballavate		7e94:ab
+ballavi	47284	7e94:ac
+ballavo	35941	7e94:aa
+balle	7676	3630:45
+ballerai	46761	7e94:99
+balleran		7e94:9a
+balleranno		7e94:9a
+ballerebbe		7e94:95
+ballerebber		7e94:94
+ballerebbero		7e94:94
+ballerei		7e94:91
+balleremmo		7e94:90
+balleremo	34043	7e94:96
+ballereste		7e94:92
+balleresti		7e94:93
+ballerete		7e94:98
+ballerina	6975	56b:2;3634:44
+ballerine	14287	56b:4;3634:45
+ballerini	17465	56b:3;3634:26
+ballerinissima		56b:7
+ballerinissime		56b:8
+ballerinissimi		56b:6
+ballerinissimo		56b:5
+ballerino	10614	56b:1;3634:27
+ballerà		7e94:9b
+ballerò	41576	7e94:97
+balletti	39024	3635:26
+balletto	9291	3635:27
+balli	7720	3631:26;7e94:a7;7e94:bc;7e94:c0;7e94:c2;7e94:c4
+balliamo	8926	7e94:a3;7e94:b9;7e94:bf
+balliate		7e94:c1
+ballin		7e94:c3
+ballino		7e94:a6;7e94:c3
+ballo	1139	3631:27;7e94:ba
+ballottaggi		3636:26
+ballottaggio		3636:27
+ballò		7e94:a2
+balneabilità		3637:46
+balneare		56c:9
+balneari		56c:a
+balnearissima		56c:7
+balnearissime		56c:8
+balnearissimi		56c:6
+balnearissimo		56c:5
+balneazione		3638:44
+balneazioni		3638:45
+balocca		7e95:a5;7e95:be
+baloccai		7e95:9e
+baloccammo		7e95:9d
+baloccan		7e95:bd
+baloccando		7e95:9c
+baloccano		7e95:bd
+baloccar		7e95:a8
+baloccare		7e95:a8
+baloccaron		7e95:a1
+baloccarono		7e95:a1
+baloccasse		7e95:b4
+baloccasser		7e95:b3
+baloccassero		7e95:b3
+baloccassi		7e95:b0;7e95:b2
+baloccassimo		7e95:af
+baloccaste		7e95:9f;7e95:b1
+baloccasti		7e95:a0
+baloccata		7e95:b6
+baloccate		7e95:a4;7e95:b5;7e95:bb
+baloccati		7e95:b7
+baloccato		7e95:b8
+baloccava		7e95:ae
+baloccavamo		7e95:a9
+baloccavan		7e95:ad
+baloccavano		7e95:ad
+baloccavate		7e95:ab
+baloccavi		7e95:ac
+baloccavo		7e95:aa
+baloccherai		7e95:99
+baloccheran		7e95:9a
+baloccheranno		7e95:9a
+baloccherebbe		7e95:95
+baloccherebber		7e95:94
+baloccherebbero		7e95:94
+baloccherei		7e95:91
+baloccheremmo		7e95:90
+baloccheremo		7e95:96
+balocchereste		7e95:92
+baloccheresti		7e95:93
+baloccherete		7e95:98
+baloccherà		7e95:9b
+baloccherò		7e95:97
+balocchi		7e95:a7;7e95:bc;7e95:c0;7e95:c2;7e95:c4
+balocchiamo		7e95:a3;7e95:b9;7e95:bf
+balocchiate		7e95:c1
+balocchin		7e95:a6;7e95:c3
+balocchino		7e95:a6;7e95:c3
+balocco		7e95:ba
+baloccò		7e95:a2
+baloci		5b5:b;36ee:48
+balorda		56d:2
+balorde		56d:4
+balordi	44594	56d:3;3639:26
+balordissima		56d:7
+balordissime		56d:8
+balordissimi		56d:6
+balordissimo		56d:5
+balordo	34851	56d:1;3639:27
+balsamella		8fb1:44
+balsamelle		8fb1:45
+balsami		363a:26
+balsamica		56e:2
+balsamiche		56e:4
+balsamici		56e:3
+balsamicissima		56e:7
+balsamicissime		56e:8
+balsamicissimi		56e:6
+balsamicissimo		56e:5
+balsamico		56e:1
+balsamo	20671	363a:27
+baltica		56f:2
+baltiche		56f:4
+baltici		56f:3;363b:26
+balticissima		56f:7
+balticissime		56f:8
+balticissimi		56f:6
+balticissimo		56f:5
+baltico	49444	56f:1;363b:27
+baltofinnica		570:2
+baltofinniche		570:4
+baltofinnici		570:3
+baltofinnicissima		570:7
+baltofinnicissime		570:8
+baltofinnicissimi		570:6
+baltofinnicissimo		570:5
+baltofinnico		570:1
+baluardi		363c:26
+baluardo		363c:27
+baluci		5b5:b;36ee:48
+balza		7e96:a5;7e96:be
+balzai		7e96:9e
+balzammo		7e96:9d
+balzan		7e96:bd
+balzana		571:2
+balzando		7e96:9c
+balzane		571:4
+balzani		571:3
+balzanissima		571:7
+balzanissime		571:8
+balzanissimi		571:6
+balzanissimo		571:5
+balzano		571:1;7e96:bd
+balzar		7e96:a8
+balzare		7e96:a8
+balzaron		7e96:a1
+balzarono		7e96:a1
+balzasse		7e96:b4
+balzasser		7e96:b3
+balzassero		7e96:b3
+balzassi		7e96:b0;7e96:b2
+balzassimo		7e96:af
+balzaste		7e96:9f;7e96:b1
+balzasti		7e96:a0
+balzata		7e96:b6
+balzate		7e96:a4;7e96:b5;7e96:bb
+balzati		7e96:b7
+balzato		7e96:b8
+balzava		7e96:ae
+balzavamo		7e96:a9
+balzavan		7e96:ad
+balzavano		7e96:ad
+balzavate		7e96:ab
+balzavi		7e96:ac
+balzavo		7e96:aa
+balzelli		363e:26
+balzello		363e:27
+balzerai		7e96:99
+balzeran		7e96:9a
+balzeranno		7e96:9a
+balzerebbe		7e96:95
+balzerebber		7e96:94
+balzerebbero		7e96:94
+balzerei		7e96:91
+balzeremmo		7e96:90
+balzeremo		7e96:96
+balzereste		7e96:92
+balzeresti		7e96:93
+balzerete		7e96:98
+balzerà		7e96:9b
+balzerò		7e96:97
+balzi		363d:26;7e96:a7;7e96:bc;7e96:c0;7e96:c2;7e96:c4
+balziamo		7e96:a3;7e96:b9;7e96:bf
+balziate		7e96:c1
+balzin		7e96:c3
+balzino		7e96:a6;7e96:c3
+balzo	20802	363d:27;7e96:ba
+balzò		7e96:a2
+bambara		572:b;363f:48
+bambina	754	3640:44
+bambinaia	28343	3641:44
+bambinaie		3641:45
+bambine	3709	3640:45
+bambineggerai		7e97:99
+bambineggeran		7e97:9a
+bambineggeranno		7e97:9a
+bambineggerebbe		7e97:95
+bambineggerebber		7e97:94
+bambineggerebbero		7e97:94
+bambineggerei		7e97:91
+bambineggeremmo		7e97:90
+bambineggeremo		7e97:96
+bambineggereste		7e97:92
+bambineggeresti		7e97:93
+bambineggerete		7e97:98
+bambineggerà		7e97:9b
+bambineggerò		7e97:97
+bambineggi		7e97:a7;7e97:bc;7e97:c0;7e97:c2;7e97:c4
+bambineggia		7e97:a5;7e97:be
+bambineggiai		7e97:9e
+bambineggiammo		7e97:9d
+bambineggiamo		7e97:a3;7e97:b9;7e97:bf
+bambineggian		7e97:bd
+bambineggiando		7e97:9c
+bambineggiano		7e97:bd
+bambineggiar		7e97:a8
+bambineggiare		7e97:a8
+bambineggiaron		7e97:a1
+bambineggiarono		7e97:a1
+bambineggiasse		7e97:b4
+bambineggiasser		7e97:b3
+bambineggiassero		7e97:b3
+bambineggiassi		7e97:b0;7e97:b2
+bambineggiassimo		7e97:af
+bambineggiaste		7e97:9f;7e97:b1
+bambineggiasti		7e97:a0
+bambineggiata		7e97:b6
+bambineggiate		7e97:a4;7e97:b5;7e97:bb;7e97:c1
+bambineggiati		7e97:b7
+bambineggiato		7e97:b8
+bambineggiava		7e97:ae
+bambineggiavamo		7e97:a9
+bambineggiavan		7e97:ad
+bambineggiavano		7e97:ad
+bambineggiavate		7e97:ab
+bambineggiavi		7e97:ac
+bambineggiavo		7e97:aa
+bambineggin		7e97:a6;7e97:c3
+bambineggino		7e97:a6;7e97:c3
+bambineggio		7e97:ba
+bambineggiò		7e97:a2
+bambinelli		3642:26
+bambinello		3642:27
+bambinesca		573:2
+bambinesche		573:4
+bambineschi		573:3
+bambineschissima		573:7
+bambineschissime		573:8
+bambineschissimi		573:6
+bambineschissimo		573:5
+bambinesco		573:1
+bambini	438	3640:26
+bambino	362	3640:27
+bambinone	23471	3643:27
+bambinoni		3643:26
+bambola	4555	3644:44
+bambole	7568	3644:45
+bamboleggerai		7e98:99
+bamboleggeran		7e98:9a
+bamboleggeranno		7e98:9a
+bamboleggerebbe		7e98:95
+bamboleggerebber		7e98:94
+bamboleggerebbero		7e98:94
+bamboleggerei		7e98:91
+bamboleggeremmo		7e98:90
+bamboleggeremo		7e98:96
+bamboleggereste		7e98:92
+bamboleggeresti		7e98:93
+bamboleggerete		7e98:98
+bamboleggerà		7e98:9b
+bamboleggerò		7e98:97
+bamboleggi		7e98:a7;7e98:bc;7e98:c0;7e98:c2;7e98:c4
+bamboleggia		7e98:a5;7e98:be
+bamboleggiai		7e98:9e
+bamboleggiamenti		3645:26
+bamboleggiamento		3645:27
+bamboleggiammo		7e98:9d
+bamboleggiamo		7e98:a3;7e98:b9;7e98:bf
+bamboleggian		7e98:bd
+bamboleggiando		7e98:9c
+bamboleggiano		7e98:bd
+bamboleggiar		7e98:a8
+bamboleggiare		7e98:a8
+bamboleggiaron		7e98:a1
+bamboleggiarono		7e98:a1
+bamboleggiasse		7e98:b4
+bamboleggiasser		7e98:b3
+bamboleggiassero		7e98:b3
+bamboleggiassi		7e98:b0;7e98:b2
+bamboleggiassimo		7e98:af
+bamboleggiaste		7e98:9f;7e98:b1
+bamboleggiasti		7e98:a0
+bamboleggiata		7e98:b6
+bamboleggiate		7e98:a4;7e98:b5;7e98:bb;7e98:c1
+bamboleggiati		7e98:b7
+bamboleggiato		7e98:b8
+bamboleggiava		7e98:ae
+bamboleggiavamo		7e98:a9
+bamboleggiavan		7e98:ad
+bamboleggiavano		7e98:ad
+bamboleggiavate		7e98:ab
+bamboleggiavi		7e98:ac
+bamboleggiavo		7e98:aa
+bamboleggin		7e98:a6;7e98:c3
+bamboleggino		7e98:a6;7e98:c3
+bamboleggio		7e98:ba
+bamboleggiò		7e98:a2
+bambolina	12330	3646:44
+bamboline		3646:45
+bambolotti		3647:26
+bambolotto	31004	3647:27
+bambù	25230	3648:49
+banale	8731	574:9;3649:16
+banali	22758	574:a;3649:15
+banalissima		574:7
+banalissime		574:8
+banalissimi		574:6
+banalissimo		574:5
+banalità	39250	364a:46
+banalizza		7e99:a5;7e99:be
+banalizzai		7e99:9e
+banalizzammo		7e99:9d
+banalizzan		7e99:bd
+banalizzando		7e99:9c
+banalizzano		7e99:bd
+banalizzar		7e99:a8
+banalizzare		7e99:a8
+banalizzaron		7e99:a1
+banalizzarono		7e99:a1
+banalizzasse		7e99:b4
+banalizzasser		7e99:b3
+banalizzassero		7e99:b3
+banalizzassi		7e99:b0;7e99:b2
+banalizzassimo		7e99:af
+banalizzaste		7e99:9f;7e99:b1
+banalizzasti		7e99:a0
+banalizzata		7e99:b6
+banalizzate		7e99:a4;7e99:b5;7e99:bb
+banalizzati		7e99:b7
+banalizzato		7e99:b8
+banalizzava		7e99:ae
+banalizzavamo		7e99:a9
+banalizzavan		7e99:ad
+banalizzavano		7e99:ad
+banalizzavate		7e99:ab
+banalizzavi		7e99:ac
+banalizzavo		7e99:aa
+banalizzazione		364b:44
+banalizzazioni		364b:45
+banalizzerai		7e99:99
+banalizzeran		7e99:9a
+banalizzeranno		7e99:9a
+banalizzerebbe		7e99:95
+banalizzerebber		7e99:94
+banalizzerebbero		7e99:94
+banalizzerei		7e99:91
+banalizzeremmo		7e99:90
+banalizzeremo		7e99:96
+banalizzereste		7e99:92
+banalizzeresti		7e99:93
+banalizzerete		7e99:98
+banalizzerà		7e99:9b
+banalizzerò		7e99:97
+banalizzi		7e99:a7;7e99:bc;7e99:c0;7e99:c2;7e99:c4
+banalizziamo		7e99:a3;7e99:b9;7e99:bf
+banalizziate		7e99:c1
+banalizzin		7e99:c3
+banalizzino		7e99:a6;7e99:c3
+banalizzo		7e99:ba
+banalizzò		7e99:a2
+banalmente		2a8a:28
+banana	6707	364c:44
+banane	11010	364c:45
+banani		364d:26
+bananiera		575:2
+bananiere		575:4
+bananieri		575:3
+bananiero		575:1
+banano		364d:27
+banca	1390	364e:44
+bancadati		8dd6:46
+bancarella	26675	3650:44
+bancarelle		3650:45
+bancari	12977	576:3
+bancaria	36513	576:2
+bancarie	33402	576:4
+bancario	13421	576:1
+bancarotta	8899	3651:44
+bancarotte		3651:45
+bancarottiere		3652:27
+bancarottieri		3652:26
+banche	5480	364e:45
+banchetti	37404	3653:26
+banchetto	8886	3653:27
+banchi	20540	364f:26
+banchiere	13714	3654:27
+banchieri	16782	3654:26
+banchina	21921	3655:44
+banchine		3655:45
+banco	4422	364f:27
+bancomat	9297	3656:49
+bancone	6649	3657:27
+banconi		3657:26
+banconota	16639	3658:44
+banconote	9065	3658:45
+band	2673	365b:46
+banda	2484	3659:44
+bande	9897	3659:45
+bandella		365c:44
+bandelle		365c:45
+bandendo		7e9a:9c
+bandi		365a:26
+bandiamo		7e9a:a3;7e9a:b9;7e9a:bf
+bandiate		7e9a:c1
+bandiera	4676	365d:44
+bandiere	15621	365d:45
+bandierone		365e:27
+bandieroni		365e:26
+bandii		7e9a:9e
+bandimmo		7e9a:9d
+bandir		7e9a:a8
+bandirai		7e9a:99
+bandiran		7e9a:9a
+bandiranno		7e9a:9a
+bandire	35623	7e9a:a8
+bandirebbe		7e9a:95
+bandirebber		7e9a:94
+bandirebbero		7e9a:94
+bandirei		7e9a:91
+bandiremmo		7e9a:90
+bandiremo		7e9a:96
+bandireste		7e9a:92
+bandiresti		7e9a:93
+bandirete		7e9a:98
+bandiron		7e9a:a1
+bandirono		7e9a:a1
+bandirà		7e9a:9b
+bandirò		7e9a:97
+bandisca		7e9a:a7;7e9a:c0;7e9a:c2;7e9a:c4
+bandiscan		7e9a:a6;7e9a:c3
+bandiscano		7e9a:a6;7e9a:c3
+bandisce		7e9a:be
+bandisci		7e9a:a5;7e9a:bc
+bandisco		7e9a:ba
+bandiscon		7e9a:bd
+bandiscono		7e9a:bd
+bandisse		7e9a:b4
+bandisser		7e9a:b3
+bandissero		7e9a:b3
+bandissi		7e9a:b0;7e9a:b2
+bandissimo		7e9a:af
+bandiste		7e9a:9f;7e9a:b1
+bandisti		7e9a:a0
+bandita	27867	577:2;7e9a:b6
+bandite		577:4;7e9a:a4;7e9a:b5;7e9a:bb
+banditi	9348	577:3;3660:26;7e9a:b7
+banditismi		3661:26
+banditismo		3661:27
+bandito	8747	577:1;3660:27;7e9a:b8
+banditore	42647	365f:27
+banditori		365f:26
+banditrice		365f:44
+banditrici		365f:45
+bandiva		7e9a:ae
+bandivamo		7e9a:a9
+bandivan		7e9a:ad
+bandivano		7e9a:ad
+bandivate		7e9a:ab
+bandivi		7e9a:ac
+bandivo		7e9a:aa
+bando	21171	365a:27
+bandoli		3662:26
+bandolo		3662:27
+bandì		7e9a:a2
+banji		3663:26
+banjo	23607	3663:27
+bantu		578:b;3664:48
+baobab		3665:49
+bar	971	3668:49
+bara	4991	3667:44
+baracca	8176	3669:44
+baracche	27341	3669:45
+baracchini		366a:26
+baracchino		366a:27
+baraccone	20732	366b:27
+baracconi		366b:26
+baraccopoli	49535	366c:46
+baratri		366d:26
+baratro	22305	366d:27
+baratta		7e9b:a5;7e9b:be
+barattai		7e9b:9e
+barattammo		7e9b:9d
+barattan		7e9b:bd
+barattando		7e9b:9c
+barattano		7e9b:bd
+barattar		7e9b:a8
+barattare	30161	7e9b:a8
+barattaron		7e9b:a1
+barattarono		7e9b:a1
+barattasse		7e9b:b4
+barattasser		7e9b:b3
+barattassero		7e9b:b3
+barattassi		7e9b:b0;7e9b:b2
+barattassimo		7e9b:af
+barattaste		7e9b:9f;7e9b:b1
+barattasti		7e9b:a0
+barattata		7e9b:b6
+barattate		7e9b:a4;7e9b:b5;7e9b:bb
+barattati		7e9b:b7
+barattato	34919	7e9b:b8
+barattava		7e9b:ae
+barattavamo		7e9b:a9
+barattavan		7e9b:ad
+barattavano		7e9b:ad
+barattavate		7e9b:ab
+barattavi		7e9b:ac
+barattavo		7e9b:aa
+baratterai		7e9b:99
+baratteran		7e9b:9a
+baratteranno		7e9b:9a
+baratterebbe		7e9b:95
+baratterebber		7e9b:94
+baratterebbero		7e9b:94
+baratterei		7e9b:91
+baratteremmo		7e9b:90
+baratteremo		7e9b:96
+barattereste		7e9b:92
+baratteresti		7e9b:93
+baratterete		7e9b:98
+baratterà		7e9b:9b
+baratterò		7e9b:97
+baratti		366e:26;7e9b:a7;7e9b:bc;7e9b:c0;7e9b:c2;7e9b:c4
+barattiamo		7e9b:a3;7e9b:b9;7e9b:bf
+barattiate		7e9b:c1
+barattin		7e9b:c3
+barattino		7e9b:a6;7e9b:c3
+baratto	32854	366e:27;7e9b:ba
+barattoli	17509	366f:26
+barattolo	7701	366f:27
+barattò		7e9b:a2
+barba	3539	3670:44
+barbabietola	41085	3671:44
+barbabietole	29025	3671:45
+barbadiana		579:2;3672:44
+barbadiane		579:4;3672:45
+barbadiani		579:3;3672:26
+barbadiano		579:1;3672:27
+barbagianni		8f89:49
+barbara	3795	57a:2;3673:44;3674:44
+barbaramente		2a8b:28
+barbare		57a:4;3673:45;3674:45
+barbaresca		57b:2
+barbaresche		57b:4
+barbareschi		57b:3
+barbareschissima		57b:7
+barbareschissime		57b:8
+barbareschissimi		57b:6
+barbareschissimo		57b:5
+barbaresco		57b:1
+barbari	14478	57a:3;3673:26
+barbarica		57c:2
+barbariche		57c:4
+barbarici		57c:3
+barbaricina		57d:2
+barbaricine		57d:4
+barbaricini		57d:3
+barbaricino		57d:1
+barbaricissima		57c:7
+barbaricissime		57c:8
+barbaricissimi		57c:6
+barbaricissimo		57c:5
+barbarico		57c:1
+barbarie	29497	3675:46
+barbarismi		3676:26
+barbarismo		3676:27
+barbarissima		57a:7
+barbarissime		57a:8
+barbarissimi		57a:6
+barbarissimo		57a:5
+barbarità		3677:46
+barbaro	18621	57a:1;3673:27
+barbata		57e:2
+barbate		57e:4
+barbati		57e:3
+barbatissima		57e:7
+barbatissime		57e:8
+barbatissimi		57e:6
+barbatissimo		57e:5
+barbato		57e:1
+barbe	39785	3670:45
+barbetta	40929	3678:44
+barbette		3678:45
+barbiere	9726	3679:27
+barbieri	44447	3679:26
+barbigli		367a:26
+barbiglio		367a:27
+barbina		57f:2
+barbine		57f:4
+barbini		57f:3
+barbinissima		57f:7
+barbinissime		57f:8
+barbinissimi		57f:6
+barbinissimo		57f:5
+barbino		57f:1
+barbiturica		580:2
+barbituriche		580:4
+barbiturici	44765	580:3;367b:26
+barbituricissima		580:7
+barbituricissime		580:8
+barbituricissimi		580:6
+barbituricissimo		580:5
+barbiturico		580:1;367b:27
+barboncini		367d:26
+barboncino	26664	367d:27
+barbone	10598	367c:27
+barboni	19145	367c:26
+barbosa	47753	581:2
+barbose		581:4
+barbosi		581:3
+barbosissima		581:7
+barbosissime		581:8
+barbosissimi		581:6
+barbosissimo		581:5
+barboso		581:1
+barbugli		7e9c:a7;7e9c:bc;7e9c:c0;7e9c:c2;7e9c:c4
+barbuglia		7e9c:a5;7e9c:be
+barbugliai		7e9c:9e
+barbugliammo		7e9c:9d
+barbugliamo		7e9c:a3;7e9c:b9;7e9c:bf
+barbuglian		7e9c:bd
+barbugliando		7e9c:9c
+barbugliano		7e9c:bd
+barbugliar		7e9c:a8
+barbugliare		7e9c:a8
+barbugliaron		7e9c:a1
+barbugliarono		7e9c:a1
+barbugliasse		7e9c:b4
+barbugliasser		7e9c:b3
+barbugliassero		7e9c:b3
+barbugliassi		7e9c:b0;7e9c:b2
+barbugliassimo		7e9c:af
+barbugliaste		7e9c:9f;7e9c:b1
+barbugliasti		7e9c:a0
+barbugliata		7e9c:b6
+barbugliate		7e9c:a4;7e9c:b5;7e9c:bb;7e9c:c1
+barbugliati		7e9c:b7
+barbugliato		7e9c:b8
+barbugliava		7e9c:ae
+barbugliavamo		7e9c:a9
+barbugliavan		7e9c:ad
+barbugliavano		7e9c:ad
+barbugliavate		7e9c:ab
+barbugliavi		7e9c:ac
+barbugliavo		7e9c:aa
+barbuglierai		7e9c:99
+barbuglieran		7e9c:9a
+barbuglieranno		7e9c:9a
+barbuglierebbe		7e9c:95
+barbuglierebber		7e9c:94
+barbuglierebbero		7e9c:94
+barbuglierei		7e9c:91
+barbuglieremmo		7e9c:90
+barbuglieremo		7e9c:96
+barbugliereste		7e9c:92
+barbuglieresti		7e9c:93
+barbuglierete		7e9c:98
+barbuglierà		7e9c:9b
+barbuglierò		7e9c:97
+barbuglin		7e9c:a6;7e9c:c3
+barbuglino		7e9c:a6;7e9c:c3
+barbuglio		7e9c:ba
+barbugliò		7e9c:a2
+barbuta		582:2
+barbute		582:4
+barbuti		582:3
+barbutissima		582:7
+barbutissime		582:8
+barbutissimi		582:6
+barbutissimo		582:5
+barbuto	33360	582:1
+barca	1300	367e:44
+barcaioli		367f:26
+barcaiolo		367f:27
+barcelloneggiante		583:9
+barcelloneggianti		583:a
+barcelloneggiantissima		583:7
+barcelloneggiantissime		583:8
+barcelloneggiantissimi		583:6
+barcelloneggiantissimo		583:5
+barcellonese		584:9;3680:16
+barcellonesi		584:a;3680:15
+barche	7152	367e:45
+barchini		3681:26
+barchino		3681:27
+barcone		3682:27
+barconi		3682:26
+bardi	49814	3683:26
+bardo	36085	3683:27
+bare	16485	3667:45
+barella	11690	3684:44
+barelle		3684:45
+barelliere		3685:27
+barellieri		3685:26
+barese		585:9;3686:16
+baresi		585:a;3686:15
+baretti		3687:26
+baretto		3687:27
+bari	26208	3666:26;3688:26
+barica		586:2
+baricentri		3689:26
+baricentro		3689:27
+bariche		586:4
+barici		586:3
+baricissima		586:7
+baricissime		586:8
+baricissimi		586:6
+baricissimo		586:5
+barico		586:1
+barile	11738	368a:27
+barili	16470	368a:26
+barilotti		368b:26
+barilotto		368b:27
+bario		3688:27
+barione		8d2e:27
+barioni		8d2e:26
+barista	5224	368c:27;368c:44
+bariste		368c:45
+baristi	31936	368c:26
+baritonale		587:9
+baritonali		587:a
+baritonalissima		587:7
+baritonalissime		587:8
+baritonalissimi		587:6
+baritonalissimo		587:5
+baritoni		368d:26
+baritono	49179	368d:27
+barlume	27852	368e:27
+barlumi		368e:26
+barmaid		3690:46
+barman	25393	368f:27
+barmen		368f:26
+baro	26949	3666:27
+barocca		588:2
+barocche		588:4
+barocchi		588:3;3691:26
+barocchismi		3692:26
+barocchismo		3692:27
+barocchissima		588:7
+barocchissime		588:8
+barocchissimi		588:6
+barocchissimo		588:5
+barocco		588:1;3691:27
+barometri		3693:26
+barometrica		589:2
+barometriche		589:4
+barometrici		589:3
+barometricissima		589:7
+barometricissime		589:8
+barometricissimi		589:6
+barometricissimo		589:5
+barometrico		589:1
+barometro		3693:27
+barone	6598	3694:27
+baronessa	15117	3694:44
+baronesse		3694:45
+baronetti		3695:26
+baronetto		3695:27
+baroni	35538	3694:26
+baronia		3696:44
+baronie		3696:45
+baroniese		58a:9
+baroniesi		58a:a
+barra	12010	3697:44;7e9d:a5;7e9d:be
+barrai		7e9d:9e
+barrammo		7e9d:9d
+barran		7e9d:bd
+barrando		7e9d:9c
+barrano		7e9d:bd
+barrar		7e9d:a8
+barrare		7e9d:a8
+barraron		7e9d:a1
+barrarono		7e9d:a1
+barrasse		7e9d:b4
+barrasser		7e9d:b3
+barrassero		7e9d:b3
+barrassi		7e9d:b0;7e9d:b2
+barrassimo		7e9d:af
+barraste		7e9d:9f;7e9d:b1
+barrasti		7e9d:a0
+barrata		7e9d:b6
+barrate		7e9d:a4;7e9d:b5;7e9d:bb
+barrati		7e9d:b7
+barrato		7e9d:b8
+barrava		7e9d:ae
+barravamo		7e9d:a9
+barravan		7e9d:ad
+barravano		7e9d:ad
+barravate		7e9d:ab
+barravi		7e9d:ac
+barravo		7e9d:aa
+barre	13021	3697:45
+barrerai		7e9d:99
+barreran		7e9d:9a
+barreranno		7e9d:9a
+barrerebbe		7e9d:95
+barrerebber		7e9d:94
+barrerebbero		7e9d:94
+barrerei		7e9d:91
+barreremmo		7e9d:90
+barreremo		7e9d:96
+barrereste		7e9d:92
+barreresti		7e9d:93
+barrerete		7e9d:98
+barrerà		7e9d:9b
+barrerò		7e9d:97
+barri		7e9d:a7;7e9d:bc;7e9d:c0;7e9d:c2;7e9d:c4
+barriamo		7e9d:a3;7e9d:b9;7e9d:bf
+barriate		7e9d:c1
+barriera	7284	3698:44
+barriere	16524	3698:45
+barrin		7e9d:c3
+barrino		7e9d:a6;7e9d:c3
+barrio		3699:27
+barrios		3699:26
+barro		7e9d:ba
+barrò		7e9d:a2
+bartaliana		58b:2
+bartaliane		58b:4
+bartaliani		58b:3
+bartalianissima		58b:7
+bartalianissime		58b:8
+bartalianissimi		58b:6
+bartalianissimo		58b:5
+bartaliano		58b:1
+barzelletta	8584	369a:44
+barzellette	16617	369a:45
+basa	7767	369c:44;7e9e:a5;7e9e:be
+basai		7e9e:9e
+basale		58c:9
+basali		58c:a
+basalissima		58c:7
+basalissime		58c:8
+basalissimi		58c:6
+basalissimo		58c:5
+basalti		369d:26
+basaltica		58d:2
+basaltiche		58d:4
+basaltici		58d:3
+basalticissima		58d:7
+basalticissime		58d:8
+basalticissimi		58d:6
+basalticissimo		58d:5
+basaltico		58d:1
+basalto		369d:27
+basamenti		369e:26
+basamento		369e:27
+basammo		7e9e:9d
+basan		7e9e:bd
+basando		7e9e:9c
+basano	25191	7e9e:bd
+basar		7e9e:a8
+basare	41314	7e9e:a8
+basaron		7e9e:a1
+basarono		7e9e:a1
+basasse		7e9e:b4
+basasser		7e9e:b3
+basassero		7e9e:b3
+basassi		7e9e:b0;7e9e:b2
+basassimo		7e9e:af
+basaste		7e9e:9f;7e9e:b1
+basasti		7e9e:a0
+basata	9573	7e9e:b6
+basate	23803	7e9e:a4;7e9e:b5;7e9e:bb
+basati	24760	7e9e:b7
+basato	7342	7e9e:b8
+basava	35791	7e9e:ae
+basavamo		7e9e:a9
+basavan		7e9e:ad
+basavano		7e9e:ad
+basavate		7e9e:ab
+basavi		7e9e:ac
+basavo		7e9e:aa
+basca		58e:2;369f:44;36a0:44
+basche		58e:4;369f:45;36a0:45
+baschi		58e:3;369f:26
+baschira		8db8:44;8db9:2
+baschire		8db8:45;8db9:4
+baschiri		8db8:26;8db9:3
+baschiro		8db8:27;8db9:1
+basco	31310	58e:1;369f:27;7b9c:5c
+bascula		7e9f:a5;7e9f:be
+basculai		7e9f:9e
+basculammo		7e9f:9d
+basculan		7e9f:bd
+basculando		7e9f:9c
+basculano		7e9f:bd
+bascular		7e9f:a8
+basculare		7e9f:a8
+bascularon		7e9f:a1
+bascularono		7e9f:a1
+basculasse		7e9f:b4
+basculasser		7e9f:b3
+basculassero		7e9f:b3
+basculassi		7e9f:b0;7e9f:b2
+basculassimo		7e9f:af
+basculaste		7e9f:9f;7e9f:b1
+basculasti		7e9f:a0
+basculata		7e9f:b6
+basculate		7e9f:a4;7e9f:b5;7e9f:bb
+basculati		7e9f:b7
+basculato		7e9f:b8
+basculava		7e9f:ae
+basculavamo		7e9f:a9
+basculavan		7e9f:ad
+basculavano		7e9f:ad
+basculavate		7e9f:ab
+basculavi		7e9f:ac
+basculavo		7e9f:aa
+basculerai		7e9f:99
+basculeran		7e9f:9a
+basculeranno		7e9f:9a
+basculerebbe		7e9f:95
+basculerebber		7e9f:94
+basculerebbero		7e9f:94
+basculerei		7e9f:91
+basculeremmo		7e9f:90
+basculeremo		7e9f:96
+basculereste		7e9f:92
+basculeresti		7e9f:93
+basculerete		7e9f:98
+basculerà		7e9f:9b
+basculerò		7e9f:97
+basculi		7e9f:a7;7e9f:bc;7e9f:c0;7e9f:c2;7e9f:c4
+basculiamo		7e9f:a3;7e9f:b9;7e9f:bf
+basculiate		7e9f:c1
+basculin		7e9f:c3
+basculino		7e9f:a6;7e9f:c3
+basculo		7e9f:ba
+basculò		7e9f:a2
+base	1008	369b:44;369c:45
+baseball	3040	36a1:27
+baserai		7e9e:99
+baseran		7e9e:9a
+baseranno		7e9e:9a
+baserebbe		7e9e:95
+baserebber		7e9e:94
+baserebbero		7e9e:94
+baserei		7e9e:91
+baseremmo		7e9e:90
+baseremo		7e9e:96
+basereste		7e9e:92
+baseresti		7e9e:93
+baserete		7e9e:98
+baserà		7e9e:9b
+baserò		7e9e:97
+basi	5716	369b:45;7e9e:a7;7e9e:bc;7e9e:c0;7e9e:c2;7e9e:c4
+basiamo		7e9e:a3;7e9e:b9;7e9e:bf
+basiate		7e9e:c1
+basica		58f:2
+basicamente		2a8c:28
+basiche		58f:4
+basici		58f:3
+basicissima		58f:7
+basicissime		58f:8
+basicissimi		58f:6
+basicissimo		58f:5
+basico		58f:1
+basilare	31166	590:9
+basilari	26901	590:a
+basilarissima		590:7
+basilarissime		590:8
+basilarissimi		590:6
+basilarissimo		590:5
+basileus		8db7:49
+basilica	46077	591:2;36a2:44
+basiliche		591:4;36a2:45
+basilici		591:3;36a3:26
+basilicissima		591:7
+basilicissime		591:8
+basilicissimi		591:6
+basilicissimo		591:5
+basilico	33949	591:1;36a3:27
+basilischi		36a4:26
+basilisco		36a4:27
+basin		7e9e:c3
+basino		7e9e:a6;7e9e:c3
+basista		36a5:27;36a5:44
+basiste		36a5:45
+basisti		36a5:26
+basket	4992	36a6:27
+basketball		36a7:27
+baso		7e9e:ba
+bassa	3499	592:2
+basse	9698	592:4
+bassezza		36a8:44
+bassezze		36a8:45
+bassi	5925	592:3
+bassissima		592:7
+bassissime		592:8
+bassissimi		592:6
+bassissimo		592:5
+bassista	26173	36a9:27;36a9:44
+bassiste		36a9:45
+bassisti		36a9:26
+basso	1599	592:1;2a8d:28;7b9d:5c
+bassorilievi		36aa:26
+bassorilievo		36aa:27
+bassosassone		593:9
+bassosassoni		593:a
+bassotti		36ab:26
+bassotto	46147	36ab:27
+basta	273	2ff4:43;7ea0:a5;7ea0:be
+bastai		7ea0:9e
+bastammo		7ea0:9d
+bastan		7ea0:bd
+bastando		7ea0:9c
+bastano	6208	7ea0:bd
+bastar		7ea0:a8
+bastarda	16680	594:2;36ac:44
+bastarde		594:4;36ac:45
+bastardi	2734	594:3;36ac:26
+bastardissima		594:7
+bastardissime		594:8
+bastardissimi		594:6
+bastardissimo		594:5
+bastardo	1036	594:1;36ac:27
+bastare	5978	7ea0:a8
+bastaron		7ea0:a1
+bastarono		7ea0:a1
+bastasse	15306	7ea0:b4
+bastasser		7ea0:b3
+bastassero		7ea0:b3
+bastassi		7ea0:b0;7ea0:b2
+bastassimo		7ea0:af
+bastaste		7ea0:9f;7ea0:b1
+bastasti		7ea0:a0
+bastata	26614	7ea0:b6
+bastate		7ea0:a4;7ea0:b5;7ea0:bb
+bastati	35208	7ea0:b7
+bastato	10323	7ea0:b8
+bastava	8147	7ea0:ae
+bastavamo		7ea0:a9
+bastavan		7ea0:ad
+bastavano	31183	7ea0:ad
+bastavate		7ea0:ab
+bastavi		7ea0:ac
+bastavo		7ea0:aa
+basterai		7ea0:99
+basteran		7ea0:9a
+basteranno	16360	7ea0:9a
+basterebbe	12501	7ea0:95
+basterebber		7ea0:94
+basterebbero	36478	7ea0:94
+basterei		7ea0:91
+basteremmo		7ea0:90
+basteremo		7ea0:96
+bastereste		7ea0:92
+basteresti		7ea0:93
+basterete		7ea0:98
+basterà	10378	7ea0:9b
+basterò		7ea0:97
+basti	10938	7ea0:a7;7ea0:bc;7ea0:c0;7ea0:c2;7ea0:c4
+bastiamo		7ea0:a3;7ea0:b9;7ea0:bf
+bastiate		7ea0:c1
+bastimenti		36ad:26
+bastimento		36ad:27
+bastin		7ea0:c3
+bastino	36164	7ea0:a6;7ea0:c3
+bastione		36ae:27
+bastioni		36ae:26
+basto	45949	7ea0:ba
+bastona		7ea1:a5;7ea1:be
+bastonai		7ea1:9e
+bastonammo		7ea1:9d
+bastonan		7ea1:bd
+bastonando		7ea1:9c
+bastonano		7ea1:bd
+bastonar		7ea1:a8
+bastonare		7ea1:a8
+bastonaron		7ea1:a1
+bastonarono		7ea1:a1
+bastonasse		7ea1:b4
+bastonasser		7ea1:b3
+bastonassero		7ea1:b3
+bastonassi		7ea1:b0;7ea1:b2
+bastonassimo		7ea1:af
+bastonaste		7ea1:9f;7ea1:b1
+bastonasti		7ea1:a0
+bastonata	43780	7ea1:b6;8f17:44
+bastonate	35128	7ea1:a4;7ea1:b5;7ea1:bb;8f17:45
+bastonati		7ea1:b7
+bastonato	35092	7ea1:b8
+bastonatura		36b0:44
+bastonature		36b0:45
+bastonava		7ea1:ae
+bastonavamo		7ea1:a9
+bastonavan		7ea1:ad
+bastonavano		7ea1:ad
+bastonavate		7ea1:ab
+bastonavi		7ea1:ac
+bastonavo		7ea1:aa
+bastoncelli		36b1:26
+bastoncello		36b1:27
+bastoncini	13381	36b2:26
+bastoncino	16957	36b2:27
+bastone	4110	36af:27
+bastonerai		7ea1:99
+bastoneran		7ea1:9a
+bastoneranno		7ea1:9a
+bastonerebbe		7ea1:95
+bastonerebber		7ea1:94
+bastonerebbero		7ea1:94
+bastonerei		7ea1:91
+bastoneremmo		7ea1:90
+bastoneremo		7ea1:96
+bastonereste		7ea1:92
+bastoneresti		7ea1:93
+bastonerete		7ea1:98
+bastonerà		7ea1:9b
+bastonerò		7ea1:97
+bastoni	12847	36af:26;7ea1:a7;7ea1:bc;7ea1:c0;7ea1:c2;7ea1:c4
+bastoniamo		7ea1:a3;7ea1:b9;7ea1:bf
+bastoniate		7ea1:c1
+bastonin		7ea1:c3
+bastonino		7ea1:a6;7ea1:c3
+bastono		7ea1:ba
+bastonò		7ea1:a2
+bastò		7ea0:a2
+basò		7e9e:a2
+batacchi		36b3:26
+batacchio		36b3:27
+batata		36b4:44
+batate		36b4:45
+batavi		36b5:26
+batavo		36b5:27
+batosta	30896	36b6:44
+batoste		36b6:45
+batta	26305	7ea2:a7;7ea2:c0;7ea2:c2;7ea2:c4
+battaglia	1507	36b7:44
+battaglie	8624	36b7:45
+battagliera		595:2
+battagliere		595:4
+battaglieri		595:3
+battagliero		595:1
+battaglione	9664	36b8:27
+battaglioni	45168	36b8:26
+battan		7ea2:a6;7ea2:c3
+battano		7ea2:a6;7ea2:c3
+batte	4886	7ea2:be
+battei		7ea2:9e
+battelli		36b9:26
+battello	19544	36b9:27
+battemmo		7ea2:9d
+battendo	15718	7ea2:9c
+battente	49515	36ba:27
+battenti	28981	36ba:26
+batter	14198	7ea2:a8
+batterai	34317	7ea2:99
+batteran		7ea2:9a
+batteranno		7ea2:9a
+battere	3310	7ea2:a8
+batterebbe		7ea2:95
+batterebber		7ea2:94
+batterebbero		7ea2:94
+batterei		7ea2:91
+batteremmo		7ea2:90
+batteremo	25305	7ea2:96
+battereste		7ea2:92
+batteresti		7ea2:93
+batterete		7ea2:98
+batteri	12189	36bb:26
+batteria	4249	36bc:44
+batterica	33375	596:2
+batteriche		596:4
+batterici		596:3
+battericida		597:1;597:2;36bd:27
+battericide		597:4
+battericidi		597:3;36bd:26
+battericissima		596:7
+battericissime		596:8
+battericissimi		596:6
+battericissimo		596:5
+batterico		596:1
+batterie	7689	36bc:45
+batterio	22280	36bb:27
+batteriologa		36be:44
+batteriologhe		36be:45
+batteriologhi		36be:26
+batteriologi		36be:26
+batteriologia		36bf:44
+batteriologica		598:2
+batteriologiche		598:4
+batteriologici		598:3
+batteriologico		598:1
+batteriologie		36bf:45
+batteriologo		36be:27
+batteriostatica		599:2
+batteriostatiche		599:4
+batteriostatici		599:3
+batteriostaticissima		599:7
+batteriostaticissime		599:8
+batteriostaticissimi		599:6
+batteriostaticissimo		599:5
+batteriostatico		599:1
+batterista	15335	36c0:27;36c0:44
+batteriste		36c0:45
+batteristi		36c0:26
+batteron		7ea2:a1
+batterono		7ea2:a1
+batterà	32270	7ea2:9b
+batterî		36bb:26
+batterò	28261	7ea2:97
+battesimale		59a:9
+battesimali		59a:a
+battesimalissima		59a:7
+battesimalissime		59a:8
+battesimalissimi		59a:6
+battesimalissimo		59a:5
+battesimi		36c1:26
+battesimo	9422	36c1:27
+battesse		7ea2:b4
+battesser		7ea2:b3
+battessero		7ea2:b3
+battessi		7ea2:b0;7ea2:b2
+battessimo		7ea2:af
+batteste		7ea2:9f;7ea2:b1
+battesti		7ea2:a0
+battete	29619	7ea2:a4;7ea2:bb
+battette		7ea2:a2
+battettero		7ea2:a1
+battetti		7ea2:9e
+batteva	21738	7ea2:ae
+battevamo		7ea2:a9
+battevan		7ea2:ad
+battevano		7ea2:ad
+battevate		7ea2:ab
+battevi		7ea2:ac
+battevo		7ea2:aa
+battezza		7ea3:a5;7ea3:be
+battezzai		7ea3:9e
+battezzammo		7ea3:9d
+battezzan		7ea3:bd
+battezzando		7ea3:9c
+battezzano		7ea3:bd
+battezzar		7ea3:a8
+battezzare	34865	7ea3:a8
+battezzaron		7ea3:a1
+battezzarono		7ea3:a1
+battezzasse		7ea3:b4
+battezzasser		7ea3:b3
+battezzassero		7ea3:b3
+battezzassi		7ea3:b0;7ea3:b2
+battezzassimo		7ea3:af
+battezzaste		7ea3:9f;7ea3:b1
+battezzasti		7ea3:a0
+battezzata	34076	36c2:44;7ea3:b6
+battezzate		36c2:45;7ea3:a4;7ea3:b5;7ea3:bb
+battezzati		36c2:26;7ea3:b7
+battezzato	22297	36c2:27;7ea3:b8
+battezzava		7ea3:ae
+battezzavamo		7ea3:a9
+battezzavan		7ea3:ad
+battezzavano		7ea3:ad
+battezzavate		7ea3:ab
+battezzavi		7ea3:ac
+battezzavo		7ea3:aa
+battezzerai		7ea3:99
+battezzeran		7ea3:9a
+battezzeranno		7ea3:9a
+battezzerebbe		7ea3:95
+battezzerebber		7ea3:94
+battezzerebbero		7ea3:94
+battezzerei		7ea3:91
+battezzeremmo		7ea3:90
+battezzeremo		7ea3:96
+battezzereste		7ea3:92
+battezzeresti		7ea3:93
+battezzerete		7ea3:98
+battezzerà		7ea3:9b
+battezzerò		7ea3:97
+battezzi		7ea3:a7;7ea3:bc;7ea3:c0;7ea3:c2;7ea3:c4
+battezziamo		7ea3:a3;7ea3:b9;7ea3:bf
+battezziate		7ea3:c1
+battezzin		7ea3:c3
+battezzino		7ea3:a6;7ea3:c3
+battezzo	35022	7ea3:ba
+battezzò		7ea3:a2
+batti	7824	7ea2:a5;7ea2:bc
+battiamo	25209	7ea2:a3;7ea2:b9;7ea2:bf
+battiate		7ea2:c1
+batticuore		36c3:27
+batticuori		36c3:26
+battige		36c4:45
+battigia		36c4:44
+battimani		36c5:26
+battimano		36c5:27
+battista	19810	59b:1;59b:2;36c6:27;36c6:44
+battiste		59b:4;36c6:45
+battisti		59b:3;36c6:26
+battistiana		59c:2
+battistiane		59c:4
+battistiani		59c:3
+battistianissima		59c:7
+battistianissime		59c:8
+battistianissimi		59c:6
+battistianissimo		59c:5
+battistiano		59c:1
+battiti	17141	36c8:26
+battito	3956	36c8:27
+battitore	20456	36c7:27
+battitori	49684	36c7:26
+battitrice		36c7:44
+battitrici		36c7:45
+batto	16377	7ea2:ba
+batton		7ea2:bd
+battono	18852	7ea2:bd
+battriana		59d:2;36c9:44
+battriane		59d:4;36c9:45
+battriani		59d:3;36c9:26
+battriano		59d:1;36c9:27
+battuta	2239	59e:2;36ca:44;7ea2:b6
+battute	3397	59e:4;36ca:45;7ea2:b5
+battuti	18141	59e:3;7ea2:b7
+battutissima		59e:7
+battutissime		59e:8
+battutissimi		59e:6
+battutissimo		59e:5
+battuto	3816	59e:1;7ea2:b8
+batté		7ea2:a2
+batuffoli		36cb:26
+batuffolo		36cb:27
+baudiana		59f:2
+baudiane		59f:4
+baudiani		59f:3
+baudianissima		59f:7
+baudianissime		59f:8
+baudianissimi		59f:6
+baudianissimo		59f:5
+baudiano		59f:1
+baule	9654	36cc:27
+bauli	44929	36cc:26
+baussite		36cd:44
+baussiti		36cd:45
+bauxite		36ce:44
+bauxiti		36ce:45
+bava	23965	36cf:44
+bavagli		36d0:26
+bavaglio	36424	36d0:27
+bavara		5a0:2;36d1:44
+bavare		5a0:4;36d1:45
+bavarese	45479	5a1:9;36d2:16
+bavaresi		5a1:a;36d2:15
+bavari		5a0:3;36d1:26
+bavaro		5a0:1;36d1:27
+bave		36cf:45
+baveri		36d3:26
+bavero		36d3:27
+bazooka	28828	36d4:49
+bazza		36d5:44
+bazze		36d5:45
+bazzica	42765	7ea4:a5;7ea4:be
+bazzicai		7ea4:9e
+bazzicammo		7ea4:9d
+bazzican		7ea4:bd
+bazzicando		7ea4:9c
+bazzicano		7ea4:bd
+bazzicar		7ea4:a8
+bazzicare		7ea4:a8
+bazzicaron		7ea4:a1
+bazzicarono		7ea4:a1
+bazzicasse		7ea4:b4
+bazzicasser		7ea4:b3
+bazzicassero		7ea4:b3
+bazzicassi		7ea4:b0;7ea4:b2
+bazzicassimo		7ea4:af
+bazzicaste		7ea4:9f;7ea4:b1
+bazzicasti		7ea4:a0
+bazzicata		7ea4:b6
+bazzicate		7ea4:a4;7ea4:b5;7ea4:bb
+bazzicati		7ea4:b7
+bazzicato		7ea4:b8
+bazzicava		7ea4:ae
+bazzicavamo		7ea4:a9
+bazzicavan		7ea4:ad
+bazzicavano		7ea4:ad
+bazzicavate		7ea4:ab
+bazzicavi		7ea4:ac
+bazzicavo		7ea4:aa
+bazzicherai		7ea4:99
+bazzicheran		7ea4:9a
+bazzicheranno		7ea4:9a
+bazzicherebbe		7ea4:95
+bazzicherebber		7ea4:94
+bazzicherebbero		7ea4:94
+bazzicherei		7ea4:91
+bazzicheremmo		7ea4:90
+bazzicheremo		7ea4:96
+bazzichereste		7ea4:92
+bazzicheresti		7ea4:93
+bazzicherete		7ea4:98
+bazzicherà		7ea4:9b
+bazzicherò		7ea4:97
+bazzichi		7ea4:a7;7ea4:bc;7ea4:c0;7ea4:c2;7ea4:c4
+bazzichiamo		7ea4:a3;7ea4:b9;7ea4:bf
+bazzichiate		7ea4:c1
+bazzichin		7ea4:a6;7ea4:c3
+bazzichino		7ea4:a6;7ea4:c3
+bazzico		7ea4:ba
+bazzicò		7ea4:a2
+bbc	14268	36d6:41
+bbva		36d7:47
+bce		36d8:47
+be'		2a8e:28;2a8f:28
+bearzottiana		5a2:2
+bearzottiane		5a2:4
+bearzottiani		5a2:3
+bearzottianissima		5a2:7
+bearzottianissime		5a2:8
+bearzottianissimi		5a2:6
+bearzottianissimo		5a2:5
+bearzottiano		5a2:1
+beata	19239	5a3:2;36d9:44
+beate		5a3:4;36d9:45
+beati	23221	5a3:3;36d9:26
+beatifica		7ea6:a5;7ea6:be
+beatificai		7ea6:9e
+beatificammo		7ea6:9d
+beatifican		7ea6:bd
+beatificando		7ea6:9c
+beatificano		7ea6:bd
+beatificar		7ea6:a8
+beatificare		7ea6:a8
+beatificaron		7ea6:a1
+beatificarono		7ea6:a1
+beatificasse		7ea6:b4
+beatificasser		7ea6:b3
+beatificassero		7ea6:b3
+beatificassi		7ea6:b0;7ea6:b2
+beatificassimo		7ea6:af
+beatificaste		7ea6:9f;7ea6:b1
+beatificasti		7ea6:a0
+beatificata		7ea6:b6
+beatificate		7ea6:a4;7ea6:b5;7ea6:bb
+beatificati		7ea6:b7
+beatificato		7ea6:b8
+beatificava		7ea6:ae
+beatificavamo		7ea6:a9
+beatificavan		7ea6:ad
+beatificavano		7ea6:ad
+beatificavate		7ea6:ab
+beatificavi		7ea6:ac
+beatificavo		7ea6:aa
+beatificazione		36da:44
+beatificazioni		36da:45
+beatificherai		7ea6:99
+beatificheran		7ea6:9a
+beatificheranno		7ea6:9a
+beatificherebbe		7ea6:95
+beatificherebber		7ea6:94
+beatificherebbero		7ea6:94
+beatificherei		7ea6:91
+beatificheremmo		7ea6:90
+beatificheremo		7ea6:96
+beatifichereste		7ea6:92
+beatificheresti		7ea6:93
+beatificherete		7ea6:98
+beatificherà		7ea6:9b
+beatificherò		7ea6:97
+beatifichi		7ea6:a7;7ea6:bc;7ea6:c0;7ea6:c2;7ea6:c4
+beatifichiamo		7ea6:a3;7ea6:b9;7ea6:bf
+beatifichiate		7ea6:c1
+beatifichin		7ea6:a6;7ea6:c3
+beatifichino		7ea6:a6;7ea6:c3
+beatifico		7ea6:ba
+beatificò		7ea6:a2
+beatissima		5a3:7;5a4:2
+beatissime		5a3:8;5a4:4
+beatissimi		5a3:6;5a4:3
+beatissimo		5a3:5;5a4:1
+beatlesiana		5a5:2
+beatlesiane		5a5:4
+beatlesiani		5a5:3
+beatlesianissima		5a5:7
+beatlesianissime		5a5:8
+beatlesianissimi		5a5:6
+beatlesianissimo		5a5:5
+beatlesiano		5a5:1
+beato	16384	5a3:1;36d9:27
+bebè	20673	36db:49
+becca	5492	7ea7:a5;7ea7:be
+beccaccini		36dd:26
+beccaccino		36dd:27
+beccai		7ea7:9e
+beccammo		7ea7:9d
+beccan		7ea7:bd
+beccando		7ea7:9c
+beccano	13828	7ea7:bd
+beccar		7ea7:a8
+beccare	8845	7ea7:a8
+beccaron		7ea7:a1
+beccarono		7ea7:a1
+beccasse		7ea7:b4
+beccasser		7ea7:b3
+beccassero		7ea7:b3
+beccassi		7ea7:b0;7ea7:b2
+beccassimo		7ea7:af
+beccaste		7ea7:9f;7ea7:b1
+beccasti		7ea7:a0
+beccata	9158	7ea7:b6
+beccate	35176	7ea7:a4;7ea7:b5;7ea7:bb
+beccati	8519	7ea7:b7
+beccato	2875	7ea7:b8
+beccava		7ea7:ae
+beccavamo		7ea7:a9
+beccavan		7ea7:ad
+beccavano		7ea7:ad
+beccavate		7ea7:ab
+beccavi		7ea7:ac
+beccavo		7ea7:aa
+beccheggerai		7ea8:99
+beccheggeran		7ea8:9a
+beccheggeranno		7ea8:9a
+beccheggerebbe		7ea8:95
+beccheggerebber		7ea8:94
+beccheggerebbero		7ea8:94
+beccheggerei		7ea8:91
+beccheggeremmo		7ea8:90
+beccheggeremo		7ea8:96
+beccheggereste		7ea8:92
+beccheggeresti		7ea8:93
+beccheggerete		7ea8:98
+beccheggerà		7ea8:9b
+beccheggerò		7ea8:97
+beccheggi		7ea8:a7;7ea8:bc;7ea8:c0;7ea8:c2;7ea8:c4
+beccheggia		7ea8:a5;7ea8:be
+beccheggiai		7ea8:9e
+beccheggiammo		7ea8:9d
+beccheggiamo		7ea8:a3;7ea8:b9;7ea8:bf
+beccheggian		7ea8:bd
+beccheggiando		7ea8:9c
+beccheggiano		7ea8:bd
+beccheggiar		7ea8:a8
+beccheggiare		7ea8:a8
+beccheggiaron		7ea8:a1
+beccheggiarono		7ea8:a1
+beccheggiasse		7ea8:b4
+beccheggiasser		7ea8:b3
+beccheggiassero		7ea8:b3
+beccheggiassi		7ea8:b0;7ea8:b2
+beccheggiassimo		7ea8:af
+beccheggiaste		7ea8:9f;7ea8:b1
+beccheggiasti		7ea8:a0
+beccheggiata		7ea8:b6
+beccheggiate		7ea8:a4;7ea8:b5;7ea8:bb;7ea8:c1
+beccheggiati		7ea8:b7
+beccheggiato		7ea8:b8
+beccheggiava		7ea8:ae
+beccheggiavamo		7ea8:a9
+beccheggiavan		7ea8:ad
+beccheggiavano		7ea8:ad
+beccheggiavate		7ea8:ab
+beccheggiavi		7ea8:ac
+beccheggiavo		7ea8:aa
+beccheggin		7ea8:a6;7ea8:c3
+beccheggino		7ea8:a6;7ea8:c3
+beccheggio		7ea8:ba
+beccheggiò		7ea8:a2
+beccherai	46936	7ea7:99
+beccheran		7ea7:9a
+beccheranno	36436	7ea7:9a
+beccherebbe		7ea7:95
+beccherebber		7ea7:94
+beccherebbero		7ea7:94
+beccherei		7ea7:91
+beccheremmo		7ea7:90
+beccheremo	48171	7ea7:96
+becchereste		7ea7:92
+beccheresti		7ea7:93
+beccherete		7ea7:98
+beccherà		7ea7:9b
+beccherò		7ea7:97
+becchi	14357	36dc:26;7ea7:a7;7ea7:bc;7ea7:c0;7ea7:c2;7ea7:c4
+becchiamo	16772	7ea7:a3;7ea7:b9;7ea7:bf
+becchiate		7ea7:c1
+becchin		7ea7:a6;7ea7:c3
+becchini	46874	36de:26
+becchino	17661	36de:27;7ea7:a6;7ea7:c3
+becco	3297	36dc:27;7ea7:ba
+beccò		7ea7:a2
+becera		5a6:2
+becere		5a6:4
+beceri		5a6:3;36df:26
+becerissima		5a6:7
+becerissime		5a6:8
+becerissimi		5a6:6
+becerissimo		5a6:5
+becero		5a6:1;36df:27
+bechamel		8fb3:46
+beckettiana		5a7:2
+beckettiane		5a7:4
+beckettiani		5a7:3
+beckettianissima		5a7:7
+beckettianissime		5a7:8
+beckettianissimi		5a7:6
+beckettianissimo		5a7:5
+beckettiano		5a7:1
+beduina		5a8:2;36e0:44
+beduine		5a8:4;36e0:45
+beduini	49052	5a8:3;36e0:26
+beduino		5a8:1;36e0:27
+beffa	26823	36e1:44;7ea9:a5;7ea9:be
+beffai		7ea9:9e
+beffammo		7ea9:9d
+beffan		7ea9:bd
+beffando		7ea9:9c
+beffano		7ea9:bd
+beffar		7ea9:a8
+beffarda		5a9:2
+beffarde		5a9:4
+beffardi		5a9:3
+beffardissima		5a9:7
+beffardissime		5a9:8
+beffardissimi		5a9:6
+beffardissimo		5a9:5
+beffardo		5a9:1
+beffare		7ea9:a8
+beffaron		7ea9:a1
+beffarono		7ea9:a1
+beffasse		7ea9:b4
+beffasser		7ea9:b3
+beffassero		7ea9:b3
+beffassi		7ea9:b0;7ea9:b2
+beffassimo		7ea9:af
+beffaste		7ea9:9f;7ea9:b1
+beffasti		7ea9:a0
+beffata		7ea9:b6
+beffate		7ea9:a4;7ea9:b5;7ea9:bb
+beffati		7ea9:b7
+beffato		7ea9:b8
+beffava		7ea9:ae
+beffavamo		7ea9:a9
+beffavan		7ea9:ad
+beffavano		7ea9:ad
+beffavate		7ea9:ab
+beffavi		7ea9:ac
+beffavo		7ea9:aa
+beffe	35362	36e1:45
+beffeggerai		7eaa:99
+beffeggeran		7eaa:9a
+beffeggeranno		7eaa:9a
+beffeggerebbe		7eaa:95
+beffeggerebber		7eaa:94
+beffeggerebbero		7eaa:94
+beffeggerei		7eaa:91
+beffeggeremmo		7eaa:90
+beffeggeremo		7eaa:96
+beffeggereste		7eaa:92
+beffeggeresti		7eaa:93
+beffeggerete		7eaa:98
+beffeggerà		7eaa:9b
+beffeggerò		7eaa:97
+beffeggi		7eaa:a7;7eaa:bc;7eaa:c0;7eaa:c2;7eaa:c4
+beffeggia		7eaa:a5;7eaa:be
+beffeggiai		7eaa:9e
+beffeggiammo		7eaa:9d
+beffeggiamo		7eaa:a3;7eaa:b9;7eaa:bf
+beffeggian		7eaa:bd
+beffeggiando		7eaa:9c
+beffeggiano		7eaa:bd
+beffeggiar		7eaa:a8
+beffeggiare		7eaa:a8
+beffeggiaron		7eaa:a1
+beffeggiarono		7eaa:a1
+beffeggiasse		7eaa:b4
+beffeggiasser		7eaa:b3
+beffeggiassero		7eaa:b3
+beffeggiassi		7eaa:b0;7eaa:b2
+beffeggiassimo		7eaa:af
+beffeggiaste		7eaa:9f;7eaa:b1
+beffeggiasti		7eaa:a0
+beffeggiata		7eaa:b6
+beffeggiate		7eaa:a4;7eaa:b5;7eaa:bb;7eaa:c1
+beffeggiati		7eaa:b7
+beffeggiato		7eaa:b8
+beffeggiava		7eaa:ae
+beffeggiavamo		7eaa:a9
+beffeggiavan		7eaa:ad
+beffeggiavano		7eaa:ad
+beffeggiavate		7eaa:ab
+beffeggiavi		7eaa:ac
+beffeggiavo		7eaa:aa
+beffeggin		7eaa:a6;7eaa:c3
+beffeggino		7eaa:a6;7eaa:c3
+beffeggio		7eaa:ba
+beffeggiò		7eaa:a2
+befferai		7ea9:99
+befferan		7ea9:9a
+befferanno		7ea9:9a
+befferebbe		7ea9:95
+befferebber		7ea9:94
+befferebbero		7ea9:94
+befferei		7ea9:91
+befferemmo		7ea9:90
+befferemo		7ea9:96
+beffereste		7ea9:92
+befferesti		7ea9:93
+befferete		7ea9:98
+befferà		7ea9:9b
+befferò		7ea9:97
+beffi		7ea9:a7;7ea9:bc;7ea9:c0;7ea9:c2;7ea9:c4
+beffiamo		7ea9:a3;7ea9:b9;7ea9:bf
+beffiate		7ea9:c1
+beffin		7ea9:c3
+beffino		7ea9:a6;7ea9:c3
+beffo		7ea9:ba
+beffò		7ea9:a2
+beige	21261	36e2:27
+beiges		36e2:26
+bejartiana		5aa:2
+bejartiane		5aa:4
+bejartiani		5aa:3
+bejartianissima		5aa:7
+bejartianissime		5aa:8
+bejartianissimi		5aa:6
+bejartianissimo		5aa:5
+bejartiano		5aa:1
+bel	383	5ad:1
+bela	26836	7eab:a5;7eab:be
+belai		7eab:9e
+belammo		7eab:9d
+belan		7eab:bd
+belando		7eab:9c
+belano		7eab:bd
+belar		7eab:a8
+belare		7eab:a8
+belaron		7eab:a1
+belarono		7eab:a1
+belasse		7eab:b4
+belasser		7eab:b3
+belassero		7eab:b3
+belassi		7eab:b0;7eab:b2
+belassimo		7eab:af
+belaste		7eab:9f;7eab:b1
+belasti		7eab:a0
+belata		7eab:b6
+belate		7eab:a4;7eab:b5;7eab:bb
+belati		36e3:26;7eab:b7
+belato		36e3:27;7eab:b8
+belava		7eab:ae
+belavamo		7eab:a9
+belavan		7eab:ad
+belavano		7eab:ad
+belavate		7eab:ab
+belavi		7eab:ac
+belavo		7eab:aa
+belcanti		36e4:26
+belcanto		36e4:27
+belerai		7eab:99
+beleran		7eab:9a
+beleranno		7eab:9a
+belerebbe		7eab:95
+belerebber		7eab:94
+belerebbero		7eab:94
+belerei		7eab:91
+beleremmo		7eab:90
+beleremo		7eab:96
+belereste		7eab:92
+beleresti		7eab:93
+belerete		7eab:98
+belerà		7eab:9b
+belerò		7eab:97
+belga	18572	5ab:1;5ab:2;36e5:27;36e5:44
+belghe		5ab:4;36e5:45
+belgi	35205	5ab:3;36e5:26
+beli		7eab:a7;7eab:bc;7eab:c0;7eab:c2;7eab:c4
+beliamo		7eab:a3;7eab:b9;7eab:bf
+beliate		7eab:c1
+belin		7eab:c3
+belino		7eab:a6;7eab:c3
+belisiana		5ac:2;36e6:44
+belisiane		5ac:4;36e6:45
+belisiani		5ac:3;36e6:26
+belisiano		5ac:1;36e6:27
+bell'	2227	8ff7:165;8ff8:165
+bella	301	5ad:2
+bellamente		2a90:28
+belle	1339	5ad:4
+belletti		36e7:26
+belletto		36e7:27
+bellezza	1832	36e8:44
+bellezze	18560	36e8:45
+belli	2920	5ad:3
+bellica		5ae:2
+belliche		5ae:4
+bellici		5ae:3
+bellicissima		5ae:7
+bellicissime		5ae:8
+bellicissimi		5ae:6
+bellicissimo		5ae:5
+bellico	36935	5ae:1
+bellicosa		5af:2
+bellicose		5af:4
+bellicosi		5af:3
+bellicosissima		5af:7
+bellicosissime		5af:8
+bellicosissimi		5af:6
+bellicosissimo		5af:5
+bellicoso		5af:1
+belligerante		5b0:9;36e9:27
+belligeranti		5b0:a;36e9:26
+belligerantissima		5b0:7
+belligerantissime		5b0:8
+belligerantissimi		5b0:6
+belligerantissimo		5b0:5
+belligeranza		36ea:44
+belligeranze		36ea:45
+bellimbusti		36eb:26
+bellimbusto	41729	36eb:27
+bellina		5b1:2
+belline		5b1:4
+bellini	31278	5b1:3
+belliniana		5b2:2
+belliniane		5b2:4
+belliniani		5b2:3
+bellinianissima		5b2:7
+bellinianissime		5b2:8
+bellinianissimi		5b2:6
+bellinianissimo		5b2:5
+belliniano		5b2:1
+bellino		5b1:1
+bellissima	1147	5ad:7
+bellissime	6794	5ad:8
+bellissimi	5392	5ad:6
+bellissimo	1352	5ad:5
+bello	309	5ad:1
+belloriana		5b3:2
+belloriane		5b3:4
+belloriani		5b3:3
+bellorianissima		5b3:7
+bellorianissime		5b3:8
+bellorianissimi		5b3:6
+bellorianissimo		5b3:5
+belloriano		5b3:1
+belluina		5b4:2
+belluine		5b4:4
+belluini		5b4:3
+belluinissima		5b4:7
+belluinissime		5b4:8
+belluinissimi		5b4:6
+belluinissimo		5b4:5
+belluino		5b4:1
+bellunese		36ec:16
+bellunesi		36ec:15
+belo		7eab:ba
+beltà	49336	36ed:46
+beluci		5b5:b;36ee:48
+belò		7eab:a2
+ben	536	7b76:55
+benamata		5b6:2
+benamate		5b6:4
+benamati		5b6:3
+benamatissima		5b6:7
+benamatissime		5b6:8
+benamatissimi		5b6:6
+benamatissimo		5b6:5
+benamato		5b6:1
+benarrivata		5b7:2
+benarrivate		5b7:4
+benarrivati		5b7:3
+benarrivatissima		5b7:7
+benarrivatissime		5b7:8
+benarrivatissimi		5b7:6
+benarrivatissimo		5b7:5
+benarrivato		5b7:1
+benauguratamente		2a91:28
+benche'		2f8c:2a
+benché	16549	2a92:28;2f8c:2a
+benda	12141	7eac:a5;7eac:be
+bendaggi		36f0:26
+bendaggio	39109	36f0:27
+bendai		7eac:9e
+bendammo		7eac:9d
+bendan		7eac:bd
+bendando		7eac:9c
+bendano		7eac:bd
+bendar		7eac:a8
+bendare		7eac:a8
+bendaron		7eac:a1
+bendarono		7eac:a1
+bendasse		7eac:b4
+bendasser		7eac:b3
+bendassero		7eac:b3
+bendassi		7eac:b0;7eac:b2
+bendassimo		7eac:af
+bendaste		7eac:9f;7eac:b1
+bendasti		7eac:a0
+bendata	31321	7eac:b6
+bendate		7eac:a4;7eac:b5;7eac:bb
+bendati	42495	7eac:b7
+bendato	27720	7eac:b8
+bendava		7eac:ae
+bendavamo		7eac:a9
+bendavan		7eac:ad
+bendavano		7eac:ad
+bendavate		7eac:ab
+bendavi		7eac:ac
+bendavo		7eac:aa
+benderai		7eac:99
+benderan		7eac:9a
+benderanno		7eac:9a
+benderebbe		7eac:95
+benderebber		7eac:94
+benderebbero		7eac:94
+benderei		7eac:91
+benderemmo		7eac:90
+benderemo		7eac:96
+bendereste		7eac:92
+benderesti		7eac:93
+benderete		7eac:98
+benderà		7eac:9b
+benderò		7eac:97
+bendi		7eac:a7;7eac:bc;7eac:c0;7eac:c2;7eac:c4
+bendiamo		7eac:a3;7eac:b9;7eac:bf
+bendiate		7eac:c1
+bendin		7eac:c3
+bendino		7eac:a6;7eac:c3
+bendisposta		5b8:2
+bendisposte		5b8:4
+bendisposti		5b8:3
+bendispostissima		5b8:7
+bendispostissime		5b8:8
+bendispostissimi		5b8:6
+bendispostissimo		5b8:5
+bendisposto		5b8:1
+bendo		7eac:ba
+bendò		7eac:a2
+bene	34	2a8f:28;36ef:27;7b77:55
+beneamata		5b9:2
+beneamate		5b9:4
+beneamati		5b9:3
+beneamato		5b9:1
+benedetta	11381	5ba:2;7ead:b6
+benedette	41071	5ba:4;7ead:b5
+benedetti	21483	5ba:3;36f1:26;7ead:b7
+benedettina		5bb:2
+benedettine		5bb:4
+benedettini		5bb:3;36f2:26
+benedettinissima		5bb:7
+benedettinissime		5bb:8
+benedettinissimi		5bb:6
+benedettinissimo		5bb:5
+benedettino		5bb:1;36f2:27
+benedettissima		5ba:7
+benedettissime		5ba:8
+benedettissimi		5ba:6
+benedettissimo		5ba:5
+benedetto	7750	5ba:1;36f1:27;7ead:b8
+benedica	4362	7ead:a7;7ead:c0;7ead:c2;7ead:c4
+benedican		7ead:a6;7ead:c3
+benedicano		7ead:a6;7ead:c3
+benedice		7ead:be
+benedicemmo		7ead:9d
+benedicendo		7ead:9c
+benedicesse		7ead:b4
+benedicesser		7ead:b3
+benedicessero		7ead:b3
+benedicessi		7ead:b0;7ead:b2
+benedicessimo		7ead:af
+benediceste		7ead:9f;7ead:b1
+benedicesti		7ead:a0
+benediceva		7ead:ae
+benedicevamo		7ead:a9
+benedicevan		7ead:ad
+benedicevano		7ead:ad
+benedicevate		7ead:ab
+benedicevi		7ead:ac
+benedicevo		7ead:aa
+benedici	18492	7ead:a5;7ead:bc
+benediciamo		7ead:a3;7ead:b9;7ead:bf
+benediciate		7ead:c1
+benedico	37445	7ead:ba
+benedicon		7ead:bd
+benedicono		7ead:bd
+benedir		7ead:a8
+benedirai		7ead:99
+benediran		7ead:9a
+benediranno		7ead:9a
+benedire	22077	7ead:a8
+benedirebbe		7ead:95
+benedirebber		7ead:94
+benedirebbero		7ead:94
+benedirei		7ead:91
+benediremmo		7ead:90
+benediremo		7ead:96
+benedireste		7ead:92
+benediresti		7ead:93
+benedirete		7ead:98
+benedirà		7ead:9b
+benedirò		7ead:97
+benedisse		7ead:a2
+benedisser		7ead:a1
+benedissero		7ead:a1
+benedissi		7ead:9e
+benedite		7ead:a4;7ead:bb
+benedizione	5450	36f3:44
+benedizioni	33281	36f3:45
+beneducata		5bc:2
+beneducate		5bc:4
+beneducati		5bc:3
+beneducatissima		5bc:7
+beneducatissime		5bc:8
+beneducatissimi		5bc:6
+beneducatissimo		5bc:5
+beneducato		5bc:1
+benefattore	18423	5bd:1;36f4:27
+benefattori	36134	5bd:3;36f4:26
+benefattrice		5bd:2;36f4:44
+benefattrici		5bd:4;36f4:45
+benefica	28519	5be:2;7eaf:a5;7eaf:be
+beneficai		7eaf:9e
+beneficamente		2a93:28
+beneficammo		7eaf:9d
+benefican		7eaf:bd
+beneficando		7eaf:9c
+beneficano		7eaf:bd
+beneficar		7eaf:a8
+beneficare		7eaf:a8
+beneficaron		7eaf:a1
+beneficarono		7eaf:a1
+beneficasse		7eaf:b4
+beneficasser		7eaf:b3
+beneficassero		7eaf:b3
+beneficassi		7eaf:b0;7eaf:b2
+beneficassimo		7eaf:af
+beneficaste		7eaf:9f;7eaf:b1
+beneficasti		7eaf:a0
+beneficata		7eaf:b6
+beneficate		7eaf:a4;7eaf:b5;7eaf:bb
+beneficati		7eaf:b7
+beneficato		7eaf:b8
+beneficava		7eaf:ae
+beneficavamo		7eaf:a9
+beneficavan		7eaf:ad
+beneficavano		7eaf:ad
+beneficavate		7eaf:ab
+beneficavi		7eaf:ac
+beneficavo		7eaf:aa
+beneficenza	4573	36f5:44
+beneficenze		36f5:45
+beneficerai		7eae:99
+beneficeran		7eae:9a
+beneficeranno		7eae:9a
+beneficerebbe		7eae:95
+beneficerebber		7eae:94
+beneficerebbero		7eae:94
+beneficerei		7eae:91
+beneficeremmo		7eae:90
+beneficeremo		7eae:96
+beneficereste		7eae:92
+beneficeresti		7eae:93
+beneficerete		7eae:98
+beneficerà		7eae:9b
+beneficerò		7eae:97
+benefiche	47270	5be:4
+beneficherai		7eaf:99
+beneficheran		7eaf:9a
+beneficheranno		7eaf:9a
+beneficherebbe		7eaf:95
+beneficherebber		7eaf:94
+beneficherebbero		7eaf:94
+beneficherei		7eaf:91
+beneficheremmo		7eaf:90
+beneficheremo		7eaf:96
+benefichereste		7eaf:92
+beneficheresti		7eaf:93
+beneficherete		7eaf:98
+beneficherà		7eaf:9b
+beneficherò		7eaf:97
+benefichi		7eaf:a7;7eaf:bc;7eaf:c0;7eaf:c2;7eaf:c4
+benefichiamo		7eaf:a3;7eaf:b9;7eaf:bf
+benefichiate		7eaf:c1
+benefichin		7eaf:a6;7eaf:c3
+benefichino		7eaf:a6;7eaf:c3
+benefici	9239	5be:3;36f6:26;7eae:a7;7eae:bc;7eae:c0;7eae:c2;7eae:c4
+beneficia		7eae:a5;7eae:be
+beneficiai		7eae:9e
+beneficiammo		7eae:9d
+beneficiamo		7eae:a3;7eae:b9;7eae:bf
+benefician		7eae:bd
+beneficiando		7eae:9c
+beneficiano		7eae:bd
+beneficiar		7eae:a8
+beneficiare	37380	7eae:a8
+beneficiari	46405	5bf:3;36f7:26
+beneficiaria		5bf:2;36f7:44
+beneficiarie		5bf:4;36f7:45
+beneficiario	30879	5bf:1;36f7:27
+beneficiaron		7eae:a1
+beneficiarono		7eae:a1
+beneficiasse		7eae:b4
+beneficiasser		7eae:b3
+beneficiassero		7eae:b3
+beneficiassi		7eae:b0;7eae:b2
+beneficiassimo		7eae:af
+beneficiaste		7eae:9f;7eae:b1
+beneficiasti		7eae:a0
+beneficiata		36f8:44;7eae:b6
+beneficiate		36f8:45;7eae:a4;7eae:b5;7eae:bb;7eae:c1
+beneficiati		36f8:26;7eae:b7
+beneficiato	44931	36f8:27;7eae:b8
+beneficiava		7eae:ae
+beneficiavamo		7eae:a9
+beneficiavan		7eae:ad
+beneficiavano		7eae:ad
+beneficiavate		7eae:ab
+beneficiavi		7eae:ac
+beneficiavo		7eae:aa
+beneficin		7eae:a6;7eae:c3
+beneficino		7eae:a6;7eae:c3
+beneficio	8455	36f6:27;7eae:ba
+beneficissima		5be:7
+beneficissime		5be:8
+beneficissimi		5be:6
+beneficissimo		5be:5
+beneficiò		7eae:a2
+benefico	28471	5be:1;7eaf:ba
+beneficò		7eaf:a2
+benemerita		5c0:2
+benemerite		5c0:4
+benemeriti		5c0:3
+benemeritissima		5c0:7
+benemeritissime		5c0:8
+benemeritissimi		5c0:6
+benemeritissimo		5c0:5
+benemerito		5c0:1
+beneplaciti		36f9:26
+beneplacito		36f9:27
+benessere	7849	36fa:27
+benesseri		36fa:26
+benestante	21486	5c1:9;36fb:16
+benestanti	33027	5c1:a;36fb:15
+benestantissima		5c1:7
+benestantissime		5c1:8
+benestantissimi		5c1:6
+benestantissimo		5c1:5
+benestare	33504	36fc:27
+benestari		36fc:26
+beneventana		36fd:44
+beneventane		36fd:45
+beneventani		36fd:26
+beneventano		36fd:27
+benevola		5c2:2
+benevole		5c2:4
+benevolenza	22410	36fe:44
+benevolenze		36fe:45
+benevoli		5c2:3
+benevolmente		2a94:28
+benevolo	30797	5c2:1
+bengala	30938	36ff:49
+bengalese		5c3:9;3700:16
+bengalesi		5c3:a;3700:15
+bengalina		3701:44
+bengaline		3701:45
+beni	5775	36ef:26
+beniamina		3702:44
+beniamine		3702:45
+beniamini		3702:26
+beniamino	44089	3702:27
+benigna		5c4:2
+benignamente		2a95:28
+benigne		5c4:4
+benigni		5c4:3
+benignissima		5c4:7
+benignissime		5c4:8
+benignissimi		5c4:6
+benignissimo		5c4:5
+benigno	30741	5c4:1
+beninese		5c5:9;3703:16
+beninesi		5c5:a;3703:15
+benissimo	727	2a96:28
+benjaminiana		5c6:2
+benjaminiane		5c6:4
+benjaminiani		5c6:3
+benjaminianissima		5c6:7
+benjaminianissime		5c6:8
+benjaminianissimi		5c6:6
+benjaminianissimo		5c6:5
+benjaminiano		5c6:1
+bennata		5c7:2
+bennate		5c7:4
+bennati		5c7:3
+bennatissima		5c7:7
+bennatissime		5c7:8
+bennatissimi		5c7:6
+bennatissimo		5c7:5
+bennato		5c7:1
+benpensante		5c8:9;3704:16
+benpensanti		5c8:a;3704:15
+benpensantissima		5c8:7
+benpensantissime		5c8:8
+benpensantissimi		5c8:6
+benpensantissimo		5c8:5
+benserviti		3705:26
+benservito	30455	3705:27
+bensì	25768	2fc0:2b
+benvenuta	3291	5c9:2
+benvenute	16221	5c9:4
+benvenuti	1844	5c9:3;3706:26
+benvenutissima		5c9:7
+benvenutissime		5c9:8
+benvenutissimi		5c9:6
+benvenutissimo		5c9:5
+benvenuto	1379	5c9:1;3706:27
+benvista		5ca:2
+benviste		5ca:4
+benvisti		5ca:3
+benvistissima		5ca:7
+benvistissime		5ca:8
+benvistissimi		5ca:6
+benvistissimo		5ca:5
+benvisto		5ca:1
+benzaldeide		3707:44
+benzaldeidi		3707:45
+benzene		3708:49
+benziana		5cb:2
+benziane		5cb:4
+benziani		5cb:3
+benzianissima		5cb:7
+benzianissime		5cb:8
+benzianissimi		5cb:6
+benzianissimo		5cb:5
+benziano		5cb:1
+benzina	3010	3709:44
+benzine		3709:45
+benzo		7b9e:5c
+beotica		5cc:2
+beotiche		5cc:4
+beotici		5cc:3
+beoticissima		5cc:7
+beoticissime		5cc:8
+beoticissimi		5cc:6
+beoticissimo		5cc:5
+beotico		5cc:1
+ber		7ea5:a8
+berbera		5cd:2;370a:44
+berbere		5cd:4;370a:45
+berberi		5cd:3;370a:26
+berberissima		5cd:7
+berberissime		5cd:8
+berberissimi		5cd:6
+berberissimo		5cd:5
+berbero		5cd:1;370a:27
+bercerai		7eb0:99
+berceran		7eb0:9a
+berceranno		7eb0:9a
+bercerebbe		7eb0:95
+bercerebber		7eb0:94
+bercerebbero		7eb0:94
+bercerei		7eb0:91
+berceremmo		7eb0:90
+berceremo		7eb0:96
+bercereste		7eb0:92
+berceresti		7eb0:93
+bercerete		7eb0:98
+bercerà		7eb0:9b
+bercerò		7eb0:97
+berci	25294	7eb0:a7;7eb0:bc;7eb0:c0;7eb0:c2;7eb0:c4
+bercia		7eb0:a5;7eb0:be
+berciai		7eb0:9e
+berciammo		7eb0:9d
+berciamo		7eb0:a3;7eb0:b9;7eb0:bf
+bercian		7eb0:bd
+berciando		7eb0:9c
+berciano		7eb0:bd
+berciar		7eb0:a8
+berciare		7eb0:a8
+berciaron		7eb0:a1
+berciarono		7eb0:a1
+berciasse		7eb0:b4
+berciasser		7eb0:b3
+berciassero		7eb0:b3
+berciassi		7eb0:b0;7eb0:b2
+berciassimo		7eb0:af
+berciaste		7eb0:9f;7eb0:b1
+berciasti		7eb0:a0
+berciata		7eb0:b6
+berciate		7eb0:a4;7eb0:b5;7eb0:bb;7eb0:c1
+berciati		7eb0:b7
+berciato		7eb0:b8
+berciava		7eb0:ae
+berciavamo		7eb0:a9
+berciavan		7eb0:ad
+berciavano		7eb0:ad
+berciavate		7eb0:ab
+berciavi		7eb0:ac
+berciavo		7eb0:aa
+bercin		7eb0:a6;7eb0:c3
+bercino		7eb0:a6;7eb0:c3
+bercio		7eb0:ba
+berciò		7eb0:a2
+bere	650	7ea5:a8
+bergmaniana		5ce:2
+bergmaniane		5ce:4
+bergmaniani		5ce:3
+bergmanianissima		5ce:7
+bergmanianissime		5ce:8
+bergmanianissimi		5ce:6
+bergmanianissimo		5ce:5
+bergmaniano		5ce:1
+beri-beri		8dd5:27
+beriberi		8dd5:27
+berillio		370b:27
+berkelio		370c:27
+berlina	18422	370d:44
+berline		370d:45
+berlinese		5cf:9;370e:16
+berlinesi		5cf:a;370e:15
+berlusconiana		5d0:2;370f:44
+berlusconiane		5d0:4;370f:45
+berlusconiani		5d0:3;370f:26
+berlusconiano		5d0:1;370f:27
+berlusconismi		3710:26
+berlusconismo		3710:27
+berlusconizzata		5d1:2
+berlusconizzate		5d1:4
+berlusconizzati		5d1:3
+berlusconizzatissima		5d1:7
+berlusconizzatissime		5d1:8
+berlusconizzatissimi		5d1:6
+berlusconizzatissimo		5d1:5
+berlusconizzato		5d1:1
+bermudiana		5d2:2;3711:44
+bermudiane		5d2:4;3711:45
+bermudiani		5d2:3;3711:26
+bermudiano		5d2:1;3711:27
+bernhardiana		5d3:2
+bernhardiane		5d3:4
+bernhardiani		5d3:3
+bernhardianissima		5d3:7
+bernhardianissime		5d3:8
+bernhardianissimi		5d3:6
+bernhardianissimo		5d3:5
+bernhardiano		5d3:1
+berniniana		5d4:2
+berniniane		5d4:4
+berniniani		5d4:3
+berninianissima		5d4:7
+berninianissime		5d4:8
+berninianissimi		5d4:6
+berninianissimo		5d4:5
+berniniano		5d4:1
+bernoccoli		3712:26
+bernoccolo	31571	3712:27
+berrai	29910	7ea5:99
+berran		7ea5:9a
+berranno	47922	7ea5:9a
+berrebbe		7ea5:95
+berrebber		7ea5:94
+berrebbero		7ea5:94
+berrei	29265	7ea5:91
+berremmo		7ea5:90
+berremo	20729	7ea5:96
+berreste		7ea5:92
+berresti		7ea5:93
+berrete		7ea5:98
+berretti	29314	3713:26
+berrettini		3714:26
+berrettino		3714:27
+berretto	11871	3713:27
+berrà	38922	7ea5:9b
+berrò	20767	7ea5:97
+bersagli	9948	3715:26
+bersagliere		3716:27
+bersaglieri		3716:26
+bersaglio	2767	3715:27
+bertinottiana		5d5:2
+bertinottiane		5d5:4
+bertinottiani		5d5:3
+bertinottianissima		5d5:7
+bertinottianissime		5d5:8
+bertinottianissimi		5d5:6
+bertinottianissimo		5d5:5
+bertinottiano		5d5:1
+besciamella		3717:44
+besciamelle		3717:45
+bestemmi		7eb1:a7;7eb1:bc;7eb1:c0;7eb1:c2;7eb1:c4
+bestemmia	38272	3718:44;7eb1:a5;7eb1:be
+bestemmiai		7eb1:9e
+bestemmiammo		7eb1:9d
+bestemmiamo		7eb1:a3;7eb1:b9;7eb1:bf
+bestemmian		7eb1:bd
+bestemmiando		7eb1:9c
+bestemmiano		7eb1:bd
+bestemmiar		7eb1:a8
+bestemmiare	41230	7eb1:a8
+bestemmiaron		7eb1:a1
+bestemmiarono		7eb1:a1
+bestemmiasse		7eb1:b4
+bestemmiasser		7eb1:b3
+bestemmiassero		7eb1:b3
+bestemmiassi		7eb1:b0;7eb1:b2
+bestemmiassimo		7eb1:af
+bestemmiaste		7eb1:9f;7eb1:b1
+bestemmiasti		7eb1:a0
+bestemmiata		7eb1:b6
+bestemmiate		7eb1:a4;7eb1:b5;7eb1:bb;7eb1:c1
+bestemmiati		7eb1:b7
+bestemmiato		7eb1:b8
+bestemmiatore		3719:27
+bestemmiatori		3719:26
+bestemmiava		7eb1:ae
+bestemmiavamo		7eb1:a9
+bestemmiavan		7eb1:ad
+bestemmiavano		7eb1:ad
+bestemmiavate		7eb1:ab
+bestemmiavi		7eb1:ac
+bestemmiavo		7eb1:aa
+bestemmie		3718:45
+bestemmierai		7eb1:99
+bestemmieran		7eb1:9a
+bestemmieranno		7eb1:9a
+bestemmierebbe		7eb1:95
+bestemmierebber		7eb1:94
+bestemmierebbero		7eb1:94
+bestemmierei		7eb1:91
+bestemmieremmo		7eb1:90
+bestemmieremo		7eb1:96
+bestemmiereste		7eb1:92
+bestemmieresti		7eb1:93
+bestemmierete		7eb1:98
+bestemmierà		7eb1:9b
+bestemmierò		7eb1:97
+bestemmin		7eb1:a6;7eb1:c3
+bestemmino		7eb1:a6;7eb1:c3
+bestemmio		7eb1:ba
+bestemmiò		7eb1:a2
+bestia	2723	371a:44
+bestiale	29868	5d6:9
+bestiali		5d6:a
+bestialissima		5d6:7
+bestialissime		5d6:8
+bestialissimi		5d6:6
+bestialissimo		5d6:5
+bestialità		371b:46
+bestialmente		2a97:28
+bestiame	7426	371c:27
+bestiami		371c:26
+bestiari		371d:26
+bestiario		371d:27
+bestie	6773	371a:45
+bestiola	41876	371e:44
+bestiole		371e:45
+bestione	19052	371f:27
+bestioni		371f:26
+beta	11366	3720:44
+beton		8fb4:49
+betoniera		3721:44
+betoniere		3721:45
+beva	10281	7ea5:a7;7ea5:c0;7ea5:c2;7ea5:c4
+bevan	42595	7ea5:a6;7ea5:c3
+bevanda	10783	3722:44
+bevande	10686	3722:45
+bevano		7ea5:a6;7ea5:c3
+beve	4218	7ea5:be
+bevemmo		7ea5:9d
+bevendo	5355	7ea5:9c
+beverone		3723:27
+beveroni		3723:26
+bevesse	48684	7ea5:b4
+bevesser		7ea5:b3
+bevessero		7ea5:b3
+bevessi	36289	7ea5:b0;7ea5:b2
+bevessimo		7ea5:af
+beveste		7ea5:9f;7ea5:b1
+bevesti		7ea5:a0
+bevete	8959	7ea5:a4;7ea5:bb
+beveva	12125	7ea5:ae
+bevevamo	40373	7ea5:a9
+bevevan		7ea5:ad
+bevevano	34363	7ea5:ad
+bevevate		7ea5:ab
+bevevi	38294	7ea5:ac
+bevevo	19759	7ea5:aa
+bevi	2029	7ea5:a5;7ea5:bc
+beviamo	5267	7ea5:a3;7ea5:b9;7ea5:bf
+beviate		7ea5:c1
+bevitore	31056	3724:27
+bevitori	49566	3724:26
+bevitrice		3724:44
+bevitrici		3724:45
+bevo	3446	7ea5:ba
+bevon		7ea5:bd
+bevono	10228	7ea5:bd
+bevuta	7391	7ea5:b6
+bevute	15893	7ea5:b5
+bevuti	25030	7ea5:b7
+bevuto	1745	7ea5:b8
+bevve	45842	7ea5:a2
+bevver		7ea5:a1
+bevvero		7ea5:a1
+bevvi		7ea5:9e
+bi	18962	7b9f:5c
+bi-sessuale		5d7:9;3725:16
+bi-sessuali		5d7:a;3725:15
+bi-sessualissima		5d7:7
+bi-sessualissime		5d7:8
+bi-sessualissimi		5d7:6
+bi-sessualissimo		5d7:5
+bianca	1517	5d8:2;3726:44
+biancastra		5d9:2
+biancastre		5d9:4
+biancastri		5d9:3
+biancastrissima		5d9:7
+biancastrissime		5d9:8
+biancastrissimi		5d9:6
+biancastrissimo		5d9:5
+biancastro		5d9:1
+biancazzurra		5da:2
+biancazzurre		5da:4
+biancazzurri		5da:3;3727:26
+biancazzurro		5da:1;3727:27
+bianche	6482	5d8:4;3726:45
+biancheggerai		7eb2:99
+biancheggeran		7eb2:9a
+biancheggeranno		7eb2:9a
+biancheggerebbe		7eb2:95
+biancheggerebber		7eb2:94
+biancheggerebbero		7eb2:94
+biancheggerei		7eb2:91
+biancheggeremmo		7eb2:90
+biancheggeremo		7eb2:96
+biancheggereste		7eb2:92
+biancheggeresti		7eb2:93
+biancheggerete		7eb2:98
+biancheggerà		7eb2:9b
+biancheggerò		7eb2:97
+biancheggi		7eb2:a7;7eb2:bc;7eb2:c0;7eb2:c2;7eb2:c4
+biancheggia		7eb2:a5;7eb2:be
+biancheggiai		7eb2:9e
+biancheggiammo		7eb2:9d
+biancheggiamo		7eb2:a3;7eb2:b9;7eb2:bf
+biancheggian		7eb2:bd
+biancheggiando		7eb2:9c
+biancheggiano		7eb2:bd
+biancheggiar		7eb2:a8
+biancheggiare		7eb2:a8
+biancheggiaron		7eb2:a1
+biancheggiarono		7eb2:a1
+biancheggiasse		7eb2:b4
+biancheggiasser		7eb2:b3
+biancheggiassero		7eb2:b3
+biancheggiassi		7eb2:b0;7eb2:b2
+biancheggiassimo		7eb2:af
+biancheggiaste		7eb2:9f;7eb2:b1
+biancheggiasti		7eb2:a0
+biancheggiata		7eb2:b6
+biancheggiate		7eb2:a4;7eb2:b5;7eb2:bb;7eb2:c1
+biancheggiati		7eb2:b7
+biancheggiato		7eb2:b8
+biancheggiava		7eb2:ae
+biancheggiavamo		7eb2:a9
+biancheggiavan		7eb2:ad
+biancheggiavano		7eb2:ad
+biancheggiavate		7eb2:ab
+biancheggiavi		7eb2:ac
+biancheggiavo		7eb2:aa
+biancheggin		7eb2:a6;7eb2:c3
+biancheggino		7eb2:a6;7eb2:c3
+biancheggio		7eb2:ba
+biancheggiò		7eb2:a2
+biancheria	5724	3728:44
+biancherie		3728:45
+bianchetta		5db:2
+bianchette		5db:4
+bianchetti		5db:3
+bianchettissima		5db:7
+bianchettissime		5db:8
+bianchettissimi		5db:6
+bianchettissimo		5db:5
+bianchetto		5db:1
+bianchi	2520	5d8:3;3726:26
+bianchissima		5d8:7
+bianchissime		5d8:8
+bianchissimi		5d8:6
+bianchissimo		5d8:5
+bianco	1228	5d8:1;3726:27
+biancoceleste		5dc:9;3729:27
+biancocelesti		5dc:a;3729:26
+bianconeri		372a:26
+bianconero		372a:27
+biancore		372b:27
+biancori		372b:26
+biancorossa		5dd:2
+biancorosse		5dd:4
+biancorossi		5dd:3;372c:26
+biancorosso		5dd:1;372c:27
+bias		8dbb:49
+biascerai		7eb3:99
+biasceran		7eb3:9a
+biasceranno		7eb3:9a
+biascerebbe		7eb3:95
+biascerebber		7eb3:94
+biascerebbero		7eb3:94
+biascerei		7eb3:91
+biasceremmo		7eb3:90
+biasceremo		7eb3:96
+biascereste		7eb3:92
+biasceresti		7eb3:93
+biascerete		7eb3:98
+biascerà		7eb3:9b
+biascerò		7eb3:97
+biasci		7eb3:a7;7eb3:bc;7eb3:c0;7eb3:c2;7eb3:c4
+biascia		7eb3:a5;7eb3:be
+biasciai		7eb3:9e
+biasciammo		7eb3:9d
+biasciamo		7eb3:a3;7eb3:b9;7eb3:bf
+biascian		7eb3:bd
+biasciando		7eb3:9c
+biasciano		7eb3:bd
+biasciar		7eb3:a8
+biasciare		7eb3:a8
+biasciaron		7eb3:a1
+biasciarono		7eb3:a1
+biasciasse		7eb3:b4
+biasciasser		7eb3:b3
+biasciassero		7eb3:b3
+biasciassi		7eb3:b0;7eb3:b2
+biasciassimo		7eb3:af
+biasciaste		7eb3:9f;7eb3:b1
+biasciasti		7eb3:a0
+biasciata		7eb3:b6
+biasciate		7eb3:a4;7eb3:b5;7eb3:bb;7eb3:c1
+biasciati		7eb3:b7
+biasciato		7eb3:b8
+biasciava		7eb3:ae
+biasciavamo		7eb3:a9
+biasciavan		7eb3:ad
+biasciavano		7eb3:ad
+biasciavate		7eb3:ab
+biasciavi		7eb3:ac
+biasciavo		7eb3:aa
+biascin		7eb3:a6;7eb3:c3
+biascino		7eb3:a6;7eb3:c3
+biascio		7eb3:ba
+biasciò		7eb3:a2
+biasimevole		5de:9
+biasimevoli		5de:a
+biasimevolissima		5de:7
+biasimevolissime		5de:8
+biasimevolissimi		5de:6
+biasimevolissimo		5de:5
+biasimi	48740	372d:26
+biasimo	9826	372d:27
+biathlon		372e:27
+biatleta		372f:27;372f:44
+biatlete		372f:45
+biatleti		372f:26
+bibbia	3821	3730:44
+bibbie	36510	3730:45
+bibita	9892	3731:44
+bibite	12036	3731:45
+biblica	38934	5df:2
+bibliche	45788	5df:4
+biblici		5df:3
+biblicissima		5df:7
+biblicissime		5df:8
+biblicissimi		5df:6
+biblicissimo		5df:5
+biblico	27190	5df:1
+bibliofila		5e0:2;3732:44
+bibliofile		5e0:4;3732:45
+bibliofili		5e0:3;3732:26
+bibliofilissima		5e0:7
+bibliofilissime		5e0:8
+bibliofilissimi		5e0:6
+bibliofilissimo		5e0:5
+bibliofilo		5e0:1;3732:27
+bibliografia		3733:44
+bibliografica		5e1:2
+bibliografiche		5e1:4
+bibliografici		5e1:3
+bibliograficissima		5e1:7
+bibliograficissime		5e1:8
+bibliograficissimi		5e1:6
+bibliograficissimo		5e1:5
+bibliografico		5e1:1
+bibliografie		3733:45
+biblioteca	3122	3734:44
+bibliotecari	27974	3735:26
+bibliotecaria	24067	3735:44
+bibliotecarie		3735:45
+bibliotecario	20341	3735:27
+biblioteche	28994	3734:45
+biblista		3736:27;3736:44
+bibliste		3736:45
+biblisti		3736:26
+bicamerale		5e2:9
+bicamerali		5e2:a
+bicameralismi		3737:26
+bicameralismo		3737:27
+bicameralissima		5e2:7
+bicameralissime		5e2:8
+bicameralissimi		5e2:6
+bicameralissimo		5e2:5
+bicampione		3738:27
+bicampionessa		3738:44
+bicampionesse		3738:45
+bicampioni		3738:26
+bicarbonati		3739:26
+bicarbonato	22462	3739:27
+bicchiere	1991	373a:27
+bicchieri	5581	373a:26
+bicchierini	33206	373b:26
+bicchierino	12037	373b:27
+bicefala		5e3:2
+bicefale		5e3:4
+bicefali		5e3:3
+bicefalissima		5e3:7
+bicefalissime		5e3:8
+bicefalissimi		5e3:6
+bicefalissimo		5e3:5
+bicefalo		5e3:1
+bicentenari		5e4:3;373c:26
+bicentenaria		5e4:2
+bicentenarie		5e4:4
+bicentenario		5e4:1;373c:27
+bici	3824	373d:46
+bicicletta	5112	373e:44
+biciclette	18660	373e:45
+bicilindrica		5e5:2
+bicilindriche		5e5:4
+bicilindrici		5e5:3
+bicilindricissima		5e5:7
+bicilindricissime		5e5:8
+bicilindricissimi		5e5:6
+bicilindricissimo		5e5:5
+bicilindrico		5e5:1
+bicimotore		8d8f:27
+bicimotori		8d8f:26
+bicipite	46053	5e6:9;373f:27
+bicipiti	29710	5e6:a;373f:26
+bicipitissima		5e6:7
+bicipitissime		5e6:8
+bicipitissimi		5e6:6
+bicipitissimo		5e6:5
+bicolore		5e7:9;3740:27
+bicolori		5e7:a;3740:26
+bidelli		3741:26
+bidello	23411	3741:27
+bidet	39422	3742:49
+bidimensionale		5e8:9
+bidimensionali		5e8:a
+bidimensionalità		3743:46
+bidone	11095	3744:27
+bidoni	18987	3744:26
+bidonville		3745:46
+biellese		3746:16
+biellesi		3746:15
+bielorussa		5e9:2;3747:44
+bielorusse		5e9:4;3747:45
+bielorussi		5e9:3;3747:26
+bielorussissima		5e9:7
+bielorussissime		5e9:8
+bielorussissimi		5e9:6
+bielorussissimo		5e9:5
+bielorusso		5e9:1;3747:27
+biennale		5ea:9;3748:27;3748:44
+biennali		5ea:a;3748:26;3748:45
+bienni		3749:26
+biennio		3749:27
+bietola		374a:44
+bietole		374a:45
+bifilare		5eb:9
+bifilari		5eb:a
+bifilarissima		5eb:7
+bifilarissime		5eb:8
+bifilarissimi		5eb:6
+bifilarissimo		5eb:5
+biforca		7eb4:a5;7eb4:be
+biforcai		7eb4:9e
+biforcammo		7eb4:9d
+biforcan		7eb4:bd
+biforcando		7eb4:9c
+biforcano		7eb4:bd
+biforcar		7eb4:a8
+biforcare		7eb4:a8
+biforcaron		7eb4:a1
+biforcarono		7eb4:a1
+biforcasse		7eb4:b4
+biforcasser		7eb4:b3
+biforcassero		7eb4:b3
+biforcassi		7eb4:b0;7eb4:b2
+biforcassimo		7eb4:af
+biforcaste		7eb4:9f;7eb4:b1
+biforcasti		7eb4:a0
+biforcata		7eb4:b6
+biforcate		7eb4:a4;7eb4:b5;7eb4:bb
+biforcati		7eb4:b7
+biforcato		7eb4:b8
+biforcava		7eb4:ae
+biforcavamo		7eb4:a9
+biforcavan		7eb4:ad
+biforcavano		7eb4:ad
+biforcavate		7eb4:ab
+biforcavi		7eb4:ac
+biforcavo		7eb4:aa
+biforcazione		374b:44
+biforcazioni		374b:45
+biforcherai		7eb4:99
+biforcheran		7eb4:9a
+biforcheranno		7eb4:9a
+biforcherebbe		7eb4:95
+biforcherebber		7eb4:94
+biforcherebbero		7eb4:94
+biforcherei		7eb4:91
+biforcheremmo		7eb4:90
+biforcheremo		7eb4:96
+biforchereste		7eb4:92
+biforcheresti		7eb4:93
+biforcherete		7eb4:98
+biforcherà		7eb4:9b
+biforcherò		7eb4:97
+biforchi		7eb4:a7;7eb4:bc;7eb4:c0;7eb4:c2;7eb4:c4
+biforchiamo		7eb4:a3;7eb4:b9;7eb4:bf
+biforchiate		7eb4:c1
+biforchin		7eb4:a6;7eb4:c3
+biforchino		7eb4:a6;7eb4:c3
+biforco		7eb4:ba
+biforcuta		5ec:2
+biforcute		5ec:4
+biforcuti		5ec:3
+biforcutissima		5ec:7
+biforcutissime		5ec:8
+biforcutissimi		5ec:6
+biforcutissimo		5ec:5
+biforcuto		5ec:1
+biforcò		7eb4:a2
+bifronte		5ed:9
+bifronti		5ed:a
+bifrontissima		5ed:7
+bifrontissime		5ed:8
+bifrontissimi		5ed:6
+bifrontissimo		5ed:5
+big	3085	374c:46
+biga		374d:44
+bigama		8e80:44;8e84:2
+bigame		8e80:45;8e84:4
+bigami		8e80:26;8e84:3
+bigamia		8e7d:44
+bigamie		8e7d:45
+bigamo		8e80:27;8e84:1
+bigerai		7eb5:99
+bigeran		7eb5:9a
+bigeranno		7eb5:9a
+bigerebbe		7eb5:95
+bigerebber		7eb5:94
+bigerebbero		7eb5:94
+bigerei		7eb5:91
+bigeremmo		7eb5:90
+bigeremo		7eb5:96
+bigereste		7eb5:92
+bigeresti		7eb5:93
+bigerete		7eb5:98
+bigerà		7eb5:9b
+bigerò		7eb5:97
+bighe		374d:45
+bigi		5ee:3;7eb5:a7;7eb5:bc;7eb5:c0;7eb5:c2;7eb5:c4
+bigia		5ee:2;7eb5:a5;7eb5:be
+bigiai		7eb5:9e
+bigiammo		7eb5:9d
+bigiamo		7eb5:a3;7eb5:b9;7eb5:bf
+bigian		7eb5:bd
+bigiando		7eb5:9c
+bigiano		7eb5:bd
+bigiar		7eb5:a8
+bigiare		7eb5:a8
+bigiaron		7eb5:a1
+bigiarono		7eb5:a1
+bigiasse		7eb5:b4
+bigiasser		7eb5:b3
+bigiassero		7eb5:b3
+bigiassi		7eb5:b0;7eb5:b2
+bigiassimo		7eb5:af
+bigiaste		7eb5:9f;7eb5:b1
+bigiasti		7eb5:a0
+bigiata		7eb5:b6
+bigiate		7eb5:a4;7eb5:b5;7eb5:bb;7eb5:c1
+bigiati		7eb5:b7
+bigiato		7eb5:b8
+bigiava		7eb5:ae
+bigiavamo		7eb5:a9
+bigiavan		7eb5:ad
+bigiavano		7eb5:ad
+bigiavate		7eb5:ab
+bigiavi		7eb5:ac
+bigiavo		7eb5:aa
+bigie		5ee:4
+bigin		7eb5:a6;7eb5:c3
+bigino		7eb5:a6;7eb5:c3
+bigio		5ee:1;7eb5:ba
+bigiò		7eb5:a2
+bigliettai		374f:26
+bigliettaio		374f:27
+biglietteria	40270	3750:44
+biglietterie		3750:45
+biglietti	2064	374e:26
+bigliettini	21585	3751:26
+bigliettino	14250	3751:27
+biglietto	1367	374e:27
+bigné		3752:49
+bigotta	39184	5ef:2;3753:44
+bigotte		5ef:4;3753:45
+bigotti	38913	5ef:3;3753:26
+bigottismi		3754:26
+bigottismo		3754:27
+bigottissima		5ef:7
+bigottissime		5ef:8
+bigottissimi		5ef:6
+bigottissimo		5ef:5
+bigotto	31739	5ef:1;3753:27
+bikini	10950	3755:49
+bilabiale		5f0:9
+bilabiali		5f0:a
+bilance		3757:45
+bilancerai		7eb6:99
+bilanceran		7eb6:9a
+bilanceranno		7eb6:9a
+bilancerebbe		7eb6:95
+bilancerebber		7eb6:94
+bilancerebbero		7eb6:94
+bilancerei		7eb6:91
+bilanceremmo		7eb6:90
+bilanceremo		7eb6:96
+bilancereste		7eb6:92
+bilanceresti		7eb6:93
+bilancerete		7eb6:98
+bilancerà		7eb6:9b
+bilancerò		7eb6:97
+bilanci	32433	3758:26;7eb6:a7;7eb6:bc;7eb6:c0;7eb6:c2;7eb6:c4
+bilancia	14669	3757:44;7eb6:a5;7eb6:be
+bilanciai		7eb6:9e
+bilanciamenti		3759:26
+bilanciamento	49145	3759:27
+bilanciammo		7eb6:9d
+bilanciamo		7eb6:a3;7eb6:b9;7eb6:bf
+bilancian		7eb6:bd
+bilanciando		7eb6:9c
+bilanciano		7eb6:bd
+bilanciar		7eb6:a8
+bilanciare	28775	7eb6:a8
+bilanciaron		7eb6:a1
+bilanciarono		7eb6:a1
+bilanciasse		7eb6:b4
+bilanciasser		7eb6:b3
+bilanciassero		7eb6:b3
+bilanciassi		7eb6:b0;7eb6:b2
+bilanciassimo		7eb6:af
+bilanciaste		7eb6:9f;7eb6:b1
+bilanciasti		7eb6:a0
+bilanciata	48591	5f1:2;7eb6:b6
+bilanciate		5f1:4;7eb6:a4;7eb6:b5;7eb6:bb;7eb6:c1
+bilanciati		5f1:3;375a:26;7eb6:b7
+bilanciatissima		5f1:7
+bilanciatissime		5f1:8
+bilanciatissimi		5f1:6
+bilanciatissimo		5f1:5
+bilanciato	49600	5f1:1;375a:27;7eb6:b8
+bilanciava		7eb6:ae
+bilanciavamo		7eb6:a9
+bilanciavan		7eb6:ad
+bilanciavano		7eb6:ad
+bilanciavate		7eb6:ab
+bilanciavi		7eb6:ac
+bilanciavo		7eb6:aa
+bilanciere		375b:27
+bilancieri		375b:26
+bilancin		7eb6:a6;7eb6:c3
+bilancini		375c:26
+bilancino		375c:27;7eb6:a6;7eb6:c3
+bilancio	10877	3758:27;7eb6:ba
+bilanciò		7eb6:a2
+bilaterale	43420	5f2:9
+bilaterali		5f2:a
+bilateralissima		5f2:7
+bilateralissime		5f2:8
+bilateralissimi		5f2:6
+bilateralissimo		5f2:5
+bilateralmente		2a98:28
+bile	31535	3756:44
+bili		3756:45
+biliardi		375d:26
+biliardini		375e:26
+biliardino	38214	375e:27
+biliardo	9198	375d:27
+biliare		5f3:9
+biliari		5f3:a
+biliarissima		5f3:7
+biliarissime		5f3:8
+biliarissimi		5f3:6
+biliarissimo		5f3:5
+bilineare		5f4:9
+bilineari		5f4:a
+bilingue		5f5:9;375f:16
+bilingui		5f5:a;375f:15
+bilinguismi		3760:26
+bilinguismo		3760:27
+bilione		3761:27
+bilioni		3761:26
+biliosa		5f6:2
+biliose		5f6:4
+biliosi		5f6:3
+biliosissima		5f6:7
+biliosissime		5f6:8
+biliosissimi		5f6:6
+biliosissimo		5f6:5
+bilioso		5f6:1
+bilocale		3762:27
+bilocali		3762:26
+bimana		5f7:2
+bimane		5f7:4
+bimani		5f7:3
+bimanissima		5f7:7
+bimanissime		5f7:8
+bimanissimi		5f7:6
+bimanissimo		5f7:5
+bimano		5f7:1
+bimba	5487	3763:44
+bimbe	24192	3763:45
+bimbetti		3764:26
+bimbetto		3764:27
+bimbi	8653	3763:26
+bimbo	3939	3763:27
+bimensile		5f8:9
+bimensili		5f8:a
+bimestrale		5f9:9
+bimestrali		5f9:a
+bimestralissima		5f9:7
+bimestralissime		5f9:8
+bimestralissimi		5f9:6
+bimestralissimo		5f9:5
+bimotore		5fa:1;3765:27
+bimotori		5fa:3;3765:26
+bimotrice		5fa:2
+bimotrici		5fa:4
+binari	9588	5fb:3;3766:26
+binaria		5fb:2
+binarie		5fb:4
+binario	10447	5fb:1;3766:27
+binata		5fc:2
+binate		5fc:4
+binati		5fc:3
+binatissima		5fc:7
+binatissime		5fc:8
+binatissimi		5fc:6
+binatissimo		5fc:5
+binato		5fc:1
+binocoli		3767:26
+binocolo	18843	3767:27
+binomi		5fd:3;3768:26
+binomia		5fd:2
+binomiale		5fe:9
+binomiali		5fe:a
+binomie		5fd:4
+binomio		5fd:1;3768:27
+bio	42309	5ff:b;3769:49;7ba0:5c
+biocarburante		376a:27
+biocarburanti		376a:26
+biochimica	29233	600:2;376b:44;376c:44
+biochimiche		600:4;376b:45;376c:45
+biochimici		600:3;376c:26
+biochimicissima		600:7
+biochimicissime		600:8
+biochimicissimi		600:6
+biochimicissimo		600:5
+biochimico		600:1;376c:27
+biocombustibile		8d2c:27
+biocombustibili		8d2c:26
+biodegradabile		601:9
+biodegradabili		601:a
+biodegradabilissima		601:7
+biodegradabilissime		601:8
+biodegradabilissimi		601:6
+biodegradabilissimo		601:5
+biodiesel		42cf:49
+biodiversità		376d:46
+bioetica		602:2;376e:44
+bioetiche		602:4;376e:45
+bioetici		602:3
+bioeticissima		602:7
+bioeticissime		602:8
+bioeticissimi		602:6
+bioeticissimo		602:5
+bioetico		602:1
+biofisica		8ca3:44
+biofisiche		8ca3:45
+biogas		4a53:49
+biografa		376f:44
+biografe		376f:45
+biografi		376f:26
+biografia	16926	3770:44
+biografica		603:2
+biografiche		603:4
+biografici		603:3
+biograficissima		603:7
+biograficissime		603:8
+biograficissimi		603:6
+biograficissimo		603:5
+biografico		603:1
+biografie	47294	3770:45
+biografo		376f:27
+bioingegnere		3771:16
+bioingegneri		3771:15
+bioingegneria		8c4d:44
+bioingegnerie		8c4d:45
+biologa	49216	3773:44
+biologhe		3773:45
+biologhi		3773:26
+biologi		3773:26
+biologia	9594	3774:44
+biologica	9964	604:2
+biologicamente	34053	2a99:28
+biologiche	20665	604:4
+biologici	16254	604:3
+biologico	7696	604:1
+biologie		3774:45
+biologo	36814	3773:27
+bioluminescenza		3775:44
+bioluminescenze		3775:45
+biomassa		3776:44
+biomasse		3776:45
+biomeccanica		3777:44;3778:44
+biomeccaniche		3777:45;3778:45
+biomeccanici		3777:26
+biomeccanico		3777:27
+biomedica		605:2
+biomediche		605:4
+biomedici		605:3
+biomedicina		8daf:44
+biomedicine		8daf:45
+biomedicissima		605:7
+biomedicissime		605:8
+biomedicissimi		605:6
+biomedicissimo		605:5
+biomedico		605:1
+biometica		3779:44
+biometiche		3779:45
+biometria		8c4c:44
+biometrica		8c57:2
+biometriche		8c57:4
+biometrici		8c57:3
+biometricissima		8c57:7
+biometricissime		8c57:8
+biometricissimi		8c57:6
+biometricissimo		8c57:5
+biometrico	49497	8c57:1
+biometrie		8c4c:45
+biomimetica		377a:44
+biomimetiche		377a:45
+biomolecola		8f2d:44
+biomolecole		8f2d:45
+bionda	4457	606:2;377c:44
+biondastra		607:2
+biondastre		607:4
+biondastri		607:3
+biondastrissima		607:7
+biondastrissime		607:8
+biondastrissimi		607:6
+biondastrissimo		607:5
+biondastro		607:1
+bionde	15722	606:4;377c:45
+biondi	12788	606:3;377b:26
+biondissima		606:7
+biondissime		606:8
+biondissimi		606:6
+biondissimo		606:5
+biondo	10624	606:1;377b:27
+bionica		608:2
+bioniche		608:4
+bionici		608:3
+bionicissima		608:7
+bionicissime		608:8
+bionicissimi		608:6
+bionicissimo		608:5
+bionico		608:1
+biopsia	12991	377d:44
+biopsie		377d:45
+bioregolatore		8c4b:27
+bioregolatori		8c4b:26
+bioritmi		377e:26
+bioritmo		377e:27
+biosfera		377f:44
+biosfere		377f:45
+biosintesi		8e62:46
+biossidi		3780:26
+biossido		3780:27
+biotecnica		8c56:2
+biotecniche		8c56:4
+biotecnici		8c56:3
+biotecnicissima		8c56:7
+biotecnicissime		8c56:8
+biotecnicissimi		8c56:6
+biotecnicissimo		8c56:5
+biotecnico		8c56:1
+biotecnologa		8c50:44
+biotecnologhe		8c50:45
+biotecnologhi		8c50:26
+biotecnologi		8c50:26
+biotecnologia		3781:44
+biotecnologica		609:2
+biotecnologiche		609:4
+biotecnologici		609:3
+biotecnologico		609:1
+biotecnologie		3781:45
+biotecnologo		8c50:27
+biotopi		3782:26
+biotopo		3782:27
+bipartitismi		3783:26
+bipartitismo		3783:27
+bipede		60a:9;3784:27
+bipedi		60a:a;3784:26
+bipedismi		3785:26
+bipedismo		3785:27
+biplana		60b:2
+biplane		60b:4
+biplani		60b:3;3786:26
+biplanissima		60b:7
+biplanissime		60b:8
+biplanissimi		60b:6
+biplanissimo		60b:5
+biplano		60b:1;3786:27
+bipolare	19016	60c:9
+bipolari		60c:a
+bipolarismi		3787:26
+bipolarismo		3787:27
+bipolarissima		60c:7
+bipolarissime		60c:8
+bipolarissimi		60c:6
+bipolarissimo		60c:5
+biposta		60d:2
+biposte		60d:4
+biposti		60d:3
+bipostissima		60d:7
+bipostissime		60d:8
+bipostissimi		60d:6
+bipostissimo		60d:5
+biposto		60d:1
+birbone		60e:9
+birboni		60e:a
+birbonissima		60e:7
+birbonissime		60e:8
+birbonissimi		60e:6
+birbonissimo		60e:5
+bireattore		3788:27
+bireattori		3788:26
+birichina	33844	60f:2
+birichine		60f:4
+birichini		60f:3;3789:26
+birichinissima		60f:7
+birichinissime		60f:8
+birichinissimi		60f:6
+birichinissimo		60f:5
+birichino	31722	60f:1;3789:27
+birill		378a:26
+birillo	49780	378a:27
+birmana		610:2;378b:44
+birmane		610:4;378b:45
+birmani		610:3;378b:26
+birmanissima		610:7
+birmanissime		610:8
+birmanissimi		610:6
+birmanissimo		610:5
+birmano	35374	610:1;378b:27
+biro	46947	378c:46
+birra	1141	378d:44
+birre	5596	378d:45
+bis	12570	378e:49
+bisaccia		378f:44
+bisaccie		378f:45
+bisavola		3790:44
+bisavole		3790:45
+bisavoli		3790:26
+bisavolo		3790:27
+bisbetica	42057	611:2
+bisbetiche		611:4
+bisbetici		611:3
+bisbeticissima		611:7
+bisbeticissime		611:8
+bisbeticissimi		611:6
+bisbeticissimo		611:5
+bisbetico		611:1
+bisbigli	36695	7eb7:a7;7eb7:bc;7eb7:c0;7eb7:c2;7eb7:c4;8d92:26
+bisbiglia	36622	7eb7:be
+bisbigliai		7eb7:9e
+bisbigliammo		7eb7:9d
+bisbigliamo		7eb7:a3;7eb7:b9;7eb7:bf
+bisbiglian		7eb7:bd
+bisbigliando	32252	7eb7:9c
+bisbigliano		7eb7:bd
+bisbigliar		7eb7:a8
+bisbigliare	33145	7eb7:a8
+bisbigliaron		7eb7:a1
+bisbigliarono		7eb7:a1
+bisbigliasse		7eb7:b4
+bisbigliasser		7eb7:b3
+bisbigliassero		7eb7:b3
+bisbigliassi		7eb7:b0;7eb7:b2
+bisbigliassimo		7eb7:af
+bisbigliaste		7eb7:9f;7eb7:b1
+bisbigliasti		7eb7:a0
+bisbigliata		7eb7:b6
+bisbigliate		7eb7:a4;7eb7:b5;7eb7:bb;7eb7:c1
+bisbigliati		7eb7:b7
+bisbigliato		7eb7:b8
+bisbigliava		7eb7:ae
+bisbigliavamo		7eb7:a9
+bisbigliavan		7eb7:ad
+bisbigliavano		7eb7:ad
+bisbigliavate		7eb7:ab
+bisbigliavi		7eb7:ac
+bisbigliavo		7eb7:aa
+bisbiglierai		7eb7:99
+bisbiglieran		7eb7:9a
+bisbiglieranno		7eb7:9a
+bisbiglierebbe		7eb7:95
+bisbiglierebber		7eb7:94
+bisbiglierebbero		7eb7:94
+bisbiglierei		7eb7:91
+bisbiglieremmo		7eb7:90
+bisbiglieremo		7eb7:96
+bisbigliereste		7eb7:92
+bisbiglieresti		7eb7:93
+bisbiglierete		7eb7:98
+bisbiglierà		7eb7:9b
+bisbiglierò		7eb7:97
+bisbiglii		7eb7:a5
+bisbiglin		7eb7:a6;7eb7:c3
+bisbiglino		7eb7:a6;7eb7:c3
+bisbiglio		7eb7:ba;8d92:27
+bisbigliò		7eb7:a2
+bisboccerai		7eb8:99
+bisbocceran		7eb8:9a
+bisbocceranno		7eb8:9a
+bisboccerebbe		7eb8:95
+bisboccerebber		7eb8:94
+bisboccerebbero		7eb8:94
+bisboccerei		7eb8:91
+bisbocceremmo		7eb8:90
+bisbocceremo		7eb8:96
+bisboccereste		7eb8:92
+bisbocceresti		7eb8:93
+bisboccerete		7eb8:98
+bisboccerà		7eb8:9b
+bisboccerò		7eb8:97
+bisbocci		7eb8:a7;7eb8:bc;7eb8:c0;7eb8:c2;7eb8:c4
+bisboccia		7eb8:a5;7eb8:be
+bisbocciai		7eb8:9e
+bisbocciammo		7eb8:9d
+bisbocciamo		7eb8:a3;7eb8:b9;7eb8:bf
+bisboccian		7eb8:bd
+bisbocciando		7eb8:9c
+bisbocciano		7eb8:bd
+bisbocciar		7eb8:a8
+bisbocciare		7eb8:a8
+bisbocciaron		7eb8:a1
+bisbocciarono		7eb8:a1
+bisbocciasse		7eb8:b4
+bisbocciasser		7eb8:b3
+bisbocciassero		7eb8:b3
+bisbocciassi		7eb8:b0;7eb8:b2
+bisbocciassimo		7eb8:af
+bisbocciaste		7eb8:9f;7eb8:b1
+bisbocciasti		7eb8:a0
+bisbocciata		7eb8:b6
+bisbocciate		7eb8:a4;7eb8:b5;7eb8:bb;7eb8:c1
+bisbocciati		7eb8:b7
+bisbocciato		7eb8:b8
+bisbocciava		7eb8:ae
+bisbocciavamo		7eb8:a9
+bisbocciavan		7eb8:ad
+bisbocciavano		7eb8:ad
+bisbocciavate		7eb8:ab
+bisbocciavi		7eb8:ac
+bisbocciavo		7eb8:aa
+bisboccin		7eb8:a6;7eb8:c3
+bisboccino		7eb8:a6;7eb8:c3
+bisboccio		7eb8:ba
+bisbocciò		7eb8:a2
+biscazziere		3791:27
+biscazzieri		3791:26
+bischeri		3792:26
+bischero		3792:27
+biscione		3793:27
+biscioni		3793:26
+biscotti	3165	3794:26
+biscottini	35915	3795:26
+biscottino	20092	3795:27
+biscotto	6560	3794:27
+biscroma		3796:44
+biscrome		3796:45
+bisecolare		612:9
+bisecolari		612:a
+bisecolarissima		612:7
+bisecolarissime		612:8
+bisecolarissimi		612:6
+bisecolarissimo		612:5
+bisessuale	23235	5d7:9;3725:16
+bisessuali	48249	5d7:a;3725:15
+bisessualissima		5d7:7
+bisessualissime		5d7:8
+bisessualissimi		5d7:6
+bisessualissimo		5d7:5
+bisessualità		3797:46
+bisestile		613:9
+bisestili		613:a
+bisettimanale		614:9
+bisettimanali		614:a
+bisettimanalissima		614:7
+bisettimanalissime		614:8
+bisettimanalissimi		614:6
+bisettimanalissimo		614:5
+bisex	49185	615:b;3798:48
+bismuto		3799:27
+bisnipote		379a:16
+bisnipoti		379a:15
+bisnonna	24802	379b:44
+bisnonne		379b:45
+bisnonni		379b:26
+bisnonno	18394	379b:27
+bisogna	975	8c3c:c5;8c3d:db;8c3d:c5
+bisognai		8c3d:d4
+bisognammo		8c3d:d3
+bisognan		8c3d:f1
+bisognando		8c3d:d2
+bisognano		8c3d:f1
+bisognar		8c3d:dc
+bisognare		8c3d:dc
+bisognaron		8c3d:d7
+bisognarono		8c3d:d7
+bisognasse		8c3d:e8
+bisognasser		8c3d:e7
+bisognassero		8c3d:e7
+bisognassi		8c3d:e4;8c3d:e6
+bisognassimo		8c3d:e3
+bisognaste		8c3d:d5;8c3d:e5
+bisognasti		8c3d:d6
+bisognata		8c3d:ea
+bisognate		8c3d:da;8c3d:e9;8c3d:ef
+bisognati		8c3d:eb
+bisognato		8c3d:ec
+bisognava	13753	8c3d:e2
+bisognavamo		8c3d:dd
+bisognavan		8c3d:e1
+bisognavano		8c3d:e1
+bisognavate		8c3d:df
+bisognavi		8c3d:e0
+bisognavo		8c3d:de
+bisognerai		8c3d:cf
+bisogneran		8c3d:d0
+bisogneranno		8c3d:d0
+bisognerebbe	12039	8c3d:cb
+bisognerebber		8c3d:ca
+bisognerebbero		8c3d:ca
+bisognerei		8c3d:c7
+bisogneremmo		8c3d:c6
+bisogneremo		8c3d:cc
+bisognereste		8c3d:c8
+bisogneresti		8c3d:c9
+bisognerete		8c3d:ce
+bisognerà	19763	8c3d:d1
+bisognerò		8c3d:cd
+bisogni	6999	379c:26;8c3d:f0;8c3d:f3;8c3d:f5;8c3d:f7
+bisogniamo		8c3d:d9;8c3d:ed;8c3d:f2
+bisogniate		8c3d:f4
+bisognin		8c3d:f6
+bisognino		8c3d:f6
+bisogno	162	379c:27;8c3d:ee
+bisognosa	30055	616:2
+bisognose	46932	616:4
+bisognosi	19677	616:3
+bisognosissima		616:7
+bisognosissime		616:8
+bisognosissimi		616:6
+bisognosissimo		616:5
+bisognoso	30252	616:1
+bisognò		8c3d:d8
+bisonte	33069	379d:27
+bisonti	39230	379d:26
+bissestile		617:9
+bissestili		617:a
+bistecca	6176	379e:44
+bistecche	11809	379e:45
+bisticcerai		7eb9:99
+bisticceran		7eb9:9a
+bisticceranno		7eb9:9a
+bisticcerebbe		7eb9:95
+bisticcerebber		7eb9:94
+bisticcerebbero		7eb9:94
+bisticcerei		7eb9:91
+bisticceremmo		7eb9:90
+bisticceremo		7eb9:96
+bisticcereste		7eb9:92
+bisticceresti		7eb9:93
+bisticcerete		7eb9:98
+bisticcerà		7eb9:9b
+bisticcerò		7eb9:97
+bisticci		7eb9:a7;7eb9:bc;7eb9:c0;7eb9:c2;7eb9:c4
+bisticcia		7eb9:a5;7eb9:be
+bisticciai		7eb9:9e
+bisticciammo		7eb9:9d
+bisticciamo		7eb9:a3;7eb9:b9;7eb9:bf
+bisticcian		7eb9:bd
+bisticciando		7eb9:9c
+bisticciano		7eb9:bd
+bisticciar		7eb9:a8
+bisticciare	48715	7eb9:a8
+bisticciaron		7eb9:a1
+bisticciarono		7eb9:a1
+bisticciasse		7eb9:b4
+bisticciasser		7eb9:b3
+bisticciassero		7eb9:b3
+bisticciassi		7eb9:b0;7eb9:b2
+bisticciassimo		7eb9:af
+bisticciaste		7eb9:9f;7eb9:b1
+bisticciasti		7eb9:a0
+bisticciata		7eb9:b6
+bisticciate		7eb9:a4;7eb9:b5;7eb9:bb;7eb9:c1
+bisticciati		7eb9:b7
+bisticciato		7eb9:b8
+bisticciava		7eb9:ae
+bisticciavamo		7eb9:a9
+bisticciavan		7eb9:ad
+bisticciavano		7eb9:ad
+bisticciavate		7eb9:ab
+bisticciavi		7eb9:ac
+bisticciavo		7eb9:aa
+bisticcin		7eb9:a6;7eb9:c3
+bisticcino		7eb9:a6;7eb9:c3
+bisticcio		7eb9:ba
+bisticciò		7eb9:a2
+bistrata		618:2
+bistrate		618:4
+bistrati		618:3
+bistratissima		618:7
+bistratissime		618:8
+bistratissimi		618:6
+bistratissimo		618:5
+bistrato		618:1
+bisunta		619:2
+bisunte		619:4
+bisunti		619:3
+bisuntissima		619:7
+bisuntissime		619:8
+bisuntissimi		619:6
+bisuntissimo		619:5
+bisunto		619:1
+bit	23626	379f:49
+bitorzoluta		61a:2
+bitorzolute		61a:4
+bitorzoluti		61a:3
+bitorzolutissima		61a:7
+bitorzolutissime		61a:8
+bitorzolutissimi		61a:6
+bitorzolutissimo		61a:5
+bitorzoluto		61a:1
+bitume		37a0:27
+bitumi		37a0:26
+bituminosa		8eb7:2
+bituminose		8eb7:4
+bituminosi		8eb7:3
+bituminoso		8eb7:1
+bivacca		7eba:a5;7eba:be
+bivaccai		7eba:9e
+bivaccammo		7eba:9d
+bivaccan		7eba:bd
+bivaccando		7eba:9c
+bivaccano		7eba:bd
+bivaccar		7eba:a8
+bivaccare		7eba:a8
+bivaccaron		7eba:a1
+bivaccarono		7eba:a1
+bivaccasse		7eba:b4
+bivaccasser		7eba:b3
+bivaccassero		7eba:b3
+bivaccassi		7eba:b0;7eba:b2
+bivaccassimo		7eba:af
+bivaccaste		7eba:9f;7eba:b1
+bivaccasti		7eba:a0
+bivaccata		7eba:b6
+bivaccate		7eba:a4;7eba:b5;7eba:bb
+bivaccati		7eba:b7
+bivaccato		7eba:b8
+bivaccava		7eba:ae
+bivaccavamo		7eba:a9
+bivaccavan		7eba:ad
+bivaccavano		7eba:ad
+bivaccavate		7eba:ab
+bivaccavi		7eba:ac
+bivaccavo		7eba:aa
+bivaccherai		7eba:99
+bivaccheran		7eba:9a
+bivaccheranno		7eba:9a
+bivaccherebbe		7eba:95
+bivaccherebber		7eba:94
+bivaccherebbero		7eba:94
+bivaccherei		7eba:91
+bivaccheremmo		7eba:90
+bivaccheremo		7eba:96
+bivacchereste		7eba:92
+bivaccheresti		7eba:93
+bivaccherete		7eba:98
+bivaccherà		7eba:9b
+bivaccherò		7eba:97
+bivacchi		37a1:26;7eba:a7;7eba:bc;7eba:c0;7eba:c2;7eba:c4
+bivacchiamo		7eba:a3;7eba:b9;7eba:bf
+bivacchiate		7eba:c1
+bivacchin		7eba:a6;7eba:c3
+bivacchino		7eba:a6;7eba:c3
+bivacco		37a1:27;7eba:ba
+bivaccò		7eba:a2
+bivalve		61b:9
+bivalvi		61b:a
+bivii		37a2:26
+bivio	18291	37a2:27
+bizantina		61c:2;37a3:44
+bizantine		61c:4;37a3:45
+bizantini		61c:3;37a3:26
+bizantinismi		37a4:26
+bizantinismo		37a4:27
+bizantinissima		61c:7
+bizantinissime		61c:8
+bizantinissimi		61c:6
+bizantinissimo		61c:5
+bizantino		61c:1;37a3:27;7ba1:5c
+bizza		8e39:44
+bizzarra	14661	61d:2
+bizzarramente		2a9a:28
+bizzarre	29195	61d:4
+bizzarri	29874	61d:3;37a5:26
+bizzarrissima		61d:7
+bizzarrissime		61d:8
+bizzarrissimi		61d:6
+bizzarrissimo		61d:5
+bizzarro	9135	61d:1;37a5:27
+bizze		8e39:45
+bizzosa		61e:2
+bizzose		61e:4
+bizzosi		61e:3
+bizzosissima		61e:7
+bizzosissime		61e:8
+bizzosissimi		61e:6
+bizzosissimo		61e:5
+bizzoso		61e:1
+black-out		37a6:49
+blackout	10400	37a6:49
+blandamente		2a9b:28
+blandimenti		37a7:26
+blandimento		37a7:27
+blasfema		61f:2
+blasfeme		61f:4
+blasfemi		61f:3
+blasfemissima		61f:7
+blasfemissime		61f:8
+blasfemissimi		61f:6
+blasfemissimo		61f:5
+blasfemo	32650	61f:1
+blasona		7ebb:a5;7ebb:be
+blasonai		7ebb:9e
+blasonammo		7ebb:9d
+blasonan		7ebb:bd
+blasonando		7ebb:9c
+blasonano		7ebb:bd
+blasonar		7ebb:a8
+blasonare		7ebb:a8
+blasonaron		7ebb:a1
+blasonarono		7ebb:a1
+blasonasse		7ebb:b4
+blasonasser		7ebb:b3
+blasonassero		7ebb:b3
+blasonassi		7ebb:b0;7ebb:b2
+blasonassimo		7ebb:af
+blasonaste		7ebb:9f;7ebb:b1
+blasonasti		7ebb:a0
+blasonata		620:2;7ebb:b6
+blasonate		620:4;7ebb:a4;7ebb:b5;7ebb:bb
+blasonati		620:3;7ebb:b7
+blasonatissima		620:7
+blasonatissime		620:8
+blasonatissimi		620:6
+blasonatissimo		620:5
+blasonato		620:1;7ebb:b8
+blasonava		7ebb:ae
+blasonavamo		7ebb:a9
+blasonavan		7ebb:ad
+blasonavano		7ebb:ad
+blasonavate		7ebb:ab
+blasonavi		7ebb:ac
+blasonavo		7ebb:aa
+blasone		37a8:27
+blasonerai		7ebb:99
+blasoneran		7ebb:9a
+blasoneranno		7ebb:9a
+blasonerebbe		7ebb:95
+blasonerebber		7ebb:94
+blasonerebbero		7ebb:94
+blasonerei		7ebb:91
+blasoneremmo		7ebb:90
+blasoneremo		7ebb:96
+blasonereste		7ebb:92
+blasoneresti		7ebb:93
+blasonerete		7ebb:98
+blasonerà		7ebb:9b
+blasonerò		7ebb:97
+blasoni		37a8:26;7ebb:a7;7ebb:bc;7ebb:c0;7ebb:c2;7ebb:c4
+blasoniamo		7ebb:a3;7ebb:b9;7ebb:bf
+blasoniate		7ebb:c1
+blasonin		7ebb:c3
+blasonino		7ebb:a6;7ebb:c3
+blasono		7ebb:ba
+blasonò		7ebb:a2
+blatta		37a9:44
+blatte		37a9:45
+blesa		621:2
+blese		621:4
+blesi		621:3
+blesissima		621:7
+blesissime		621:8
+blesissimi		621:6
+blesissimo		621:5
+bleso		621:1
+blinda		7ebc:a5;7ebc:be
+blindai		7ebc:9e
+blindammo		7ebc:9d
+blindan		7ebc:bd
+blindando		7ebc:9c
+blindano		7ebc:bd
+blindar		7ebc:a8
+blindare		7ebc:a8
+blindaron		7ebc:a1
+blindarono		7ebc:a1
+blindasse		7ebc:b4
+blindasser		7ebc:b3
+blindassero		7ebc:b3
+blindassi		7ebc:b0;7ebc:b2
+blindassimo		7ebc:af
+blindaste		7ebc:9f;7ebc:b1
+blindasti		7ebc:a0
+blindata	16207	622:2;7ebc:b6
+blindate		622:4;7ebc:a4;7ebc:b5;7ebc:bb
+blindati	34249	622:3;37aa:26;7ebc:b7
+blindatissima		622:7
+blindatissime		622:8
+blindatissimi		622:6
+blindatissimo		622:5
+blindato	18249	622:1;37aa:27;7ebc:b8
+blindava		7ebc:ae
+blindavamo		7ebc:a9
+blindavan		7ebc:ad
+blindavano		7ebc:ad
+blindavate		7ebc:ab
+blindavi		7ebc:ac
+blindavo		7ebc:aa
+blinderai		7ebc:99
+blinderan		7ebc:9a
+blinderanno		7ebc:9a
+blinderebbe		7ebc:95
+blinderebber		7ebc:94
+blinderebbero		7ebc:94
+blinderei		7ebc:91
+blinderemmo		7ebc:90
+blinderemo		7ebc:96
+blindereste		7ebc:92
+blinderesti		7ebc:93
+blinderete		7ebc:98
+blinderà		7ebc:9b
+blinderò		7ebc:97
+blindi		7ebc:a7;7ebc:bc;7ebc:c0;7ebc:c2;7ebc:c4
+blindiamo		7ebc:a3;7ebc:b9;7ebc:bf
+blindiate		7ebc:c1
+blindin		7ebc:c3
+blindino		7ebc:a6;7ebc:c3
+blindo		7ebc:ba
+blindò		7ebc:a2
+blitz	18008	37ab:49
+bloc		37ac:49
+blocca	8197	7ebd:a5;7ebd:be
+bloccai		7ebd:9e
+bloccammo		7ebd:9d
+bloccan		7ebd:bd
+bloccando	15193	7ebd:9c
+bloccano	23523	7ebd:bd
+bloccar		7ebd:a8
+bloccare	7134	7ebd:a8
+bloccaron		7ebd:a1
+bloccarono		7ebd:a1
+bloccasse		7ebd:b4
+bloccasser		7ebd:b3
+bloccassero		7ebd:b3
+bloccassi		7ebd:b0;7ebd:b2
+bloccassimo		7ebd:af
+bloccaste		7ebd:9f;7ebd:b1
+bloccasti		7ebd:a0
+bloccata	4122	7ebd:b6
+bloccate	9788	7ebd:a4;7ebd:b5;7ebd:bb
+bloccati	5127	7ebd:b7
+bloccato	2424	7ebd:b8
+bloccava	45579	7ebd:ae
+bloccavamo		7ebd:a9
+bloccavan		7ebd:ad
+bloccavano		7ebd:ad
+bloccavate		7ebd:ab
+bloccavi		7ebd:ac
+bloccavo		7ebd:aa
+bloccherai		7ebd:99
+bloccheran		7ebd:9a
+bloccheranno		7ebd:9a
+bloccherebbe		7ebd:95
+bloccherebber		7ebd:94
+bloccherebbero		7ebd:94
+bloccherei		7ebd:91
+bloccheremmo		7ebd:90
+bloccheremo		7ebd:96
+blocchereste		7ebd:92
+bloccheresti		7ebd:93
+bloccherete		7ebd:98
+bloccherà		7ebd:9b
+bloccherò		7ebd:97
+blocchetti		37ae:26
+blocchetto	40033	37ae:27
+blocchi	10700	37ad:26;7ebd:a7;7ebd:bc;7ebd:c0;7ebd:c2;7ebd:c4
+blocchiamo	32274	7ebd:a3;7ebd:b9;7ebd:bf
+blocchiate		7ebd:c1
+blocchin		7ebd:a6;7ebd:c3
+blocchino		7ebd:a6;7ebd:c3
+blocco	3265	37ad:27;7ebd:ba
+bloccò		7ebd:a2
+blog	6843	37af:49
+blogga		7ebe:a5;7ebe:be
+bloggai		7ebe:9e
+bloggammo		7ebe:9d
+bloggan		7ebe:bd
+bloggando		7ebe:9c
+bloggano		7ebe:bd
+bloggar		7ebe:a8
+bloggare		7ebe:a8
+bloggaron		7ebe:a1
+bloggarono		7ebe:a1
+bloggasse		7ebe:b4
+bloggasser		7ebe:b3
+bloggassero		7ebe:b3
+bloggassi		7ebe:b0;7ebe:b2
+bloggassimo		7ebe:af
+bloggaste		7ebe:9f;7ebe:b1
+bloggasti		7ebe:a0
+bloggata		7ebe:b6
+bloggate		7ebe:a4;7ebe:b5;7ebe:bb
+bloggati		7ebe:b7
+bloggato		7ebe:b8
+bloggava		7ebe:ae
+bloggavamo		7ebe:a9
+bloggavan		7ebe:ad
+bloggavano		7ebe:ad
+bloggavate		7ebe:ab
+bloggavi		7ebe:ac
+bloggavo		7ebe:aa
+blogger	22511	37b0:48
+bloggherai		7ebe:99
+bloggheran		7ebe:9a
+bloggheranno		7ebe:9a
+bloggherebbe		7ebe:95
+bloggherebber		7ebe:94
+bloggherebbero		7ebe:94
+bloggherei		7ebe:91
+bloggheremmo		7ebe:90
+bloggheremo		7ebe:96
+blogghereste		7ebe:92
+bloggheresti		7ebe:93
+bloggherete		7ebe:98
+bloggherà		7ebe:9b
+bloggherò		7ebe:97
+blogghi		7ebe:a7;7ebe:bc;7ebe:c0;7ebe:c2;7ebe:c4
+blogghiamo		7ebe:a3;7ebe:b9;7ebe:bf
+blogghiate		7ebe:c1
+blogghin		7ebe:c3
+blogghino		7ebe:a6;7ebe:c3
+blogghista		623:1;623:2;37b1:27;37b1:44
+blogghiste		623:4;37b1:45
+blogghisti		623:3;37b1:26
+bloggista		624:1;624:2;37b2:27;37b2:44
+bloggiste		624:4;37b2:45
+bloggisti		624:3;37b2:26
+bloggo		7ebe:ba
+bloggò		7ebe:a2
+blu	1483	625:b;37b3:49
+bluastra		626:2
+bluastre		626:4
+bluastri		626:3
+bluastrissima		626:7
+bluastrissime		626:8
+bluastrissimi		626:6
+bluastrissimo		626:5
+bluastro		626:1
+blucerchiata		37b4:44
+blucerchiate		37b4:45
+blucerchiati		37b4:26
+blucerchiato		37b4:27
+blues	11290	37b5:49
+bluff	14843	37b6:49
+blusa		8e00:44
+bluse		8e00:45
+bm		37b7:41
+bmw	11879	37b8:41
+boa	22423	37b9:44;37b9:49
+boara		627:2
+boare		627:4
+boari		627:3;628:3
+boaria		628:2
+boarie		628:4
+boario		628:1
+boarissima		627:7
+boarissime		627:8
+boarissimi		627:6
+boarissimo		627:5
+boaro		627:1
+boati		37ba:26
+boato	42825	37ba:27
+bobina	23229	37bb:44
+bobine	33331	37bb:45
+bocca	796	37bc:44
+boccaccesca		629:2
+boccaccesche		629:4
+boccacceschi		629:3
+boccacceschissima		629:7
+boccacceschissime		629:8
+boccacceschissimi		629:6
+boccacceschissimo		629:5
+boccaccesco		629:1
+boccale	28415	62a:9;37bd:27
+boccali		62a:a;37bd:26
+boccalissima		62a:7
+boccalissime		62a:8
+boccalissimi		62a:6
+boccalissimo		62a:5
+boccaporti		37be:26
+boccaporto	46451	37be:27
+boccerai		7ebf:99
+bocceran		7ebf:9a
+bocceranno		7ebf:9a
+boccerebbe		7ebf:95
+boccerebber		7ebf:94
+boccerebbero		7ebf:94
+boccerei		7ebf:91
+bocceremmo		7ebf:90
+bocceremo		7ebf:96
+boccereste		7ebf:92
+bocceresti		7ebf:93
+boccerete		7ebf:98
+boccerà		7ebf:9b
+boccerò		7ebf:97
+bocche	15911	37bc:45
+boccheggerai		7ec0:99
+boccheggeran		7ec0:9a
+boccheggeranno		7ec0:9a
+boccheggerebbe		7ec0:95
+boccheggerebber		7ec0:94
+boccheggerebbero		7ec0:94
+boccheggerei		7ec0:91
+boccheggeremmo		7ec0:90
+boccheggeremo		7ec0:96
+boccheggereste		7ec0:92
+boccheggeresti		7ec0:93
+boccheggerete		7ec0:98
+boccheggerà		7ec0:9b
+boccheggerò		7ec0:97
+boccheggi		7ec0:a7;7ec0:bc;7ec0:c0;7ec0:c2;7ec0:c4
+boccheggia		7ec0:a5;7ec0:be
+boccheggiai		7ec0:9e
+boccheggiammo		7ec0:9d
+boccheggiamo		7ec0:a3;7ec0:b9;7ec0:bf
+boccheggian		7ec0:bd
+boccheggiando		7ec0:9c
+boccheggiano		7ec0:bd
+boccheggiante		62b:9
+boccheggianti		62b:a
+boccheggiantissima		62b:7
+boccheggiantissime		62b:8
+boccheggiantissimi		62b:6
+boccheggiantissimo		62b:5
+boccheggiar		7ec0:a8
+boccheggiare		7ec0:a8
+boccheggiaron		7ec0:a1
+boccheggiarono		7ec0:a1
+boccheggiasse		7ec0:b4
+boccheggiasser		7ec0:b3
+boccheggiassero		7ec0:b3
+boccheggiassi		7ec0:b0;7ec0:b2
+boccheggiassimo		7ec0:af
+boccheggiaste		7ec0:9f;7ec0:b1
+boccheggiasti		7ec0:a0
+boccheggiata		7ec0:b6
+boccheggiate		7ec0:a4;7ec0:b5;7ec0:bb;7ec0:c1
+boccheggiati		7ec0:b7
+boccheggiato		7ec0:b8
+boccheggiava		7ec0:ae
+boccheggiavamo		7ec0:a9
+boccheggiavan		7ec0:ad
+boccheggiavano		7ec0:ad
+boccheggiavate		7ec0:ab
+boccheggiavi		7ec0:ac
+boccheggiavo		7ec0:aa
+boccheggin		7ec0:a6;7ec0:c3
+boccheggino		7ec0:a6;7ec0:c3
+boccheggio		7ec0:ba
+boccheggiò		7ec0:a2
+bocchettone		37bf:27
+bocchettoni		37bf:26
+bocchini		37c0:26
+bocchino		37c0:27
+bocci		7ebf:a7;7ebf:bc;7ebf:c0;7ebf:c2;7ebf:c4
+boccia	28971	7ebf:a5;7ebf:be
+bocciai		7ebf:9e
+bocciammo		7ebf:9d
+bocciamo		7ebf:a3;7ebf:b9;7ebf:bf
+boccian		7ebf:bd
+bocciando		7ebf:9c
+bocciano		7ebf:bd
+bocciar		7ebf:a8
+bocciare	42313	7ebf:a8
+bocciaron		7ebf:a1
+bocciarono		7ebf:a1
+bocciasse		7ebf:b4
+bocciasser		7ebf:b3
+bocciassero		7ebf:b3
+bocciassi		7ebf:b0;7ebf:b2
+bocciassimo		7ebf:af
+bocciaste		7ebf:9f;7ebf:b1
+bocciasti		7ebf:a0
+bocciata	29581	7ebf:b6
+bocciate		7ebf:a4;7ebf:b5;7ebf:bb;7ebf:c1
+bocciati		7ebf:b7
+bocciato	15268	7ebf:b8
+bocciava		7ebf:ae
+bocciavamo		7ebf:a9
+bocciavan		7ebf:ad
+bocciavano		7ebf:ad
+bocciavate		7ebf:ab
+bocciavi		7ebf:ac
+bocciavo		7ebf:aa
+boccin		7ebf:a6;7ebf:c3
+boccino		7ebf:a6;7ebf:c3
+boccio	49584	7ebf:ba
+bocciofila		62c:2
+bocciofile		62c:4
+bocciofili		62c:3
+bocciofilissima		62c:7
+bocciofilissime		62c:8
+bocciofilissimi		62c:6
+bocciofilissimo		62c:5
+bocciofilo		62c:1
+boccioli	43921	37c1:26
+bocciolo	35742	37c1:27
+bocciò		7ebf:a2
+boccoli		37c2:26
+boccolo		37c2:27
+bocconcini	34380	37c4:26
+bocconcino	16048	37c4:27
+boccone	10049	37c3:27
+bocconi	43186	37c3:26
+boe	27392	37b9:45
+boema		62d:2;37c5:44
+boeme		62d:4;37c5:45
+boemi		62d:3;62e:3;37c5:26;37c6:26
+boemia		62e:2;37c6:44
+boemie		62e:4;37c6:45
+boemio		62e:1;37c6:27
+boemo		62d:1;37c5:27
+boera		62f:2
+boere		62f:4
+boeri		62f:3;37c7:26
+boerissima		62f:7
+boerissime		62f:8
+boerissimi		62f:6
+boerissimo		62f:5
+boero		62f:1;37c7:27
+bogomila		630:2;37c8:44
+bogomile		630:4;37c8:45
+bogomili		630:3;37c8:26
+bogomilismi		37c9:26
+bogomilismo		37c9:27
+bogomilo		630:1;37c8:27
+bohrio		37ca:27
+boia	12372	37cb:49
+boiar		37cc:26
+boiardi		37cd:26
+boiardo		37cd:27
+boiaro		37cc:27
+boicotta		7ec1:a5;7ec1:be
+boicottaggi		37ce:26
+boicottaggio	43953	37ce:27
+boicottai		7ec1:9e
+boicottammo		7ec1:9d
+boicottan		7ec1:bd
+boicottando		7ec1:9c
+boicottano		7ec1:bd
+boicottar		7ec1:a8
+boicottare		7ec1:a8
+boicottaron		7ec1:a1
+boicottarono		7ec1:a1
+boicottasse		7ec1:b4
+boicottasser		7ec1:b3
+boicottassero		7ec1:b3
+boicottassi		7ec1:b0;7ec1:b2
+boicottassimo		7ec1:af
+boicottaste		7ec1:9f;7ec1:b1
+boicottasti		7ec1:a0
+boicottata		7ec1:b6
+boicottate		7ec1:a4;7ec1:b5;7ec1:bb
+boicottati		7ec1:b7
+boicottato		7ec1:b8
+boicottava		7ec1:ae
+boicottavamo		7ec1:a9
+boicottavan		7ec1:ad
+boicottavano		7ec1:ad
+boicottavate		7ec1:ab
+boicottavi		7ec1:ac
+boicottavo		7ec1:aa
+boicotterai		7ec1:99
+boicotteran		7ec1:9a
+boicotteranno		7ec1:9a
+boicotterebbe		7ec1:95
+boicotterebber		7ec1:94
+boicotterebbero		7ec1:94
+boicotterei		7ec1:91
+boicotteremmo		7ec1:90
+boicotteremo		7ec1:96
+boicottereste		7ec1:92
+boicotteresti		7ec1:93
+boicotterete		7ec1:98
+boicotterà		7ec1:9b
+boicotterò		7ec1:97
+boicotti		7ec1:a7;7ec1:bc;7ec1:c0;7ec1:c2;7ec1:c4
+boicottiamo		7ec1:a3;7ec1:b9;7ec1:bf
+boicottiate		7ec1:c1
+boicottin		7ec1:c3
+boicottino		7ec1:a6;7ec1:c3
+boicotto		7ec1:ba
+boicottò		7ec1:a2
+bolero		37cf:27
+bolge		37d0:45
+bolgia		37d0:44
+bolide	40316	37d1:27
+bolidi		37d1:26
+boliviana		631:2;37d2:44
+boliviane		631:4;37d2:45
+boliviani		631:3;37d2:26
+bolivianissima		631:7
+bolivianissime		631:8
+bolivianissimi		631:6
+bolivianissimo		631:5
+boliviano		631:1;37d2:27
+bolla	11269	37d4:44;7ec2:a5;7ec2:be
+bollai		7ec2:9e
+bollammo		7ec2:9d
+bollan		7ec2:bd
+bollando		7ec2:9c
+bollano		7ec2:bd
+bollar		7ec2:a8
+bollare		7ec2:a8
+bollaron		7ec2:a1
+bollarono		7ec2:a1
+bollasse		7ec2:b4
+bollasser		7ec2:b3
+bollassero		7ec2:b3
+bollassi		7ec2:b0;7ec2:b2
+bollassimo		7ec2:af
+bollaste		7ec2:9f;7ec2:b1
+bollasti		7ec2:a0
+bollata		632:2;7ec2:b6
+bollate		632:4;7ec2:a4;7ec2:b5;7ec2:bb
+bollati		632:3;7ec2:b7
+bollatissima		632:7
+bollatissime		632:8
+bollatissimi		632:6
+bollatissimo		632:5
+bollato		632:1;7ec2:b8
+bollava		7ec2:ae
+bollavamo		7ec2:a9
+bollavan		7ec2:ad
+bollavano		7ec2:ad
+bollavate		7ec2:ab
+bollavi		7ec2:ac
+bollavo		7ec2:aa
+bolle	9114	37d4:45
+bollendo	37914	7ec3:9c
+bollente	6373	633:9
+bollenti	22313	633:a
+bollentissima		633:7
+bollentissime		633:8
+bollentissimi		633:6
+bollentissimo		633:5
+bollerai		7ec2:99
+bolleran		7ec2:9a
+bolleranno		7ec2:9a
+bollerebbe		7ec2:95
+bollerebber		7ec2:94
+bollerebbero		7ec2:94
+bollerei		7ec2:91
+bolleremmo		7ec2:90
+bolleremo		7ec2:96
+bollereste		7ec2:92
+bolleresti		7ec2:93
+bollerete		7ec2:98
+bollerà		7ec2:9b
+bollerò		7ec2:97
+bolletta	12883	37d5:44
+bollette	8673	37d5:45
+bollettini		37d6:26
+bollettino	20076	37d6:27
+bolli		37d3:26;7ec2:a7;7ec2:bc;7ec2:c0;7ec2:c2;7ec2:c4
+bolliamo		7ec2:a3;7ec2:b9;7ec2:bf;7ec3:a3;7ec3:b9;7ec3:bf
+bolliate		7ec2:c1;7ec3:c1
+bollii		7ec3:9e
+bollimmo		7ec3:9d
+bollin		7ec2:c3
+bollinatura		37d8:44
+bollinature		37d8:45
+bollini		37d7:26
+bollino		37d7:27;7ec2:a6;7ec2:c3
+bollir		7ec3:a8
+bollirai		7ec3:99
+bolliran		7ec3:9a
+bolliranno		7ec3:9a
+bollire	15375	7ec3:a8
+bollirebbe		7ec3:95
+bollirebber		7ec3:94
+bollirebbero		7ec3:94
+bollirei		7ec3:91
+bolliremmo		7ec3:90
+bolliremo		7ec3:96
+bollireste		7ec3:92
+bolliresti		7ec3:93
+bollirete		7ec3:98
+bolliron		7ec3:a1
+bollirono		7ec3:a1
+bollirà		7ec3:9b
+bollirò		7ec3:97
+bollisca		7ec3:a7;7ec3:c0;7ec3:c2;7ec3:c4
+bolliscan		7ec3:a6;7ec3:c3
+bolliscano		7ec3:a6;7ec3:c3
+bollisce		7ec3:be
+bollisci		7ec3:a5;7ec3:bc
+bollisco		7ec3:ba
+bolliscon		7ec3:bd
+bolliscono		7ec3:bd
+bollisse		7ec3:b4
+bollisser		7ec3:b3
+bollissero		7ec3:b3
+bollissi		7ec3:b0;7ec3:b2
+bollissimo		7ec3:af
+bolliste		7ec3:9f;7ec3:b1
+bollisti		7ec3:a0
+bollita	46496	634:2;7ec3:b6
+bollite	46048	634:4;7ec3:a4;7ec3:b5;7ec3:bb
+bolliti		634:3;37d9:26;7ec3:b7
+bollitissima		634:7
+bollitissime		634:8
+bollitissimi		634:6
+bollitissimo		634:5
+bollito	25779	634:1;37d9:27;7ec3:b8
+bollitore	20854	37da:27
+bollitori		37da:26
+bolliva		7ec3:ae
+bollivamo		7ec3:a9
+bollivan		7ec3:ad
+bollivano		7ec3:ad
+bollivate		7ec3:ab
+bollivi		7ec3:ac
+bollivo		7ec3:aa
+bollo	41955	37d3:27;7ec2:ba
+bollore		37db:27
+bollori		37db:26
+bollì		7ec3:a2
+bollò		7ec2:a2
+bolognese	37525	635:9;37dc:16
+bolognesi		635:a;37dc:15
+bolsa		636:2
+bolscevica		637:2
+bolsceviche		637:4
+bolscevici		637:3
+bolscevicissima		637:7
+bolscevicissime		637:8
+bolscevicissimi		637:6
+bolscevicissimo		637:5
+bolscevico		637:1
+bolscevismi		37dd:26
+bolscevismo		37dd:27
+bolse		636:4
+bolsi		636:3
+bolsissima		636:7
+bolsissime		636:8
+bolsissimi		636:6
+bolsissimo		636:5
+bolso		636:1
+bolsonarismi		37de:26
+bolsonarismo		37de:27
+bolsonarista		638:1;638:2;37df:27;37df:44
+bolsonariste		638:4;37df:45
+bolsonaristi		638:3;37df:26
+bolzanini		37e0:26
+bolzanino		37e0:27
+bomba	1337	37e1:44
+bombarda		7ec4:a5;7ec4:be
+bombardai		7ec4:9e
+bombardamenti	20660	37e3:26
+bombardamento	15678	37e3:27
+bombardammo		7ec4:9d
+bombardan		7ec4:bd
+bombardando	42397	7ec4:9c
+bombardano	46556	7ec4:bd
+bombardar		7ec4:a8
+bombardare	23325	7ec4:a8
+bombardaron		7ec4:a1
+bombardarono		7ec4:a1
+bombardasse		7ec4:b4
+bombardasser		7ec4:b3
+bombardassero		7ec4:b3
+bombardassi		7ec4:b0;7ec4:b2
+bombardassimo		7ec4:af
+bombardaste		7ec4:9f;7ec4:b1
+bombardasti		7ec4:a0
+bombardata	43249	7ec4:b6
+bombardate		7ec4:a4;7ec4:b5;7ec4:bb
+bombardati	45739	7ec4:b7
+bombardato	24446	7ec4:b8
+bombardava		7ec4:ae
+bombardavamo		7ec4:a9
+bombardavan		7ec4:ad
+bombardavano		7ec4:ad
+bombardavate		7ec4:ab
+bombardavi		7ec4:ac
+bombardavo		7ec4:aa
+bombarderai		7ec4:99
+bombarderan		7ec4:9a
+bombarderanno		7ec4:9a
+bombarderebbe		7ec4:95
+bombarderebber		7ec4:94
+bombarderebbero		7ec4:94
+bombarderei		7ec4:91
+bombarderemmo		7ec4:90
+bombarderemo		7ec4:96
+bombardereste		7ec4:92
+bombarderesti		7ec4:93
+bombarderete		7ec4:98
+bombarderà		7ec4:9b
+bombarderò		7ec4:97
+bombardi		7ec4:a7;7ec4:bc;7ec4:c0;7ec4:c2;7ec4:c4
+bombardiamo		7ec4:a3;7ec4:b9;7ec4:bf
+bombardiate		7ec4:c1
+bombardiere	30070	37e4:27
+bombardieri	22472	37e4:26
+bombardin		7ec4:c3
+bombardino		7ec4:a6;7ec4:c3
+bombardo		7ec4:ba
+bombardò		7ec4:a2
+bombaroli		37e5:26
+bombarolo	40669	37e5:27
+bombe	3819	37e1:45
+bomber	37550	37e6:49
+bombi		37e2:26
+bombo		37e2:27
+bombola	18992	37e7:44
+bombole	24383	37e7:45
+bomboletta	37926	37e8:44
+bombolette	49836	37e8:45
+bonaccione		639:9
+bonaccioni		639:a
+bonaccionissima		639:7
+bonaccionissime		639:8
+bonaccionissimi		639:6
+bonaccionissimo		639:5
+bonapartista		63a:1;63a:2
+bonapartiste		63a:4
+bonapartisti		63a:3
+bonari		63b:3
+bonaria		63b:2
+bonariamente		2a9c:28
+bonarie		63b:4
+bonarietà		37e9:46
+bonario		63b:1
+bonese		63c:9;37ea:16
+bonesi		63c:a;37ea:15
+bongiorno		2ff5:43
+bonifica		37ec:44;7ec5:a5;7ec5:be
+bonificai		7ec5:9e
+bonificammo		7ec5:9d
+bonifican		7ec5:bd
+bonificando		7ec5:9c
+bonificano		7ec5:bd
+bonificar		7ec5:a8
+bonificare		7ec5:a8
+bonificaron		7ec5:a1
+bonificarono		7ec5:a1
+bonificasse		7ec5:b4
+bonificasser		7ec5:b3
+bonificassero		7ec5:b3
+bonificassi		7ec5:b0;7ec5:b2
+bonificassimo		7ec5:af
+bonificaste		7ec5:9f;7ec5:b1
+bonificasti		7ec5:a0
+bonificata		7ec5:b6
+bonificate		7ec5:a4;7ec5:b5;7ec5:bb
+bonificati		7ec5:b7
+bonificato		7ec5:b8
+bonificava		7ec5:ae
+bonificavamo		7ec5:a9
+bonificavan		7ec5:ad
+bonificavano		7ec5:ad
+bonificavate		7ec5:ab
+bonificavi		7ec5:ac
+bonificavo		7ec5:aa
+bonifiche		37ec:45
+bonificherai		7ec5:99
+bonificheran		7ec5:9a
+bonificheranno		7ec5:9a
+bonificherebbe		7ec5:95
+bonificherebber		7ec5:94
+bonificherebbero		7ec5:94
+bonificherei		7ec5:91
+bonificheremmo		7ec5:90
+bonificheremo		7ec5:96
+bonifichereste		7ec5:92
+bonificheresti		7ec5:93
+bonificherete		7ec5:98
+bonificherà		7ec5:9b
+bonificherò		7ec5:97
+bonifichi		7ec5:a7;7ec5:bc;7ec5:c0;7ec5:c2;7ec5:c4
+bonifichiamo		7ec5:a3;7ec5:b9;7ec5:bf
+bonifichiate		7ec5:c1
+bonifichin		7ec5:a6;7ec5:c3
+bonifichino		7ec5:a6;7ec5:c3
+bonifici	48585	37eb:26
+bonifico	23035	37eb:27;7ec5:ba
+bonificò		7ec5:a2
+bonobi		37ed:26
+bonobo		37ed:27
+bonsai	49821	37ee:49
+bontà	10953	37ef:46
+bonus	7759	37f0:49
+bonzi		37f1:26
+bonzo	48388	37f1:27
+booleana		63d:2
+booleane		63d:4
+booleani		63d:3
+booleano		63d:1
+boom	4240	37f2:49
+boomerang	30096	37f3:49
+boragine		37f4:44
+boragini		37f4:45
+borbonica		63e:2
+borboniche		63e:4
+borbonici		63e:3
+borbonicissima		63e:7
+borbonicissime		63e:8
+borbonicissimi		63e:6
+borbonicissimo		63e:5
+borbonico		63e:1
+borbottii		37f5:26
+borbottio		37f5:27
+borda		7ec6:a5;7ec6:be
+bordai		7ec6:9e
+bordammo		7ec6:9d
+bordan		7ec6:bd
+bordando		7ec6:9c
+bordano		7ec6:bd
+bordar		7ec6:a8
+bordare		7ec6:a8
+bordaron		7ec6:a1
+bordarono		7ec6:a1
+bordasse		7ec6:b4
+bordasser		7ec6:b3
+bordassero		7ec6:b3
+bordassi		7ec6:b0;7ec6:b2
+bordassimo		7ec6:af
+bordaste		7ec6:9f;7ec6:b1
+bordasti		7ec6:a0
+bordata		7ec6:b6
+bordate		7ec6:a4;7ec6:b5;7ec6:bb
+bordati		7ec6:b7
+bordato		7ec6:b8
+bordava		7ec6:ae
+bordavamo		7ec6:a9
+bordavan		7ec6:ad
+bordavano		7ec6:ad
+bordavate		7ec6:ab
+bordavi		7ec6:ac
+bordavo		7ec6:aa
+bordeggerai		7ec7:99
+bordeggeran		7ec7:9a
+bordeggeranno		7ec7:9a
+bordeggerebbe		7ec7:95
+bordeggerebber		7ec7:94
+bordeggerebbero		7ec7:94
+bordeggerei		7ec7:91
+bordeggeremmo		7ec7:90
+bordeggeremo		7ec7:96
+bordeggereste		7ec7:92
+bordeggeresti		7ec7:93
+bordeggerete		7ec7:98
+bordeggerà		7ec7:9b
+bordeggerò		7ec7:97
+bordeggi		7ec7:a7;7ec7:bc;7ec7:c0;7ec7:c2;7ec7:c4
+bordeggia		7ec7:a5;7ec7:be
+bordeggiai		7ec7:9e
+bordeggiammo		7ec7:9d
+bordeggiamo		7ec7:a3;7ec7:b9;7ec7:bf
+bordeggian		7ec7:bd
+bordeggiando		7ec7:9c
+bordeggiano		7ec7:bd
+bordeggiar		7ec7:a8
+bordeggiare		7ec7:a8
+bordeggiaron		7ec7:a1
+bordeggiarono		7ec7:a1
+bordeggiasse		7ec7:b4
+bordeggiasser		7ec7:b3
+bordeggiassero		7ec7:b3
+bordeggiassi		7ec7:b0;7ec7:b2
+bordeggiassimo		7ec7:af
+bordeggiaste		7ec7:9f;7ec7:b1
+bordeggiasti		7ec7:a0
+bordeggiata		7ec7:b6
+bordeggiate		7ec7:a4;7ec7:b5;7ec7:bb;7ec7:c1
+bordeggiati		7ec7:b7
+bordeggiato		7ec7:b8
+bordeggiava		7ec7:ae
+bordeggiavamo		7ec7:a9
+bordeggiavan		7ec7:ad
+bordeggiavano		7ec7:ad
+bordeggiavate		7ec7:ab
+bordeggiavi		7ec7:ac
+bordeggiavo		7ec7:aa
+bordeggin		7ec7:a6;7ec7:c3
+bordeggino		7ec7:a6;7ec7:c3
+bordeggio		7ec7:ba
+bordeggiò		7ec7:a2
+bordelli	29061	37f7:26
+bordello	8157	37f7:27
+borderai		7ec6:99
+borderan		7ec6:9a
+borderanno		7ec6:9a
+borderebbe		7ec6:95
+borderebber		7ec6:94
+borderebbero		7ec6:94
+borderei		7ec6:91
+borderemmo		7ec6:90
+borderemo		7ec6:96
+bordereste		7ec6:92
+borderesti		7ec6:93
+borderete		7ec6:98
+borderà		7ec6:9b
+borderò		7ec6:97
+bordi	17836	37f6:26;7ec6:a7;7ec6:bc;7ec6:c0;7ec6:c2;7ec6:c4
+bordiamo		7ec6:a3;7ec6:b9;7ec6:bf
+bordiate		7ec6:c1
+bordin		7ec6:c3
+bordino		7ec6:a6;7ec6:c3
+bordo	1657	37f6:27;7ec6:ba
+bordolese		63f:9
+bordolesi		63f:a
+bordone		37f8:27
+bordoni		37f8:26
+bordò		7ec6:a2
+boreale	39248	640:9
+boreali		640:a
+borealissima		640:7
+borealissime		640:8
+borealissimi		640:6
+borealissimo		640:5
+borgata		37fa:44
+borgatari		37fb:26
+borgataro		37fb:27
+borgate		37fa:45
+borghese	11511	641:9;37fc:16
+borghesi	23169	641:a;37fc:15
+borghesia	32536	37fd:44
+borghesie		37fd:45
+borghetti		37fe:26
+borghetto		37fe:27
+borghi		37f9:26
+borgo	35302	37f9:27
+borgognone		642:9;37ff:16
+borgognoni		642:a;37ff:15
+borgomastri		3800:26
+borgomastro		3800:27
+borica		643:2
+boriche		643:4
+borici		643:3
+boricissima		643:7
+boricissime		643:8
+boricissimi		643:6
+boricissimo		643:5
+borico		643:1
+boriosa		644:2
+boriose		644:4
+boriosi		644:3
+boriosissima		644:7
+boriosissime		644:8
+boriosissimi		644:6
+boriosissimo		644:5
+borioso	37780	644:1
+boro		3801:27
+borraggine		37f4:44
+borraggini		37f4:45
+borragine		37f4:44
+borragini		37f4:45
+borsa	1166	3802:44
+borsaioli		3803:26
+borsaiolo		3803:27
+borsari		3804:26
+borsaro		3804:27
+borse	6468	3802:45
+borseggerai		7ec8:99
+borseggeran		7ec8:9a
+borseggeranno		7ec8:9a
+borseggerebbe		7ec8:95
+borseggerebber		7ec8:94
+borseggerebbero		7ec8:94
+borseggerei		7ec8:91
+borseggeremmo		7ec8:90
+borseggeremo		7ec8:96
+borseggereste		7ec8:92
+borseggeresti		7ec8:93
+borseggerete		7ec8:98
+borseggerà		7ec8:9b
+borseggerò		7ec8:97
+borseggi		7ec8:a7;7ec8:bc;7ec8:c0;7ec8:c2;7ec8:c4
+borseggia		7ec8:a5;7ec8:be
+borseggiai		7ec8:9e
+borseggiammo		7ec8:9d
+borseggiamo		7ec8:a3;7ec8:b9;7ec8:bf
+borseggian		7ec8:bd
+borseggiando		7ec8:9c
+borseggiano		7ec8:bd
+borseggiar		7ec8:a8
+borseggiare		7ec8:a8
+borseggiaron		7ec8:a1
+borseggiarono		7ec8:a1
+borseggiasse		7ec8:b4
+borseggiasser		7ec8:b3
+borseggiassero		7ec8:b3
+borseggiassi		7ec8:b0;7ec8:b2
+borseggiassimo		7ec8:af
+borseggiaste		7ec8:9f;7ec8:b1
+borseggiasti		7ec8:a0
+borseggiata		7ec8:b6
+borseggiate		7ec8:a4;7ec8:b5;7ec8:bb;7ec8:c1
+borseggiati		7ec8:b7
+borseggiato		7ec8:b8
+borseggiatore	44853	3805:27
+borseggiatori		3805:26
+borseggiatrice		3805:44
+borseggiatrici		3805:45
+borseggiava		7ec8:ae
+borseggiavamo		7ec8:a9
+borseggiavan		7ec8:ad
+borseggiavano		7ec8:ad
+borseggiavate		7ec8:ab
+borseggiavi		7ec8:ac
+borseggiavo		7ec8:aa
+borseggin		7ec8:a6;7ec8:c3
+borseggino		7ec8:a6;7ec8:c3
+borseggio		7ec8:ba
+borseggiò		7ec8:a2
+borselli		3806:26
+borsellini		3807:26
+borsellino	34701	3807:27
+borsello	40741	3806:27
+borsini		3808:26
+borsino		3808:27
+borsista		3809:27;3809:44
+borsiste		3809:45
+borsisti		3809:26
+borsistica		645:2
+borsistiche		645:4
+borsistici		645:3
+borsistico		645:1
+borsone	15102	380a:27
+borsoni		380a:26
+boscaglia	34627	380c:44
+boscaglie		380c:45
+boscaioli		380d:26
+boscaiolo	39150	380d:27
+boschetti		380e:26
+boschetto	30856	380e:27
+boschi	5305	380b:26
+boschiva		646:2
+boschive		646:4
+boschivi		646:3
+boschivissima		646:7
+boschivissime		646:8
+boschivissimi		646:6
+boschivissimo		646:5
+boschivo		646:1
+boscimana		647:2;380f:44
+boscimane		647:4;648:9;380f:45;3810:16
+boscimani		647:3;648:a;380f:26;3810:15
+boscimano		647:1;380f:27
+bosco	2719	380b:27
+boscosa		649:2
+boscose		649:4
+boscosi		649:3
+boscosissima		649:7
+boscosissime		649:8
+boscosissimi		649:6
+boscosissimo		649:5
+boscoso		649:1
+bosniaca		64a:2;3811:44
+bosniache		64a:4;3811:45
+bosniaci		64a:3;3811:26
+bosniacissima		64a:7
+bosniacissime		64a:8
+bosniacissimi		64a:6
+bosniacissimo		64a:5
+bosniaco		64a:1;3811:27
+bosno		7ba2:5c
+bosone		3812:27
+bosoni		3812:26
+boss	4318	3814:49
+bossa		3815:44
+bosse		3815:45
+bossi		3813:26
+bosso		3813:27
+bossoli	16690	3816:26
+bossolo	21347	3816:27
+bot	45931	3817:47;3817:49
+botanica	32907	64b:2;3818:44;3819:44
+botaniche		64b:4;3818:45;3819:45
+botanici		64b:3;3819:26
+botanicissima		64b:7
+botanicissime		64b:8
+botanicissimi		64b:6
+botanicissimo		64b:5
+botanico	27339	64b:1;3819:27
+botola	15510	381b:44
+botole		381b:45
+botoli		381a:26
+botolo		381a:27
+botswanese		64c:9;381c:16
+botswanesi		64c:a;381c:15
+botta	6048	381f:44
+botte	4302	381e:44;381f:45
+bottega	12202	3820:44
+bottegai		3821:26
+bottegaia		3821:44
+bottegaie		3821:45
+bottegaio		3821:27
+botteghe		3820:45
+botteghini		3822:26
+botteghino	33276	3822:27
+botti	29354	381d:26;381e:45
+botticelliana		64d:2
+botticelliane		64d:4
+botticelliani		64d:3
+botticellianissima		64d:7
+botticellianissime		64d:8
+botticellianissimi		64d:6
+botticellianissimo		64d:5
+botticelliano		64d:1
+bottiglia	1863	3823:44
+bottiglie	5605	3823:45
+bottiglione		3824:27
+bottiglioni		3824:26
+bottini		3825:26
+bottino	8914	3825:27
+botto	11324	381d:27
+bottoncini		3827:26
+bottoncino		3827:27
+bottone	6620	3826:27
+bottoni	11006	3826:26
+botttegai		3828:26
+botttegaio		3828:27
+boutade		3829:46
+boutique	23261	382a:44
+boutiques		382a:45
+bovarismi		382c:26
+bovarismo		382c:27
+bove		382b:27
+bovi		382b:26
+bovina		64e:2
+bovine		64e:4
+bovini	37609	64e:3;382d:26
+bovinicoltura		382e:44
+bovinicolture		382e:45
+bovinissima		64e:7
+bovinissime		64e:8
+bovinissimi		64e:6
+bovinissimo		64e:5
+bovino		64e:1;382d:27
+box	9769	382f:49
+boxe	9212	3830:49
+bozza	14157	3832:44
+bozze	25017	3832:45
+bozzetti	39897	3833:26
+bozzettismi		3834:26
+bozzettismo		3834:27
+bozzetto		3833:27
+bozzi		3831:26
+bozzo	35795	3831:27
+bozzoli	44245	3835:26
+bozzolo	20685	3835:27
+br	39779	3836:46
+bracca		7ec9:a5;7ec9:be
+braccai		7ec9:9e
+braccammo		7ec9:9d
+braccan		7ec9:bd
+braccando		7ec9:9c
+braccano		7ec9:bd
+braccar		7ec9:a8
+braccare		7ec9:a8
+braccaron		7ec9:a1
+braccarono		7ec9:a1
+braccasse		7ec9:b4
+braccasser		7ec9:b3
+braccassero		7ec9:b3
+braccassi		7ec9:b0;7ec9:b2
+braccassimo		7ec9:af
+braccaste		7ec9:9f;7ec9:b1
+braccasti		7ec9:a0
+braccata		7ec9:b6
+braccate		7ec9:a4;7ec9:b5;7ec9:bb
+braccati	44645	7ec9:b7
+braccato	34229	7ec9:b8
+braccava		7ec9:ae
+braccavamo		7ec9:a9
+braccavan		7ec9:ad
+braccavano		7ec9:ad
+braccavate		7ec9:ab
+braccavi		7ec9:ac
+braccavo		7ec9:aa
+braccetti		3838:26
+braccetto	28805	3838:27
+braccherai		7ec9:99
+braccheran		7ec9:9a
+braccheranno		7ec9:9a
+braccherebbe		7ec9:95
+braccherebber		7ec9:94
+braccherebbero		7ec9:94
+braccherei		7ec9:91
+braccheremmo		7ec9:90
+braccheremo		7ec9:96
+bracchereste		7ec9:92
+braccheresti		7ec9:93
+braccherete		7ec9:98
+braccherà		7ec9:9b
+braccherò		7ec9:97
+bracchi		7ec9:a7;7ec9:bc;7ec9:c0;7ec9:c2;7ec9:c4
+bracchiamo		7ec9:a3;7ec9:b9;7ec9:bf
+bracchiate		7ec9:c1
+bracchin		7ec9:a6;7ec9:c3
+bracchino		7ec9:a6;7ec9:c3
+bracci	46087	3839:26
+braccia	1808	3839:45
+bracciale	14431	383a:27
+braccialetti	18919	383b:26
+braccialetto	7772	383b:27
+bracciali	33537	383a:26
+bracciante	41411	383c:27
+braccianti	37048	383c:26
+braccio	1186	3839:27
+braccioli	49038	383d:26
+bracciolo		383d:27
+bracco		7ec9:ba
+bracconiere		383e:27
+bracconieri	39350	383e:26
+braccò		7ec9:a2
+brace	24238	3837:44
+braci		3837:45
+braciere		383f:27
+bracieri		383f:26
+braciola		3840:44
+braciole	36683	3840:45
+brada		64f:2
+brade		64f:4
+bradi		64f:3
+bradisismi		3841:26
+bradisismo		3841:27
+bradissima		64f:7
+bradissime		64f:8
+bradissimi		64f:6
+bradissimo		64f:5
+brado		64f:1
+brama	19297	3842:44;7eca:a5;7eca:be;7ecb:a7;7ecb:c0;7ecb:c2;7ecb:c4
+bramai		7eca:9e
+bramammo		7eca:9d
+braman		7eca:bd;7ecb:a6;7ecb:c3
+bramando		7eca:9c
+bramano		7eca:bd;7ecb:a6;7ecb:c3
+bramar		7eca:a8
+bramare		7eca:a8
+bramaron		7eca:a1
+bramarono		7eca:a1
+bramasse		7eca:b4
+bramasser		7eca:b3
+bramassero		7eca:b3
+bramassi		7eca:b0;7eca:b2
+bramassimo		7eca:af
+bramaste		7eca:9f;7eca:b1
+bramasti		7eca:a0
+bramata		7eca:b6
+bramate		7eca:a4;7eca:b5;7eca:bb
+bramati		7eca:b7
+bramato		7eca:b8
+bramava		7eca:ae
+bramavamo		7eca:a9
+bramavan		7eca:ad
+bramavano		7eca:ad
+bramavate		7eca:ab
+bramavi		7eca:ac
+bramavo		7eca:aa
+brame		3842:45;7ecb:be
+bramendo		7ecb:9c
+bramerai		7eca:99
+brameran		7eca:9a
+brameranno		7eca:9a
+bramerebbe		7eca:95
+bramerebber		7eca:94
+bramerebbero		7eca:94
+bramerei		7eca:91
+brameremmo		7eca:90
+brameremo		7eca:96
+bramereste		7eca:92
+brameresti		7eca:93
+bramerete		7eca:98
+bramerà		7eca:9b
+bramerò		7eca:97
+brami		7eca:a7;7eca:bc;7eca:c0;7eca:c2;7eca:c4;7ecb:a5;7ecb:bc
+bramiamo		7eca:a3;7eca:b9;7eca:bf;7ecb:a3;7ecb:b9;7ecb:bf
+bramiate		7eca:c1;7ecb:c1
+bramii		7ecb:9e
+bramimmo		7ecb:9d
+bramin		7eca:c3
+bramini		3843:26
+bramino		3843:27;7eca:a6;7eca:c3
+bramir		7ecb:a8
+bramirai		7ecb:99
+bramiran		7ecb:9a
+bramiranno		7ecb:9a
+bramire		7ecb:a8
+bramirebbe		7ecb:95
+bramirebber		7ecb:94
+bramirebbero		7ecb:94
+bramirei		7ecb:91
+bramiremmo		7ecb:90
+bramiremo		7ecb:96
+bramireste		7ecb:92
+bramiresti		7ecb:93
+bramirete		7ecb:98
+bramiron		7ecb:a1
+bramirono		7ecb:a1
+bramirà		7ecb:9b
+bramirò		7ecb:97
+bramisse		7ecb:b4
+bramisser		7ecb:b3
+bramissero		7ecb:b3
+bramissi		7ecb:b0;7ecb:b2
+bramissimo		7ecb:af
+bramiste		7ecb:9f;7ecb:b1
+bramisti		7ecb:a0
+bramita		7ecb:b6
+bramite		7ecb:a4;7ecb:b5;7ecb:bb
+bramiti		7ecb:b7
+bramito		7ecb:b8
+bramiva		7ecb:ae
+bramivamo		7ecb:a9
+bramivan		7ecb:ad
+bramivano		7ecb:ad
+bramivate		7ecb:ab
+bramivi		7ecb:ac
+bramivo		7ecb:aa
+bramo	41075	7eca:ba;7ecb:ba
+bramon		7ecb:bd
+bramono		7ecb:bd
+bramosa		650:2
+bramose		650:4
+bramosi		650:3
+bramosissima		650:7
+bramosissime		650:8
+bramosissimi		650:6
+bramosissimo		650:5
+bramoso		650:1
+bramì		7ecb:a2
+bramò		7eca:a2
+branca	40877	3846:44
+branche		3846:45
+branchi	40107	3845:26
+branchiale		651:9
+branchiali		651:a
+branchialissima		651:7
+branchialissime		651:8
+branchialissimi		651:6
+branchialissimo		651:5
+brancica		7ecc:a5;7ecc:be
+brancicai		7ecc:9e
+brancicammo		7ecc:9d
+brancican		7ecc:bd
+brancicando		7ecc:9c
+brancicano		7ecc:bd
+brancicar		7ecc:a8
+brancicare		7ecc:a8
+brancicaron		7ecc:a1
+brancicarono		7ecc:a1
+brancicasse		7ecc:b4
+brancicasser		7ecc:b3
+brancicassero		7ecc:b3
+brancicassi		7ecc:b0;7ecc:b2
+brancicassimo		7ecc:af
+brancicaste		7ecc:9f;7ecc:b1
+brancicasti		7ecc:a0
+brancicata		7ecc:b6
+brancicate		7ecc:a4;7ecc:b5;7ecc:bb
+brancicati		7ecc:b7
+brancicato		7ecc:b8
+brancicava		7ecc:ae
+brancicavamo		7ecc:a9
+brancicavan		7ecc:ad
+brancicavano		7ecc:ad
+brancicavate		7ecc:ab
+brancicavi		7ecc:ac
+brancicavo		7ecc:aa
+brancicherai		7ecc:99
+brancicheran		7ecc:9a
+brancicheranno		7ecc:9a
+brancicherebbe		7ecc:95
+brancicherebber		7ecc:94
+brancicherebbero		7ecc:94
+brancicherei		7ecc:91
+brancicheremmo		7ecc:90
+brancicheremo		7ecc:96
+brancichereste		7ecc:92
+brancicheresti		7ecc:93
+brancicherete		7ecc:98
+brancicherà		7ecc:9b
+brancicherò		7ecc:97
+brancichi		7ecc:a7;7ecc:bc;7ecc:c0;7ecc:c2;7ecc:c4
+brancichiamo		7ecc:a3;7ecc:b9;7ecc:bf
+brancichiate		7ecc:c1
+brancichin		7ecc:a6;7ecc:c3
+brancichino		7ecc:a6;7ecc:c3
+brancico		7ecc:ba
+brancicò		7ecc:a2
+branco	3910	3845:27
+branda	22063	3847:44;7ecd:a7;7ecd:c0;7ecd:c2;7ecd:c4
+brandan		7ecd:a6;7ecd:c3
+brandano		7ecd:a6;7ecd:c3
+brande		3847:45;7ecd:be
+brandeggerai		7ece:99
+brandeggeran		7ece:9a
+brandeggeranno		7ece:9a
+brandeggerebbe		7ece:95
+brandeggerebber		7ece:94
+brandeggerebbero		7ece:94
+brandeggerei		7ece:91
+brandeggeremmo		7ece:90
+brandeggeremo		7ece:96
+brandeggereste		7ece:92
+brandeggeresti		7ece:93
+brandeggerete		7ece:98
+brandeggerà		7ece:9b
+brandeggerò		7ece:97
+brandeggi		7ece:a7;7ece:bc;7ece:c0;7ece:c2;7ece:c4
+brandeggia		7ece:a5;7ece:be
+brandeggiai		7ece:9e
+brandeggiammo		7ece:9d
+brandeggiamo		7ece:a3;7ece:b9;7ece:bf
+brandeggian		7ece:bd
+brandeggiando		7ece:9c
+brandeggiano		7ece:bd
+brandeggiar		7ece:a8
+brandeggiare		7ece:a8
+brandeggiaron		7ece:a1
+brandeggiarono		7ece:a1
+brandeggiasse		7ece:b4
+brandeggiasser		7ece:b3
+brandeggiassero		7ece:b3
+brandeggiassi		7ece:b0;7ece:b2
+brandeggiassimo		7ece:af
+brandeggiaste		7ece:9f;7ece:b1
+brandeggiasti		7ece:a0
+brandeggiata		7ece:b6
+brandeggiate		7ece:a4;7ece:b5;7ece:bb;7ece:c1
+brandeggiati		7ece:b7
+brandeggiato		7ece:b8
+brandeggiava		7ece:ae
+brandeggiavamo		7ece:a9
+brandeggiavan		7ece:ad
+brandeggiavano		7ece:ad
+brandeggiavate		7ece:ab
+brandeggiavi		7ece:ac
+brandeggiavo		7ece:aa
+brandeggin		7ece:a6;7ece:c3
+brandeggino		7ece:a6;7ece:c3
+brandeggio		7ece:ba
+brandeggiò		7ece:a2
+brandelli	18665	3848:26
+brandello		3848:27
+brandendo		7ecd:9c
+brandi	17711	7ecd:a5;7ecd:bc
+brandiamo		7ecd:a3;7ecd:b9;7ecd:bf
+brandiate		7ecd:c1
+brandii		7ecd:9e
+brandimmo		7ecd:9d
+brandir		7ecd:a8
+brandirai		7ecd:99
+brandiran		7ecd:9a
+brandiranno		7ecd:9a
+brandire	46169	7ecd:a8
+brandirebbe		7ecd:95
+brandirebber		7ecd:94
+brandirebbero		7ecd:94
+brandirei		7ecd:91
+brandiremmo		7ecd:90
+brandiremo		7ecd:96
+brandireste		7ecd:92
+brandiresti		7ecd:93
+brandirete		7ecd:98
+brandiron		7ecd:a1
+brandirono		7ecd:a1
+brandirà		7ecd:9b
+brandirò		7ecd:97
+brandisse		7ecd:b4
+brandisser		7ecd:b3
+brandissero		7ecd:b3
+brandissi		7ecd:b0;7ecd:b2
+brandissimo		7ecd:af
+brandiste		7ecd:9f;7ecd:b1
+brandisti		7ecd:a0
+brandita		7ecd:b6
+brandite		7ecd:a4;7ecd:b5;7ecd:bb
+branditi		7ecd:b7
+brandito		7ecd:b8
+brandiva		7ecd:ae
+brandivamo		7ecd:a9
+brandivan		7ecd:ad
+brandivano		7ecd:ad
+brandivate		7ecd:ab
+brandivi		7ecd:ac
+brandivo		7ecd:aa
+brando	22721	7ecd:ba
+brandon	5321	7ecd:bd
+brandono		7ecd:bd
+brandì		7ecd:a2
+brani	28822	3844:26
+brano	16496	3844:27
+branzini		3849:26
+branzino	44637	3849:27
+brasati		384a:26
+brasato	32913	384a:27
+brasiliana	22604	652:2;384b:44
+brasiliane		652:4;384b:45
+brasiliani	38829	652:3;384b:26
+brasilianissima		652:7
+brasilianissime		652:8
+brasilianissimi		652:6
+brasilianissimo		652:5
+brasiliano	22227	652:1;384b:27
+brava	777	653:2
+bravamente		2a9d:28
+bravata	22883	384c:44
+bravate	39165	384c:45
+brave	5547	653:4
+bravi	2375	653:3
+bravissima	5906	653:7
+bravissime	45110	653:8
+bravissimi	19093	653:6
+bravissimo	5091	653:5
+bravo	514	653:1
+bravura	23830	384d:44
+bravure		384d:45
+break	12590	384e:49
+break-dance		384f:46
+breakfast	18232	3850:49
+brecce		3851:45
+breccia	16078	3851:44
+bresciana		654:2;3852:44
+bresciane		654:4;3852:45
+bresciani		654:3;3852:26
+brescianissima		654:7
+brescianissime		654:8
+brescianissimi		654:6
+brescianissimo		654:5
+bresciano		654:1;3852:27
+bretone		655:9;3853:16
+bretoni		655:a;3853:15
+breve	1642	656:9;3854:16;3854:27
+breve-medi		657:3
+breve-media		657:2
+breve-medie		657:4
+breve-medio		657:1
+brevemente	22988	2a9e:28
+brevetta		7ecf:a5;7ecf:be
+brevettabilità		3856:46
+brevettai		7ecf:9e
+brevettammo		7ecf:9d
+brevettan		7ecf:bd
+brevettando		7ecf:9c
+brevettano		7ecf:bd
+brevettar		7ecf:a8
+brevettare		7ecf:a8
+brevettaron		7ecf:a1
+brevettarono		7ecf:a1
+brevettasse		7ecf:b4
+brevettasser		7ecf:b3
+brevettassero		7ecf:b3
+brevettassi		7ecf:b0;7ecf:b2
+brevettassimo		7ecf:af
+brevettaste		7ecf:9f;7ecf:b1
+brevettasti		7ecf:a0
+brevettata		7ecf:b6
+brevettate		7ecf:a4;7ecf:b5;7ecf:bb
+brevettati		7ecf:b7
+brevettato	43396	7ecf:b8
+brevettava		7ecf:ae
+brevettavamo		7ecf:a9
+brevettavan		7ecf:ad
+brevettavano		7ecf:ad
+brevettavate		7ecf:ab
+brevettavi		7ecf:ac
+brevettavo		7ecf:aa
+brevetterai		7ecf:99
+brevetteran		7ecf:9a
+brevetteranno		7ecf:9a
+brevetterebbe		7ecf:95
+brevetterebber		7ecf:94
+brevetterebbero		7ecf:94
+brevetterei		7ecf:91
+brevetteremmo		7ecf:90
+brevetteremo		7ecf:96
+brevettereste		7ecf:92
+brevetteresti		7ecf:93
+brevetterete		7ecf:98
+brevetterà		7ecf:9b
+brevetterò		7ecf:97
+brevetti	24391	3855:26;7ecf:a7;7ecf:bc;7ecf:c0;7ecf:c2;7ecf:c4
+brevettiamo		7ecf:a3;7ecf:b9;7ecf:bf
+brevettiate		7ecf:c1
+brevettin		7ecf:c3
+brevettino		7ecf:a6;7ecf:c3
+brevetto	17148	3855:27;7ecf:ba
+brevettò		7ecf:a2
+brevi	12461	656:a;3854:15;3854:26
+breviari		3857:26
+breviario		3857:27
+brevissima		656:7
+brevissime		656:8
+brevissimi		656:6
+brevissimo	48646	656:5
+brevità		3858:46
+brexit		3859:41;3859:46
+brezneviana		658:2
+brezneviane		658:4
+brezneviani		658:3
+breznevianissima		658:7
+breznevianissime		658:8
+breznevianissimi		658:6
+breznevianissimo		658:5
+brezneviano		658:1
+breznevismi		385a:26
+breznevismo		385a:27
+briaca		659:2
+briache		659:4
+briaci		659:3
+briacissima		659:7
+briacissime		659:8
+briacissimi		659:6
+briacissimo		659:5
+briaco		659:1
+brianzoli		385c:26
+brianzolo		385c:27
+briccone	47303	65a:9
+bricconi		65a:a
+bricconissima		65a:7
+bricconissime		65a:8
+bricconissimi		65a:6
+bricconissimo		65a:5
+briciola	24576	385d:44
+briciole	13841	385d:45
+briciolo	13615	385e:27
+bricolage		385f:49
+bridge	8488	3860:49
+briga	18252	7ed0:a5;7ed0:be
+brigadiere	19542	3861:27
+brigadieri		3861:26
+brigai		7ed0:9e
+brigammo		7ed0:9d
+brigan		7ed0:bd
+brigando		7ed0:9c
+brigano		7ed0:bd
+brigantaggi		3863:26
+brigantaggio		3863:27
+brigante	33413	3862:27
+brigantesca		65b:2
+brigantesche		65b:4
+briganteschi		65b:3
+briganteschissima		65b:7
+briganteschissime		65b:8
+briganteschissimi		65b:6
+briganteschissimo		65b:5
+brigantesco		65b:1
+briganti	28301	3862:26
+brigar		7ed0:a8
+brigare		7ed0:a8
+brigaron		7ed0:a1
+brigarono		7ed0:a1
+brigasse		7ed0:b4
+brigasser		7ed0:b3
+brigassero		7ed0:b3
+brigassi		7ed0:b0;7ed0:b2
+brigassimo		7ed0:af
+brigaste		7ed0:9f;7ed0:b1
+brigasti		7ed0:a0
+brigata	16623	3864:44;7ed0:b6
+brigate	43200	3864:45;7ed0:a4;7ed0:b5;7ed0:bb
+brigati		7ed0:b7
+brigatista		3865:27;3865:44
+brigatiste		3865:45
+brigatisti		3865:26
+brigato		7ed0:b8
+brigava		7ed0:ae
+brigavamo		7ed0:a9
+brigavan		7ed0:ad
+brigavano		7ed0:ad
+brigavate		7ed0:ab
+brigavi		7ed0:ac
+brigavo		7ed0:aa
+brigherai		7ed0:99
+brigheran		7ed0:9a
+brigheranno		7ed0:9a
+brigherebbe		7ed0:95
+brigherebber		7ed0:94
+brigherebbero		7ed0:94
+brigherei		7ed0:91
+brigheremmo		7ed0:90
+brigheremo		7ed0:96
+brighereste		7ed0:92
+brigheresti		7ed0:93
+brigherete		7ed0:98
+brigherà		7ed0:9b
+brigherò		7ed0:97
+brighi		7ed0:a7;7ed0:bc;7ed0:c0;7ed0:c2;7ed0:c4
+brighiamo		7ed0:a3;7ed0:b9;7ed0:bf
+brighiate		7ed0:c1
+brighin		7ed0:a6;7ed0:c3
+brighino		7ed0:a6;7ed0:c3
+briglia	49601	3866:44
+briglie	39730	3866:45
+brigo		7ed0:ba
+brigò		7ed0:a2
+brii		385b:26
+brilla	11188	65c:2;7ed1:a5;7ed1:be
+brillai		7ed1:9e
+brillamenti		3867:26
+brillamento		3867:27
+brillammo		7ed1:9d
+brillan		7ed1:bd
+brillando		7ed1:9c
+brillano	19764	7ed1:bd
+brillanta		7ed2:a5;7ed2:be
+brillantai		7ed2:9e
+brillantammo		7ed2:9d
+brillantan		7ed2:bd
+brillantando		7ed2:9c
+brillantano		7ed2:bd
+brillantar		7ed2:a8
+brillantare		7ed2:a8
+brillantaron		7ed2:a1
+brillantarono		7ed2:a1
+brillantasse		7ed2:b4
+brillantasser		7ed2:b3
+brillantassero		7ed2:b3
+brillantassi		7ed2:b0;7ed2:b2
+brillantassimo		7ed2:af
+brillantaste		7ed2:9f;7ed2:b1
+brillantasti		7ed2:a0
+brillantata		7ed2:b6
+brillantate		7ed2:a4;7ed2:b5;7ed2:bb
+brillantati		7ed2:b7
+brillantato		7ed2:b8
+brillantava		7ed2:ae
+brillantavamo		7ed2:a9
+brillantavan		7ed2:ad
+brillantavano		7ed2:ad
+brillantavate		7ed2:ab
+brillantavi		7ed2:ac
+brillantavo		7ed2:aa
+brillante	3239	65d:9;3868:27
+brillantemente	40465	2a9f:28
+brillanterai		7ed2:99
+brillanteran		7ed2:9a
+brillanteranno		7ed2:9a
+brillanterebbe		7ed2:95
+brillanterebber		7ed2:94
+brillanterebbero		7ed2:94
+brillanterei		7ed2:91
+brillanteremmo		7ed2:90
+brillanteremo		7ed2:96
+brillantereste		7ed2:92
+brillanteresti		7ed2:93
+brillanterete		7ed2:98
+brillanterà		7ed2:9b
+brillanterò		7ed2:97
+brillanti	10018	65d:a;3868:26;7ed2:a7;7ed2:bc;7ed2:c0;7ed2:c2;7ed2:c4
+brillantiamo		7ed2:a3;7ed2:b9;7ed2:bf
+brillantiate		7ed2:c1
+brillantin		7ed2:c3
+brillantini	23585	3869:26
+brillantino		3869:27;7ed2:a6;7ed2:c3
+brillantissima		65d:7
+brillantissime		65d:8
+brillantissimi		65d:6
+brillantissimo		65d:5
+brillanto		7ed2:ba
+brillantò		7ed2:a2
+brillar		7ed1:a8
+brillare	14202	7ed1:a8
+brillaron		7ed1:a1
+brillarono		7ed1:a1
+brillasse		7ed1:b4
+brillasser		7ed1:b3
+brillassero		7ed1:b3
+brillassi		7ed1:b0;7ed1:b2
+brillassimo		7ed1:af
+brillaste		7ed1:9f;7ed1:b1
+brillasti		7ed1:a0
+brillata		7ed1:b6
+brillate		7ed1:a4;7ed1:b5;7ed1:bb
+brillati		7ed1:b7
+brillato		7ed1:b8
+brillava	38841	7ed1:ae
+brillavamo		7ed1:a9
+brillavan		7ed1:ad
+brillavano		7ed1:ad
+brillavate		7ed1:ab
+brillavi		7ed1:ac
+brillavo		7ed1:aa
+brille		65c:4
+brillerai		7ed1:99
+brilleran		7ed1:9a
+brilleranno		7ed1:9a
+brillerebbe		7ed1:95
+brillerebber		7ed1:94
+brillerebbero		7ed1:94
+brillerei		7ed1:91
+brilleremmo		7ed1:90
+brilleremo		7ed1:96
+brillereste		7ed1:92
+brilleresti		7ed1:93
+brillerete		7ed1:98
+brillerà		7ed1:9b
+brillerò		7ed1:97
+brilli	41306	65c:3;386a:26;7ed1:a7;7ed1:bc;7ed1:c0;7ed1:c2;7ed1:c4
+brilliamo		7ed1:a3;7ed1:b9;7ed1:bf
+brilliate		7ed1:c1
+brillin		7ed1:c3
+brillino		7ed1:a6;7ed1:c3
+brillio		386a:27
+brillissima		65c:7
+brillissime		65c:8
+brillissimi		65c:6
+brillissimo		65c:5
+brillo	31678	65c:1;7ed1:ba
+brillò		7ed1:a2
+brinda		7ed3:a5;7ed3:be
+brindai		7ed3:9e
+brindammo		7ed3:9d
+brindan		7ed3:bd
+brindando		7ed3:9c
+brindano		7ed3:bd
+brindar		7ed3:a8
+brindare	14178	7ed3:a8
+brindaron		7ed3:a1
+brindarono		7ed3:a1
+brindasse		7ed3:b4
+brindasser		7ed3:b3
+brindassero		7ed3:b3
+brindassi		7ed3:b0;7ed3:b2
+brindassimo		7ed3:af
+brindaste		7ed3:9f;7ed3:b1
+brindasti		7ed3:a0
+brindata		7ed3:b6
+brindate		7ed3:a4;7ed3:b5;7ed3:bb
+brindati		7ed3:b7
+brindato		7ed3:b8
+brindava		7ed3:ae
+brindavamo		7ed3:a9
+brindavan		7ed3:ad
+brindavano		7ed3:ad
+brindavate		7ed3:ab
+brindavi		7ed3:ac
+brindavo		7ed3:aa
+brinderai		7ed3:99
+brinderan		7ed3:9a
+brinderanno		7ed3:9a
+brinderebbe		7ed3:95
+brinderebber		7ed3:94
+brinderebbero		7ed3:94
+brinderei		7ed3:91
+brinderemmo		7ed3:90
+brinderemo		7ed3:96
+brindereste		7ed3:92
+brinderesti		7ed3:93
+brinderete		7ed3:98
+brinderà		7ed3:9b
+brinderò		7ed3:97
+brindi		7ed3:a7;7ed3:bc;7ed3:c0;7ed3:c2;7ed3:c4
+brindiamo	8262	7ed3:a3;7ed3:b9;7ed3:bf
+brindiate		7ed3:c1
+brindin		7ed3:c3
+brindino		7ed3:a6;7ed3:c3
+brindisi	4196	386b:27
+brindisini		386c:26
+brindisino		386c:27
+brindo	24654	7ed3:ba
+brindò		7ed3:a2
+brio	43864	385b:27
+briosa		65e:2
+briose		65e:4
+briosi		65e:3
+briosissima		65e:7
+briosissime		65e:8
+briosissimi		65e:6
+briosissimo		65e:5
+brioso		65e:1
+britanna		65f:2;386d:44
+britanne		65f:4;386d:45
+britanni		65f:3;386d:26
+britannica	13094	660:2;386e:44
+britanniche	32609	660:4;386e:45
+britannici	16191	660:3;386e:26
+britannicissima		660:7
+britannicissime		660:8
+britannicissimi		660:6
+britannicissimo		660:5
+britannico	9606	660:1;386e:27
+britanno		65f:1;386d:27
+brividi	6704	386f:26
+brivido	11622	386f:27
+brizzolata		661:2
+brizzolate		661:4
+brizzolati		661:3
+brizzolatissima		661:7
+brizzolatissime		661:8
+brizzolatissimi		661:6
+brizzolatissimo		661:5
+brizzolato		661:1
+brocca	22544	3871:44
+broccata		8eb6:2
+broccate		8eb6:4
+broccati		8ea1:26;8eb6:3
+broccato		8ea1:27;8eb6:1
+brocche		3871:45
+brocchi		3870:26
+brocco		3870:27
+broccoli	17810	3872:26;3873:49
+broccolo		3872:27
+brochure	23299	3874:46
+brodi		3875:26
+brodo	11084	3875:27
+brogli		3876:26
+broglio		3876:27
+broker	18810	3877:48
+bromo		3878:27
+bronchi		3879:26
+bronchiale		662:9
+bronchiali		662:a
+bronchialissima		662:7
+bronchialissime		662:8
+bronchialissimi		662:6
+bronchialissimo		662:5
+bronco	28716	3879:27
+brontola	45348	7ed4:a5;7ed4:be
+brontolai		7ed4:9e
+brontolammo		7ed4:9d
+brontolan		7ed4:bd
+brontolando		7ed4:9c
+brontolano		7ed4:bd
+brontolar		7ed4:a8
+brontolare	41765	7ed4:a8
+brontolaron		7ed4:a1
+brontolarono		7ed4:a1
+brontolasse		7ed4:b4
+brontolasser		7ed4:b3
+brontolassero		7ed4:b3
+brontolassi		7ed4:b0;7ed4:b2
+brontolassimo		7ed4:af
+brontolaste		7ed4:9f;7ed4:b1
+brontolasti		7ed4:a0
+brontolata		7ed4:b6
+brontolate		7ed4:a4;7ed4:b5;7ed4:bb
+brontolati		7ed4:b7
+brontolato		7ed4:b8
+brontolava		7ed4:ae
+brontolavamo		7ed4:a9
+brontolavan		7ed4:ad
+brontolavano		7ed4:ad
+brontolavate		7ed4:ab
+brontolavi		7ed4:ac
+brontolavo		7ed4:aa
+brontolerai		7ed4:99
+brontoleran		7ed4:9a
+brontoleranno		7ed4:9a
+brontolerebbe		7ed4:95
+brontolerebber		7ed4:94
+brontolerebbero		7ed4:94
+brontolerei		7ed4:91
+brontoleremmo		7ed4:90
+brontoleremo		7ed4:96
+brontolereste		7ed4:92
+brontoleresti		7ed4:93
+brontolerete		7ed4:98
+brontolerà		7ed4:9b
+brontolerò		7ed4:97
+brontoli		387a:26;7ed4:a7;7ed4:bc;7ed4:c0;7ed4:c2;7ed4:c4
+brontoliamo		7ed4:a3;7ed4:b9;7ed4:bf
+brontoliate		7ed4:c1
+brontolin		7ed4:c3
+brontolino		7ed4:a6;7ed4:c3
+brontolio		387a:27
+brontolo	36896	7ed4:ba
+brontolone	23781	387b:27
+brontoloni		387b:26
+brontolò		7ed4:a2
+brontosauri		387c:26
+brontosauro		387c:27
+bronzea		663:2
+bronzee		663:4
+bronzei		663:3
+bronzeissima		663:7
+bronzeissime		663:8
+bronzeissimi		663:6
+bronzeissimo		663:5
+bronzeo		663:1
+bronzetti		387e:26
+bronzetto		387e:27
+bronzi		387d:26
+bronzini		387f:26
+bronzino		387f:27
+bronzo	14795	387d:27
+browser	45117	3880:49
+bruca		7ed6:a5;7ed6:be
+brucai		7ed6:9e
+brucammo		7ed6:9d
+brucan		7ed6:bd
+brucando		7ed6:9c
+brucano		7ed6:bd
+brucar		7ed6:a8
+brucare		7ed6:a8
+brucaron		7ed6:a1
+brucarono		7ed6:a1
+brucasse		7ed6:b4
+brucasser		7ed6:b3
+brucassero		7ed6:b3
+brucassi		7ed6:b0;7ed6:b2
+brucassimo		7ed6:af
+brucaste		7ed6:9f;7ed6:b1
+brucasti		7ed6:a0
+brucata		7ed6:b6
+brucate		7ed6:a4;7ed6:b5;7ed6:bb
+brucati		7ed6:b7
+brucato		7ed6:b8
+brucava		7ed6:ae
+brucavamo		7ed6:a9
+brucavan		7ed6:ad
+brucavano		7ed6:ad
+brucavate		7ed6:ab
+brucavi		7ed6:ac
+brucavo		7ed6:aa
+brucerai	27276	7ed5:99
+bruceran		7ed5:9a
+bruceranno	30326	7ed5:9a
+brucerebbe		7ed5:95
+brucerebber		7ed5:94
+brucerebbero		7ed5:94
+brucerei		7ed5:91
+bruceremmo		7ed5:90
+bruceremo	30006	7ed5:96
+brucereste		7ed5:92
+bruceresti		7ed5:93
+brucerete		7ed5:98
+brucerà	24417	7ed5:9b
+brucerò	36968	7ed5:97
+brucherai		7ed6:99
+brucheran		7ed6:9a
+brucheranno		7ed6:9a
+brucherebbe		7ed6:95
+brucherebber		7ed6:94
+brucherebbero		7ed6:94
+brucherei		7ed6:91
+brucheremmo		7ed6:90
+brucheremo		7ed6:96
+bruchereste		7ed6:92
+brucheresti		7ed6:93
+brucherete		7ed6:98
+brucherà		7ed6:9b
+brucherò		7ed6:97
+bruchi	42926	3881:26;7ed6:a7;7ed6:bc;7ed6:c0;7ed6:c2;7ed6:c4
+bruchiamo		7ed6:a3;7ed6:b9;7ed6:bf
+bruchiate		7ed6:c1
+bruchin		7ed6:a6;7ed6:c3
+bruchino		7ed6:a6;7ed6:c3
+bruci	15744	7ed5:a7;7ed5:bc;7ed5:c0;7ed5:c2;7ed5:c4
+brucia	4178	7ed5:a5;7ed5:be
+bruciai		7ed5:9e
+bruciammo		7ed5:9d
+bruciamo	20608	7ed5:a3;7ed5:b9;7ed5:bf
+brucian		7ed5:bd
+bruciando	8849	7ed5:9c
+bruciano	13452	7ed5:bd
+bruciante	47188	3882:27
+brucianti		3882:26
+bruciar		7ed5:a8
+bruciare	4580	7ed5:a8
+bruciaron		7ed5:a1
+bruciarono	48787	7ed5:a1
+bruciasse	48093	7ed5:b4
+bruciasser		7ed5:b3
+bruciassero		7ed5:b3
+bruciassi		7ed5:b0;7ed5:b2
+bruciassimo		7ed5:af
+bruciaste		7ed5:9f;7ed5:b1
+bruciasti		7ed5:a0
+bruciata	7516	664:2;3884:44;7ed5:b6
+bruciate	12526	664:4;3884:45;7ed5:a4;7ed5:b5;7ed5:bb;7ed5:c1
+bruciati	11652	664:3;3884:26;7ed5:b7
+bruciatissima		664:7
+bruciatissime		664:8
+bruciatissimi		664:6
+bruciatissimo		664:5
+bruciato	3504	664:1;3884:27;7ed5:b8
+bruciatore		3883:27
+bruciatori		3883:26
+bruciatrice		3883:44
+bruciatrici		3883:45
+bruciatura	21407	3885:44
+bruciature	15484	3885:45
+bruciava	25444	7ed5:ae
+bruciavamo		7ed5:a9
+bruciavan		7ed5:ad
+bruciavano	40097	7ed5:ad
+bruciavate		7ed5:ab
+bruciavi		7ed5:ac
+bruciavo		7ed5:aa
+brucin		7ed5:a6;7ed5:c3
+brucino		7ed5:a6;7ed5:c3
+brucio	19170	7ed5:ba
+bruciore	25783	3886:27
+bruciori		3886:26
+bruciò	48717	7ed5:a2
+bruco	23809	3881:27;7ed6:ba
+brucò		7ed6:a2
+brufoli	27908	3887:26
+brufolo	28327	3887:27
+brulica	37539	7ed7:a5;7ed7:be
+brulicai		7ed7:9e
+brulicammo		7ed7:9d
+brulican		7ed7:bd
+brulicando		7ed7:9c
+brulicano		7ed7:bd
+brulicante		665:9
+brulicanti		665:a
+brulicantissima		665:7
+brulicantissime		665:8
+brulicantissimi		665:6
+brulicantissimo		665:5
+brulicar		7ed7:a8
+brulicare		7ed7:a8
+brulicaron		7ed7:a1
+brulicarono		7ed7:a1
+brulicasse		7ed7:b4
+brulicasser		7ed7:b3
+brulicassero		7ed7:b3
+brulicassi		7ed7:b0;7ed7:b2
+brulicassimo		7ed7:af
+brulicaste		7ed7:9f;7ed7:b1
+brulicasti		7ed7:a0
+brulicata		7ed7:b6
+brulicate		7ed7:a4;7ed7:b5;7ed7:bb
+brulicati		7ed7:b7
+brulicato		7ed7:b8
+brulicava		7ed7:ae
+brulicavamo		7ed7:a9
+brulicavan		7ed7:ad
+brulicavano		7ed7:ad
+brulicavate		7ed7:ab
+brulicavi		7ed7:ac
+brulicavo		7ed7:aa
+brulicherai		7ed7:99
+brulicheran		7ed7:9a
+brulicheranno		7ed7:9a
+brulicherebbe		7ed7:95
+brulicherebber		7ed7:94
+brulicherebbero		7ed7:94
+brulicherei		7ed7:91
+brulicheremmo		7ed7:90
+brulicheremo		7ed7:96
+brulichereste		7ed7:92
+brulicheresti		7ed7:93
+brulicherete		7ed7:98
+brulicherà		7ed7:9b
+brulicherò		7ed7:97
+brulichi		7ed7:a7;7ed7:bc;7ed7:c0;7ed7:c2;7ed7:c4
+brulichiamo		7ed7:a3;7ed7:b9;7ed7:bf
+brulichiate		7ed7:c1
+brulichii		3888:26
+brulichin		7ed7:a6;7ed7:c3
+brulichino		7ed7:a6;7ed7:c3
+brulichio		3888:27
+brulico		7ed7:ba
+brulicò		7ed7:a2
+brulla		666:2
+brullamente		2aa0:28
+brulle		666:4
+brulli		666:3
+brullissima		666:7
+brullissime		666:8
+brullissimi		666:6
+brullissimo		666:5
+brullo		666:1
+brumosa		667:2
+brumose		667:4
+brumosi		667:3
+brumosissima		667:7
+brumosissime		667:8
+brumosissimi		667:6
+brumosissimo		667:5
+brumoso		667:1
+bruna	19590	668:2;7ed8:a7;7ed8:c0;7ed8:c2;7ed8:c4
+brunan		7ed8:a6;7ed8:c3
+brunano		7ed8:a6;7ed8:c3
+brunastra		669:2
+brunastre		669:4
+brunastri		669:3
+brunastrissima		669:7
+brunastrissime		669:8
+brunastrissimi		669:6
+brunastrissimo		669:5
+brunastro		669:1
+brune	41177	668:4;7ed8:be
+bruneiese		66a:9;3889:16
+bruneiesi		66a:a;3889:15
+brunendo		7ed8:9c
+bruni	39003	668:3;7ed8:a5;7ed8:bc
+bruniamo		7ed8:a3;7ed8:b9;7ed8:bf
+bruniate		7ed8:c1
+brunii		7ed8:9e
+brunimmo		7ed8:9d
+brunir		7ed8:a8
+brunirai		7ed8:99
+bruniran		7ed8:9a
+bruniranno		7ed8:9a
+brunire		7ed8:a8
+brunirebbe		7ed8:95
+brunirebber		7ed8:94
+brunirebbero		7ed8:94
+brunirei		7ed8:91
+bruniremmo		7ed8:90
+bruniremo		7ed8:96
+brunireste		7ed8:92
+bruniresti		7ed8:93
+brunirete		7ed8:98
+bruniron		7ed8:a1
+brunirono		7ed8:a1
+brunirà		7ed8:9b
+brunirò		7ed8:97
+brunisse		7ed8:b4
+brunisser		7ed8:b3
+brunissero		7ed8:b3
+brunissi		7ed8:b0;7ed8:b2
+brunissima		668:7
+brunissime		668:8
+brunissimi		668:6
+brunissimo		668:5;7ed8:af
+bruniste		7ed8:9f;7ed8:b1
+brunisti		7ed8:a0
+brunita		7ed8:b6
+brunite		7ed8:a4;7ed8:b5;7ed8:bb
+bruniti		7ed8:b7
+brunito		7ed8:b8
+bruniva		7ed8:ae
+brunivamo		7ed8:a9
+brunivan		7ed8:ad
+brunivano		7ed8:ad
+brunivate		7ed8:ab
+brunivi		7ed8:ac
+brunivo		7ed8:aa
+bruno	6052	668:1;7ed8:ba
+brunon		7ed8:bd
+brunono		7ed8:bd
+brunì		7ed8:a2
+brusca	25136	66b:2
+bruscamente	25114	2aa1:28
+brusche		66b:4
+bruschi	39044	66b:3
+bruschissima		66b:7
+bruschissime		66b:8
+bruschissimi		66b:6
+bruschissimo		66b:5
+brusco	19430	66b:1
+brusii		388a:26
+brusio	8941	388a:27
+brusìi		388b:26
+brusìo		388b:27
+brut		66d:b
+bruta	26418	66c:2
+brutale	8166	66e:9
+brutali	22357	66e:a
+brutalissima		66e:7
+brutalissime		66e:8
+brutalissimi		66e:6
+brutalissimo		66e:5
+brutalità	28652	388d:46
+brutalmente	14092	2aa2:28
+brute		66c:4
+bruti	31184	66c:3;388c:26
+brutissima		66c:7
+brutissime		66c:8
+brutissimi		66c:6
+brutissimo		66c:5
+bruto	13825	66c:1;388c:27
+brutta	1185	66f:2;388e:44
+bruttamente		2aa3:28
+brutte	2993	66f:4;388e:45
+brutti	4453	66f:3;388e:26
+bruttissima	27951	66f:7
+bruttissime		66f:8
+bruttissimi		66f:6
+bruttissimo	26333	66f:5
+brutto	889	66f:1;388e:27
+btp		388f:47
+bua	29398	3891:44
+bubbone		3892:27
+bubboni		3892:26
+buca	3982	3894:44;7ed9:a5;7ed9:be
+bucai		7ed9:9e
+bucammo		7ed9:9d
+bucan		7ed9:bd
+bucando		7ed9:9c
+bucaniere		3895:27
+bucanieri		3895:26
+bucano		7ed9:bd
+bucar		7ed9:a8
+bucare	34941	7ed9:a8
+bucaron		7ed9:a1
+bucarono		7ed9:a1
+bucasse		7ed9:b4
+bucasser		7ed9:b3
+bucassero		7ed9:b3
+bucassi		7ed9:b0;7ed9:b2
+bucassimo		7ed9:af
+bucaste		7ed9:9f;7ed9:b1
+bucasti		7ed9:a0
+bucata	36384	7ed9:b6
+bucate	48486	7ed9:a4;7ed9:b5;7ed9:bb
+bucati		3896:26;7ed9:b7
+bucato	5602	3896:27;7ed9:b8
+bucava		7ed9:ae
+bucavamo		7ed9:a9
+bucavan		7ed9:ad
+bucavano		7ed9:ad
+bucavate		7ed9:ab
+bucavi		7ed9:ac
+bucavo		7ed9:aa
+bucce	44527	3897:45
+buccia	27346	3897:44
+buche	15632	3894:45
+bucherai		7ed9:99
+bucheran		7ed9:9a
+bucheranno		7ed9:9a
+bucherebbe		7ed9:95
+bucherebber		7ed9:94
+bucherebbero		7ed9:94
+bucherei		7ed9:91
+bucheremmo		7ed9:90
+bucheremo		7ed9:96
+buchereste		7ed9:92
+bucheresti		7ed9:93
+bucherete		7ed9:98
+bucherà		7ed9:9b
+bucherò		7ed9:97
+buchi	6182	3893:26;7ed9:a7;7ed9:bc;7ed9:c0;7ed9:c2;7ed9:c4
+buchiamo		7ed9:a3;7ed9:b9;7ed9:bf
+buchiate		7ed9:c1
+buchin		7ed9:a6;7ed9:c3
+buchini		3898:26
+buchino		3898:27;7ed9:a6;7ed9:c3
+buco	1837	3893:27;7ed9:ba
+bucolica		670:2
+bucoliche		670:4
+bucolici		670:3
+bucolicissima		670:7
+bucolicissime		670:8
+bucolicissimi		670:6
+bucolicissimo		670:5
+bucolico		670:1
+bucò		7ed9:a2
+buddhismi		3899:26
+buddhismo		3899:27
+buddhista		671:1;671:2;389a:27;389a:44
+buddhiste		671:4;389a:45
+buddhisti		671:3;389a:26
+buddismi		389b:26
+buddismo	35330	389b:27
+buddista	20762	672:1;672:2;389c:27;389c:44
+buddiste		672:4;389c:45
+buddisti	36902	672:3;389c:26
+budella	11873	389d:45
+budello		389d:27
+budget	6273	389e:49
+budini	45226	389f:26
+budino	10423	389f:27
+bue	13732	3890:27;3891:45
+bufala	25353	38a1:44
+bufale		38a1:45
+bufali	33919	38a0:26
+bufalo	20438	38a0:27
+bufera	19664	38a2:44
+bufere		38a2:45
+buffa	8895	673:2
+buffe	33094	673:4
+buffet	10052	38a4:49
+buffetti		38a5:26
+buffetto		38a5:27
+buffi	28572	673:3;38a3:26
+buffissima		673:7
+buffissime		673:8
+buffissimi		673:6
+buffissimo		673:5
+buffo	3450	673:1;38a3:27
+buffone	10382	38a6:27
+buffoneggerai		7eda:99
+buffoneggeran		7eda:9a
+buffoneggeranno		7eda:9a
+buffoneggerebbe		7eda:95
+buffoneggerebber		7eda:94
+buffoneggerebbero		7eda:94
+buffoneggerei		7eda:91
+buffoneggeremmo		7eda:90
+buffoneggeremo		7eda:96
+buffoneggereste		7eda:92
+buffoneggeresti		7eda:93
+buffoneggerete		7eda:98
+buffoneggerà		7eda:9b
+buffoneggerò		7eda:97
+buffoneggi		7eda:a7;7eda:bc;7eda:c0;7eda:c2;7eda:c4
+buffoneggia		7eda:a5;7eda:be
+buffoneggiai		7eda:9e
+buffoneggiammo		7eda:9d
+buffoneggiamo		7eda:a3;7eda:b9;7eda:bf
+buffoneggian		7eda:bd
+buffoneggiando		7eda:9c
+buffoneggiano		7eda:bd
+buffoneggiar		7eda:a8
+buffoneggiare		7eda:a8
+buffoneggiaron		7eda:a1
+buffoneggiarono		7eda:a1
+buffoneggiasse		7eda:b4
+buffoneggiasser		7eda:b3
+buffoneggiassero		7eda:b3
+buffoneggiassi		7eda:b0;7eda:b2
+buffoneggiassimo		7eda:af
+buffoneggiaste		7eda:9f;7eda:b1
+buffoneggiasti		7eda:a0
+buffoneggiata		7eda:b6
+buffoneggiate		7eda:a4;7eda:b5;7eda:bb;7eda:c1
+buffoneggiati		7eda:b7
+buffoneggiato		7eda:b8
+buffoneggiava		7eda:ae
+buffoneggiavamo		7eda:a9
+buffoneggiavan		7eda:ad
+buffoneggiavano		7eda:ad
+buffoneggiavate		7eda:ab
+buffoneggiavi		7eda:ac
+buffoneggiavo		7eda:aa
+buffoneggin		7eda:a6;7eda:c3
+buffoneggino		7eda:a6;7eda:c3
+buffoneggio		7eda:ba
+buffoneggiò		7eda:a2
+buffonesca		674:2
+buffonesche		674:4
+buffoneschi		674:3
+buffoneschissima		674:7
+buffoneschissime		674:8
+buffoneschissimi		674:6
+buffoneschissimo		674:5
+buffonesco		674:1
+buffoni	21180	38a6:26
+bug	13555	38a7:49
+bugi		675:3
+bugia	2580	675:2;38a8:44
+bugiarda	4977	676:2;38a9:44
+bugiarde	34501	676:4;38a9:45
+bugiardi	10683	676:3;38a9:26
+bugiardissima		676:7
+bugiardissime		676:8
+bugiardissimi		676:6
+bugiardissimo		676:5
+bugiardo	2588	676:1;38a9:27
+bugie	2477	675:4;38a8:45
+bugigattoli		38aa:26
+bugigattolo		38aa:27
+bugio		675:1
+bui	15421	677:3
+buia	13268	677:2
+buie	37565	677:4
+buio	1749	677:1;38ab:27
+bulbi	32083	38ac:26
+bulbo	36961	38ac:27
+bulgara		678:2;38ad:44
+bulgare		678:4;38ad:45
+bulgari	45483	678:3;38ad:26
+bulgarissima		678:7
+bulgarissime		678:8
+bulgarissimi		678:6
+bulgarissimo		678:5
+bulgaro	39776	678:1;38ad:27
+bulimia		38ae:44
+bulimica		679:2
+bulimiche		679:4
+bulimici		679:3
+bulimicissima		679:7
+bulimicissime		679:8
+bulimicissimi		679:6
+bulimicissimo		679:5
+bulimico		679:1
+bulimie		38ae:45
+bulletti		38b0:26
+bulletto	39987	38b0:27
+bulli	14947	38af:26
+bullismi		38b1:26
+bullismo	16795	38b1:27
+bullo	12297	38af:27
+bullone	34688	38b2:27
+bulloni	25932	38b2:26
+bullying		38b3:49
+bungalow	19433	38b4:49
+bunker	7390	38b5:49
+buoi	25172	3890:26
+buon	377	67a:1
+buon'	22535	67a:2
+buona	307	67a:2
+buone	1290	67a:4
+buongiorno	601	2ff6:43
+buongoverni		38b7:26
+buongoverno		38b7:27
+buongusti		38b8:26
+buongusto		38b8:27
+buoni	1652	67a:3;38b6:26
+buonismi		38b9:26
+buonismo		38b9:27
+buonissima	16134	67a:7
+buonissime	31169	67a:8
+buonissimi	23454	67a:6
+buonissimo	8804	67a:5
+buonista		38ba:27;38ba:44
+buoniste		38ba:45
+buonisti		38ba:26
+buono	703	67a:1;38b6:27
+buonsenso	16927	38bb:27
+buontempone		38bc:27
+buontemponi		38bc:26
+buonumore	26472	38bd:27
+buonumori		38bd:26
+burattinai		38bf:26
+burattinaio	30952	38bf:27
+burattinesca		67b:2
+burattinesche		67b:4
+burattineschi		67b:3
+burattineschissima		67b:7
+burattineschissime		67b:8
+burattineschissimi		67b:6
+burattineschissimo		67b:5
+burattinesco		67b:1
+burattini	21902	38be:26
+burattino	15406	38be:27
+burbera		67c:2
+burbere		67c:4
+burberi		67c:3;38c0:26
+burberissima		67c:7
+burberissime		67c:8
+burberissimi		67c:6
+burberissimo		67c:5
+burbero	40995	67c:1;38c0:27
+burgunda		67d:2;38c1:44
+burgunde		67d:4;38c1:45
+burgundi		67d:3;67e:3;38c1:26;38c2:26
+burgundia		67e:2;38c2:44
+burgundie		67e:4;38c2:45
+burgundio		67e:1;38c2:27
+burgundo		67d:1;38c1:27
+buriata		67f:2;38c3:44
+buriate		67f:4;38c3:45
+buriati		67f:3;38c3:26
+buriato		67f:1;38c3:27
+burini		38c4:26
+burino		38c4:27
+burkinabé		680:b;38c5:48
+burkinese		681:9;38c6:16
+burkinesi		681:a;38c6:15
+burla	30015	38c7:44;7edb:a5;7edb:be
+burlai		7edb:9e
+burlammo		7edb:9d
+burlan		7edb:bd
+burlando		7edb:9c
+burlano		7edb:bd
+burlar		7edb:a8
+burlare		7edb:a8
+burlaron		7edb:a1
+burlarono		7edb:a1
+burlasse		7edb:b4
+burlasser		7edb:b3
+burlassero		7edb:b3
+burlassi		7edb:b0;7edb:b2
+burlassimo		7edb:af
+burlaste		7edb:9f;7edb:b1
+burlasti		7edb:a0
+burlata		7edb:b6
+burlate		7edb:a4;7edb:b5;7edb:bb
+burlati		7edb:b7
+burlato		7edb:b8
+burlava		7edb:ae
+burlavamo		7edb:a9
+burlavan		7edb:ad
+burlavano		7edb:ad
+burlavate		7edb:ab
+burlavi		7edb:ac
+burlavo		7edb:aa
+burle		38c7:45
+burlerai		7edb:99
+burleran		7edb:9a
+burleranno		7edb:9a
+burlerebbe		7edb:95
+burlerebber		7edb:94
+burlerebbero		7edb:94
+burlerei		7edb:91
+burleremmo		7edb:90
+burleremo		7edb:96
+burlereste		7edb:92
+burleresti		7edb:93
+burlerete		7edb:98
+burlerà		7edb:9b
+burlerò		7edb:97
+burlesca		682:2
+burlesche		682:4
+burleschi		682:3
+burleschissima		682:7
+burleschissime		682:8
+burleschissimi		682:6
+burleschissimo		682:5
+burlesco		682:1
+burli		7edb:a7;7edb:bc;7edb:c0;7edb:c2;7edb:c4
+burliamo		7edb:a3;7edb:b9;7edb:bf
+burliate		7edb:c1
+burlin		7edb:c3
+burlino		7edb:a6;7edb:c3
+burlo		7edb:ba
+burlone	24599	683:9;38c8:27
+burloni		683:a;38c8:26
+burlonissima		683:7
+burlonissime		683:8
+burlonissimi		683:6
+burlonissimo		683:5
+burlò		7edb:a2
+burocrate	27314	38c9:16
+burocratese		38ca:16
+burocratesi		38ca:15
+burocrati	29969	38c9:15
+burocratica		684:2
+burocraticamente		2aa4:28
+burocratiche	45027	684:4
+burocratici		684:3
+burocraticissima		684:7
+burocraticissime		684:8
+burocraticissimi		684:6
+burocraticissimo		684:5
+burocratico	42190	684:1
+burocratismi		38cb:26
+burocratismo		38cb:27
+burocratizza		7edc:a5;7edc:be
+burocratizzai		7edc:9e
+burocratizzammo		7edc:9d
+burocratizzan		7edc:bd
+burocratizzando		7edc:9c
+burocratizzano		7edc:bd
+burocratizzar		7edc:a8
+burocratizzare		7edc:a8
+burocratizzaron		7edc:a1
+burocratizzarono		7edc:a1
+burocratizzasse		7edc:b4
+burocratizzasser		7edc:b3
+burocratizzassero		7edc:b3
+burocratizzassi		7edc:b0;7edc:b2
+burocratizzassimo		7edc:af
+burocratizzaste		7edc:9f;7edc:b1
+burocratizzasti		7edc:a0
+burocratizzata		7edc:b6
+burocratizzate		7edc:a4;7edc:b5;7edc:bb
+burocratizzati		7edc:b7
+burocratizzato		7edc:b8
+burocratizzava		7edc:ae
+burocratizzavamo		7edc:a9
+burocratizzavan		7edc:ad
+burocratizzavano		7edc:ad
+burocratizzavate		7edc:ab
+burocratizzavi		7edc:ac
+burocratizzavo		7edc:aa
+burocratizzazione		38cc:44
+burocratizzazioni		38cc:45
+burocratizzerai		7edc:99
+burocratizzeran		7edc:9a
+burocratizzeranno		7edc:9a
+burocratizzerebbe		7edc:95
+burocratizzerebber		7edc:94
+burocratizzerebbero		7edc:94
+burocratizzerei		7edc:91
+burocratizzeremmo		7edc:90
+burocratizzeremo		7edc:96
+burocratizzereste		7edc:92
+burocratizzeresti		7edc:93
+burocratizzerete		7edc:98
+burocratizzerà		7edc:9b
+burocratizzerò		7edc:97
+burocratizzi		7edc:a7;7edc:bc;7edc:c0;7edc:c2;7edc:c4
+burocratizziamo		7edc:a3;7edc:b9;7edc:bf
+burocratizziate		7edc:c1
+burocratizzin		7edc:c3
+burocratizzino		7edc:a6;7edc:c3
+burocratizzo		7edc:ba
+burocratizzò		7edc:a2
+burocrazia	15663	38cd:44
+burocrazie		38cd:45
+burotica		38ce:44
+burotiche		38ce:45
+burrasca	48511	38d0:44
+burrasche		38d0:45
+burrascosa		685:2
+burrascose		685:4
+burrascosi		685:3
+burrascosissima		685:7
+burrascosissime		685:8
+burrascosissimi		685:6
+burrascosissimo		685:5
+burrascoso		685:1
+burri		38cf:26
+burro	3834	38cf:27
+burrone	19158	38d1:27
+burroni		38d1:26
+burrosa		686:2
+burrose		686:4
+burrosi		686:3
+burrosissima		686:7
+burrosissime		686:8
+burrosissimi		686:6
+burrosissimo		686:5
+burroso		686:1
+burundese		687:9;38d2:16
+burundesi		687:a;38d2:15
+bus	4791	38d3:49
+busca		7edd:a5;7edd:be
+buscai		7edd:9e
+buscammo		7edd:9d
+buscan		7edd:bd
+buscando		7edd:9c
+buscano		7edd:bd
+buscar		7edd:a8
+buscare		7edd:a8
+buscaron		7edd:a1
+buscarono		7edd:a1
+buscasse		7edd:b4
+buscasser		7edd:b3
+buscassero		7edd:b3
+buscassi		7edd:b0;7edd:b2
+buscassimo		7edd:af
+buscaste		7edd:9f;7edd:b1
+buscasti		7edd:a0
+buscata		7edd:b6
+buscate		7edd:a4;7edd:b5;7edd:bb
+buscati		7edd:b7
+buscato		7edd:b8
+buscava		7edd:ae
+buscavamo		7edd:a9
+buscavan		7edd:ad
+buscavano		7edd:ad
+buscavate		7edd:ab
+buscavi		7edd:ac
+buscavo		7edd:aa
+buscherai		7edd:99
+buscheran		7edd:9a
+buscheranno		7edd:9a
+buscherebbe		7edd:95
+buscherebber		7edd:94
+buscherebbero		7edd:94
+buscherei		7edd:91
+buscheremmo		7edd:90
+buscheremo		7edd:96
+buschereste		7edd:92
+buscheresti		7edd:93
+buscherete		7edd:98
+buscherà		7edd:9b
+buscherò		7edd:97
+buschi		7edd:a7;7edd:bc;7edd:c0;7edd:c2;7edd:c4
+buschiamo		7edd:a3;7edd:b9;7edd:bf
+buschiate		7edd:c1
+buschin		7edd:a6;7edd:c3
+buschino		7edd:a6;7edd:c3
+busco		7edd:ba
+buscò		7edd:a2
+business	6322	38d4:49
+businessman		38d5:27
+businessmen		38d5:26
+businesswoman		38d6:44;38d6:45
+businesswomen		38d6:45
+bussa	10960	7ede:a5;7ede:be
+bussai		7ede:9e
+bussammo		7ede:9d
+bussan		7ede:bd
+bussando	27373	7ede:9c
+bussano	11338	7ede:bd
+bussar		7ede:a8
+bussare	6825	7ede:a8
+bussaron		7ede:a1
+bussarono		7ede:a1
+bussasse		7ede:b4
+bussasser		7ede:b3
+bussassero		7ede:b3
+bussassi		7ede:b0;7ede:b2
+bussassimo		7ede:af
+bussaste		7ede:9f;7ede:b1
+bussasti		7ede:a0
+bussata		7ede:b6
+bussate	41463	7ede:a4;7ede:b5;7ede:bb
+bussati		7ede:b7
+bussato	10701	7ede:b8
+bussava		7ede:ae
+bussavamo		7ede:a9
+bussavan		7ede:ad
+bussavano		7ede:ad
+bussavate		7ede:ab
+bussavi		7ede:ac
+bussavo		7ede:aa
+busserai		7ede:99
+busseran		7ede:9a
+busseranno		7ede:9a
+busserebbe		7ede:95
+busserebber		7ede:94
+busserebbero		7ede:94
+busserei		7ede:91
+busseremmo		7ede:90
+busseremo		7ede:96
+bussereste		7ede:92
+busseresti		7ede:93
+busserete		7ede:98
+busserà		7ede:9b
+busserò		7ede:97
+bussi	25157	7ede:a7;7ede:bc;7ede:c0;7ede:c2;7ede:c4
+bussiamo		7ede:a3;7ede:b9;7ede:bf
+bussiate		7ede:c1
+bussin		7ede:c3
+bussino		7ede:a6;7ede:c3
+busso	34698	7ede:ba
+bussola	10435	38d7:44
+bussole		38d7:45
+bussolotti		38d8:26
+bussolotto		38d8:27
+bussò		7ede:a2
+busta	3794	38d9:44
+bustarella	34856	38db:44
+bustarelle	35337	38db:45
+buste	11250	38d9:45
+busti		38da:26
+bustini		38dc:26
+bustino		38dc:27
+busto	16238	38da:27
+butadiene		38dd:27
+butadieni		38dd:26
+butanese		688:9;38df:16
+butanesi		688:a;38df:15
+butani		38de:26
+butano		38de:27
+butile		38e0:27
+butili		38e0:26
+butta	3049	7edf:a5;7edf:be
+buttai		7edf:9e
+buttammo		7edf:9d
+buttan		7edf:bd
+buttando	12905	7edf:9c
+buttano	15389	7edf:bd
+buttar	17459	7edf:a8
+buttare	3862	7edf:a8
+buttaron		7edf:a1
+buttarono		7edf:a1
+buttasse		7edf:b4
+buttasser		7edf:b3
+buttassero		7edf:b3
+buttassi		7edf:b0;7edf:b2
+buttassimo		7edf:af
+buttaste		7edf:9f;7edf:b1
+buttasti		7edf:a0
+buttata	7597	689:2;7edf:b6
+buttate	12459	689:4;7edf:a4;7edf:b5;7edf:bb
+buttati	9092	689:3;7edf:b7
+buttato	2796	689:1;7edf:b8
+buttava	38180	7edf:ae
+buttavamo		7edf:a9
+buttavan		7edf:ad
+buttavano		7edf:ad
+buttavate		7edf:ab
+buttavi		7edf:ac
+buttavo		7edf:aa
+butterai	40938	7edf:99
+butteran		7edf:9a
+butteranno	30654	7edf:9a
+butterata		68a:2
+butterate		68a:4
+butterati		68a:3
+butteratissima		68a:7
+butteratissime		68a:8
+butteratissimi		68a:6
+butteratissimo		68a:5
+butterato		68a:1
+butterebbe	49459	7edf:95
+butterebber		7edf:94
+butterebbero		7edf:94
+butterei	32671	7edf:91
+butteremmo		7edf:90
+butteremo	34878	7edf:96
+buttereste		7edf:92
+butteresti		7edf:93
+butterete		7edf:98
+butteri		38e1:26
+buttero	27928	38e1:27
+butterà	40153	7edf:9b
+butterò	26021	7edf:97
+butti	7444	7edf:a7;7edf:bc;7edf:c0;7edf:c2;7edf:c4
+buttiamo	13515	7edf:a3;7edf:b9;7edf:bf
+buttiate		7edf:c1
+buttin		7edf:c3
+buttino		7edf:a6;7edf:c3
+butto	6573	7edf:ba
+buttò	44576	7edf:a2
+byte		38e2:49

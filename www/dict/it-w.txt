@@ -1,0 +1,105 @@
+w	11200	728a:4b
+wagneriana		2970:2
+wagneriane		2970:4
+wagneriani		2970:3
+wagneriano		2970:1
+wagnerismi		728b:26
+wagnerismo		728b:27
+wagnerista		2971:1;2971:2;728c:27;728c:44
+wagneriste		2971:4;728c:45
+wagneristi		2971:3;728c:26
+wagon	22575	728d:46
+wahhabismi		728e:26
+wahhabismo		728e:27
+wahhabita		2972:1;2972:2;728f:27;728f:44
+wahhabite		2972:4;728f:45
+wahhabiti		2972:3;728f:26
+walkie-talkie	25165	7290:49
+walser		2973:b;7291:48
+walseriana		2974:2
+walseriane		2974:4
+walseriani		2974:3
+walserianissima		2974:7
+walserianissime		2974:8
+walserianissimi		2974:6
+walserianissimo		2974:5
+walseriano		2974:1
+washingtoniana		2975:2
+washingtoniane		2975:4
+washingtoniani		2975:3
+washingtonianissima		2975:7
+washingtonianissime		2975:8
+washingtonianissimi		2975:6
+washingtonianissimo		2975:5
+washingtoniano		2975:1
+watt	26261	7292:49
+watussi		7293:26
+watusso		7293:27
+web	6172	2976:b;7294:27
+webcam	22436	7295:44
+webcams		7295:45
+weberiana		2977:2
+weberiane		2977:4
+weberiani		2977:3
+weberianissima		2977:7
+weberianissime		2977:8
+weberianissimi		2977:6
+weberianissimo		2977:5
+weberiano		2977:1
+webs		7294:26
+week-end	9624	7296:49
+weekend	2327	7296:49
+welfare		7297:49
+wellesiana		2978:2
+wellesiane		2978:4
+wellesiani		2978:3
+wellesianissima		2978:7
+wellesianissime		2978:8
+wellesianissimi		2978:6
+wellesianissimo		2978:5
+wellesiano		2978:1
+wendersiana		2979:2
+wendersiane		2979:4
+wendersiani		2979:3
+wendersianissima		2979:7
+wendersianissime		2979:8
+wendersianissimi		2979:6
+wendersianissimo		2979:5
+wendersiano		2979:1
+wertheriana		297a:2
+wertheriane		297a:4
+wertheriani		297a:3
+wertherianissima		297a:7
+wertherianissime		297a:8
+wertherianissimi		297a:6
+wertherianissimo		297a:5
+wertheriano		297a:1
+western	13478	297b:b;7298:49
+whisky	4052	7299:49
+whitmaniana		297c:2
+whitmaniane		297c:4
+whitmaniani		297c:3
+whitmanianissima		297c:7
+whitmanianissime		297c:8
+whitmanianissimi		297c:6
+whitmanianissimo		297c:5
+whitmaniano		297c:1
+wiki		297d:b;729a:49
+wojtyliana		297e:2
+wojtyliane		297e:4
+wojtyliani		297e:3
+wojtylianissima		297e:7
+wojtylianissime		297e:8
+wojtylianissimi		297e:6
+wojtylianissimo		297e:5
+wojtyliano		297e:1
+woke		297f:b
+wokismi		729b:26
+wokismo		729b:27
+wolframio		729c:27
+workstation		729d:46
+wow	684	3009:43
+wta		729e:41
+wwe		729f:41
+wwf		72a0:47
+www		72a1:41

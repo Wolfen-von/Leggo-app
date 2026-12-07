@@ -1,0 +1,2460 @@
+ua	22869	6fd9:41
+ubbidendo		8bb9:9c
+ubbidiamo		8bb9:a3;8bb9:b9;8bb9:bf
+ubbidiate		8bb9:c1
+ubbidiente		27b6:9
+ubbidientemente		2f4c:28
+ubbidienti		27b6:a
+ubbidientissima		27b6:7
+ubbidientissime		27b6:8
+ubbidientissimi		27b6:6
+ubbidientissimo		27b6:5
+ubbidienza		6fda:44
+ubbidienze		6fda:45
+ubbidii		8bb9:9e
+ubbidimmo		8bb9:9d
+ubbidir		8bb9:a8
+ubbidirai		8bb9:99
+ubbidiran		8bb9:9a
+ubbidiranno		8bb9:9a
+ubbidire	34590	8bb9:a8
+ubbidirebbe		8bb9:95
+ubbidirebber		8bb9:94
+ubbidirebbero		8bb9:94
+ubbidirei		8bb9:91
+ubbidiremmo		8bb9:90
+ubbidiremo		8bb9:96
+ubbidireste		8bb9:92
+ubbidiresti		8bb9:93
+ubbidirete		8bb9:98
+ubbidiron		8bb9:a1
+ubbidirono		8bb9:a1
+ubbidirà		8bb9:9b
+ubbidirò		8bb9:97
+ubbidisca		8bb9:a7;8bb9:c0;8bb9:c2;8bb9:c4
+ubbidiscan		8bb9:a6;8bb9:c3
+ubbidiscano		8bb9:a6;8bb9:c3
+ubbidisce		8bb9:be
+ubbidisci	38752	8bb9:a5;8bb9:bc
+ubbidisco		8bb9:ba
+ubbidiscon		8bb9:bd
+ubbidiscono		8bb9:bd
+ubbidisse		8bb9:b4
+ubbidisser		8bb9:b3
+ubbidissero		8bb9:b3
+ubbidissi		8bb9:b0;8bb9:b2
+ubbidissimo		8bb9:af
+ubbidiste		8bb9:9f;8bb9:b1
+ubbidisti		8bb9:a0
+ubbidita		8bb9:b6
+ubbidite		8bb9:a4;8bb9:b5;8bb9:bb
+ubbiditi		8bb9:b7
+ubbidito		8bb9:b8
+ubbidiva		8bb9:ae
+ubbidivamo		8bb9:a9
+ubbidivan		8bb9:ad
+ubbidivano		8bb9:ad
+ubbidivate		8bb9:ab
+ubbidivi		8bb9:ac
+ubbidivo		8bb9:aa
+ubbidì		8bb9:a2
+uberizza		8bba:a5;8bba:be
+uberizzai		8bba:9e
+uberizzammo		8bba:9d
+uberizzan		8bba:bd
+uberizzando		8bba:9c
+uberizzano		8bba:bd
+uberizzar		8bba:a8
+uberizzare		8bba:a8
+uberizzaron		8bba:a1
+uberizzarono		8bba:a1
+uberizzasse		8bba:b4
+uberizzasser		8bba:b3
+uberizzassero		8bba:b3
+uberizzassi		8bba:b0;8bba:b2
+uberizzassimo		8bba:af
+uberizzaste		8bba:9f;8bba:b1
+uberizzasti		8bba:a0
+uberizzata		8bba:b6
+uberizzate		8bba:a4;8bba:b5;8bba:bb
+uberizzati		8bba:b7
+uberizzato		8bba:b8
+uberizzava		8bba:ae
+uberizzavamo		8bba:a9
+uberizzavan		8bba:ad
+uberizzavano		8bba:ad
+uberizzavate		8bba:ab
+uberizzavi		8bba:ac
+uberizzavo		8bba:aa
+uberizzazione		6fdb:44
+uberizzazioni		6fdb:45
+uberizzerai		8bba:99
+uberizzeran		8bba:9a
+uberizzeranno		8bba:9a
+uberizzerebbe		8bba:95
+uberizzerebber		8bba:94
+uberizzerebbero		8bba:94
+uberizzerei		8bba:91
+uberizzeremmo		8bba:90
+uberizzeremo		8bba:96
+uberizzereste		8bba:92
+uberizzeresti		8bba:93
+uberizzerete		8bba:98
+uberizzerà		8bba:9b
+uberizzerò		8bba:97
+uberizzi		8bba:a7;8bba:bc;8bba:c0;8bba:c2;8bba:c4
+uberizziamo		8bba:a3;8bba:b9;8bba:bf
+uberizziate		8bba:c1
+uberizzin		8bba:c3
+uberizzino		8bba:a6;8bba:c3
+uberizzo		8bba:ba
+uberizzò		8bba:a2
+ubertosa		27b7:2
+ubertose		27b7:4
+ubertosi		27b7:3
+ubertosissima		27b7:7
+ubertosissime		27b7:8
+ubertosissimi		27b7:6
+ubertosissimo		27b7:5
+ubertoso		27b7:1
+ubica		8bbb:a5;8bbb:be
+ubicai		8bbb:9e
+ubicammo		8bbb:9d
+ubican		8bbb:bd
+ubicando		8bbb:9c
+ubicano		8bbb:bd
+ubicar		8bbb:a8
+ubicare		8bbb:a8
+ubicaron		8bbb:a1
+ubicarono		8bbb:a1
+ubicasse		8bbb:b4
+ubicasser		8bbb:b3
+ubicassero		8bbb:b3
+ubicassi		8bbb:b0;8bbb:b2
+ubicassimo		8bbb:af
+ubicaste		8bbb:9f;8bbb:b1
+ubicasti		8bbb:a0
+ubicata		27b8:2;8bbb:b6
+ubicate		27b8:4;8bbb:a4;8bbb:b5;8bbb:bb
+ubicati		27b8:3;8bbb:b7
+ubicato		27b8:1;8bbb:b8
+ubicava		8bbb:ae
+ubicavamo		8bbb:a9
+ubicavan		8bbb:ad
+ubicavano		8bbb:ad
+ubicavate		8bbb:ab
+ubicavi		8bbb:ac
+ubicavo		8bbb:aa
+ubicazione	21403	27b9:9;6fdc:44
+ubicazioni		27b9:a;6fdc:45
+ubicherai		8bbb:99
+ubicheran		8bbb:9a
+ubicheranno		8bbb:9a
+ubicherebbe		8bbb:95
+ubicherebber		8bbb:94
+ubicherebbero		8bbb:94
+ubicherei		8bbb:91
+ubicheremmo		8bbb:90
+ubicheremo		8bbb:96
+ubichereste		8bbb:92
+ubicheresti		8bbb:93
+ubicherete		8bbb:98
+ubicherà		8bbb:9b
+ubicherò		8bbb:97
+ubichi		8bbb:a7;8bbb:bc;8bbb:c0;8bbb:c2;8bbb:c4
+ubichiamo		8bbb:a3;8bbb:b9;8bbb:bf
+ubichiate		8bbb:c1
+ubichin		8bbb:a6;8bbb:c3
+ubichino		8bbb:a6;8bbb:c3
+ubico		8bbb:ba
+ubicò		8bbb:a2
+ubiqua		27ba:2
+ubique		27ba:4
+ubiqui		27ba:3
+ubiquissima		27ba:7
+ubiquissime		27ba:8
+ubiquissimi		27ba:6
+ubiquissimo		27ba:5
+ubiquo		27ba:1
+ubriaca	3686	27bb:2;6fdd:44
+ubriache	25689	27bb:4;6fdd:45
+ubriachezza	21408	6fde:44
+ubriachezze		6fde:45
+ubriachi	6470	27bb:3;6fdd:26
+ubriachissima		27bb:7
+ubriachissime		27bb:8
+ubriachissimi		27bb:6
+ubriachissimo		27bb:5
+ubriaco	1928	27bb:1;6fdd:27
+ubriacone	8214	6fdf:27
+ubriaconi	20585	6fdf:26
+uccelli	3065	6fe0:26
+uccellini	14664	6fe1:26
+uccellino	6812	6fe1:27
+uccello	2508	6fe0:27
+uccida	6030	8bbc:a7;8bbc:c0;8bbc:c2;8bbc:c4
+uccidan		8bbc:a6;8bbc:c3
+uccidano	17803	8bbc:a6;8bbc:c3
+uccide	2863	8bbc:be
+uccidemmo		8bbc:9d
+uccidendo	3775	8bbc:9c
+uccider		8bbc:a8
+ucciderai	7555	8bbc:99
+uccideran		8bbc:9a
+uccideranno	4254	8bbc:9a
+uccidere	629	8bbc:a8
+ucciderebbe	8019	8bbc:95
+ucciderebber		8bbc:94
+ucciderebbero	19190	8bbc:94
+ucciderei	11510	8bbc:91
+uccideremmo		8bbc:90
+uccideremo	11128	8bbc:96
+uccidereste		8bbc:92
+uccideresti	24212	8bbc:93
+ucciderete	23942	8bbc:98
+ucciderà	5037	8bbc:9b
+ucciderò	5007	8bbc:97
+uccidesse	17842	8bbc:b4
+uccidesser		8bbc:b3
+uccidessero	29100	8bbc:b3
+uccidessi	21005	8bbc:b0;8bbc:b2
+uccidessimo		8bbc:af
+uccideste		8bbc:9f;8bbc:b1
+uccidesti		8bbc:a0
+uccidete	11194	8bbc:a4;8bbc:bb
+uccideva	19382	8bbc:ae
+uccidevamo		8bbc:a9
+uccidevan		8bbc:ad
+uccidevano	32849	8bbc:ad
+uccidevate		8bbc:ab
+uccidevi		8bbc:ac
+uccidevo	49022	8bbc:aa
+uccidi	3962	8bbc:a5;8bbc:bc
+uccidiamo	8588	8bbc:a3;8bbc:b9;8bbc:bf
+uccidiate		8bbc:c1
+uccido	3620	8bbc:ba
+uccidon		8bbc:bd
+uccidono	6169	8bbc:bd
+uccisa	1411	27bc:2;8bbc:b6
+uccise	4777	27bc:4;8bbc:a2;8bbc:b5
+ucciser		8bbc:a1
+uccisero	21351	8bbc:a1
+uccisi	2519	27bc:3;6fe2:26;8bbc:9e;8bbc:b7
+uccisione	10505	6fe3:44
+uccisioni	16592	6fe3:45
+uccisissima		27bc:7
+uccisissime		27bc:8
+uccisissimi		27bc:6
+uccisissimo		27bc:5
+ucciso	347	27bc:1;6fe2:27;8bbc:b8
+uccisore		6fe4:27
+uccisori		6fe4:26
+ucraina	14963	27bd:2;6fe5:44
+ucraine		27bd:4;6fe5:45
+ucraini	44027	27bd:3;6fe5:26
+ucraino	31383	27bd:1;6fe5:27
+udendo		7c68:9c
+udiamo		7c68:a3;7c68:b9;7c68:bf
+udiate		7c68:c1
+udibile	19332	27be:9
+udibili	13304	27be:a
+udibilissima		27be:7
+udibilissime		27be:8
+udibilissimi		27be:6
+udibilissimo		27be:5
+udienza	3573	6fe6:44
+udienze	21564	6fe6:45
+udii		7c68:9e
+udimmo		7c68:9d
+udinese		6fe7:16
+udinesi		6fe7:15
+udir		7c68:a8
+udirai		7c68:99
+udiran		7c68:9a
+udiranno		7c68:9a
+udire	26751	7c68:a8
+udirebbe		7c68:95
+udirebber		7c68:94
+udirebbero		7c68:94
+udirei		7c68:91
+udiremmo		7c68:90
+udiremo		7c68:96
+udireste		7c68:92
+udiresti		7c68:93
+udirete		7c68:98
+udiron		7c68:a1
+udirono		7c68:a1
+udirà		7c68:9b
+udirò		7c68:97
+udisse		7c68:b4
+udisser		7c68:b3
+udissero		7c68:b3
+udissi		7c68:b0;7c68:b2
+udissimo		7c68:af
+udiste		7c68:9f;7c68:b1
+udisti		7c68:a0
+udita		7c68:b6
+udite	16096	7c68:a4;7c68:b5;7c68:bb
+uditi		6fe8:26;7c68:b7
+uditiva		27bf:2
+uditive		27bf:4
+uditivi		27bf:3
+uditivissima		27bf:7
+uditivissime		27bf:8
+uditivissimi		27bf:6
+uditivissimo		27bf:5
+uditivo		27bf:1
+udito	8212	6fe8:27;7c68:b8
+uditore		6fe9:27
+uditori		6fe9:26;6fea:26
+uditorio		6fea:27
+udiva		7c68:ae
+udivamo		7c68:a9
+udivan		7c68:ad
+udivano		7c68:ad
+udivate		7c68:ab
+udivi		7c68:ac
+udivo		7c68:aa
+udmurta		27c0:2;6feb:44
+udmurte		27c0:4;6feb:45
+udmurti		27c0:3;6feb:26
+udmurto		27c0:1;6feb:27
+udì		7c68:a2
+ue	29500	6fec:41
+uefa		6fed:41
+ufc		6fee:41
+ufficerai		8bbd:99
+ufficeran		8bbd:9a
+ufficeranno		8bbd:9a
+ufficerebbe		8bbd:95
+ufficerebber		8bbd:94
+ufficerebbero		8bbd:94
+ufficerei		8bbd:91
+ufficeremmo		8bbd:90
+ufficeremo		8bbd:96
+ufficereste		8bbd:92
+ufficeresti		8bbd:93
+ufficerete		8bbd:98
+ufficerà		8bbd:9b
+ufficerò		8bbd:97
+ufficetti		6fef:26
+ufficetto		6fef:27
+uffici	5971	6ff0:26;8bbd:a7;8bbd:bc;8bbd:c0;8bbd:c2;8bbd:c4
+ufficia		8bbd:a5;8bbd:be
+ufficiai		8bbd:9e
+ufficiale	1369	27c1:9;6ff1:16
+ufficialetti		6ff2:26
+ufficialetto		6ff2:27
+ufficiali	3751	27c1:a;6ff1:15
+ufficialissima		27c1:7
+ufficialissime		27c1:8
+ufficialissimi		27c1:6
+ufficialissimo		27c1:5
+ufficialità		6ff3:46
+ufficializza		8bbe:a5;8bbe:be
+ufficializzai		8bbe:9e
+ufficializzammo		8bbe:9d
+ufficializzan		8bbe:bd
+ufficializzando		8bbe:9c
+ufficializzano		8bbe:bd
+ufficializzar		8bbe:a8
+ufficializzare		8bbe:a8
+ufficializzaron		8bbe:a1
+ufficializzarono		8bbe:a1
+ufficializzasse		8bbe:b4
+ufficializzasser		8bbe:b3
+ufficializzassero		8bbe:b3
+ufficializzassi		8bbe:b0;8bbe:b2
+ufficializzassimo		8bbe:af
+ufficializzaste		8bbe:9f;8bbe:b1
+ufficializzasti		8bbe:a0
+ufficializzata		8bbe:b6
+ufficializzate		8bbe:a4;8bbe:b5;8bbe:bb
+ufficializzati		8bbe:b7
+ufficializzato		8bbe:b8
+ufficializzava		8bbe:ae
+ufficializzavamo		8bbe:a9
+ufficializzavan		8bbe:ad
+ufficializzavano		8bbe:ad
+ufficializzavate		8bbe:ab
+ufficializzavi		8bbe:ac
+ufficializzavo		8bbe:aa
+ufficializzazione		6ff4:44
+ufficializzazioni		6ff4:45
+ufficializzerai		8bbe:99
+ufficializzeran		8bbe:9a
+ufficializzeranno		8bbe:9a
+ufficializzerebbe		8bbe:95
+ufficializzerebber		8bbe:94
+ufficializzerebbero		8bbe:94
+ufficializzerei		8bbe:91
+ufficializzeremmo		8bbe:90
+ufficializzeremo		8bbe:96
+ufficializzereste		8bbe:92
+ufficializzeresti		8bbe:93
+ufficializzerete		8bbe:98
+ufficializzerà		8bbe:9b
+ufficializzerò		8bbe:97
+ufficializzi		8bbe:a7;8bbe:bc;8bbe:c0;8bbe:c2;8bbe:c4
+ufficializziamo		8bbe:a3;8bbe:b9;8bbe:bf
+ufficializziate		8bbe:c1
+ufficializzin		8bbe:c3
+ufficializzino		8bbe:a6;8bbe:c3
+ufficializzo		8bbe:ba
+ufficializzò		8bbe:a2
+ufficialmente	3130	2f4d:28
+ufficiammo		8bbd:9d
+ufficiamo		8bbd:a3;8bbd:b9;8bbd:bf
+uffician		8bbd:bd
+ufficiando		8bbd:9c
+ufficiano		8bbd:bd
+ufficiar		8bbd:a8
+ufficiare		8bbd:a8
+ufficiaron		8bbd:a1
+ufficiarono		8bbd:a1
+ufficiasse		8bbd:b4
+ufficiasser		8bbd:b3
+ufficiassero		8bbd:b3
+ufficiassi		8bbd:b0;8bbd:b2
+ufficiassimo		8bbd:af
+ufficiaste		8bbd:9f;8bbd:b1
+ufficiasti		8bbd:a0
+ufficiata		8bbd:b6
+ufficiate		8bbd:a4;8bbd:b5;8bbd:bb;8bbd:c1
+ufficiati		8bbd:b7
+ufficiato		8bbd:b8
+ufficiava		8bbd:ae
+ufficiavamo		8bbd:a9
+ufficiavan		8bbd:ad
+ufficiavano		8bbd:ad
+ufficiavate		8bbd:ab
+ufficiavi		8bbd:ac
+ufficiavo		8bbd:aa
+ufficin		8bbd:a6;8bbd:c3
+ufficino		8bbd:a6;8bbd:c3
+ufficio	527	6ff0:27;8bbd:ba
+ufficiosa	24801	27c2:2
+ufficiose		27c2:4
+ufficiosi		27c2:3
+ufficiosissima		27c2:7
+ufficiosissime		27c2:8
+ufficiosissimi		27c2:6
+ufficiosissimo		27c2:5
+ufficioso		27c2:1
+ufficiò		8bbd:a2
+ufo	12548	6ff5:49
+ufologa		6ff6:44
+ufologhe		6ff6:45
+ufologhi		6ff6:26
+ufologi		6ff6:26
+ufologia		6ff7:44
+ufologie		6ff7:45
+ufologo		6ff6:27
+ugandese		27c3:9;6ff8:16
+ugandesi		27c3:a;6ff8:15
+ugaritica		27c4:2
+ugaritiche		27c4:4
+ugaritici		27c4:3
+ugariticissima		27c4:7
+ugariticissime		27c4:8
+ugariticissimi		27c4:6
+ugariticissimo		27c4:5
+ugaritico		27c4:1
+uggiosa		27c5:2
+uggiose		27c5:4
+uggiosi		27c5:3
+uggiosissima		27c5:7
+uggiosissime		27c5:8
+uggiosissimi		27c5:6
+uggiosissimo		27c5:5
+uggioso		27c5:1
+ugola		6ff9:44
+ugole		6ff9:45
+ugonotta		27c6:2;6ffa:44
+ugonotte		27c6:4;6ffa:45
+ugonotti		27c6:3;6ffa:26
+ugonottissima		27c6:7
+ugonottissime		27c6:8
+ugonottissimi		27c6:6
+ugonottissimo		27c6:5
+ugonotto		27c6:1;6ffa:27
+ugro		7c14:5c
+ugrofinnica		27c7:2
+ugrofinniche		27c7:4
+ugrofinnici		27c7:3
+ugrofinnicissima		27c7:7
+ugrofinnicissime		27c7:8
+ugrofinnicissimi		27c7:6
+ugrofinnicissimo		27c7:5
+ugrofinnico		27c7:1
+ugt		6ffb:41
+uguagli		8bbf:a7;8bbf:bc;8bbf:c0;8bbf:c2;8bbf:c4
+uguaglia		8bbf:be
+uguagliai		8bbf:9e
+uguagliammo		8bbf:9d
+uguagliamo		8bbf:a3;8bbf:b9;8bbf:bf
+uguaglian		8bbf:bd
+uguagliando		8bbf:9c
+uguagliano		8bbf:bd
+uguaglianza	18946	6ffc:44
+uguaglianze		6ffc:45
+uguagliar		8bbf:a8
+uguagliare		8bbf:a8
+uguagliaron		8bbf:a1
+uguagliarono		8bbf:a1
+uguagliasse		8bbf:b4
+uguagliasser		8bbf:b3
+uguagliassero		8bbf:b3
+uguagliassi		8bbf:b0;8bbf:b2
+uguagliassimo		8bbf:af
+uguagliaste		8bbf:9f;8bbf:b1
+uguagliasti		8bbf:a0
+uguagliata		8bbf:b6
+uguagliate		8bbf:a4;8bbf:b5;8bbf:bb;8bbf:c1
+uguagliati		8bbf:b7
+uguagliato		8bbf:b8
+uguagliava		8bbf:ae
+uguagliavamo		8bbf:a9
+uguagliavan		8bbf:ad
+uguagliavano		8bbf:ad
+uguagliavate		8bbf:ab
+uguagliavi		8bbf:ac
+uguagliavo		8bbf:aa
+uguaglierai		8bbf:99
+uguaglieran		8bbf:9a
+uguaglieranno		8bbf:9a
+uguaglierebbe		8bbf:95
+uguaglierebber		8bbf:94
+uguaglierebbero		8bbf:94
+uguaglierei		8bbf:91
+uguaglieremmo		8bbf:90
+uguaglieremo		8bbf:96
+uguagliereste		8bbf:92
+uguaglieresti		8bbf:93
+uguaglierete		8bbf:98
+uguaglierà		8bbf:9b
+uguaglierò		8bbf:97
+uguaglii		8bbf:a5
+uguaglin		8bbf:a6;8bbf:c3
+uguaglino		8bbf:a6;8bbf:c3
+uguaglio		8bbf:ba
+uguagliò		8bbf:a2
+uguale	2688	27c8:9;2f4e:28
+uguali	3134	27c8:a
+ugualissima		27c8:7
+ugualissime		27c8:8
+ugualissimi		27c8:6
+ugualissimo		27c8:5
+ugualitari		27c9:3
+ugualitaria		27c9:2
+ugualitarie		27c9:4
+ugualitario		27c9:1
+ugualmente	9045	2f4f:28
+uhf		6ffd:41
+uigura		27ca:2;6ffe:44
+uigure		27ca:4;6ffe:45
+uiguri		27ca:3;6ffe:26
+uiguro		27ca:1;6ffe:27
+ulani		6fff:26
+ulano		6fff:27
+ulcera	17255	7000:44;8bc0:a5;8bc0:be
+ulcerai		8bc0:9e
+ulcerammo		8bc0:9d
+ulceran		8bc0:bd
+ulcerando		8bc0:9c
+ulcerano		8bc0:bd
+ulcerar		8bc0:a8
+ulcerare		8bc0:a8
+ulceraron		8bc0:a1
+ulcerarono		8bc0:a1
+ulcerasse		8bc0:b4
+ulcerasser		8bc0:b3
+ulcerassero		8bc0:b3
+ulcerassi		8bc0:b0;8bc0:b2
+ulcerassimo		8bc0:af
+ulceraste		8bc0:9f;8bc0:b1
+ulcerasti		8bc0:a0
+ulcerata		8bc0:b6
+ulcerate		8bc0:a4;8bc0:b5;8bc0:bb
+ulcerati		8bc0:b7
+ulcerato		8bc0:b8
+ulcerava		8bc0:ae
+ulceravamo		8bc0:a9
+ulceravan		8bc0:ad
+ulceravano		8bc0:ad
+ulceravate		8bc0:ab
+ulceravi		8bc0:ac
+ulceravo		8bc0:aa
+ulcere	48794	7000:45
+ulcererai		8bc0:99
+ulcereran		8bc0:9a
+ulcereranno		8bc0:9a
+ulcererebbe		8bc0:95
+ulcererebber		8bc0:94
+ulcererebbero		8bc0:94
+ulcererei		8bc0:91
+ulcereremmo		8bc0:90
+ulcereremo		8bc0:96
+ulcerereste		8bc0:92
+ulcereresti		8bc0:93
+ulcererete		8bc0:98
+ulcererà		8bc0:9b
+ulcererò		8bc0:97
+ulceri		8bc0:a7;8bc0:bc;8bc0:c0;8bc0:c2;8bc0:c4
+ulceriamo		8bc0:a3;8bc0:b9;8bc0:bf
+ulceriate		8bc0:c1
+ulcerin		8bc0:c3
+ulcerino		8bc0:a6;8bc0:c3
+ulcero		8bc0:ba
+ulcerosa		27cb:2
+ulcerose		27cb:4
+ulcerosi		27cb:3
+ulcerosissima		27cb:7
+ulcerosissime		27cb:8
+ulcerosissimi		27cb:6
+ulcerosissimo		27cb:5
+ulceroso		27cb:1
+ulcerò		8bc0:a2
+uliveti		7002:26
+uliveto		7002:27
+ulivi		7001:26
+ulivista		7003:27;7003:44
+uliviste		7003:45
+ulivisti		7003:26
+ulivo	37854	7001:27
+ulna	29805	7004:44
+ulne		7004:45
+ulta		27cc:2
+ulte		27cc:4
+ulteriore	10336	27cd:9
+ulteriori	6360	27cd:a
+ulteriormente	12775	2f50:28
+ulti		27cc:3
+ultima	430	27ce:2;7005:44;8bc1:a5;8bc1:be
+ultimai		8bc1:9e
+ultimamente	1689	2f51:28
+ultimammo		8bc1:9d
+ultiman		8bc1:bd
+ultimando		8bc1:9c
+ultimano		8bc1:bd
+ultimar		8bc1:a8
+ultimare		8bc1:a8
+ultimaron		8bc1:a1
+ultimarono		8bc1:a1
+ultimasse		8bc1:b4
+ultimasser		8bc1:b3
+ultimassero		8bc1:b3
+ultimassi		8bc1:b0;8bc1:b2
+ultimassimo		8bc1:af
+ultimaste		8bc1:9f;8bc1:b1
+ultimasti		8bc1:a0
+ultimata		8bc1:b6
+ultimate	31551	8bc1:a4;8bc1:b5;8bc1:bb
+ultimati		8bc1:b7
+ultimativa		27cf:2
+ultimative		27cf:4
+ultimativi		27cf:3
+ultimativissima		27cf:7
+ultimativissime		27cf:8
+ultimativissimi		27cf:6
+ultimativissimo		27cf:5
+ultimativo		27cf:1
+ultimato	40339	8bc1:b8
+ultimatum	17551	7006:49
+ultimava		8bc1:ae
+ultimavamo		8bc1:a9
+ultimavan		8bc1:ad
+ultimavano		8bc1:ad
+ultimavate		8bc1:ab
+ultimavi		8bc1:ac
+ultimavo		8bc1:aa
+ultimazione		7007:44
+ultimazioni		7007:45
+ultime	2099	27ce:4;7005:45
+ultimerai		8bc1:99
+ultimeran		8bc1:9a
+ultimeranno		8bc1:9a
+ultimerebbe		8bc1:95
+ultimerebber		8bc1:94
+ultimerebbero		8bc1:94
+ultimerei		8bc1:91
+ultimeremmo		8bc1:90
+ultimeremo		8bc1:96
+ultimereste		8bc1:92
+ultimeresti		8bc1:93
+ultimerete		8bc1:98
+ultimerà		8bc1:9b
+ultimerò		8bc1:97
+ultimi	1118	27ce:3;7005:26;8bc1:a7;8bc1:bc;8bc1:c0;8bc1:c2;8bc1:c4
+ultimiamo		8bc1:a3;8bc1:b9;8bc1:bf
+ultimiate		8bc1:c1
+ultimin		8bc1:c3
+ultimino		8bc1:a6;8bc1:c3
+ultimo	598	27ce:1;7005:27;8bc1:ba
+ultimò		8bc1:a2
+ultissima		27cc:7
+ultissime		27cc:8
+ultissimi		27cc:6
+ultissimo		27cc:5
+ulto		27cc:1
+ultra	15234	27d0:b;7008:48;7c15:5c;8d12:28
+ultra-europeizzata		27d1:2
+ultra-europeizzate		27d1:4
+ultra-europeizzati		27d1:3
+ultra-europeizzatissima		27d1:7
+ultra-europeizzatissime		27d1:8
+ultra-europeizzatissimi		27d1:6
+ultra-europeizzatissimo		27d1:5
+ultra-europeizzato		27d1:1
+ultra-nazionalista		27d2:1;27d2:2
+ultra-nazionaliste		27d2:4
+ultra-nazionalisti		27d2:3
+ultracattolica		27d3:2;7009:44
+ultracattoliche		27d3:4;7009:45
+ultracattolichi		7009:26
+ultracattolici		27d3:3
+ultracattolicissima		27d3:7
+ultracattolicissime		27d3:8
+ultracattolicissimi		27d3:6
+ultracattolicissimo		27d3:5
+ultracattolico		27d3:1;7009:27
+ultraconservatore		700a:27;700b:1
+ultraconservatori		700a:26;700b:3
+ultraconservatrice		700a:44;700b:2
+ultraconservatrici		700a:45;700b:4
+ultracorta		27d4:2
+ultracorte		27d4:4
+ultracorti		27d4:3
+ultracortissima		27d4:7
+ultracortissime		27d4:8
+ultracortissimi		27d4:6
+ultracortissimo		27d4:5
+ultracorto		27d4:1
+ultramoderna		27d5:2
+ultramoderne		27d5:4
+ultramoderni		27d5:3
+ultramodernissima		27d5:7
+ultramodernissime		27d5:8
+ultramodernissimi		27d5:6
+ultramodernissimo		27d5:5
+ultramoderno		27d5:1
+ultranazionalismi		700c:26
+ultranazionalismo		700c:27
+ultranazionalista		27d6:1;27d6:2;700d:27;700d:44
+ultranazionaliste		27d6:4;700d:45
+ultranazionalisti		27d6:3;700d:26
+ultraortodossa		27d7:2;700e:44
+ultraortodosse		27d7:4;700e:45
+ultraortodossi		27d7:3;700e:26
+ultraortodosso		27d7:1;700e:27
+ultrarapida		27d8:2
+ultrarapide		27d8:4
+ultrarapidi		27d8:3
+ultrarapidissima		27d8:7
+ultrarapidissime		27d8:8
+ultrarapidissimi		27d8:6
+ultrarapidissimo		27d8:5
+ultrarapido		27d8:1
+ultrasensibile		27d9:9
+ultrasensibili		27d9:a
+ultrasensibilissima		27d9:7
+ultrasensibilissime		27d9:8
+ultrasensibilissimi		27d9:6
+ultrasensibilissimo		27d9:5
+ultrasuoni	33644	700f:26
+ultrasuono		700f:27
+ultraterrena		27da:2
+ultraterrene		27da:4
+ultraterreni		27da:3
+ultraterrenissima		27da:7
+ultraterrenissime		27da:8
+ultraterrenissimi		27da:6
+ultraterrenissimo		27da:5
+ultraterreno		27da:1
+ultravioletta		27db:2;27dc:b
+ultraviolette		27db:4
+ultravioletti	34689	27db:3
+ultraviolettissima		27db:7
+ultraviolettissime		27db:8
+ultraviolettissimi		27db:6
+ultraviolettissimo		27db:5
+ultravioletto		27db:1
+ultrà		7010:48;7011:b
+ulula	43619	8bc2:a5;8bc2:be
+ululai		8bc2:9e
+ululammo		8bc2:9d
+ululan		8bc2:bd
+ululando		8bc2:9c
+ululano		8bc2:bd
+ulular		8bc2:a8
+ululare	37758	8bc2:a8
+ulularon		8bc2:a1
+ulularono		8bc2:a1
+ululasse		8bc2:b4
+ululasser		8bc2:b3
+ululassero		8bc2:b3
+ululassi		8bc2:b0;8bc2:b2
+ululassimo		8bc2:af
+ululaste		8bc2:9f;8bc2:b1
+ululasti		8bc2:a0
+ululata		8bc2:b6
+ululate		8bc2:a4;8bc2:b5;8bc2:bb
+ululati		7012:26;8bc2:b7
+ululato	44799	7012:27;8bc2:b8
+ululava		8bc2:ae
+ululavamo		8bc2:a9
+ululavan		8bc2:ad
+ululavano		8bc2:ad
+ululavate		8bc2:ab
+ululavi		8bc2:ac
+ululavo		8bc2:aa
+ululerai		8bc2:99
+ululeran		8bc2:9a
+ululeranno		8bc2:9a
+ululerebbe		8bc2:95
+ululerebber		8bc2:94
+ululerebbero		8bc2:94
+ululerei		8bc2:91
+ululeremmo		8bc2:90
+ululeremo		8bc2:96
+ululereste		8bc2:92
+ululeresti		8bc2:93
+ululerete		8bc2:98
+ululerà		8bc2:9b
+ululerò		8bc2:97
+ululi		8bc2:a7;8bc2:bc;8bc2:c0;8bc2:c2;8bc2:c4
+ululiamo		8bc2:a3;8bc2:b9;8bc2:bf
+ululiate		8bc2:c1
+ululin		8bc2:c3
+ululino		8bc2:a6;8bc2:c3
+ululo		8bc2:ba
+ululò		8bc2:a2
+umana	2085	27dd:2;7013:44
+umanamente	33213	2f52:28
+umane	5352	27dd:4;7013:45
+umanesimi		7014:26
+umanesimo		7014:27
+umani	1498	27dd:3;7013:26
+umanissima		27dd:7
+umanissime		27dd:8
+umanissimi		27dd:6
+umanissimo		27dd:5
+umanista		27de:1;27de:2;7015:27;7015:44
+umaniste		27de:4;7015:45
+umanisti		27de:3;7015:26
+umanistica		27df:2
+umanistiche		27df:4
+umanistici		27df:3
+umanistico		27df:1
+umanitari	41020	27e0:3
+umanitaria	37626	27e0:2
+umanitarie		27e0:4
+umanitario	37035	27e0:1
+umanità	5005	7016:46
+umanizza		8bc3:a5;8bc3:be
+umanizzai		8bc3:9e
+umanizzammo		8bc3:9d
+umanizzan		8bc3:bd
+umanizzando		8bc3:9c
+umanizzano		8bc3:bd
+umanizzar		8bc3:a8
+umanizzare		8bc3:a8
+umanizzaron		8bc3:a1
+umanizzarono		8bc3:a1
+umanizzasse		8bc3:b4
+umanizzasser		8bc3:b3
+umanizzassero		8bc3:b3
+umanizzassi		8bc3:b0;8bc3:b2
+umanizzassimo		8bc3:af
+umanizzaste		8bc3:9f;8bc3:b1
+umanizzasti		8bc3:a0
+umanizzata		8bc3:b6
+umanizzate		8bc3:a4;8bc3:b5;8bc3:bb
+umanizzati		8bc3:b7
+umanizzato		8bc3:b8
+umanizzava		8bc3:ae
+umanizzavamo		8bc3:a9
+umanizzavan		8bc3:ad
+umanizzavano		8bc3:ad
+umanizzavate		8bc3:ab
+umanizzavi		8bc3:ac
+umanizzavo		8bc3:aa
+umanizzazione		7017:44
+umanizzazioni		7017:45
+umanizzerai		8bc3:99
+umanizzeran		8bc3:9a
+umanizzeranno		8bc3:9a
+umanizzerebbe		8bc3:95
+umanizzerebber		8bc3:94
+umanizzerebbero		8bc3:94
+umanizzerei		8bc3:91
+umanizzeremmo		8bc3:90
+umanizzeremo		8bc3:96
+umanizzereste		8bc3:92
+umanizzeresti		8bc3:93
+umanizzerete		8bc3:98
+umanizzerà		8bc3:9b
+umanizzerò		8bc3:97
+umanizzi		8bc3:a7;8bc3:bc;8bc3:c0;8bc3:c2;8bc3:c4
+umanizziamo		8bc3:a3;8bc3:b9;8bc3:bf
+umanizziate		8bc3:c1
+umanizzin		8bc3:c3
+umanizzino		8bc3:a6;8bc3:c3
+umanizzo		8bc3:ba
+umanizzò		8bc3:a2
+umano	1263	27dd:1;7013:27
+umanoide	33033	27e1:9;7018:27
+umanoidi	33642	27e1:a;7018:26
+umanoidissima		27e1:7
+umanoidissime		27e1:8
+umanoidissimi		27e1:6
+umanoidissimo		27e1:5
+umbertina		27e2:2
+umbertine		27e2:4
+umbertini		27e2:3
+umbertinissima		27e2:7
+umbertinissime		27e2:8
+umbertinissimi		27e2:6
+umbertinissimo		27e2:5
+umbertino		27e2:1
+umbra		27e3:2;7019:44
+umbratile		27e4:9
+umbratili		27e4:a
+umbratilissima		27e4:7
+umbratilissime		27e4:8
+umbratilissimi		27e4:6
+umbratilissimo		27e4:5
+umbre		27e3:4;7019:45
+umbri		27e3:3;7019:26
+umbro		27e3:1;7019:27
+umetta		8bc4:a5;8bc4:be
+umettai		8bc4:9e
+umettammo		8bc4:9d
+umettan		8bc4:bd
+umettando		8bc4:9c
+umettano		8bc4:bd
+umettar		8bc4:a8
+umettare		8bc4:a8
+umettaron		8bc4:a1
+umettarono		8bc4:a1
+umettasse		8bc4:b4
+umettasser		8bc4:b3
+umettassero		8bc4:b3
+umettassi		8bc4:b0;8bc4:b2
+umettassimo		8bc4:af
+umettaste		8bc4:9f;8bc4:b1
+umettasti		8bc4:a0
+umettata		8bc4:b6
+umettate		8bc4:a4;8bc4:b5;8bc4:bb
+umettati		8bc4:b7
+umettato		8bc4:b8
+umettava		8bc4:ae
+umettavamo		8bc4:a9
+umettavan		8bc4:ad
+umettavano		8bc4:ad
+umettavate		8bc4:ab
+umettavi		8bc4:ac
+umettavo		8bc4:aa
+umetterai		8bc4:99
+umetteran		8bc4:9a
+umetteranno		8bc4:9a
+umetterebbe		8bc4:95
+umetterebber		8bc4:94
+umetterebbero		8bc4:94
+umetterei		8bc4:91
+umetteremmo		8bc4:90
+umetteremo		8bc4:96
+umettereste		8bc4:92
+umetteresti		8bc4:93
+umetterete		8bc4:98
+umetterà		8bc4:9b
+umetterò		8bc4:97
+umetti		8bc4:a7;8bc4:bc;8bc4:c0;8bc4:c2;8bc4:c4
+umettiamo		8bc4:a3;8bc4:b9;8bc4:bf
+umettiate		8bc4:c1
+umettin		8bc4:c3
+umettino		8bc4:a6;8bc4:c3
+umetto		8bc4:ba
+umettò		8bc4:a2
+umida	17926	27e5:2
+umide	39783	27e5:4
+umidi	33394	27e5:3;701a:26
+umidifica		8bc5:a5;8bc5:be
+umidificai		8bc5:9e
+umidificammo		8bc5:9d
+umidifican		8bc5:bd
+umidificando		8bc5:9c
+umidificano		8bc5:bd
+umidificar		8bc5:a8
+umidificare		8bc5:a8
+umidificaron		8bc5:a1
+umidificarono		8bc5:a1
+umidificasse		8bc5:b4
+umidificasser		8bc5:b3
+umidificassero		8bc5:b3
+umidificassi		8bc5:b0;8bc5:b2
+umidificassimo		8bc5:af
+umidificaste		8bc5:9f;8bc5:b1
+umidificasti		8bc5:a0
+umidificata		8bc5:b6
+umidificate		8bc5:a4;8bc5:b5;8bc5:bb
+umidificati		8bc5:b7
+umidificato		8bc5:b8
+umidificava		8bc5:ae
+umidificavamo		8bc5:a9
+umidificavan		8bc5:ad
+umidificavano		8bc5:ad
+umidificavate		8bc5:ab
+umidificavi		8bc5:ac
+umidificavo		8bc5:aa
+umidificherai		8bc5:99
+umidificheran		8bc5:9a
+umidificheranno		8bc5:9a
+umidificherebbe		8bc5:95
+umidificherebber		8bc5:94
+umidificherebbero		8bc5:94
+umidificherei		8bc5:91
+umidificheremmo		8bc5:90
+umidificheremo		8bc5:96
+umidifichereste		8bc5:92
+umidificheresti		8bc5:93
+umidificherete		8bc5:98
+umidificherà		8bc5:9b
+umidificherò		8bc5:97
+umidifichi		8bc5:a7;8bc5:bc;8bc5:c0;8bc5:c2;8bc5:c4
+umidifichiamo		8bc5:a3;8bc5:b9;8bc5:bf
+umidifichiate		8bc5:c1
+umidifichin		8bc5:a6;8bc5:c3
+umidifichino		8bc5:a6;8bc5:c3
+umidifico		8bc5:ba
+umidificò		8bc5:a2
+umidissima		27e5:7
+umidissime		27e5:8
+umidissimi		27e5:6
+umidissimo		27e5:5
+umidità	18956	701b:46
+umido	12114	27e5:1;701a:27
+umile	7504	27e6:9;701c:27
+umili	16418	27e6:a;701c:26;8bc6:a7;8bc6:bc;8bc6:c0;8bc6:c2;8bc6:c4
+umilia	43377	8bc6:a5;8bc6:be
+umiliae		27e7:9
+umiliai		27e7:a;8bc6:9e
+umiliaissima		27e7:7
+umiliaissime		27e7:8
+umiliaissimi		27e7:6
+umiliaissimo		27e7:5
+umiliammo		8bc6:9d
+umiliamo		8bc6:a3;8bc6:b9;8bc6:bf
+umilian		8bc6:bd
+umiliando		8bc6:9c
+umiliano		8bc6:bd
+umiliante	9192	27e8:9
+umilianti	48691	27e8:a
+umiliantissima		27e8:7
+umiliantissime		27e8:8
+umiliantissimi		27e8:6
+umiliantissimo		27e8:5
+umiliar		8bc6:a8
+umiliare	19322	8bc6:a8
+umiliaron		8bc6:a1
+umiliarono		8bc6:a1
+umiliasse		8bc6:b4
+umiliasser		8bc6:b3
+umiliassero		8bc6:b3
+umiliassi		8bc6:b0;8bc6:b2
+umiliassimo		8bc6:af
+umiliaste		8bc6:9f;8bc6:b1
+umiliasti		8bc6:a0
+umiliata	15597	8bc6:b6
+umiliate		8bc6:a4;8bc6:b5;8bc6:bb;8bc6:c1
+umiliati	36318	8bc6:b7
+umiliato	10628	8bc6:b8
+umiliava		8bc6:ae
+umiliavamo		8bc6:a9
+umiliavan		8bc6:ad
+umiliavano		8bc6:ad
+umiliavate		8bc6:ab
+umiliavi		8bc6:ac
+umiliavo		8bc6:aa
+umiliazione	10266	701d:44
+umiliazioni	30398	701d:45
+umilierai		8bc6:99
+umilieran		8bc6:9a
+umilieranno		8bc6:9a
+umilierebbe		8bc6:95
+umilierebber		8bc6:94
+umilierebbero		8bc6:94
+umilierei		8bc6:91
+umilieremmo		8bc6:90
+umilieremo		8bc6:96
+umiliereste		8bc6:92
+umilieresti		8bc6:93
+umilierete		8bc6:98
+umilierà		8bc6:9b
+umilierò		8bc6:97
+umilin		8bc6:a6;8bc6:c3
+umilino		8bc6:a6;8bc6:c3
+umilio		8bc6:ba
+umilissima		27e6:7
+umilissime		27e6:8
+umilissimi		27e6:6
+umilissimo		27e6:5
+umiliò		8bc6:a2
+umilmente	18644	2f53:28
+umiltà	23254	701e:46
+umoralità		7020:46
+umore	3177	701f:27
+umori	47171	701f:26
+umorismi		7021:26
+umorismo	5395	7021:27
+umorista		7022:27;7022:44
+umoriste		7022:45
+umoristi		7022:26
+umoristica		27e9:2
+umoristiche		27e9:4
+umoristici		27e9:3
+umoristico		27e9:1
+un	7	2feb:31
+un'	97	2feb:32;2feb:3e
+un'altra		2fec:32;7c1f:69
+una	12	2feb:32;7af4:53;7c59:69
+unanime	22467	27ea:9
+unanimemente		2f54:28
+unanimi		27ea:a
+unanimismi		7023:26
+unanimismo		7023:27
+unanimissima		27ea:7
+unanimissime		27ea:8
+unanimissimi		27ea:6
+unanimissimo		27ea:5
+unanimità	39370	7024:46
+uncinata		27eb:2
+uncinate		27eb:4
+uncinati		27eb:3
+uncinatissima		27eb:7
+uncinatissime		27eb:8
+uncinatissimi		27eb:6
+uncinatissimo		27eb:5
+uncinato		27eb:1
+uncini		7025:26
+uncino	13014	7025:27
+undecima		27ec:2
+undecime		27ec:4
+undecimi		27ec:3
+undecimissima		27ec:7
+undecimissime		27ec:8
+undecimissimi		27ec:6
+undecimissimo		27ec:5
+undecimo		27ec:1
+under	22374	8e13:54
+underground	26586	27ed:b
+undicenne		27ee:9
+undicenni		27ee:a
+undicennissima		27ee:7
+undicennissime		27ee:8
+undicennissimi		27ee:6
+undicennissimo		27ee:5
+undicesima	43196	27ef:11
+undicesime		27ef:13
+undicesimi		27ef:12;7026:26
+undicesimo	28258	27ef:10;7026:27
+undici	4654	7af5:4d
+undicimila		7af6:4d
+une	25996	7c59:68
+unendo	30560	8bc7:9c
+unesco		7027:41
+unga		8bc8:a7;8bc8:c0;8bc8:c2;8bc8:c4
+ungan		8bc8:a6;8bc8:c3
+ungano		8bc8:a6;8bc8:c3
+ungara		27f0:2;7028:44
+ungare		27f0:4;7028:45
+ungarettiana		27f1:2
+ungarettiane		27f1:4
+ungarettiani		27f1:3
+ungarettianissima		27f1:7
+ungarettianissime		27f1:8
+ungarettianissimi		27f1:6
+ungarettianissimo		27f1:5
+ungarettiano		27f1:1
+ungari		27f0:3;7028:26
+ungarica		27f2:2
+ungariche		27f2:4
+ungarici		27f2:3
+ungaricissima		27f2:7
+ungaricissime		27f2:8
+ungaricissimi		27f2:6
+ungaricissimo		27f2:5
+ungarico		27f2:1
+ungaro		27f0:1;7028:27
+unge		8bc8:be
+ungemmo		8bc8:9d
+ungendo		8bc8:9c
+unger	41147	8bc8:a8
+ungerai		8bc8:99
+ungeran		8bc8:9a
+ungeranno		8bc8:9a
+ungere		8bc8:a8
+ungerebbe		8bc8:95
+ungerebber		8bc8:94
+ungerebbero		8bc8:94
+ungerei		8bc8:91
+ungeremmo		8bc8:90
+ungeremo		8bc8:96
+ungereste		8bc8:92
+ungeresti		8bc8:93
+ungerete		8bc8:98
+ungerà		8bc8:9b
+ungerò		8bc8:97
+ungesse		8bc8:b4
+ungesser		8bc8:b3
+ungessero		8bc8:b3
+ungessi		8bc8:b0;8bc8:b2
+ungessimo		8bc8:af
+ungeste		8bc8:9f;8bc8:b1
+ungesti		8bc8:a0
+ungete		8bc8:a4;8bc8:bb
+ungeva		8bc8:ae
+ungevamo		8bc8:a9
+ungevan		8bc8:ad
+ungevano		8bc8:ad
+ungevate		8bc8:ab
+ungevi		8bc8:ac
+ungevo		8bc8:aa
+ungherese	20142	27f3:9;7029:16
+ungheresi	32714	27f3:a;7029:15
+unghia	14862	702a:44
+unghie	4380	702a:45
+ungi		8bc8:a5;8bc8:bc
+ungiamo		8bc8:a3;8bc8:b9;8bc8:bf
+ungiate		8bc8:c1
+ungo		8bc8:ba
+ungon		8bc8:bd
+ungono		8bc8:bd
+unguenti		702b:26
+unguento	29193	702b:27
+uni	12643	7c16:5c;7c59:67
+uniamo	19358	8bc7:a3;8bc7:b9;8bc7:bf
+uniate		8bc7:c1
+unica	531	27f4:2
+unicamente	20008	2f55:28
+unicamerale		27f5:9
+unicamerali		27f5:a
+unicameralissima		27f5:7
+unicameralissime		27f5:8
+unicameralissimi		27f5:6
+unicameralissimo		27f5:5
+unicellulare		27f6:9
+unicellulari		27f6:a
+unicellularissima		27f6:7
+unicellularissime		27f6:8
+unicellularissimi		27f6:6
+unicellularissimo		27f6:5
+uniche	6393	27f4:4
+unici	4359	27f4:3
+unicissima		27f4:7
+unicissime		27f4:8
+unicissimi		27f4:6
+unicissimo		27f4:5
+unicità		702c:46
+unico	557	27f4:1
+unicorni	27150	702d:26
+unicorno	14045	702d:27
+unicum		702e:49
+unidimensionale		27f7:9
+unidimensionali		27f7:a
+unidimensionalità		702f:46
+unidirezionale		27f8:9
+unidirezionali		27f8:a
+unidirezionalissima		27f8:7
+unidirezionalissime		27f8:8
+unidirezionalissimi		27f8:6
+unidirezionalissimo		27f8:5
+unifamiliare		27f9:9
+unifamiliari		27f9:a
+unifamiliarissima		27f9:7
+unifamiliarissime		27f9:8
+unifamiliarissimi		27f9:6
+unifamiliarissimo		27f9:5
+unifica		8bc9:a5;8bc9:be
+unificai		8bc9:9e
+unificammo		8bc9:9d
+unifican		8bc9:bd
+unificando		8bc9:9c
+unificano		8bc9:bd
+unificar		8bc9:a8
+unificare		8bc9:a8
+unificaron		8bc9:a1
+unificarono		8bc9:a1
+unificasse		8bc9:b4
+unificasser		8bc9:b3
+unificassero		8bc9:b3
+unificassi		8bc9:b0;8bc9:b2
+unificassimo		8bc9:af
+unificaste		8bc9:9f;8bc9:b1
+unificasti		8bc9:a0
+unificata		27fa:2;8bc9:b6
+unificate		27fa:4;8bc9:a4;8bc9:b5;8bc9:bb
+unificati		27fa:3;8bc9:b7
+unificatissima		27fa:7
+unificatissime		27fa:8
+unificatissimi		27fa:6
+unificatissimo		27fa:5
+unificato		27fa:1;8bc9:b8
+unificatore		27fb:1
+unificatori		27fb:3
+unificatrice		27fb:2
+unificatrici		27fb:4
+unificava		8bc9:ae
+unificavamo		8bc9:a9
+unificavan		8bc9:ad
+unificavano		8bc9:ad
+unificavate		8bc9:ab
+unificavi		8bc9:ac
+unificavo		8bc9:aa
+unificazione	42209	7030:44
+unificazioni		7030:45
+unificherai		8bc9:99
+unificheran		8bc9:9a
+unificheranno		8bc9:9a
+unificherebbe		8bc9:95
+unificherebber		8bc9:94
+unificherebbero		8bc9:94
+unificherei		8bc9:91
+unificheremmo		8bc9:90
+unificheremo		8bc9:96
+unifichereste		8bc9:92
+unificheresti		8bc9:93
+unificherete		8bc9:98
+unificherà		8bc9:9b
+unificherò		8bc9:97
+unifichi		8bc9:a7;8bc9:bc;8bc9:c0;8bc9:c2;8bc9:c4
+unifichiamo		8bc9:a3;8bc9:b9;8bc9:bf
+unifichiate		8bc9:c1
+unifichin		8bc9:a6;8bc9:c3
+unifichino		8bc9:a6;8bc9:c3
+unifico		8bc9:ba
+unificò		8bc9:a2
+uniforma		8bca:a5;8bca:be
+uniformai		8bca:9e
+uniformammo		8bca:9d
+uniforman		8bca:bd
+uniformando		8bca:9c
+uniformano		8bca:bd
+uniformar		8bca:a8
+uniformare		8bca:a8
+uniformaron		8bca:a1
+uniformarono		8bca:a1
+uniformasse		8bca:b4
+uniformasser		8bca:b3
+uniformassero		8bca:b3
+uniformassi		8bca:b0;8bca:b2
+uniformassimo		8bca:af
+uniformaste		8bca:9f;8bca:b1
+uniformasti		8bca:a0
+uniformata		8bca:b6
+uniformate		8bca:a4;8bca:b5;8bca:bb
+uniformati		8bca:b7
+uniformato		8bca:b8
+uniformava		8bca:ae
+uniformavamo		8bca:a9
+uniformavan		8bca:ad
+uniformavano		8bca:ad
+uniformavate		8bca:ab
+uniformavi		8bca:ac
+uniformavo		8bca:aa
+uniforme	3538	27fc:9;7031:44
+uniformemente		2f56:28
+uniformerai		8bca:99
+uniformeran		8bca:9a
+uniformeranno		8bca:9a
+uniformerebbe		8bca:95
+uniformerebber		8bca:94
+uniformerebbero		8bca:94
+uniformerei		8bca:91
+uniformeremmo		8bca:90
+uniformeremo		8bca:96
+uniformereste		8bca:92
+uniformeresti		8bca:93
+uniformerete		8bca:98
+uniformerà		8bca:9b
+uniformerò		8bca:97
+uniformi	10056	27fc:a;7031:45;8bca:a7;8bca:bc;8bca:c0;8bca:c2;8bca:c4
+uniformiamo		8bca:a3;8bca:b9;8bca:bf
+uniformiate		8bca:c1
+uniformin		8bca:c3
+uniformino		8bca:a6;8bca:c3
+uniformissima		27fc:7
+uniformissime		27fc:8
+uniformissimi		27fc:6
+uniformissimo		27fc:5
+uniformità		7032:46
+uniformizza		8ec6:a5;8ec6:be
+uniformizzai		8ec6:9e
+uniformizzammo		8ec6:9d
+uniformizzan		8ec6:bd
+uniformizzando		8ec6:9c
+uniformizzano		8ec6:bd
+uniformizzar		8ec6:a8
+uniformizzare		8ec6:a8
+uniformizzaron		8ec6:a1
+uniformizzarono		8ec6:a1
+uniformizzasse		8ec6:b4
+uniformizzasser		8ec6:b3
+uniformizzassero		8ec6:b3
+uniformizzassi		8ec6:b0;8ec6:b2
+uniformizzassimo		8ec6:af
+uniformizzaste		8ec6:9f;8ec6:b1
+uniformizzasti		8ec6:a0
+uniformizzata		8ec6:b6
+uniformizzate		8ec6:a4;8ec6:b5;8ec6:bb
+uniformizzati		8ec6:b7
+uniformizzato		8ec6:b8
+uniformizzava		8ec6:ae
+uniformizzavamo		8ec6:a9
+uniformizzavan		8ec6:ad
+uniformizzavano		8ec6:ad
+uniformizzavate		8ec6:ab
+uniformizzavi		8ec6:ac
+uniformizzavo		8ec6:aa
+uniformizzazione		8e8f:44
+uniformizzazioni		8e8f:45
+uniformizzerai		8ec6:99
+uniformizzeran		8ec6:9a
+uniformizzeranno		8ec6:9a
+uniformizzerebbe		8ec6:95
+uniformizzerebber		8ec6:94
+uniformizzerebbero		8ec6:94
+uniformizzerei		8ec6:91
+uniformizzeremmo		8ec6:90
+uniformizzeremo		8ec6:96
+uniformizzereste		8ec6:92
+uniformizzeresti		8ec6:93
+uniformizzerete		8ec6:98
+uniformizzerà		8ec6:9b
+uniformizzerò		8ec6:97
+uniformizzi		8ec6:a7;8ec6:bc;8ec6:c0;8ec6:c2;8ec6:c4
+uniformizziamo		8ec6:a3;8ec6:b9;8ec6:bf
+uniformizziate		8ec6:c1
+uniformizzin		8ec6:c3
+uniformizzino		8ec6:a6;8ec6:c3
+uniformizzo		8ec6:ba
+uniformizzò		8ec6:a2
+uniformo		8bca:ba
+uniformò		8bca:a2
+unii		8bc7:9e
+unilaterale	49734	27fd:9
+unilaterali		27fd:a
+unilateralismi		7033:26
+unilateralismo		7033:27
+unilateralissima		27fd:7
+unilateralissime		27fd:8
+unilateralissimi		27fd:6
+unilateralissimo		27fd:5
+unilateralista		27fe:1;27fe:2;7034:27;7034:44
+unilateraliste		27fe:4;7034:45
+unilateralisti		27fe:3;7034:26
+unilateralità		7035:46
+unilateralmente		2f57:28
+unimmo		8bc7:9d
+uninominale		27ff:9
+uninominali		27ff:a
+uninominalissima		27ff:7
+uninominalissime		27ff:8
+uninominalissimi		27ff:6
+uninominalissimo		27ff:5
+unione	4243	7036:44
+unioni	49723	7036:45
+unionista		2800:1;2800:2;7037:27;7037:44
+unioniste		2800:4;7037:45
+unionisti		2800:3;7037:26
+unipersonale		2801:9
+unipersonali		2801:a
+unipolare		2802:9
+unipolari		2802:a
+unipolarissima		2802:7
+unipolarissime		2802:8
+unipolarissimi		2802:6
+unipolarissimo		2802:5
+unir		8bc7:a8
+unirai	33171	8bc7:99
+uniran		8bc7:9a
+uniranno	28493	8bc7:9a
+unire	8483	8bc7:a8
+unirebbe		8bc7:95
+unirebber		8bc7:94
+unirebbero		8bc7:94
+unirei		8bc7:91
+uniremmo		8bc7:90
+uniremo	34323	8bc7:96
+unireste		8bc7:92
+uniresti		8bc7:93
+unirete	42860	8bc7:98
+uniron		8bc7:a1
+unirono		8bc7:a1
+unirà	28928	8bc7:9b
+unirò	42501	8bc7:97
+unisca	18738	8bc7:a7;8bc7:c0;8bc7:c2;8bc7:c4
+uniscan		8bc7:a6;8bc7:c3
+uniscano	49750	8bc7:a6;8bc7:c3
+unisce	11765	8bc7:be
+unisci	13565	8bc7:a5;8bc7:bc
+unisco	20185	8bc7:ba
+uniscon		8bc7:bd
+uniscono	18918	8bc7:bd
+unisona		2803:2
+unisone		2803:4
+unisoni		2803:3;7038:26
+unisonissima		2803:7
+unisonissime		2803:8
+unisonissimi		2803:6
+unisonissimo		2803:5
+unisono	33859	2803:1;7038:27
+unisse	44491	8bc7:b4
+unisser		8bc7:b3
+unissero		8bc7:b3
+unissi	34681	8bc7:b0;8bc7:b2
+unissimo		8bc7:af
+uniste		8bc7:9f;8bc7:b1
+unisti		8bc7:a0
+unita	2211	2804:2;8bc7:b6
+unitamente		2f58:28
+unitari		2805:3
+unitaria		2805:2
+unitariamente		2f59:28
+unitarie		2805:4
+unitarietà		7039:46
+unitario		2805:1
+unite	6171	2804:4;8bc7:a4;8bc7:b5;8bc7:bb
+uniti	1257	2804:3;8bc7:b7
+unitissima		2804:7
+unitissime		2804:8
+unitissimi		2804:6
+unitissimo		2804:5
+unito	5582	2804:1;8bc7:b8
+unità	2844	703a:46
+univa		8bc7:ae
+univamo		8bc7:a9
+univan		8bc7:ad
+univano		8bc7:ad
+univate		8bc7:ab
+universa		2806:2
+universale	10887	2807:9
+universali	47204	2807:a
+universalismi		703c:26
+universalismo		703c:27
+universalissima		2807:7
+universalissime		2807:8
+universalissimi		2807:6
+universalissimo		2807:5
+universalista		2808:1;2808:2;703d:27;703d:44
+universaliste		2808:4;703d:45
+universalisti		2808:3;703d:26
+universalistica		2809:2
+universalistiche		2809:4
+universalistici		2809:3
+universalistico		2809:1
+universalità		703e:46
+universalizza		8bcb:a5;8bcb:be
+universalizzai		8bcb:9e
+universalizzammo		8bcb:9d
+universalizzan		8bcb:bd
+universalizzando		8bcb:9c
+universalizzano		8bcb:bd
+universalizzar		8bcb:a8
+universalizzare		8bcb:a8
+universalizzaron		8bcb:a1
+universalizzarono		8bcb:a1
+universalizzasse		8bcb:b4
+universalizzasser		8bcb:b3
+universalizzassero		8bcb:b3
+universalizzassi		8bcb:b0;8bcb:b2
+universalizzassimo		8bcb:af
+universalizzaste		8bcb:9f;8bcb:b1
+universalizzasti		8bcb:a0
+universalizzata		8bcb:b6
+universalizzate		8bcb:a4;8bcb:b5;8bcb:bb
+universalizzati		8bcb:b7
+universalizzato		8bcb:b8
+universalizzava		8bcb:ae
+universalizzavamo		8bcb:a9
+universalizzavan		8bcb:ad
+universalizzavano		8bcb:ad
+universalizzavate		8bcb:ab
+universalizzavi		8bcb:ac
+universalizzavo		8bcb:aa
+universalizzerai		8bcb:99
+universalizzeran		8bcb:9a
+universalizzeranno		8bcb:9a
+universalizzerebbe		8bcb:95
+universalizzerebber		8bcb:94
+universalizzerebbero		8bcb:94
+universalizzerei		8bcb:91
+universalizzeremmo		8bcb:90
+universalizzeremo		8bcb:96
+universalizzereste		8bcb:92
+universalizzeresti		8bcb:93
+universalizzerete		8bcb:98
+universalizzerà		8bcb:9b
+universalizzerò		8bcb:97
+universalizzi		8bcb:a7;8bcb:bc;8bcb:c0;8bcb:c2;8bcb:c4
+universalizziamo		8bcb:a3;8bcb:b9;8bcb:bf
+universalizziate		8bcb:c1
+universalizzin		8bcb:c3
+universalizzino		8bcb:a6;8bcb:c3
+universalizzo		8bcb:ba
+universalizzò		8bcb:a2
+universalmente	47052	2f5a:28
+universe	34399	2806:4
+universi	17706	2806:3;703b:26
+universissima		2806:7
+universissime		2806:8
+universissimi		2806:6
+universissimo		2806:5
+universitari	19972	280a:3;703f:26
+universitaria	16992	280a:2;703f:44
+universitarie	29358	280a:4;703f:45
+universitario	12146	280a:1;703f:27
+università	2713	7040:46
+universo	2038	2806:1;703b:27
+univi		8bc7:ac
+univo		8bc7:aa
+univoca		280b:2
+univocamente		2f5b:28
+univoche		280b:4
+univoci		280b:3
+univocissima		280b:7
+univocissime		280b:8
+univocissimi		280b:6
+univocissimo		280b:5
+univoco		280b:1
+unna		280c:2;7041:44
+unne		280c:4;7041:45
+unni	14823	280c:3;7041:26
+unno		280c:1;7041:27
+uno	107	2feb:31;7af4:51;7c59:6a
+unse		8bc8:a2
+unser	43477	8bc8:a1
+unsero		8bc8:a1
+unsi		8bc8:9e
+unta		280d:2;8bc8:b6
+unte		280d:4;8bc8:b5
+unti	47033	280d:3;7042:26;8bc8:b7
+untissima		280d:7
+untissime		280d:8
+untissimi		280d:6
+untissimo		280d:5
+unto	23992	280d:1;7042:27;8bc8:b8
+untore		7043:27
+untori		7043:26
+untuosa		280e:2
+untuose		280e:4
+untuosi		280e:3
+untuosissima		280e:7
+untuosissime		280e:8
+untuosissimi		280e:6
+untuosissimo		280e:5
+untuoso		280e:1
+unzione	31023	7044:44
+unzioni		7044:45
+unì		8bc7:a2
+uomini	339	7045:26
+uomo	159	7045:27
+uova	2285	7046:45
+uovo	4255	7046:27
+upc		7047:41
+upupa		7048:44
+upupe		7048:45
+upv		7049:41
+uracile		704a:27
+uracili		704a:26
+uragani	31855	704b:26
+uragano	8734	704b:27
+uralica		280f:2
+uraliche		280f:4
+uralici		280f:3
+uralicissima		280f:7
+uralicissime		280f:8
+uralicissimi		280f:6
+uralicissimo		280f:5
+uralico		280f:1
+uralo		7c17:5c
+urani		704c:26
+uranio	14553	704c:27
+urbana	21068	2810:2
+urbane	49503	2810:4
+urbanesimi		704d:26
+urbanesimo		704d:27
+urbani	32217	2810:3
+urbanissima		2810:7
+urbanissime		2810:8
+urbanissimi		2810:6
+urbanissimo		2810:5
+urbanista		704e:27;704e:44
+urbaniste		704e:45
+urbanisti		704e:26
+urbanistica	32633	2811:2;704f:44
+urbanisticamente		2f5c:28
+urbanistiche		2811:4;704f:45
+urbanistici		2811:3
+urbanistico		2811:1
+urbanizza		8bcd:a5;8bcd:be
+urbanizzai		8bcd:9e
+urbanizzammo		8bcd:9d
+urbanizzan		8bcd:bd
+urbanizzando		8bcd:9c
+urbanizzano		8bcd:bd
+urbanizzar		8bcd:a8
+urbanizzare		8bcd:a8
+urbanizzaron		8bcd:a1
+urbanizzarono		8bcd:a1
+urbanizzasse		8bcd:b4
+urbanizzasser		8bcd:b3
+urbanizzassero		8bcd:b3
+urbanizzassi		8bcd:b0;8bcd:b2
+urbanizzassimo		8bcd:af
+urbanizzaste		8bcd:9f;8bcd:b1
+urbanizzasti		8bcd:a0
+urbanizzata		8bcd:b6
+urbanizzate		8bcd:a4;8bcd:b5;8bcd:bb
+urbanizzati		8bcd:b7
+urbanizzato		8bcd:b8
+urbanizzava		8bcd:ae
+urbanizzavamo		8bcd:a9
+urbanizzavan		8bcd:ad
+urbanizzavano		8bcd:ad
+urbanizzavate		8bcd:ab
+urbanizzavi		8bcd:ac
+urbanizzavo		8bcd:aa
+urbanizzazione		7050:44
+urbanizzazioni		7050:45
+urbanizzerai		8bcd:99
+urbanizzeran		8bcd:9a
+urbanizzeranno		8bcd:9a
+urbanizzerebbe		8bcd:95
+urbanizzerebber		8bcd:94
+urbanizzerebbero		8bcd:94
+urbanizzerei		8bcd:91
+urbanizzeremmo		8bcd:90
+urbanizzeremo		8bcd:96
+urbanizzereste		8bcd:92
+urbanizzeresti		8bcd:93
+urbanizzerete		8bcd:98
+urbanizzerà		8bcd:9b
+urbanizzerò		8bcd:97
+urbanizzi		8bcd:a7;8bcd:bc;8bcd:c0;8bcd:c2;8bcd:c4
+urbanizziamo		8bcd:a3;8bcd:b9;8bcd:bf
+urbanizziate		8bcd:c1
+urbanizzin		8bcd:c3
+urbanizzino		8bcd:a6;8bcd:c3
+urbanizzo		8bcd:ba
+urbanizzò		8bcd:a2
+urbano	22378	2810:1
+urdu		2812:b;7051:49
+urea		7052:44
+uree		7052:45
+urga		8bcc:a7;8bcc:c0;8bcc:c2;8bcc:c4
+urgan		8bcc:a6;8bcc:c3
+urgano		8bcc:a6;8bcc:c3
+urge		8bcc:be
+urgemmo		8bcc:9d
+urgendo		8bcc:9c
+urgente	3374	2813:9
+urgentemente	20780	2f5d:28
+urgenti	15282	2813:a
+urgentissima		2813:7
+urgentissime		2813:8
+urgentissimi		2813:6
+urgentissimo		2813:5
+urgenza	9466	7053:44
+urgenze		7053:45
+urger		8bcc:a8
+urgerai		8bcc:99
+urgeran		8bcc:9a
+urgeranno		8bcc:9a
+urgere		8bcc:a8
+urgerebbe		8bcc:95
+urgerebber		8bcc:94
+urgerebbero		8bcc:94
+urgerei		8bcc:91
+urgeremmo		8bcc:90
+urgeremo		8bcc:96
+urgereste		8bcc:92
+urgeresti		8bcc:93
+urgerete		8bcc:98
+urgerà		8bcc:9b
+urgerò		8bcc:97
+urgesse		8bcc:b4
+urgesser		8bcc:b3
+urgessero		8bcc:b3
+urgessi		8bcc:b0;8bcc:b2
+urgessimo		8bcc:af
+urgeste		8bcc:9f;8bcc:b1
+urgesti		8bcc:a0
+urgete		8bcc:a4;8bcc:bb
+urgeva		8bcc:ae
+urgevamo		8bcc:a9
+urgevan		8bcc:ad
+urgevano		8bcc:ad
+urgevate		8bcc:ab
+urgevi		8bcc:ac
+urgevo		8bcc:aa
+urgi		8bcc:a5;8bcc:bc
+urgiamo		8bcc:a3;8bcc:b9;8bcc:bf
+urgiate		8bcc:c1
+urgo		8bcc:ba
+urgon		8bcc:bd
+urgono		8bcc:bd
+urica		2814:2
+uriche		2814:4
+urici		2814:3
+uricissima		2814:7
+uricissime		2814:8
+uricissimi		2814:6
+uricissimo		2814:5
+urico		2814:1
+urina	10068	7054:44;8bce:a5;8bce:be
+urinai		8bce:9e
+urinammo		8bce:9d
+urinan		8bce:bd
+urinando		8bce:9c
+urinano		8bce:bd
+urinar		8bce:a8
+urinare	33250	8bce:a8
+urinari		2815:3
+urinaria		2815:2
+urinarie		2815:4
+urinario		2815:1
+urinaron		8bce:a1
+urinarono		8bce:a1
+urinasse		8bce:b4
+urinasser		8bce:b3
+urinassero		8bce:b3
+urinassi		8bce:b0;8bce:b2
+urinassimo		8bce:af
+urinaste		8bce:9f;8bce:b1
+urinasti		8bce:a0
+urinata		8bce:b6
+urinate		8bce:a4;8bce:b5;8bce:bb
+urinati		8bce:b7
+urinato		8bce:b8
+urinava		8bce:ae
+urinavamo		8bce:a9
+urinavan		8bce:ad
+urinavano		8bce:ad
+urinavate		8bce:ab
+urinavi		8bce:ac
+urinavo		8bce:aa
+urine	16013	7054:45
+urinerai		8bce:99
+urineran		8bce:9a
+urineranno		8bce:9a
+urinerebbe		8bce:95
+urinerebber		8bce:94
+urinerebbero		8bce:94
+urinerei		8bce:91
+urineremmo		8bce:90
+urineremo		8bce:96
+urinereste		8bce:92
+urineresti		8bce:93
+urinerete		8bce:98
+urinerà		8bce:9b
+urinerò		8bce:97
+urini		8bce:a7;8bce:bc;8bce:c0;8bce:c2;8bce:c4
+uriniamo		8bce:a3;8bce:b9;8bce:bf
+uriniate		8bce:c1
+urinin		8bce:c3
+urinino		8bce:a6;8bce:c3
+urino		8bce:ba
+urinò		8bce:a2
+url		7055:41
+urla	2345	7056:45;8bcf:a5;8bcf:be
+urlai		8bcf:9e
+urlammo		8bcf:9d
+urlan		8bcf:bd
+urlando	5892	8bcf:9c
+urlano	11028	8bcf:bd
+urlar		8bcf:a8
+urlare	3103	8bcf:a8
+urlaron		8bcf:a1
+urlarono		8bcf:a1
+urlasse		8bcf:b4
+urlasser		8bcf:b3
+urlassero		8bcf:b3
+urlassi		8bcf:b0;8bcf:b2
+urlassimo		8bcf:af
+urlaste		8bcf:9f;8bcf:b1
+urlasti		8bcf:a0
+urlata		8bcf:b6
+urlate	28625	8bcf:a4;8bcf:b5;8bcf:bb
+urlati		8bcf:b7
+urlato	7168	8bcf:b8
+urlava	11644	8bcf:ae
+urlavamo		8bcf:a9
+urlavan		8bcf:ad
+urlavano	27905	8bcf:ad
+urlavate		8bcf:ab
+urlavi	42767	8bcf:ac
+urlavo	40690	8bcf:aa
+urlerai		8bcf:99
+urleran		8bcf:9a
+urleranno		8bcf:9a
+urlerebbe		8bcf:95
+urlerebber		8bcf:94
+urlerebbero		8bcf:94
+urlerei		8bcf:91
+urleremmo		8bcf:90
+urleremo		8bcf:96
+urlereste		8bcf:92
+urleresti		8bcf:93
+urlerete		8bcf:98
+urlerà		8bcf:9b
+urlerò	47136	8bcf:97
+urletti		7057:26
+urletto		7057:27
+urli	11467	7056:26;8bcf:a7;8bcf:bc;8bcf:c0;8bcf:c2;8bcf:c4
+urliamo		8bcf:a3;8bcf:b9;8bcf:bf
+urliate		8bcf:c1
+urlin		8bcf:c3
+urlino		8bcf:a6;8bcf:c3
+urlo	6581	7056:27;8bcf:ba
+urlò		8bcf:a2
+urna	18947	7058:44
+urne	36198	7058:45
+urogenitale		2816:9
+urogenitali		2816:a
+urogenitalissima		2816:7
+urogenitalissime		2816:8
+urogenitalissimi		2816:6
+urogenitalissimo		2816:5
+urologa		7059:44
+urologhe		7059:45
+urologhi		7059:26
+urologi		7059:26
+urologia		705a:44
+urologica		2817:2
+urologiche		2817:4
+urologici		2817:3
+urologico		2817:1
+urologie		705a:45
+urologo		7059:27
+urse		8bcc:a2
+urser		8bcc:a1
+ursero		8bcc:a1
+ursi		8bcc:9e
+urss	45555	705b:41
+urta	48253	2818:2;8bcc:b6;8bd0:a5;8bd0:be
+urtai		8bd0:9e
+urtammo		8bd0:9d
+urtan		8bd0:bd
+urtando		8bd0:9c
+urtano		8bd0:bd
+urtante		2819:9
+urtanti		2819:a
+urtantissima		2819:7
+urtantissime		2819:8
+urtantissimi		2819:6
+urtantissimo		2819:5
+urtar		8bd0:a8
+urtare	41003	8bd0:a8
+urtaron		8bd0:a1
+urtarono		8bd0:a1
+urtasse		8bd0:b4
+urtasser		8bd0:b3
+urtassero		8bd0:b3
+urtassi		8bd0:b0;8bd0:b2
+urtassimo		8bd0:af
+urtaste		8bd0:9f;8bd0:b1
+urtasti		8bd0:a0
+urtata		8bd0:b6
+urtate		8bd0:a4;8bd0:b5;8bd0:bb
+urtati		8bd0:b7
+urtato	19591	8bd0:b8
+urtava		8bd0:ae
+urtavamo		8bd0:a9
+urtavan		8bd0:ad
+urtavano		8bd0:ad
+urtavate		8bd0:ab
+urtavi		8bd0:ac
+urtavo		8bd0:aa
+urte		2818:4;8bcc:b5
+urterai		8bd0:99
+urteran		8bd0:9a
+urteranno		8bd0:9a
+urterebbe		8bd0:95
+urterebber		8bd0:94
+urterebbero		8bd0:94
+urterei		8bd0:91
+urteremmo		8bd0:90
+urteremo		8bd0:96
+urtereste		8bd0:92
+urteresti		8bd0:93
+urterete		8bd0:98
+urterà		8bd0:9b
+urterò		8bd0:97
+urti		2818:3;705c:26;8bcc:b7;8bd0:a7;8bd0:bc;8bd0:c0;8bd0:c2;8bd0:c4
+urtiamo		8bd0:a3;8bd0:b9;8bd0:bf
+urtiate		8bd0:c1
+urtin		8bd0:c3
+urtino		8bd0:a6;8bd0:c3
+urtissima		2818:7
+urtissime		2818:8
+urtissimi		2818:6
+urtissimo		2818:5
+urto	16259	2818:1;705c:27;8bcc:b8;8bd0:ba
+urtò		8bd0:a2
+uruguagi		281a:3
+uruguagia		281a:2
+uruguagie		281a:4
+uruguagio		281a:1
+uruguaiana		281b:2;705d:44
+uruguaiane		281b:4;705d:45
+uruguaiani		281b:3;705d:26
+uruguaiano		281b:1;705d:27
+uruguayana		281c:2;705e:44
+uruguayane		281c:4;705e:45
+uruguayani		281c:3;705e:26
+uruguayano		281c:1;705e:27
+us	10293	705f:41
+usa	1207	281d:2;281e:b;8bd1:a5;8bd1:be
+usai	43663	8bd1:9e
+usammo		8bd1:9d
+usan		8bd1:bd
+usando	1812	8bd1:9c
+usano	3507	8bd1:bd
+usanza	18017	7061:44
+usanze	23350	7061:45
+usar		8bd1:a8
+usare	716	8bd1:a8
+usaron		8bd1:a1
+usarono	35802	8bd1:a1
+usasse	25006	8bd1:b4
+usasser		8bd1:b3
+usassero	39875	8bd1:b3
+usassi	25501	8bd1:b0;8bd1:b2
+usassimo	30172	8bd1:af
+usaste		8bd1:9f;8bd1:b1
+usasti		8bd1:a0
+usata	3007	281f:2;8bd1:b6
+usate	4548	281f:4;8bd1:a4;8bd1:b5;8bd1:bb
+usati	6549	281f:3;8bd1:b7
+usatissima		281f:7
+usatissime		281f:8
+usatissimi		281f:6
+usatissimo		281f:5
+usato	922	281f:1;8bd1:b8
+usava	6888	8bd1:ae
+usavamo	23476	8bd1:a9
+usavan		8bd1:ad
+usavano	12720	8bd1:ad
+usavate		8bd1:ab
+usavi	35254	8bd1:ac
+usavo	19331	8bd1:aa
+usb	13548	7062:4b
+usbeca		2820:2;7063:44
+usbeche		2820:4;7063:45
+usbechi		2820:3;7063:26
+usbeco		2820:1;7063:27
+usbeka		2820:2;7063:44
+usbeke		2820:4;7063:45
+usbeki		2820:3;7063:26
+usbeko		2820:1;7063:27
+uscendo	2941	8bd2:9c
+uscente		2821:9;7064:27
+uscenti		2821:a;7064:26
+usci	18995	7065:26
+usciamo	2715	8bd2:a3;8bd2:b9;8bd2:bf
+usciate	38667	8bd2:c1
+usciere	29864	7066:27
+uscieri		7066:26
+uscii	26122	8bd2:9e
+uscimmo	40643	8bd2:9d
+uscio	36926	7065:27
+uscir		8bd2:a8
+uscirai	8546	8bd2:99
+usciran		8bd2:9a
+usciranno	18133	8bd2:9a
+uscire	422	8bd2:a8
+uscirebbe	26448	8bd2:95
+uscirebber		8bd2:94
+uscirebbero		8bd2:94
+uscirei	28181	8bd2:91
+usciremmo		8bd2:90
+usciremo	7763	8bd2:96
+uscireste		8bd2:92
+usciresti	34780	8bd2:93
+uscirete	26977	8bd2:98
+usciron		8bd2:a1
+uscirono	34853	8bd2:a1
+uscirà	8732	8bd2:9b
+uscirò	13222	8bd2:97
+uscisse	15374	8bd2:b4
+uscisser		8bd2:b3
+uscissero	42683	8bd2:b3
+uscissi	18362	8bd2:b0;8bd2:b2
+uscissimo	33601	8bd2:af
+usciste		8bd2:9f;8bd2:b1
+uscisti		8bd2:a0
+uscita	982	7067:44;8bd2:b6
+uscite	2527	7067:45;8bd2:a4;8bd2:b5;8bd2:bb
+usciti	3688	8bd2:b7
+uscito	1250	8bd2:b8
+usciva	7313	8bd2:ae
+uscivamo	17084	8bd2:a9
+uscivan		8bd2:ad
+uscivano	18921	8bd2:ad
+uscivate	43559	8bd2:ab
+uscivi	19232	8bd2:ac
+uscivo	11448	8bd2:aa
+uscì	16399	8bd2:a2
+use		281d:4
+userai	14574	8bd1:99
+useran		8bd1:9a
+useranno	16799	8bd1:9a
+userebbe	24996	8bd1:95
+userebber		8bd1:94
+userebbero		8bd1:94
+userei	16836	8bd1:91
+useremmo		8bd1:90
+useremo	7264	8bd1:96
+usereste		8bd1:92
+useresti	36747	8bd1:93
+userete	34036	8bd1:98
+userà	18512	8bd1:9b
+userò	10057	8bd1:97
+usi	3004	281d:3;7060:26;8bd1:a7;8bd1:bc;8bd1:c0;8bd1:c2;8bd1:c4
+usiamo	4351	8bd1:a3;8bd1:b9;8bd1:bf
+usiate	47992	8bd1:c1
+usignoli		7068:26
+usignolo	23390	7068:27
+usin		8bd1:c3
+usino	24887	8bd1:a6;8bd1:c3
+usissima		281d:7
+usissime		281d:8
+usissimi		281d:6
+usissimo		281d:5
+usl		7069:46
+uso	1600	281d:1;7060:27;8bd1:ba
+ussari		706a:26
+ussaro		706a:27
+usta		2822:2
+uste		2822:4
+usti		2822:3
+ustionata	46335	2823:2
+ustionate		2823:4
+ustionati	45216	2823:3
+ustionatissima		2823:7
+ustionatissime		2823:8
+ustionatissimi		2823:6
+ustionatissimo		2823:5
+ustionato	31837	2823:1
+ustione	31252	706b:44
+ustioni	12566	706b:45
+ustissima		2822:7
+ustissime		2822:8
+ustissimi		2822:6
+ustissimo		2822:5
+usto		2822:1
+usuale	49096	2824:9
+usuali		2824:a
+usualissima		2824:7
+usualissime		2824:8
+usualissimi		2824:6
+usualissimo		2824:5
+usualmente		2f5e:28
+usufruendo		8bd3:9c
+usufruiamo		8bd3:a3;8bd3:b9;8bd3:bf
+usufruiate		8bd3:c1
+usufruii		8bd3:9e
+usufruimmo		8bd3:9d
+usufruir		8bd3:a8
+usufruirai		8bd3:99
+usufruiran		8bd3:9a
+usufruiranno		8bd3:9a
+usufruire	37154	8bd3:a8
+usufruirebbe		8bd3:95
+usufruirebber		8bd3:94
+usufruirebbero		8bd3:94
+usufruirei		8bd3:91
+usufruiremmo		8bd3:90
+usufruiremo		8bd3:96
+usufruireste		8bd3:92
+usufruiresti		8bd3:93
+usufruirete		8bd3:98
+usufruiron		8bd3:a1
+usufruirono		8bd3:a1
+usufruirà		8bd3:9b
+usufruirò		8bd3:97
+usufruisca		8bd3:a7;8bd3:c0;8bd3:c2;8bd3:c4
+usufruiscan		8bd3:a6;8bd3:c3
+usufruiscano		8bd3:a6;8bd3:c3
+usufruisce		8bd3:be
+usufruisci		8bd3:a5;8bd3:bc
+usufruisco		8bd3:ba
+usufruiscon		8bd3:bd
+usufruiscono		8bd3:bd
+usufruisse		8bd3:b4
+usufruisser		8bd3:b3
+usufruissero		8bd3:b3
+usufruissi		8bd3:b0;8bd3:b2
+usufruissimo		8bd3:af
+usufruiste		8bd3:9f;8bd3:b1
+usufruisti		8bd3:a0
+usufruita		8bd3:b6
+usufruite		8bd3:a4;8bd3:b5;8bd3:bb
+usufruiti		8bd3:b7
+usufruito		8bd3:b8
+usufruiva		8bd3:ae
+usufruivamo		8bd3:a9
+usufruivan		8bd3:ad
+usufruivano		8bd3:ad
+usufruivate		8bd3:ab
+usufruivi		8bd3:ac
+usufruivo		8bd3:aa
+usufrutti		706c:26
+usufrutto		706c:27
+usufruttuari		2825:3;706d:26
+usufruttuaria		2825:2
+usufruttuarie		2825:4
+usufruttuario		2825:1;706d:27
+usufruì		8bd3:a2
+usura	32546	706e:44;8bd4:a5;8bd4:be
+usurai		8bd4:9e
+usurammo		8bd4:9d
+usuran		8bd4:bd
+usurando		8bd4:9c
+usurano		8bd4:bd
+usurar		8bd4:a8
+usurare		8bd4:a8
+usuraron		8bd4:a1
+usurarono		8bd4:a1
+usurasse		8bd4:b4
+usurasser		8bd4:b3
+usurassero		8bd4:b3
+usurassi		8bd4:b0;8bd4:b2
+usurassimo		8bd4:af
+usuraste		8bd4:9f;8bd4:b1
+usurasti		8bd4:a0
+usurata		8bd4:b6
+usurate		8bd4:a4;8bd4:b5;8bd4:bb
+usurati		8bd4:b7
+usurato		8bd4:b8
+usurava		8bd4:ae
+usuravamo		8bd4:a9
+usuravan		8bd4:ad
+usuravano		8bd4:ad
+usuravate		8bd4:ab
+usuravi		8bd4:ac
+usuravo		8bd4:aa
+usure		706e:45
+usurerai		8bd4:99
+usureran		8bd4:9a
+usureranno		8bd4:9a
+usurerebbe		8bd4:95
+usurerebber		8bd4:94
+usurerebbero		8bd4:94
+usurerei		8bd4:91
+usureremmo		8bd4:90
+usureremo		8bd4:96
+usurereste		8bd4:92
+usureresti		8bd4:93
+usurerete		8bd4:98
+usurerà		8bd4:9b
+usurerò		8bd4:97
+usuri		8bd4:a7;8bd4:bc;8bd4:c0;8bd4:c2;8bd4:c4
+usuriamo		8bd4:a3;8bd4:b9;8bd4:bf
+usuriate		8bd4:c1
+usurin		8bd4:c3
+usurino		8bd4:a6;8bd4:c3
+usuro		8bd4:ba
+usurpa		8bd5:a5;8bd5:be
+usurpai		8bd5:9e
+usurpammo		8bd5:9d
+usurpan		8bd5:bd
+usurpando		8bd5:9c
+usurpano		8bd5:bd
+usurpar		8bd5:a8
+usurpare		8bd5:a8
+usurparon		8bd5:a1
+usurparono		8bd5:a1
+usurpasse		8bd5:b4
+usurpasser		8bd5:b3
+usurpassero		8bd5:b3
+usurpassi		8bd5:b0;8bd5:b2
+usurpassimo		8bd5:af
+usurpaste		8bd5:9f;8bd5:b1
+usurpasti		8bd5:a0
+usurpata		8bd5:b6
+usurpate		8bd5:a4;8bd5:b5;8bd5:bb
+usurpati		8bd5:b7
+usurpato		8bd5:b8
+usurpatore	49105	706f:27
+usurpatori		706f:26
+usurpatrice		706f:44
+usurpatrici		706f:45
+usurpava		8bd5:ae
+usurpavamo		8bd5:a9
+usurpavan		8bd5:ad
+usurpavano		8bd5:ad
+usurpavate		8bd5:ab
+usurpavi		8bd5:ac
+usurpavo		8bd5:aa
+usurpazione		7070:44
+usurpazioni		7070:45
+usurperai		8bd5:99
+usurperan		8bd5:9a
+usurperanno		8bd5:9a
+usurperebbe		8bd5:95
+usurperebber		8bd5:94
+usurperebbero		8bd5:94
+usurperei		8bd5:91
+usurperemmo		8bd5:90
+usurperemo		8bd5:96
+usurpereste		8bd5:92
+usurperesti		8bd5:93
+usurperete		8bd5:98
+usurperà		8bd5:9b
+usurperò		8bd5:97
+usurpi		8bd5:a7;8bd5:bc;8bd5:c0;8bd5:c2;8bd5:c4
+usurpiamo		8bd5:a3;8bd5:b9;8bd5:bf
+usurpiate		8bd5:c1
+usurpin		8bd5:c3
+usurpino		8bd5:a6;8bd5:c3
+usurpo		8bd5:ba
+usurpò		8bd5:a2
+usurò		8bd4:a2
+usò	27975	8bd1:a2
+utc		7071:47
+utensile		2826:9;7072:27
+utensili	31427	2826:a;7072:26
+utensilissima		2826:7
+utensilissime		2826:8
+utensilissimi		2826:6
+utensilissimo		2826:5
+utente	16557	7073:16
+utenti	15645	7073:15
+utenza		7074:44
+utenze		7074:45
+uteri		7075:26
+uterina		2827:2
+uterine		2827:4
+uterini		2827:3
+uterino		2827:1
+utero	9772	7075:27
+utf-16		7076:47
+utf-32		7077:47
+utf-8		7078:47
+utile	1608	2828:9;7079:27
+utili	5951	2828:a;7079:26
+utilissima		2828:7
+utilissime		2828:8
+utilissimi		2828:6
+utilissimo		2828:5
+utilitari		2829:3;707b:26
+utilitaria	41923	2829:2;707a:44
+utilitarie		2829:4;707a:45
+utilitario		2829:1;707b:27
+utilitarismi		8d87:26
+utilitarismo		8d87:27
+utilitarista		8d88:27;8d88:44;8d89:1;8d89:2
+utilitariste		8d88:45;8d89:4
+utilitaristi		8d88:26;8d89:3
+utilitaristica		282a:2
+utilitaristiche		282a:4
+utilitaristici		282a:3
+utilitaristico		282a:1
+utilità	22686	707c:46
+utilizza	17537	8bd6:a5;8bd6:be
+utilizzabile	31269	282b:9
+utilizzabili	49997	282b:a
+utilizzabilissima		282b:7
+utilizzabilissime		282b:8
+utilizzabilissimi		282b:6
+utilizzabilissimo		282b:5
+utilizzai		8bd6:9e
+utilizzammo		8bd6:9d
+utilizzan		8bd6:bd
+utilizzando	13728	8bd6:9c
+utilizzano	29993	8bd6:bd
+utilizzar		8bd6:a8
+utilizzare	7941	8bd6:a8
+utilizzaron		8bd6:a1
+utilizzarono		8bd6:a1
+utilizzasse		8bd6:b4
+utilizzasser		8bd6:b3
+utilizzassero		8bd6:b3
+utilizzassi		8bd6:b0;8bd6:b2
+utilizzassimo		8bd6:af
+utilizzaste		8bd6:9f;8bd6:b1
+utilizzasti		8bd6:a0
+utilizzata	19077	282c:2;8bd6:b6
+utilizzate	15080	282c:4;8bd6:a4;8bd6:b5;8bd6:bb
+utilizzati	25938	282c:3;8bd6:b7
+utilizzato	10216	282c:1;8bd6:b8
+utilizzatore		282d:1;707e:27
+utilizzatori		282d:3;707e:26
+utilizzatrice		282d:2;707e:44
+utilizzatrici		282d:4;707e:45
+utilizzava	48688	8bd6:ae
+utilizzavamo		8bd6:a9
+utilizzavan		8bd6:ad
+utilizzavano		8bd6:ad
+utilizzavate		8bd6:ab
+utilizzavi		8bd6:ac
+utilizzavo		8bd6:aa
+utilizzazione		707f:44
+utilizzazioni		707f:45
+utilizzerai		8bd6:99
+utilizzeran		8bd6:9a
+utilizzeranno		8bd6:9a
+utilizzerebbe		8bd6:95
+utilizzerebber		8bd6:94
+utilizzerebbero		8bd6:94
+utilizzerei		8bd6:91
+utilizzeremmo		8bd6:90
+utilizzeremo		8bd6:96
+utilizzereste		8bd6:92
+utilizzeresti		8bd6:93
+utilizzerete		8bd6:98
+utilizzerà		8bd6:9b
+utilizzerò		8bd6:97
+utilizzi	33141	707d:26;8bd6:a7;8bd6:bc;8bd6:c0;8bd6:c2;8bd6:c4
+utilizziamo	40582	8bd6:a3;8bd6:b9;8bd6:bf
+utilizziate		8bd6:c1
+utilizzin		8bd6:c3
+utilizzino		8bd6:a6;8bd6:c3
+utilizzo	13930	707d:27;8bd6:ba
+utilizzò		8bd6:a2
+utilmente		2f5f:28
+utopia	19169	7080:44
+utopica		282e:2
+utopiche		282e:4
+utopici		282e:3
+utopicissima		282e:7
+utopicissime		282e:8
+utopicissimi		282e:6
+utopicissimo		282e:5
+utopico		282e:1
+utopie		7080:45
+utopista		7081:27;7081:44
+utopiste		7081:45
+utopisti		7081:26
+utopistica		282f:2
+utopistiche		282f:4
+utopistici		282f:3
+utopistico		282f:1
+utracentenari		2830:3
+utracentenaria		2830:2
+utracentenarie		2830:4
+utracentenario		2830:1
+uva	7986	7082:44;7082:4b
+uve		7082:45
+uvulare		2831:9
+uvulari		2831:a
+uzbeca		2820:2;7063:44
+uzbeche		2820:4;7063:45
+uzbechi		2820:3;7063:26
+uzbeco		2820:1;7063:27
+uzbeka		2820:2;29b2:2;7063:44;72f9:44
+uzbeke		2820:4;29b2:4;7063:45;72f9:45
+uzbeki		2820:3;29b2:3;7063:26;72f9:26
+uzbeko		2820:1;29b2:1;7063:27;72f9:27

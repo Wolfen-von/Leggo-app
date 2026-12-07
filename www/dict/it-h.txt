@@ -1,0 +1,120 @@
+ha	18	7e76:be;7e76:15d
+habanera		4c7b:44
+habitat	18223	4c7c:49
+hacker	6994	11b8:b;4c7d:48
+hai	32	7e76:bc;7e76:15b
+haiderizzata		11b9:2
+haiderizzate		11b9:4
+haiderizzati		11b9:3
+haiderizzatissima		11b9:7
+haiderizzatissime		11b9:8
+haiderizzatissimi		11b9:6
+haiderizzatissimo		11b9:5
+haiderizzato		11b9:1
+haitiana		11ba:2;4c7e:44
+haitiane		11ba:4;4c7e:45
+haitiani		11ba:3;4c7e:26
+haitianissima		11ba:7
+haitianissime		11ba:8
+haitianissimi		11ba:6
+haitianissimo		11ba:5
+haitiano	48420	11ba:1;4c7e:27
+hall	4974	4c7f:49
+hamburger	4556	4c80:46
+han	3582	7e76:bd;7e76:15c
+handicap	20705	4c81:49
+handicappata		11bb:2;4c82:44
+handicappate		11bb:4;4c82:45
+handicappati	32516	11bb:3;4c82:26
+handicappatissima		11bb:7
+handicappatissime		11bb:8
+handicappatissimi		11bb:6
+handicappatissimo		11bb:5
+handicappato	35965	11bb:1;4c82:27
+hangar	12136	4c83:49
+hanno	101	7e76:bd;7e76:15c
+happening		4c84:49
+harakiri		4c85:49
+hardware	23237	11bc:b;4c86:49
+harem	25068	4c87:49
+hascisc		4c88:49
+hascish		4c89:49
+hashish	22524	4c8a:49
+hashtag	20443	4c8b:49
+hassio		4c8c:27
+hat-trick		4c8d:49
+hausa		11bd:b;4c8e:48
+haussa		11bd:b;4c8e:48
+hawaiana	28664	11be:2;4c8f:44
+hawaiane		11be:4;4c8f:45
+hawaiani		11be:3;4c8f:26
+hawaiano	33974	11be:1;4c8f:27
+hazara		11bf:b;4c90:48
+hd	34959	4c91:41
+header		4c92:49
+hedge		4c93:49
+hegeliana		11c0:2;4c94:44
+hegeliane		11c0:4;4c94:45
+hegeliani		11c0:3;4c94:26
+hegelianissima		11c0:7
+hegelianissime		11c0:8
+hegelianissimi		11c0:6
+hegelianissimo		11c0:5
+hegeliano		11c0:1;4c94:27
+heiderian-lepenista		11c1:1;11c1:2
+heiderian-lepeniste		11c1:4
+heiderian-lepenisti		11c1:3
+herpes	13342	4c95:49
+hijab		4c96:49
+hindi	44864	11c2:b;4c97:49
+hit	14002	4c98:27
+hit-parade		4c99:46
+hitleriana		11c3:2;4c9a:44
+hitleriane		11c3:4;4c9a:45
+hitleriani		11c3:3;4c9a:26
+hitlerianissima		11c3:7
+hitlerianissime		11c3:8
+hitlerianissimi		11c3:6
+hitlerianissimo		11c3:5
+hitleriano		11c3:1;4c9a:27
+hitlerismi		4c9b:26
+hitlerismo		4c9b:27
+hits		4c98:26
+hiv	16866	4c9c:47
+hms		4c9d:41
+ho	15	7e76:ba;7e76:159
+hobbies		4c9e:26
+hobbit	20059	4c9f:49
+hobby	6606	4c9e:27
+hockey	6645	4ca0:27
+holding	34533	4ca1:46
+hollywoodiana		11c4:2
+hollywoodiane		11c4:4
+hollywoodiani		11c4:3
+hollywoodianissima		11c4:7
+hollywoodianissime		11c4:8
+hollywoodianissimi		11c4:6
+hollywoodianissimo		11c4:5
+hollywoodiano		11c4:1
+home	9116	4ca2:46
+homepage		4ca3:46
+homo	24510	4ca4:49
+honduregna		11c5:2;4ca5:44
+honduregne		11c5:4;4ca5:45
+honduregni		11c5:3;4ca5:26
+honduregno		11c5:1;4ca5:27
+hongkonghese		11c6:9
+hongkonghesi		11c6:a
+horror	9719	4ca6:49
+hot-dog	27533	4ca7:49
+hotel	1254	4ca8:49
+hub	28660	4ca9:49
+humor	39078	4caa:49
+humus		4cab:49
+hurrita		11c7:1;11c7:2;4cac:27;4cac:44
+hurrite		11c7:4;4cac:45
+hurriti		11c7:3;4cac:26
+hussita		11c8:1;11c8:2;4cad:27;4cad:44
+hussite		11c8:4;4cad:45
+hussiti		11c8:3;4cad:26
+hz		4cae:49

@@ -1,0 +1,5837 @@
+l	1324	508f:4b;7597:4d
+l'	16	2fdc:164;7c1d:61;7c1d:63
+l'aia		2fdc:36+2fef:41
+la	5	2fdc:36;7c1d:63
+labbra	3113	5090:45
+labbri		5090:26
+labbro	12734	5090:27
+labbrone		5091:27
+labbroni		5091:26
+label		5092:46
+labiale	34656	1605:9
+labiali		1605:a
+labile		1606:9
+labili		1606:a
+labilissima		1606:7
+labilissime		1606:8
+labilissimi		1606:6
+labilissimo		1606:5
+labilità		5093:46
+labirinti		5094:26
+labirintica		1607:2
+labirintiche		1607:4
+labirintici		1607:3
+labirinticissima		1607:7
+labirinticissime		1607:8
+labirinticissimi		1607:6
+labirinticissimo		1607:5
+labirintico		1607:1
+labirinto	9678	5094:27
+laboratori	9684	5095:26
+laboratorio	1469	5095:27
+laboriosa		1608:2
+laboriosamente		2d1f:28
+laboriose		1608:4
+laboriosi		1608:3
+laboriosissima		1608:7
+laboriosissime		1608:8
+laboriosissimi		1608:6
+laboriosissimo		1608:5
+laboriosità		5096:46
+laborioso		1608:1
+labrador	33185	5097:48
+labtop		5098:49
+laburismi		5099:26
+laburismo		5099:27
+laburista	44865	1609:1;1609:2;509a:27;509a:44
+laburiste		1609:4;509a:45
+laburisti		1609:3;509a:26
+lacca	28852	849f:a5;849f:be
+laccai		849f:9e
+laccammo		849f:9d
+laccan		849f:bd
+laccando		849f:9c
+laccano		849f:bd
+laccar		849f:a8
+laccare		849f:a8
+laccaron		849f:a1
+laccarono		849f:a1
+laccasse		849f:b4
+laccasser		849f:b3
+laccassero		849f:b3
+laccassi		849f:b0;849f:b2
+laccassimo		849f:af
+laccaste		849f:9f;849f:b1
+laccasti		849f:a0
+laccata		849f:b6
+laccate		849f:a4;849f:b5;849f:bb
+laccati		849f:b7
+laccato		849f:b8
+laccava		849f:ae
+laccavamo		849f:a9
+laccavan		849f:ad
+laccavano		849f:ad
+laccavate		849f:ab
+laccavi		849f:ac
+laccavo		849f:aa
+laccherai		849f:99
+laccheran		849f:9a
+laccheranno		849f:9a
+laccherebbe		849f:95
+laccherebber		849f:94
+laccherebbero		849f:94
+laccherei		849f:91
+laccheremmo		849f:90
+laccheremo		849f:96
+lacchereste		849f:92
+laccheresti		849f:93
+laccherete		849f:98
+laccherà		849f:9b
+laccherò		849f:97
+lacchi		849f:a7;849f:bc;849f:c0;849f:c2;849f:c4
+lacchiamo		849f:a3;849f:b9;849f:bf
+lacchiate		849f:c1
+lacchin		849f:a6;849f:c3
+lacchino		849f:a6;849f:c3
+lacci	17390	509b:26
+laccio	16404	509b:27
+lacciuoli		509c:26
+lacciuolo		509c:27
+lacco		849f:ba
+laccò		849f:a2
+lacedemone		160a:9;509d:16
+lacedemoni		160a:a;509d:15
+lacera		160b:2;84a0:a5;84a0:be
+lacerai		84a0:9e
+lacerammo		84a0:9d
+laceran		84a0:bd
+lacerando		84a0:9c
+lacerano		84a0:bd
+lacerante		160c:9
+laceranti		160c:a
+lacerantissima		160c:7
+lacerantissime		160c:8
+lacerantissimi		160c:6
+lacerantissimo		160c:5
+lacerar		84a0:a8
+lacerare		84a0:a8
+laceraron		84a0:a1
+lacerarono		84a0:a1
+lacerasse		84a0:b4
+lacerasser		84a0:b3
+lacerassero		84a0:b3
+lacerassi		84a0:b0;84a0:b2
+lacerassimo		84a0:af
+laceraste		84a0:9f;84a0:b1
+lacerasti		84a0:a0
+lacerata	39710	84a0:b6
+lacerate		84a0:a4;84a0:b5;84a0:bb
+lacerati		84a0:b7
+lacerato	26146	84a0:b8
+lacerava		84a0:ae
+laceravamo		84a0:a9
+laceravan		84a0:ad
+laceravano		84a0:ad
+laceravate		84a0:ab
+laceravi		84a0:ac
+laceravo		84a0:aa
+lacerazione	17714	509e:44
+lacerazioni	19943	509e:45
+lacere		160b:4
+lacererai		84a0:99
+lacereran		84a0:9a
+lacereranno		84a0:9a
+lacererebbe		84a0:95
+lacererebber		84a0:94
+lacererebbero		84a0:94
+lacererei		84a0:91
+lacereremmo		84a0:90
+lacereremo		84a0:96
+lacerereste		84a0:92
+lacereresti		84a0:93
+lacererete		84a0:98
+lacererà		84a0:9b
+lacererò		84a0:97
+laceri		160b:3;84a0:a7;84a0:bc;84a0:c0;84a0:c2;84a0:c4
+laceriamo		84a0:a3;84a0:b9;84a0:bf
+laceriate		84a0:c1
+lacerin		84a0:c3
+lacerino		84a0:a6;84a0:c3
+lacerissima		160b:7
+lacerissime		160b:8
+lacerissimi		160b:6
+lacerissimo		160b:5
+lacero		160b:1;84a0:ba
+lacerò		84a0:a2
+laconica		160d:2
+laconicamente		2d20:28
+laconiche		160d:4
+laconici		160d:3;509f:26
+laconicissima		160d:7
+laconicissime		160d:8
+laconicissimi		160d:6
+laconicissimo		160d:5
+laconicità		50a0:46
+laconico		160d:1;509f:27
+lacrima	15607	50a1:44;84a1:a5;84a1:be
+lacrimai		84a1:9e
+lacrimale		160e:9
+lacrimali		160e:a
+lacrimalissima		160e:7
+lacrimalissime		160e:8
+lacrimalissimi		160e:6
+lacrimalissimo		160e:5
+lacrimammo		84a1:9d
+lacriman		84a1:bd
+lacrimando		84a1:9c
+lacrimano		84a1:bd
+lacrimar		84a1:a8
+lacrimare		84a1:a8
+lacrimaron		84a1:a1
+lacrimarono		84a1:a1
+lacrimasse		84a1:b4
+lacrimasser		84a1:b3
+lacrimassero		84a1:b3
+lacrimassi		84a1:b0;84a1:b2
+lacrimassimo		84a1:af
+lacrimaste		84a1:9f;84a1:b1
+lacrimasti		84a1:a0
+lacrimata		84a1:b6
+lacrimate		84a1:a4;84a1:b5;84a1:bb
+lacrimati		84a1:b7
+lacrimato		84a1:b8
+lacrimava		84a1:ae
+lacrimavamo		84a1:a9
+lacrimavan		84a1:ad
+lacrimavano		84a1:ad
+lacrimavate		84a1:ab
+lacrimavi		84a1:ac
+lacrimavo		84a1:aa
+lacrimazione		50a2:44
+lacrimazioni		50a2:45
+lacrime	3000	50a1:45
+lacrimerai		84a1:99
+lacrimeran		84a1:9a
+lacrimeranno		84a1:9a
+lacrimerebbe		84a1:95
+lacrimerebber		84a1:94
+lacrimerebbero		84a1:94
+lacrimerei		84a1:91
+lacrimeremmo		84a1:90
+lacrimeremo		84a1:96
+lacrimereste		84a1:92
+lacrimeresti		84a1:93
+lacrimerete		84a1:98
+lacrimerà		84a1:9b
+lacrimerò		84a1:97
+lacrimevole		160f:9
+lacrimevoli		160f:a
+lacrimevolissima		160f:7
+lacrimevolissime		160f:8
+lacrimevolissimi		160f:6
+lacrimevolissimo		160f:5
+lacrimi		84a1:a7;84a1:bc;84a1:c0;84a1:c2;84a1:c4
+lacrimiamo		84a1:a3;84a1:b9;84a1:bf
+lacrimiate		84a1:c1
+lacrimin		84a1:c3
+lacrimino		84a1:a6;84a1:c3
+lacrimo		84a1:ba
+lacrimogena		1610:2
+lacrimogene		1610:4
+lacrimogeni	38184	1610:3;50a3:26
+lacrimogenissima		1610:7
+lacrimogenissime		1610:8
+lacrimogenissimi		1610:6
+lacrimogenissimo		1610:5
+lacrimogeno	36204	1610:1;50a3:27
+lacrimosa		1611:2
+lacrimose		1611:4
+lacrimosi		1611:3
+lacrimosissima		1611:7
+lacrimosissime		1611:8
+lacrimosissimi		1611:6
+lacrimosissimo		1611:5
+lacrimoso		1611:1
+lacrimò		84a1:a2
+lacuna	22169	50a4:44
+lacunare		1612:9;50a5:27
+lacunari		1612:a;50a5:26
+lacunarissima		1612:7
+lacunarissime		1612:8
+lacunarissimi		1612:6
+lacunarissimo		1612:5
+lacune	34222	50a4:45
+lacunosa		1613:2
+lacunose		1613:4
+lacunosi		1613:3
+lacunosissima		1613:7
+lacunosissime		1613:8
+lacunosissimi		1613:6
+lacunosissimo		1613:5
+lacunoso		1613:1
+lacustre		1614:9
+lacustri		1614:a
+lacustrissima		1614:7
+lacustrissime		1614:8
+lacustrissimi		1614:6
+lacustrissimo		1614:5
+laddove	32326	2f9d:2a
+ladina		1615:2;50a6:44
+ladine		1615:4;50a6:45
+ladini		1615:3;50a6:26
+ladinissima		1615:7
+ladinissime		1615:8
+ladinissimi		1615:6
+ladinissimo		1615:5
+ladino		1615:1;50a6:27
+ladra	10208	1616:2;50a7:44
+ladre		1616:4;50a7:45
+ladri	3989	1616:3;50a7:26
+ladrissima		1616:7
+ladrissime		1616:8
+ladrissimi		1616:6
+ladrissimo		1616:5
+ladro	2494	1616:1;50a7:27
+ladrone		50a8:27
+ladroneria		50a9:44
+ladronerie		50a9:45
+ladroni		50a8:26
+ladruncoli	39425	50aa:26
+ladruncolo	21009	50aa:27
+lady	2209	50ab:46
+laggiù	1570	2d21:28
+laghetti		50ad:26
+laghetto	20324	50ad:27
+laghi	19685	50ac:26
+lagnosa		1617:2
+lagnose		1617:4
+lagnosi		1617:3
+lagnosissima		1617:7
+lagnosissime		1617:8
+lagnosissimi		1617:6
+lagnosissimo		1617:5
+lagnoso		1617:1
+lago	2489	50ac:27
+laguna	19606	50ae:44
+lagunaggi		50af:26
+lagunaggio		50af:27
+lagunare		1618:9
+lagunari		1618:a
+lagunarissima		1618:7
+lagunarissime		1618:8
+lagunarissimi		1618:6
+lagunarissimo		1618:5
+lagune		50ae:45
+laica		1619:2;50b0:44
+laicale		161a:9
+laicali		161a:a
+laicalissima		161a:7
+laicalissime		161a:8
+laicalissimi		161a:6
+laicalissimo		161a:5
+laicati		50b1:26
+laicato		50b1:27
+laiche		1619:4;50b0:45
+laici		1619:3;50b0:26
+laicismi		50b2:26
+laicismo		50b2:27
+laicissima		1619:7
+laicissime		1619:8
+laicissimi		1619:6
+laicissimo		1619:5
+laicista		161b:1;161b:2;50b3:27;50b3:44
+laiciste		161b:4;50b3:45
+laicisti		161b:3;50b3:26
+laicità		50b4:46
+laicizza		84a2:a5;84a2:be
+laicizzai		84a2:9e
+laicizzammo		84a2:9d
+laicizzan		84a2:bd
+laicizzando		84a2:9c
+laicizzano		84a2:bd
+laicizzar		84a2:a8
+laicizzare		84a2:a8
+laicizzaron		84a2:a1
+laicizzarono		84a2:a1
+laicizzasse		84a2:b4
+laicizzasser		84a2:b3
+laicizzassero		84a2:b3
+laicizzassi		84a2:b0;84a2:b2
+laicizzassimo		84a2:af
+laicizzaste		84a2:9f;84a2:b1
+laicizzasti		84a2:a0
+laicizzata		84a2:b6
+laicizzate		84a2:a4;84a2:b5;84a2:bb
+laicizzati		84a2:b7
+laicizzato		84a2:b8
+laicizzava		84a2:ae
+laicizzavamo		84a2:a9
+laicizzavan		84a2:ad
+laicizzavano		84a2:ad
+laicizzavate		84a2:ab
+laicizzavi		84a2:ac
+laicizzavo		84a2:aa
+laicizzazione		50b5:44
+laicizzazioni		50b5:45
+laicizzerai		84a2:99
+laicizzeran		84a2:9a
+laicizzeranno		84a2:9a
+laicizzerebbe		84a2:95
+laicizzerebber		84a2:94
+laicizzerebbero		84a2:94
+laicizzerei		84a2:91
+laicizzeremmo		84a2:90
+laicizzeremo		84a2:96
+laicizzereste		84a2:92
+laicizzeresti		84a2:93
+laicizzerete		84a2:98
+laicizzerà		84a2:9b
+laicizzerò		84a2:97
+laicizzi		84a2:a7;84a2:bc;84a2:c0;84a2:c2;84a2:c4
+laicizziamo		84a2:a3;84a2:b9;84a2:bf
+laicizziate		84a2:c1
+laicizzin		84a2:c3
+laicizzino		84a2:a6;84a2:c3
+laicizzo		84a2:ba
+laicizzò		84a2:a2
+laico		1619:1;50b0:27
+laico-socialista		161c:1;161c:2
+laico-socialiste		161c:4
+laico-socialisti		161c:3
+laida		161d:2
+laide		161d:4
+laidi		161d:3
+laidissima		161d:7
+laidissime		161d:8
+laidissimi		161d:6
+laidissimo		161d:5
+laido		161d:1
+lama	4810	50b6:49;50b6:44;84a3:a5;84a3:be
+lamai		84a3:9e
+lamammo		84a3:9d
+laman		84a3:bd
+lamando		84a3:9c
+lamano		84a3:bd
+lamar	20625	84a3:a8
+lamare		84a3:a8
+lamaron		84a3:a1
+lamarono		84a3:a1
+lamasse		84a3:b4
+lamasser		84a3:b3
+lamassero		84a3:b3
+lamassi		84a3:b0;84a3:b2
+lamassimo		84a3:af
+lamaste		84a3:9f;84a3:b1
+lamasti		84a3:a0
+lamata		84a3:b6
+lamate		84a3:a4;84a3:b5;84a3:bb
+lamati		84a3:b7
+lamato		84a3:b8
+lamava		84a3:ae
+lamavamo		84a3:a9
+lamavan		84a3:ad
+lamavano		84a3:ad
+lamavate		84a3:ab
+lamavi		84a3:ac
+lamavo		84a3:aa
+lambada		50b8:46
+lambendo		84a4:9c
+lambiamo		84a4:a3;84a4:b9;84a4:bf
+lambiate		84a4:c1
+lambicca		84a5:a5;84a5:be
+lambiccai		84a5:9e
+lambiccammo		84a5:9d
+lambiccan		84a5:bd
+lambiccando		84a5:9c
+lambiccano		84a5:bd
+lambiccar		84a5:a8
+lambiccare		84a5:a8
+lambiccaron		84a5:a1
+lambiccarono		84a5:a1
+lambiccasse		84a5:b4
+lambiccasser		84a5:b3
+lambiccassero		84a5:b3
+lambiccassi		84a5:b0;84a5:b2
+lambiccassimo		84a5:af
+lambiccaste		84a5:9f;84a5:b1
+lambiccasti		84a5:a0
+lambiccata		84a5:b6
+lambiccate		84a5:a4;84a5:b5;84a5:bb
+lambiccati		84a5:b7
+lambiccato		84a5:b8
+lambiccava		84a5:ae
+lambiccavamo		84a5:a9
+lambiccavan		84a5:ad
+lambiccavano		84a5:ad
+lambiccavate		84a5:ab
+lambiccavi		84a5:ac
+lambiccavo		84a5:aa
+lambiccherai		84a5:99
+lambiccheran		84a5:9a
+lambiccheranno		84a5:9a
+lambiccherebbe		84a5:95
+lambiccherebber		84a5:94
+lambiccherebbero		84a5:94
+lambiccherei		84a5:91
+lambiccheremmo		84a5:90
+lambiccheremo		84a5:96
+lambicchereste		84a5:92
+lambiccheresti		84a5:93
+lambiccherete		84a5:98
+lambiccherà		84a5:9b
+lambiccherò		84a5:97
+lambicchi		84a5:a7;84a5:bc;84a5:c0;84a5:c2;84a5:c4
+lambicchiamo		84a5:a3;84a5:b9;84a5:bf
+lambicchiate		84a5:c1
+lambicchin		84a5:a6;84a5:c3
+lambicchino		84a5:a6;84a5:c3
+lambicco		84a5:ba
+lambiccò		84a5:a2
+lambii		84a4:9e
+lambimmo		84a4:9d
+lambir		84a4:a8
+lambirai		84a4:99
+lambiran		84a4:9a
+lambiranno		84a4:9a
+lambire		84a4:a8
+lambirebbe		84a4:95
+lambirebber		84a4:94
+lambirebbero		84a4:94
+lambirei		84a4:91
+lambiremmo		84a4:90
+lambiremo		84a4:96
+lambireste		84a4:92
+lambiresti		84a4:93
+lambirete		84a4:98
+lambiron		84a4:a1
+lambirono		84a4:a1
+lambirà		84a4:9b
+lambirò		84a4:97
+lambisca		84a4:a7;84a4:c0;84a4:c2;84a4:c4
+lambiscan		84a4:a6;84a4:c3
+lambiscano		84a4:a6;84a4:c3
+lambisce		84a4:be
+lambisci		84a4:a5;84a4:bc
+lambisco		84a4:ba
+lambiscon		84a4:bd
+lambiscono		84a4:bd
+lambisse		84a4:b4
+lambisser		84a4:b3
+lambissero		84a4:b3
+lambissi		84a4:b0;84a4:b2
+lambissimo		84a4:af
+lambiste		84a4:9f;84a4:b1
+lambisti		84a4:a0
+lambita		84a4:b6
+lambite		84a4:a4;84a4:b5;84a4:bb
+lambiti		84a4:b7
+lambito		84a4:b8
+lambiva		84a4:ae
+lambivamo		84a4:a9
+lambivan		84a4:ad
+lambivano		84a4:ad
+lambivate		84a4:ab
+lambivi		84a4:ac
+lambivo		84a4:aa
+lambì		84a4:a2
+lame	15902	50b6:45
+lamellare		8eba:9
+lamellari		8eba:a
+lamenta	10449	84a6:a5;84a6:be
+lamentabile		161e:9
+lamentabili		161e:a
+lamentabilmente		2d22:28
+lamentai		84a6:9e
+lamentammo		84a6:9d
+lamentan		84a6:bd
+lamentando	18119	84a6:9c
+lamentano	18633	84a6:bd
+lamentar		84a6:a8
+lamentare	23075	84a6:a8
+lamentaron		84a6:a1
+lamentarono		84a6:a1
+lamentasse		84a6:b4
+lamentasser		84a6:b3
+lamentassero		84a6:b3
+lamentassi		84a6:b0;84a6:b2
+lamentassimo		84a6:af
+lamentaste		84a6:9f;84a6:b1
+lamentasti		84a6:a0
+lamentata	25481	84a6:b6
+lamentate	41036	84a6:a4;84a6:b5;84a6:bb
+lamentati	29070	84a6:b7
+lamentato	16624	84a6:b8
+lamentava	22933	84a6:ae
+lamentavamo		84a6:a9
+lamentavan		84a6:ad
+lamentavano		84a6:ad
+lamentavate		84a6:ab
+lamentavi		84a6:ac
+lamentavo		84a6:aa
+lamentazione		50ba:44
+lamentazioni		50ba:45
+lamentela	19690	50bb:44
+lamentele	10085	50bb:45
+lamenterai		84a6:99
+lamenteran		84a6:9a
+lamenteranno		84a6:9a
+lamenterebbe		84a6:95
+lamenterebber		84a6:94
+lamenterebbero		84a6:94
+lamenterei		84a6:91
+lamenteremmo		84a6:90
+lamenteremo		84a6:96
+lamentereste		84a6:92
+lamenteresti		84a6:93
+lamenterete		84a6:98
+lamenterà		84a6:9b
+lamenterò		84a6:97
+lamentevole		161f:9
+lamentevoli		161f:a
+lamentevolissima		161f:7
+lamentevolissime		161f:8
+lamentevolissimi		161f:6
+lamentevolissimo		161f:5
+lamentevolmente		2d23:28
+lamenti	8829	50b9:26;84a6:a7;84a6:bc;84a6:c0;84a6:c2;84a6:c4
+lamentiamo		84a6:a3;84a6:b9;84a6:bf
+lamentiate		84a6:c1
+lamentin		84a6:c3
+lamentino		84a6:a6;84a6:c3
+lamento	10453	50b9:27;84a6:ba
+lamentosa		1620:2
+lamentose		1620:4
+lamentosi		1620:3
+lamentosissima		1620:7
+lamentosissime		1620:8
+lamentosissimi		1620:6
+lamentosissimo		1620:5
+lamentoso		1620:1
+lamentò		84a6:a2
+lamerai		84a3:99
+lameran		84a3:9a
+lameranno		84a3:9a
+lamerebbe		84a3:95
+lamerebber		84a3:94
+lamerebbero		84a3:94
+lamerei		84a3:91
+lameremmo		84a3:90
+lameremo		84a3:96
+lamereste		84a3:92
+lameresti		84a3:93
+lamerete		84a3:98
+lamerà		84a3:9b
+lamerò		84a3:97
+lametina		1621:2
+lametine		1621:4
+lametini		1621:3
+lametinissima		1621:7
+lametinissime		1621:8
+lametinissimi		1621:6
+lametinissimo		1621:5
+lametino		1621:1
+lametta	38932	50bc:44
+lamette	37068	50bc:45
+lami		84a3:a7;84a3:bc;84a3:c0;84a3:c2;84a3:c4
+lamiamo		84a3:a3;84a3:b9;84a3:bf
+lamiate		84a3:c1
+lamiera		50bd:44
+lamiere		50bd:45
+lamin		84a3:c3
+lamina		84a7:a5;84a7:be
+laminai		84a7:9e
+laminammo		84a7:9d
+laminan		84a7:bd
+laminando		84a7:9c
+laminano		84a7:bd
+laminar		84a7:a8
+laminare		84a7:a8;8eb9:9
+laminari		8eb9:a
+laminaron		84a7:a1
+laminarono		84a7:a1
+laminasse		84a7:b4
+laminasser		84a7:b3
+laminassero		84a7:b3
+laminassi		84a7:b0;84a7:b2
+laminassimo		84a7:af
+laminaste		84a7:9f;84a7:b1
+laminasti		84a7:a0
+laminata		1622:2;84a7:b6
+laminate		1622:4;84a7:a4;84a7:b5;84a7:bb
+laminati		1622:3;50be:26;84a7:b7
+laminatissima		1622:7
+laminatissime		1622:8
+laminatissimi		1622:6
+laminatissimo		1622:5
+laminato		1622:1;50be:27;84a7:b8
+laminava		84a7:ae
+laminavamo		84a7:a9
+laminavan		84a7:ad
+laminavano		84a7:ad
+laminavate		84a7:ab
+laminavi		84a7:ac
+laminavo		84a7:aa
+laminerai		84a7:99
+lamineran		84a7:9a
+lamineranno		84a7:9a
+laminerebbe		84a7:95
+laminerebber		84a7:94
+laminerebbero		84a7:94
+laminerei		84a7:91
+lamineremmo		84a7:90
+lamineremo		84a7:96
+laminereste		84a7:92
+lamineresti		84a7:93
+laminerete		84a7:98
+laminerà		84a7:9b
+laminerò		84a7:97
+lamini		84a7:a7;84a7:bc;84a7:c0;84a7:c2;84a7:c4
+laminiamo		84a7:a3;84a7:b9;84a7:bf
+laminiate		84a7:c1
+laminin		84a7:c3
+laminino		84a7:a6;84a7:c3
+lamino		84a3:a6;84a3:c3;84a7:ba
+laminò		84a7:a2
+lamo		84a3:ba
+lampada	6063	50c0:44
+lampadari	48402	50c1:26
+lampadario	25158	50c1:27
+lampade	15952	50c0:45
+lampadina	12227	50c2:44
+lampadine	19958	50c2:45
+lampante	29921	1623:9
+lampanti		1623:a
+lampantissima		1623:7
+lampantissime		1623:8
+lampantissimi		1623:6
+lampantissimo		1623:5
+lampeggerai		84a8:99
+lampeggeran		84a8:9a
+lampeggeranno		84a8:9a
+lampeggerebbe		84a8:95
+lampeggerebber		84a8:94
+lampeggerebbero		84a8:94
+lampeggerei		84a8:91
+lampeggeremmo		84a8:90
+lampeggeremo		84a8:96
+lampeggereste		84a8:92
+lampeggeresti		84a8:93
+lampeggerete		84a8:98
+lampeggerà		84a8:9b
+lampeggerò		84a8:97
+lampeggi		84a8:a7;84a8:bc;84a8:c0;84a8:c2;84a8:c4
+lampeggia	38683	84a8:a5;84a8:be
+lampeggiai		84a8:9e
+lampeggiammo		84a8:9d
+lampeggiamo		84a8:a3;84a8:b9;84a8:bf
+lampeggian		84a8:bd
+lampeggiando		84a8:9c
+lampeggiano		84a8:bd
+lampeggiante	44536	1624:9
+lampeggianti	45211	1624:a
+lampeggiantissima		1624:7
+lampeggiantissime		1624:8
+lampeggiantissimi		1624:6
+lampeggiantissimo		1624:5
+lampeggiar		84a8:a8
+lampeggiare		84a8:a8
+lampeggiaron		84a8:a1
+lampeggiarono		84a8:a1
+lampeggiasse		84a8:b4
+lampeggiasser		84a8:b3
+lampeggiassero		84a8:b3
+lampeggiassi		84a8:b0;84a8:b2
+lampeggiassimo		84a8:af
+lampeggiaste		84a8:9f;84a8:b1
+lampeggiasti		84a8:a0
+lampeggiata		84a8:b6
+lampeggiate		84a8:a4;84a8:b5;84a8:bb;84a8:c1
+lampeggiati		84a8:b7
+lampeggiato		84a8:b8
+lampeggiatore		50c3:27
+lampeggiatori		50c3:26
+lampeggiatrice		50c3:44
+lampeggiatrici		50c3:45
+lampeggiava		84a8:ae
+lampeggiavamo		84a8:a9
+lampeggiavan		84a8:ad
+lampeggiavano		84a8:ad
+lampeggiavate		84a8:ab
+lampeggiavi		84a8:ac
+lampeggiavo		84a8:aa
+lampeggin		84a8:a6;84a8:c3
+lampeggino		84a8:a6;84a8:c3
+lampeggio		84a8:ba
+lampeggiò		84a8:a2
+lampi	24562	50bf:26
+lampione	22342	50c4:27
+lampioni	34119	50c4:26
+lampo	8344	1625:b;50bf:27
+lampone	29840	50c5:27
+lamponi	33218	50c5:26
+lamò		84a3:a2
+lana	4211	50c6:44
+lancerai		84a9:99
+lanceran		84a9:9a
+lanceranno	46329	84a9:9a
+lancerebbe		84a9:95
+lancerebber		84a9:94
+lancerebbero		84a9:94
+lancerei		84a9:91
+lanceremmo		84a9:90
+lanceremo	31353	84a9:96
+lancereste		84a9:92
+lanceresti		84a9:93
+lancerete		84a9:98
+lancerà	46187	84a9:9b
+lancerò	46476	84a9:97
+lancetta	41326	50c7:44
+lancette	34556	50c7:45
+lanci	10974	50c8:26;84a9:a7;84a9:bc;84a9:c0;84a9:c2;84a9:c4
+lancia	4822	50c9:44;84a9:a5;84a9:be
+lanciafiamme	28735	50ca:49
+lanciagranate		50cb:49
+lanciai		84a9:9e
+lanciamissili	49311	1626:b;50cc:49
+lanciammo		84a9:9d
+lanciamo	22261	84a9:a3;84a9:b9;84a9:bf
+lancian		84a9:bd
+lanciando	17662	84a9:9c
+lanciano	21679	84a9:bd
+lanciar		84a9:a8
+lanciarazzi	28462	1627:b;50cd:49
+lanciare	4645	84a9:a8
+lanciaron		84a9:a1
+lanciarono		84a9:a1
+lanciasiluri		50ce:49
+lanciasse		84a9:b4
+lanciasser		84a9:b3
+lanciassero		84a9:b3
+lanciassi		84a9:b0;84a9:b2
+lanciassimo		84a9:af
+lanciaste		84a9:9f;84a9:b1
+lanciasti		84a9:a0
+lanciata	15480	1628:2;84a9:b6
+lanciate	19459	1628:4;84a9:a4;84a9:b5;84a9:bb;84a9:c1
+lanciati	23145	1628:3;84a9:b7
+lanciatissima		1628:7
+lanciatissime		1628:8
+lanciatissimi		1628:6
+lanciatissimo		1628:5
+lanciato	4498	1628:1;84a9:b8
+lanciatore	16483	50cf:27
+lanciatori		50cf:26
+lanciatrice		50cf:44
+lanciatrici		50cf:45
+lanciava	35973	84a9:ae
+lanciavamo		84a9:a9
+lanciavan		84a9:ad
+lanciavano	47961	84a9:ad
+lanciavate		84a9:ab
+lanciavi		84a9:ac
+lanciavo		84a9:aa
+lancie		50c9:45
+lancin		84a9:a6;84a9:c3
+lancinante	43274	1629:9
+lancinanti		1629:a
+lancinantissima		1629:7
+lancinantissime		1629:8
+lancinantissimi		1629:6
+lancinantissimo		1629:5
+lancino		84a9:a6;84a9:c3
+lancio	2914	50c8:27;84a9:ba
+lanciò	41783	84a9:a2
+land	14522	50d1:49
+landa	32066	50d0:44
+lande	35479	50d0:45
+lander	43243	50d1:26
+lane	4749	50c6:45
+langua		84aa:a7;84aa:c0;84aa:c2;84aa:c4
+languan		84aa:a6;84aa:c3
+languano		84aa:a6;84aa:c3
+langue		84aa:be
+languendo		84aa:9c
+langui		84aa:a5;84aa:bc
+languiamo		84aa:a3;84aa:b9;84aa:bf
+languiate		84aa:c1
+languida		162a:2
+languide		162a:4
+languidi		162a:3;50d2:26
+languidissima		162a:7
+languidissime		162a:8
+languidissimi		162a:6
+languidissimo		162a:5
+languido		162a:1;50d2:27
+languii		84aa:9e
+languimmo		84aa:9d
+languir		84aa:a8
+languirai		84aa:99
+languiran		84aa:9a
+languiranno		84aa:9a
+languire		84aa:a8
+languirebbe		84aa:95
+languirebber		84aa:94
+languirebbero		84aa:94
+languirei		84aa:91
+languiremmo		84aa:90
+languiremo		84aa:96
+languireste		84aa:92
+languiresti		84aa:93
+languirete		84aa:98
+languiron		84aa:a1
+languirono		84aa:a1
+languirà		84aa:9b
+languirò		84aa:97
+languisca		84aa:a7;84aa:c0;84aa:c2;84aa:c4
+languiscan		84aa:a6;84aa:c3
+languiscano		84aa:a6;84aa:c3
+languisce		84aa:be
+languisci		84aa:a5;84aa:bc
+languisco		84aa:ba
+languiscon		84aa:bd
+languiscono		84aa:bd
+languisse		84aa:b4
+languisser		84aa:b3
+languissero		84aa:b3
+languissi		84aa:b0;84aa:b2
+languissimo		84aa:af
+languiste		84aa:9f;84aa:b1
+languisti		84aa:a0
+languita		84aa:b6
+languite		84aa:a4;84aa:b5;84aa:bb
+languiti		84aa:b7
+languito		84aa:b8
+languiva		84aa:ae
+languivamo		84aa:a9
+languivan		84aa:ad
+languivano		84aa:ad
+languivate		84aa:ab
+languivi		84aa:ac
+languivo		84aa:aa
+languo		84aa:ba
+languon		84aa:bd
+languono		84aa:bd
+languore		50d3:27
+languori		50d3:26
+languì		84aa:a2
+laniera		162b:2
+laniere		162b:4
+lanieri		162b:3
+lanierissima		162b:7
+lanierissime		162b:8
+lanierissimi		162b:6
+lanierissimo		162b:5
+laniero		162b:1
+lanosa		162c:2
+lanose		162c:4
+lanosi		162c:3
+lanosissima		162c:7
+lanosissime		162c:8
+lanosissimi		162c:6
+lanosissimo		162c:5
+lanoso		162c:1
+lantani		50d4:26
+lantanide		162d:9;50d5:27
+lantanidi		162d:a;50d5:26
+lantanio		50d4:27
+lantanoide		162e:9;50d6:27
+lantanoidi		162e:a;50d6:26
+lanterna	17630	50d7:44
+lanterne	24425	50d7:45
+laocoontica		162f:2
+laocoontiche		162f:4
+laocoontici		162f:3
+laocoonticissima		162f:7
+laocoonticissime		162f:8
+laocoonticissimi		162f:6
+laocoonticissimo		162f:5
+laocoontico		162f:1
+laosiana		1630:2;50d8:44
+laosiane		1630:4;50d8:45
+laosiani		1630:3;50d8:26
+laosiano		1630:1;50d8:27
+laotiana		1631:2;50d9:44
+laotiane		1631:4;50d9:45
+laotiani		1631:3;50d9:26
+laotiano		1631:1;50d9:27
+lapalissiana		1632:2
+lapalissiane		1632:4
+lapalissiani		1632:3
+lapalissianissima		1632:7
+lapalissianissime		1632:8
+lapalissianissimi		1632:6
+lapalissianissimo		1632:5
+lapalissiano		1632:1
+laparoscopica		1633:2
+laparoscopiche		1633:4
+laparoscopici		1633:3
+laparoscopicissima		1633:7
+laparoscopicissime		1633:8
+laparoscopicissimi		1633:6
+laparoscopicissimo		1633:5
+laparoscopico		1633:1
+lapida		84ab:a5;84ab:be
+lapidai		84ab:9e
+lapidammo		84ab:9d
+lapidan		84ab:bd
+lapidando		84ab:9c
+lapidano		84ab:bd
+lapidar		84ab:a8
+lapidare		84ab:a8
+lapidari		1634:3
+lapidaria		1634:2
+lapidariamente		2d24:28
+lapidarie		1634:4
+lapidario		1634:1
+lapidaron		84ab:a1
+lapidarono		84ab:a1
+lapidasse		84ab:b4
+lapidasser		84ab:b3
+lapidassero		84ab:b3
+lapidassi		84ab:b0;84ab:b2
+lapidassimo		84ab:af
+lapidaste		84ab:9f;84ab:b1
+lapidasti		84ab:a0
+lapidata		84ab:b6
+lapidate		84ab:a4;84ab:b5;84ab:bb
+lapidati		84ab:b7
+lapidato		84ab:b8
+lapidava		84ab:ae
+lapidavamo		84ab:a9
+lapidavan		84ab:ad
+lapidavano		84ab:ad
+lapidavate		84ab:ab
+lapidavi		84ab:ac
+lapidavo		84ab:aa
+lapidazione		50db:44
+lapidazioni		50db:45
+lapide	15305	50da:44
+lapidea		1635:2
+lapidee		1635:4
+lapidei		1635:3
+lapideissima		1635:7
+lapideissime		1635:8
+lapideissimi		1635:6
+lapideissimo		1635:5
+lapideo		1635:1
+lapiderai		84ab:99
+lapideran		84ab:9a
+lapideranno		84ab:9a
+lapiderebbe		84ab:95
+lapiderebber		84ab:94
+lapiderebbero		84ab:94
+lapiderei		84ab:91
+lapideremmo		84ab:90
+lapideremo		84ab:96
+lapidereste		84ab:92
+lapideresti		84ab:93
+lapiderete		84ab:98
+lapiderà		84ab:9b
+lapiderò		84ab:97
+lapidi	32577	50da:45;84ab:a7;84ab:bc;84ab:c0;84ab:c2;84ab:c4
+lapidiamo		84ab:a3;84ab:b9;84ab:bf
+lapidiate		84ab:c1
+lapidin		84ab:c3
+lapidino		84ab:a6;84ab:c3
+lapido		84ab:ba
+lapidò		84ab:a2
+lappone		1636:9;50dc:16
+lapponi		1636:a;50dc:15
+lapsus	41979	50dd:49
+laptop	27844	50de:49
+lardi		50df:26
+lardo	19991	50df:27
+larga	3505	1637:2
+largamente	43252	2d25:28
+larghe	17482	1637:4
+largheggerai		84ac:99
+largheggeran		84ac:9a
+largheggeranno		84ac:9a
+largheggerebbe		84ac:95
+largheggerebber		84ac:94
+largheggerebbero		84ac:94
+largheggerei		84ac:91
+largheggeremmo		84ac:90
+largheggeremo		84ac:96
+largheggereste		84ac:92
+largheggeresti		84ac:93
+largheggerete		84ac:98
+largheggerà		84ac:9b
+largheggerò		84ac:97
+largheggi		84ac:a7;84ac:bc;84ac:c0;84ac:c2;84ac:c4
+largheggia		84ac:a5;84ac:be
+largheggiai		84ac:9e
+largheggiammo		84ac:9d
+largheggiamo		84ac:a3;84ac:b9;84ac:bf
+largheggian		84ac:bd
+largheggiando		84ac:9c
+largheggiano		84ac:bd
+largheggiar		84ac:a8
+largheggiare		84ac:a8
+largheggiaron		84ac:a1
+largheggiarono		84ac:a1
+largheggiasse		84ac:b4
+largheggiasser		84ac:b3
+largheggiassero		84ac:b3
+largheggiassi		84ac:b0;84ac:b2
+largheggiassimo		84ac:af
+largheggiaste		84ac:9f;84ac:b1
+largheggiasti		84ac:a0
+largheggiata		84ac:b6
+largheggiate		84ac:a4;84ac:b5;84ac:bb;84ac:c1
+largheggiati		84ac:b7
+largheggiato		84ac:b8
+largheggiava		84ac:ae
+largheggiavamo		84ac:a9
+largheggiavan		84ac:ad
+largheggiavano		84ac:ad
+largheggiavate		84ac:ab
+largheggiavi		84ac:ac
+largheggiavo		84ac:aa
+largheggin		84ac:a6;84ac:c3
+largheggino		84ac:a6;84ac:c3
+largheggio		84ac:ba
+largheggiò		84ac:a2
+larghetto		2d26:28
+larghezza	29396	50e1:44
+larghezze		50e1:45
+larghi	23310	1637:3;50e0:26
+larghissima		1637:7
+larghissime		1637:8
+larghissimi		1637:6
+larghissimo		1637:5
+largo	3698	1637:1;50e0:27
+lariana		1638:2
+lariane		1638:4
+lariani		1638:3
+larianissima		1638:7
+larianissime		1638:8
+larianissimi		1638:6
+larianissimo		1638:5
+lariano		1638:1
+larice		50e2:27
+larici		50e2:26
+larva	31755	50e3:44
+larvale		1639:9
+larvali		1639:a
+larvalissima		1639:7
+larvalissime		1639:8
+larvalissimi		1639:6
+larvalissimo		1639:5
+larvata		163a:2
+larvate		163a:4
+larvati		163a:3
+larvatissima		163a:7
+larvatissime		163a:8
+larvatissimi		163a:6
+larvatissimo		163a:5
+larvato		163a:1
+larve	21148	50e3:45
+lasagna	26708	50e4:44
+lasagne	15641	50e4:45
+lascerai	5569	84ad:99
+lasceran		84ad:9a
+lasceranno	7822	84ad:9a
+lascerebbe	13229	84ad:95
+lascerebber		84ad:94
+lascerebbero	32645	84ad:94
+lascerei	11032	84ad:91
+lasceremmo		84ad:90
+lasceremo	5708	84ad:96
+lascereste		84ad:92
+lasceresti	16703	84ad:93
+lascerete	15245	84ad:98
+lascerà	7079	84ad:9b
+lascerò	3249	84ad:97
+lasci	886	84ad:a7;84ad:bc;84ad:c0;84ad:c2;84ad:c4
+lascia	488	84ad:a5;84ad:be
+lasciai	15588	84ad:9e
+lasciammo	32349	84ad:9d
+lasciamo	2008	84ad:a3;84ad:b9;84ad:bf
+lascian		84ad:bd
+lasciando	3594	84ad:9c
+lasciano	4520	84ad:bd
+lasciar	2934	84ad:a8
+lasciare	660	84ad:a8
+lasciaron		84ad:a1
+lasciarono	19570	84ad:a1
+lasciasse	14169	84ad:b4
+lasciasser		84ad:b3
+lasciassero	31660	84ad:b3
+lasciassi	10568	84ad:b0;84ad:b2
+lasciassimo	28485	84ad:af
+lasciaste	35126	84ad:9f;84ad:b1
+lasciasti	45727	84ad:a0
+lasciata	2117	84ad:b6
+lasciate	1408	84ad:a4;84ad:b5;84ad:bb;84ad:c1
+lasciati	2463	84ad:b7
+lasciato	458	84ad:b8
+lasciava	9853	84ad:ae
+lasciavamo		84ad:a9
+lasciavan		84ad:ad
+lasciavano	23439	84ad:ad
+lasciavate		84ad:ab
+lasciavi	32734	84ad:ac
+lasciavo	23455	84ad:aa
+lascin		84ad:a6;84ad:c3
+lascino	19637	84ad:a6;84ad:c3
+lascio	1335	84ad:ba
+lasciti		50e5:26
+lascito	21050	50e5:27
+lasciva		163b:2
+lascive		163b:4
+lascivi		163b:3
+lascivia		8e71:44
+lascivie		8e71:45
+lascivissima		163b:7
+lascivissime		163b:8
+lascivissimi		163b:6
+lascivissimo		163b:5
+lascivo	45936	163b:1
+lasciò	10849	84ad:a2
+laser	5147	163c:b;50e6:49
+lassa		163d:2
+lassativa		163e:2
+lassative		163e:4
+lassativi	42552	163e:3;50e8:26
+lassativo	34546	163e:1;50e8:27
+lasse	21559	163d:4
+lassi		163d:3;50e7:26
+lassismi		50e9:26
+lassismo		50e9:27
+lassissima		163d:7
+lassissime		163d:8
+lassissimi		163d:6
+lassissimo		163d:5
+lassista		163f:1;163f:2
+lassiste		163f:4
+lassisti		163f:3
+lassitudine		50ea:44
+lassitudini		50ea:45
+lasso	19288	163d:1;50e7:27
+lassù	3290	2d27:28
+lastra	17674	50eb:44
+lastre	15093	50eb:45
+lastrica		84ae:a5;84ae:be
+lastricai		84ae:9e
+lastricammo		84ae:9d
+lastrican		84ae:bd
+lastricando		84ae:9c
+lastricano		84ae:bd
+lastricar		84ae:a8
+lastricare		84ae:a8
+lastricaron		84ae:a1
+lastricarono		84ae:a1
+lastricasse		84ae:b4
+lastricasser		84ae:b3
+lastricassero		84ae:b3
+lastricassi		84ae:b0;84ae:b2
+lastricassimo		84ae:af
+lastricaste		84ae:9f;84ae:b1
+lastricasti		84ae:a0
+lastricata		1640:2;84ae:b6
+lastricate		1640:4;84ae:a4;84ae:b5;84ae:bb
+lastricati		1640:3;84ae:b7
+lastricatissima		1640:7
+lastricatissime		1640:8
+lastricatissimi		1640:6
+lastricatissimo		1640:5
+lastricato		1640:1;84ae:b8
+lastricava		84ae:ae
+lastricavamo		84ae:a9
+lastricavan		84ae:ad
+lastricavano		84ae:ad
+lastricavate		84ae:ab
+lastricavi		84ae:ac
+lastricavo		84ae:aa
+lastricherai		84ae:99
+lastricheran		84ae:9a
+lastricheranno		84ae:9a
+lastricherebbe		84ae:95
+lastricherebber		84ae:94
+lastricherebbero		84ae:94
+lastricherei		84ae:91
+lastricheremmo		84ae:90
+lastricheremo		84ae:96
+lastrichereste		84ae:92
+lastricheresti		84ae:93
+lastricherete		84ae:98
+lastricherà		84ae:9b
+lastricherò		84ae:97
+lastrichi		84ae:a7;84ae:bc;84ae:c0;84ae:c2;84ae:c4
+lastrichiamo		84ae:a3;84ae:b9;84ae:bf
+lastrichiate		84ae:c1
+lastrichin		84ae:a6;84ae:c3
+lastrichino		84ae:a6;84ae:c3
+lastrico	25265	84ae:ba
+lastricò		84ae:a2
+lastrone		50ec:27
+lastroni		50ec:26
+lata		1641:2
+late	35190	1641:4
+latente	31176	1642:9
+latenti		1642:a
+latentissima		1642:7
+latentissime		1642:8
+latentissimi		1642:6
+latentissimo		1642:5
+laterale	13389	1643:9;50ee:27
+laterali	27576	1643:a;50ee:26
+lateralissima		1643:7
+lateralissime		1643:8
+lateralissimi		1643:6
+lateralissimo		1643:5
+lateralità		8f51:46
+lateralizza		84af:a5;84af:be
+lateralizzai		84af:9e
+lateralizzammo		84af:9d
+lateralizzan		84af:bd
+lateralizzando		84af:9c
+lateralizzano		84af:bd
+lateralizzar		84af:a8
+lateralizzare		84af:a8
+lateralizzaron		84af:a1
+lateralizzarono		84af:a1
+lateralizzasse		84af:b4
+lateralizzasser		84af:b3
+lateralizzassero		84af:b3
+lateralizzassi		84af:b0;84af:b2
+lateralizzassimo		84af:af
+lateralizzaste		84af:9f;84af:b1
+lateralizzasti		84af:a0
+lateralizzata		84af:b6
+lateralizzate		84af:a4;84af:b5;84af:bb
+lateralizzati		84af:b7
+lateralizzato		84af:b8
+lateralizzava		84af:ae
+lateralizzavamo		84af:a9
+lateralizzavan		84af:ad
+lateralizzavano		84af:ad
+lateralizzavate		84af:ab
+lateralizzavi		84af:ac
+lateralizzavo		84af:aa
+lateralizzazione		8f52:44
+lateralizzazioni		8f52:45
+lateralizzerai		84af:99
+lateralizzeran		84af:9a
+lateralizzeranno		84af:9a
+lateralizzerebbe		84af:95
+lateralizzerebber		84af:94
+lateralizzerebbero		84af:94
+lateralizzerei		84af:91
+lateralizzeremmo		84af:90
+lateralizzeremo		84af:96
+lateralizzereste		84af:92
+lateralizzeresti		84af:93
+lateralizzerete		84af:98
+lateralizzerà		84af:9b
+lateralizzerò		84af:97
+lateralizzi		84af:a7;84af:bc;84af:c0;84af:c2;84af:c4
+lateralizziamo		84af:a3;84af:b9;84af:bf
+lateralizziate		84af:c1
+lateralizzin		84af:c3
+lateralizzino		84af:a6;84af:c3
+lateralizzo		84af:ba
+lateralizzò		84af:a2
+lateralmente	47406	2d28:28
+lateranense		1644:9
+lateranensi		1644:a
+lati	6384	1641:3;50ed:26
+latifondi		50ef:26
+latifondismi		50f0:26
+latifondismo		50f0:27
+latifondista		50f1:27;50f1:44
+latifondiste		50f1:45
+latifondisti		50f1:26
+latifondo		50ef:27
+latina	17772	1645:2;50f2:44
+latine		1645:4;50f2:45
+latineggerai		84b1:99
+latineggeran		84b1:9a
+latineggeranno		84b1:9a
+latineggerebbe		84b1:95
+latineggerebber		84b1:94
+latineggerebbero		84b1:94
+latineggerei		84b1:91
+latineggeremmo		84b1:90
+latineggeremo		84b1:96
+latineggereste		84b1:92
+latineggeresti		84b1:93
+latineggerete		84b1:98
+latineggerà		84b1:9b
+latineggerò		84b1:97
+latineggi		84b1:a7;84b1:bc;84b1:c0;84b1:c2;84b1:c4
+latineggia		84b1:a5;84b1:be
+latineggiai		84b1:9e
+latineggiammo		84b1:9d
+latineggiamo		84b1:a3;84b1:b9;84b1:bf
+latineggian		84b1:bd
+latineggiando		84b1:9c
+latineggiano		84b1:bd
+latineggiante		1646:9
+latineggianti		1646:a
+latineggiantissima		1646:7
+latineggiantissime		1646:8
+latineggiantissimi		1646:6
+latineggiantissimo		1646:5
+latineggiar		84b1:a8
+latineggiare		84b1:a8
+latineggiaron		84b1:a1
+latineggiarono		84b1:a1
+latineggiasse		84b1:b4
+latineggiasser		84b1:b3
+latineggiassero		84b1:b3
+latineggiassi		84b1:b0;84b1:b2
+latineggiassimo		84b1:af
+latineggiaste		84b1:9f;84b1:b1
+latineggiasti		84b1:a0
+latineggiata		84b1:b6
+latineggiate		84b1:a4;84b1:b5;84b1:bb;84b1:c1
+latineggiati		84b1:b7
+latineggiato		84b1:b8
+latineggiava		84b1:ae
+latineggiavamo		84b1:a9
+latineggiavan		84b1:ad
+latineggiavano		84b1:ad
+latineggiavate		84b1:ab
+latineggiavi		84b1:ac
+latineggiavo		84b1:aa
+latineggin		84b1:a6;84b1:c3
+latineggino		84b1:a6;84b1:c3
+latineggio		84b1:ba
+latineggiò		84b1:a2
+latini	30013	1645:3;50f2:26
+latinismi		50f3:26
+latinismo		50f3:27
+latinissima		1645:7
+latinissime		1645:8
+latinissimi		1645:6
+latinissimo		1645:5
+latinista		50f4:27;50f4:44
+latiniste		50f4:45
+latinisti		50f4:26
+latinità		50f5:46
+latinizza		84b2:a5;84b2:be
+latinizzai		84b2:9e
+latinizzammo		84b2:9d
+latinizzan		84b2:bd
+latinizzando		84b2:9c
+latinizzano		84b2:bd
+latinizzar		84b2:a8
+latinizzare		84b2:a8
+latinizzaron		84b2:a1
+latinizzarono		84b2:a1
+latinizzasse		84b2:b4
+latinizzasser		84b2:b3
+latinizzassero		84b2:b3
+latinizzassi		84b2:b0;84b2:b2
+latinizzassimo		84b2:af
+latinizzaste		84b2:9f;84b2:b1
+latinizzasti		84b2:a0
+latinizzata		84b2:b6
+latinizzate		84b2:a4;84b2:b5;84b2:bb
+latinizzati		84b2:b7
+latinizzato		84b2:b8
+latinizzava		84b2:ae
+latinizzavamo		84b2:a9
+latinizzavan		84b2:ad
+latinizzavano		84b2:ad
+latinizzavate		84b2:ab
+latinizzavi		84b2:ac
+latinizzavo		84b2:aa
+latinizzazione		50f6:44
+latinizzazioni		50f6:45
+latinizzerai		84b2:99
+latinizzeran		84b2:9a
+latinizzeranno		84b2:9a
+latinizzerebbe		84b2:95
+latinizzerebber		84b2:94
+latinizzerebbero		84b2:94
+latinizzerei		84b2:91
+latinizzeremmo		84b2:90
+latinizzeremo		84b2:96
+latinizzereste		84b2:92
+latinizzeresti		84b2:93
+latinizzerete		84b2:98
+latinizzerà		84b2:9b
+latinizzerò		84b2:97
+latinizzi		84b2:a7;84b2:bc;84b2:c0;84b2:c2;84b2:c4
+latinizziamo		84b2:a3;84b2:b9;84b2:bf
+latinizziate		84b2:c1
+latinizzin		84b2:c3
+latinizzino		84b2:a6;84b2:c3
+latinizzo		84b2:ba
+latinizzò		84b2:a2
+latino	6643	1645:1;50f2:27
+latino-americana		1647:2;50f7:44
+latino-americane		1647:4;50f7:45
+latino-americani		1647:3;50f7:26
+latino-americano		1647:1;50f7:27
+latinoamericana		1648:2;50f8:44
+latinoamericane		1648:4;50f8:45
+latinoamericani		1648:3;50f8:26
+latinoamericano		1648:1;50f8:27
+latitante	22517	1649:9;50f9:27
+latitanti		1649:a;50f9:26
+latitantissima		1649:7
+latitantissime		1649:8
+latitantissimi		1649:6
+latitantissimo		1649:5
+latitudine	26348	50fa:44
+latitudini		50fa:45
+lato	1253	1641:1;50ed:27
+latra		84b3:a5;84b3:be
+latrai		84b3:9e
+latrammo		84b3:9d
+latran		84b3:bd
+latrando		84b3:9c
+latrano		84b3:bd
+latrar		84b3:a8
+latrare		84b3:a8
+latraron		84b3:a1
+latrarono		84b3:a1
+latrasse		84b3:b4
+latrasser		84b3:b3
+latrassero		84b3:b3
+latrassi		84b3:b0;84b3:b2
+latrassimo		84b3:af
+latraste		84b3:9f;84b3:b1
+latrasti		84b3:a0
+latrata		84b3:b6
+latrate		84b3:a4;84b3:b5;84b3:bb
+latrati		50fb:26;84b3:b7
+latrato		50fb:27;84b3:b8
+latrava		84b3:ae
+latravamo		84b3:a9
+latravan		84b3:ad
+latravano		84b3:ad
+latravate		84b3:ab
+latravi		84b3:ac
+latravo		84b3:aa
+latrerai		84b3:99
+latreran		84b3:9a
+latreranno		84b3:9a
+latrerebbe		84b3:95
+latrerebber		84b3:94
+latrerebbero		84b3:94
+latrerei		84b3:91
+latreremmo		84b3:90
+latreremo		84b3:96
+latrereste		84b3:92
+latreresti		84b3:93
+latrerete		84b3:98
+latrerà		84b3:9b
+latrerò		84b3:97
+latri		84b3:a7;84b3:bc;84b3:c0;84b3:c2;84b3:c4
+latriamo		84b3:a3;84b3:b9;84b3:bf
+latriate		84b3:c1
+latrin		84b3:c3
+latrina	27863	50fc:44
+latrine	43692	50fc:45
+latrino		84b3:a6;84b3:c3
+latro		84b3:ba
+latrò		84b3:a2
+latta	16038	50fd:44
+lattante		164a:9;50ff:16
+lattanti		164a:a;50ff:15
+lattazione		5100:44
+lattazioni		5100:45
+latte	1748	50fd:45;50fe:27
+lattea	21187	164b:2
+lattee		164b:4
+lattei		164b:3
+latteissima		164b:7
+latteissime		164b:8
+latteissimi		164b:6
+latteissimo		164b:5
+latteo		164b:1
+latti		50fe:26
+lattica		164c:2
+lattiche		164c:4
+lattici		164c:3
+latticini	25555	5101:26
+latticino		5101:27
+latticissima		164c:7
+latticissime		164c:8
+latticissimi		164c:6
+latticissimo		164c:5
+lattico		164c:1
+lattiera		164d:2
+lattiere		164d:4
+lattieri		164d:3
+lattierissima		164d:7
+lattierissime		164d:8
+lattierissimi		164d:6
+lattierissimo		164d:5
+lattiero		164d:1
+lattiero-caseari		164e:3
+lattiero-casearia		164e:2
+lattiero-casearie		164e:4
+lattiero-caseario		164e:1
+lattiginosa		164f:2
+lattiginose		164f:4
+lattiginosi		164f:3
+lattiginosissima		164f:7
+lattiginosissime		164f:8
+lattiginosissimi		164f:6
+lattiginosissimo		164f:5
+lattiginoso		164f:1
+lattina	10666	5102:44
+lattine	15097	5102:45
+lattosi		5103:26
+lattosio	27037	5103:27
+lattuga	18426	5104:44
+lattughe		5104:45
+lauda	43910	8e8d:44
+laude		5105:44;8e8d:45
+laudi		5105:45
+launedda		5106:44
+launedde		5106:45
+laurea	5183	5107:44;84b4:a5;84b4:be
+laureai		84b4:9e
+laureammo		84b4:9d
+laurean		84b4:bd
+laureanda		1650:2
+laureande		1650:4
+laureandi		1650:3;5108:26
+laureandissima		1650:7
+laureandissime		1650:8
+laureandissimi		1650:6
+laureandissimo		1650:5
+laureando		1650:1;5108:27;84b4:9c
+laureano		84b4:bd
+laurear		84b4:a8
+laureare		84b4:a8
+laurearon		84b4:a1
+laurearono		84b4:a1
+laureasse		84b4:b4
+laureasser		84b4:b3
+laureassero		84b4:b3
+laureassi		84b4:b0;84b4:b2
+laureassimo		84b4:af
+laureaste		84b4:9f;84b4:b1
+laureasti		84b4:a0
+laureata	13109	1651:2;5109:44;84b4:b6
+laureate		1651:4;5109:45;84b4:a4;84b4:b5;84b4:bb
+laureati	23745	1651:3;5109:26;84b4:b7
+laureatissima		1651:7
+laureatissime		1651:8
+laureatissimi		1651:6
+laureatissimo		1651:5
+laureato	8975	1651:1;5109:27;84b4:b8
+laureava		84b4:ae
+laureavamo		84b4:a9
+laureavan		84b4:ad
+laureavano		84b4:ad
+laureavate		84b4:ab
+laureavi		84b4:ac
+laureavo		84b4:aa
+lauree	31443	5107:45
+laureerai		84b4:99
+laureeran		84b4:9a
+laureeranno		84b4:9a
+laureerebbe		84b4:95
+laureerebber		84b4:94
+laureerebbero		84b4:94
+laureerei		84b4:91
+laureeremmo		84b4:90
+laureeremo		84b4:96
+laureereste		84b4:92
+laureeresti		84b4:93
+laureerete		84b4:98
+laureerà		84b4:9b
+laureerò		84b4:97
+laurei		84b4:a7;84b4:bc;84b4:c0;84b4:c2;84b4:c4
+laureiamo		84b4:a3;84b4:b9;84b4:bf
+laureiate		84b4:c1
+laurein		84b4:c3
+laureino		84b4:a6;84b4:c3
+laurenzio		510a:27
+laureo		84b4:ba
+laureò		84b4:a2
+lauta		1652:2
+laute		1652:4
+lauti		1652:3
+lautissima		1652:7
+lautissime		1652:8
+lautissimi		1652:6
+lautissimo		1652:5
+lauto		1652:1
+lava	7851	510b:44;84b5:a5;84b5:be
+lavabi		510c:26
+lavabiancheria		510d:46
+lavabo		510c:27
+lavagna	10545	510e:44
+lavagne		510e:45
+lavai		84b5:9e
+lavammo		84b5:9d
+lavan		84b5:bd
+lavanda	13630	510f:44
+lavandai		5110:26
+lavandaio		5110:27
+lavande		510f:45
+lavanderia	6071	5111:44
+lavanderie	40224	5111:45
+lavandini		5112:26
+lavandino	8800	5112:27
+lavando	20519	84b5:9c
+lavano	30507	84b5:bd
+lavar		84b5:a8
+lavare	5300	84b5:a8
+lavaron		84b5:a1
+lavarono		84b5:a1
+lavasse		84b5:b4
+lavasser		84b5:b3
+lavassero		84b5:b3
+lavassi		84b5:b0;84b5:b2
+lavassimo		84b5:af
+lavaste		84b5:9f;84b5:b1
+lavasti		84b5:a0
+lavastoviglie	17332	5113:46
+lavata	12764	84b5:b6
+lavate	26644	84b5:a4;84b5:b5;84b5:bb
+lavati	11677	84b5:b7
+lavativi		5114:26
+lavativo		5114:27
+lavato	8472	84b5:b8
+lavatoi		5115:26
+lavatoio		5115:27
+lavatrice	10630	5116:44
+lavatrici	42449	5116:45
+lavava	44785	84b5:ae
+lavavamo		84b5:a9
+lavavan		84b5:ad
+lavavano		84b5:ad
+lavavate		84b5:ab
+lavavi		84b5:ac
+lavavo	45147	84b5:aa
+lave		510b:45
+lavelli		5117:26
+lavello	26546	5117:27
+laverai		84b5:99
+laveran		84b5:9a
+laveranno		84b5:9a
+laverebbe		84b5:95
+laverebber		84b5:94
+laverebbero		84b5:94
+laverei		84b5:91
+laveremmo		84b5:90
+laveremo		84b5:96
+lavereste		84b5:92
+laveresti		84b5:93
+laverete		84b5:98
+laverà		84b5:9b
+laverò	39068	84b5:97
+lavi	14168	84b5:a7;84b5:bc;84b5:c0;84b5:c2;84b5:c4
+laviamo	33705	84b5:a3;84b5:b9;84b5:bf
+laviate		84b5:c1
+lavica		1653:2
+laviche		1653:4
+lavici		1653:3
+lavicissima		1653:7
+lavicissime		1653:8
+lavicissimi		1653:6
+lavicissimo		1653:5
+lavico		1653:1
+lavin		84b5:c3
+lavino		84b5:a6;84b5:c3
+lavo	11717	84b5:ba
+lavora	1039	84b6:a5;84b6:be
+lavorai	49399	84b6:9e
+lavorammo		84b6:9d
+lavoran		84b6:bd
+lavorando	1094	84b6:9c
+lavorano	3589	84b6:bd
+lavorante		1654:9;5119:16
+lavoranti		1654:a;5119:15
+lavorantissima		1654:7
+lavorantissime		1654:8
+lavorantissimi		1654:6
+lavorantissimo		1654:5
+lavorar		84b6:a8
+lavorare	556	84b6:a8
+lavoraron		84b6:a1
+lavorarono		84b6:a1
+lavorasse	16195	84b6:b4
+lavorasser		84b6:b3
+lavorassero	45767	84b6:b3
+lavorassi	16077	84b6:b0;84b6:b2
+lavorassimo	38452	84b6:af
+lavoraste		84b6:9f;84b6:b1
+lavorasti		84b6:a0
+lavorata		1655:2;84b6:b6
+lavorate	8058	1655:4;84b6:a4;84b6:b5;84b6:bb
+lavorati		1655:3;84b6:b7
+lavoratissima		1655:7
+lavoratissime		1655:8
+lavoratissimi		1655:6
+lavoratissimo		1655:5
+lavorativa	18449	1656:2
+lavorative	29948	1656:4
+lavorativi	36528	1656:3
+lavorativissima		1656:7
+lavorativissime		1656:8
+lavorativissimi		1656:6
+lavorativissimo		1656:5
+lavorativo	19866	1656:1
+lavorato	1261	1655:1;84b6:b8
+lavoratore	11119	511a:27
+lavoratori	5881	511a:26
+lavoratrice	23028	511a:44
+lavoratrici	45217	511a:45
+lavorava	2447	84b6:ae
+lavoravamo	14745	84b6:a9
+lavoravan		84b6:ad
+lavoravano	11178	84b6:ad
+lavoravate	36957	84b6:ab
+lavoravi	12404	84b6:ac
+lavoravo	5371	84b6:aa
+lavorazione	24945	511b:44
+lavorazioni		511b:45
+lavorerai	13484	84b6:99
+lavoreran		84b6:9a
+lavoreranno	32318	84b6:9a
+lavorerebbe		84b6:95
+lavorerebber		84b6:94
+lavorerebbero		84b6:94
+lavorerei	32721	84b6:91
+lavoreremmo		84b6:90
+lavoreremo	10829	84b6:96
+lavorereste		84b6:92
+lavoreresti	49364	84b6:93
+lavorerete	26356	84b6:98
+lavorerà	21043	84b6:9b
+lavorerò	13414	84b6:97
+lavoretti	15772	511c:26
+lavoretto	8270	511c:27
+lavori	1132	5118:26;511d:26;84b6:a7;84b6:bc;84b6:c0;84b6:c2;84b6:c4
+lavoriamo	3644	84b6:a3;84b6:b9;84b6:bf
+lavoriate	41052	84b6:c1
+lavorin		84b6:c3
+lavorino	28491	84b6:a6;84b6:c3
+lavorio		511d:27
+lavoro	151	5118:27;84b6:ba
+lavorìi		511e:26
+lavorìo		511e:27
+lavorò	35825	84b6:a2
+lavò		84b5:a2
+laziale		1657:9;511f:27
+laziali		1657:a;511f:26
+lazialissima		1657:7
+lazialissime		1657:8
+lazialissimi		1657:6
+lazialissimo		1657:5
+lazza		1658:2
+lazzaretti		5121:26
+lazzaretto		5121:27
+lazzarone		5122:27
+lazzaroni		5122:26
+lazze		1658:4
+lazzi		1658:3;5120:26
+lazzissima		1658:7
+lazzissime		1658:8
+lazzissimi		1658:6
+lazzissimo		1658:5
+lazzo		1658:1;5120:27
+le	24	2fdc:38;7c1d:65;7c30:63;7c30:65;7c32:63
+leader	2842	5123:48
+leaderini		5124:26
+leaderino		5124:27
+leadership	17916	5125:46
+leak		5126:44
+leaks		5126:45
+leale	6187	1659:9
+leali	16942	1659:a
+lealissima		1659:7
+lealissime		1659:8
+lealissimi		1659:6
+lealissimo		1659:5
+lealmente	32400	2d29:28
+lealtà	8399	5127:46
+lebbrosa		165a:2
+lebbrose		165a:4
+lebbrosi	35709	165a:3
+lebbrosissima		165a:7
+lebbrosissime		165a:8
+lebbrosissimi		165a:6
+lebbrosissimo		165a:5
+lebbroso	31828	165a:1
+lecca	11280	84b9:a5;84b9:be
+leccai		84b9:9e
+leccammo		84b9:9d
+leccan		84b9:bd
+leccando	30441	84b9:9c
+leccano		84b9:bd
+leccar		84b9:a8
+leccare	12316	84b9:a8
+leccaron		84b9:a1
+leccarono		84b9:a1
+leccasse		84b9:b4
+leccasser		84b9:b3
+leccassero		84b9:b3
+leccassi		84b9:b0;84b9:b2
+leccassimo		84b9:af
+leccaste		84b9:9f;84b9:b1
+leccasti		84b9:a0
+leccata	36650	84b9:b6
+leccatamente		2d2a:28
+leccate		84b9:a4;84b9:b5;84b9:bb
+leccati		84b9:b7
+leccatina		5128:44
+leccatine		5128:45
+leccato	23521	84b9:b8
+leccava		84b9:ae
+leccavamo		84b9:a9
+leccavan		84b9:ad
+leccavano		84b9:ad
+leccavate		84b9:ab
+leccavi		84b9:ac
+leccavo		84b9:aa
+leccese		5129:16
+leccesi		5129:15
+leccherai		84b9:99
+leccheran		84b9:9a
+leccheranno		84b9:9a
+leccherebbe		84b9:95
+leccherebber		84b9:94
+leccherebbero		84b9:94
+leccherei		84b9:91
+leccheremmo		84b9:90
+leccheremo		84b9:96
+lecchereste		84b9:92
+leccheresti		84b9:93
+leccherete		84b9:98
+leccherà		84b9:9b
+leccherò		84b9:97
+lecchese		512a:16
+lecchesi		512a:15
+lecchi	28936	84b9:a7;84b9:bc;84b9:c0;84b9:c2;84b9:c4
+lecchiamo		84b9:a3;84b9:b9;84b9:bf
+lecchiate		84b9:c1
+lecchin		84b9:a6;84b9:c3
+lecchino	46570	84b9:a6;84b9:c3
+lecci		512b:26
+leccio		512b:27
+lecco	43926	84b9:ba
+leccò		84b9:a2
+lecita		165b:2
+lecitamente		2d2b:28
+lecite		165b:4
+leciti		165b:3
+lecitissima		165b:7
+lecitissime		165b:8
+lecitissimi		165b:6
+lecitissimo		165b:5
+lecito	22738	165b:1
+led	26386	512c:46;512c:47
+leda	15519	84b8:a7;84b8:c0;84b8:c2;84b8:c4
+ledan		84b8:a6;84b8:c3
+ledano		84b8:a6;84b8:c3
+lede		84b8:be
+ledemmo		84b8:9d
+ledendo		84b8:9c
+leder		84b8:a8
+lederai		84b8:99
+lederan		84b8:9a
+lederanno		84b8:9a
+ledere		84b8:a8
+lederebbe		84b8:95
+lederebber		84b8:94
+lederebbero		84b8:94
+lederei		84b8:91
+lederemmo		84b8:90
+lederemo		84b8:96
+ledereste		84b8:92
+lederesti		84b8:93
+lederete		84b8:98
+lederà		84b8:9b
+lederò		84b8:97
+ledesse		84b8:b4
+ledesser		84b8:b3
+ledessero		84b8:b3
+ledessi		84b8:b0;84b8:b2
+ledessimo		84b8:af
+ledeste		84b8:9f;84b8:b1
+ledesti		84b8:a0
+ledete		84b8:a4;84b8:bb
+ledeva		84b8:ae
+ledevamo		84b8:a9
+ledevan		84b8:ad
+ledevano		84b8:ad
+ledevate		84b8:ab
+ledevi		84b8:ac
+ledevo		84b8:aa
+ledi		84b8:a5;84b8:bc
+lediamo		84b8:a3;84b8:b9;84b8:bf
+lediate		84b8:c1
+ledo		84b8:ba
+ledon		84b8:bd
+ledono		84b8:bd
+lega	4851	512d:44;84ba:a5;84ba:be
+legacci		512e:26
+legaccio		512e:27
+legai		84ba:9e
+legale	1622	165c:9;512f:27
+legali	5166	165c:a;512f:26
+legalismi		5130:26
+legalismo		5130:27
+legalissima		165c:7
+legalissime		165c:8
+legalissimi		165c:6
+legalissimo		165c:5
+legalista		165d:1;165d:2;5131:27;5131:44
+legaliste		165d:4;5131:45
+legalisti		165d:3;5131:26
+legalistica		165e:2
+legalistiche		165e:4
+legalistici		165e:3
+legalistico		165e:1
+legalitari		165f:3
+legalitaria		165f:2
+legalitarie		165f:4
+legalitario		165f:1
+legalità	38534	5132:46
+legalizza		84bb:a5;84bb:be
+legalizzai		84bb:9e
+legalizzammo		84bb:9d
+legalizzan		84bb:bd
+legalizzando		84bb:9c
+legalizzano		84bb:bd
+legalizzar		84bb:a8
+legalizzare		84bb:a8
+legalizzaron		84bb:a1
+legalizzarono		84bb:a1
+legalizzasse		84bb:b4
+legalizzasser		84bb:b3
+legalizzassero		84bb:b3
+legalizzassi		84bb:b0;84bb:b2
+legalizzassimo		84bb:af
+legalizzaste		84bb:9f;84bb:b1
+legalizzasti		84bb:a0
+legalizzata		84bb:b6
+legalizzate		84bb:a4;84bb:b5;84bb:bb
+legalizzati		84bb:b7
+legalizzato		84bb:b8
+legalizzava		84bb:ae
+legalizzavamo		84bb:a9
+legalizzavan		84bb:ad
+legalizzavano		84bb:ad
+legalizzavate		84bb:ab
+legalizzavi		84bb:ac
+legalizzavo		84bb:aa
+legalizzazione		5133:44
+legalizzazioni		5133:45
+legalizzerai		84bb:99
+legalizzeran		84bb:9a
+legalizzeranno		84bb:9a
+legalizzerebbe		84bb:95
+legalizzerebber		84bb:94
+legalizzerebbero		84bb:94
+legalizzerei		84bb:91
+legalizzeremmo		84bb:90
+legalizzeremo		84bb:96
+legalizzereste		84bb:92
+legalizzeresti		84bb:93
+legalizzerete		84bb:98
+legalizzerà		84bb:9b
+legalizzerò		84bb:97
+legalizzi		84bb:a7;84bb:bc;84bb:c0;84bb:c2;84bb:c4
+legalizziamo		84bb:a3;84bb:b9;84bb:bf
+legalizziate		84bb:c1
+legalizzin		84bb:c3
+legalizzino		84bb:a6;84bb:c3
+legalizzo		84bb:ba
+legalizzò		84bb:a2
+legalmente	6969	2d2c:28
+legame	2821	5134:27
+legamenti	38540	5135:26
+legamento	39723	5135:27
+legami	6212	5134:26
+legammo		84ba:9d
+legan		84ba:bd
+legando	29114	84ba:9c
+legano	26160	84ba:bd
+legar		84ba:a8
+legare	8146	1660:9;84ba:a8
+legari		1660:a
+legaron		84ba:a1
+legarono		84ba:a1
+legasse		84ba:b4
+legasser		84ba:b3
+legassero		84ba:b3
+legassi		84ba:b0;84ba:b2
+legassimo		84ba:af
+legaste		84ba:9f;84ba:b1
+legasti		84ba:a0
+legata	5604	1661:2;84ba:b6
+legatari		8fe7:26
+legataria		8fe7:44
+legatarie		8fe7:45
+legatario		8fe7:27
+legate	7030	1661:4;84ba:a4;84ba:b5;84ba:bb
+legati	5574	1661:3;84ba:b7;8fe8:26
+legatissima		1661:7
+legatissime		1661:8
+legatissimi		1661:6
+legatissimo		1661:5
+legato	3144	1661:1;84ba:b8;8fe8:27
+legatura	38127	5136:44
+legature		5136:45
+legava	44969	84ba:ae
+legavamo		84ba:a9
+legavan		84ba:ad
+legavano		84ba:ad
+legavate		84ba:ab
+legavi		84ba:ac
+legavo		84ba:aa
+legazione		5137:44
+legazioni		5137:45
+legenda		5138:44
+legende		5138:45
+legga	7810	84b7:a7;84b7:c0;84b7:c2;84b7:c4
+leggan		84b7:a6;84b7:c3
+leggano		84b7:a6;84b7:c3
+legge	895	5139:44;84b7:be
+leggemmo		84b7:9d
+leggenda	3787	513a:44
+leggendari	42768	1662:3
+leggendaria	21266	1662:2
+leggendarie	46688	1662:4
+leggendario	14248	1662:1
+leggende	11126	513a:45
+leggendo	4710	84b7:9c
+legger		84b7:a8
+leggera	5038	1663:2
+leggerai	24259	84b7:99
+leggeran		84b7:9a
+leggeranno	40051	84b7:9a
+leggere	1276	1663:4;1664:9;84b7:a8
+leggerebbe		84b7:95
+leggerebber		84b7:94
+leggerebbero		84b7:94
+leggerei		84b7:91
+leggeremmo		84b7:90
+leggeremo	39358	84b7:96
+leggereste		84b7:92
+leggeresti		84b7:93
+leggerete	49435	84b7:98
+leggeri	15906	1663:3;1664:a
+leggerina		1665:2
+leggerine		1665:4
+leggerini		1665:3
+leggerinissima		1665:7
+leggerinissime		1665:8
+leggerinissimi		1665:6
+leggerinissimo		1665:5
+leggerino		1665:1
+leggerissima		1663:7
+leggerissime		1663:8
+leggerissimi		1663:6
+leggerissimo		1663:5
+leggermente	5955	2d2d:28
+leggero	4969	1663:1
+leggerà	26929	84b7:9b
+leggerò	19386	84b7:97
+leggesse	30129	84b7:b4
+leggesser		84b7:b3
+leggessero		84b7:b3
+leggessi	27005	84b7:b0;84b7:b2
+leggessimo		84b7:af
+leggeste		84b7:9f;84b7:b1
+leggesti		84b7:a0
+leggete	13567	84b7:a4;84b7:bb
+leggeva	16743	84b7:ae
+leggevamo		84b7:a9
+leggevan		84b7:ad
+leggevano		84b7:ad
+leggevate		84b7:ab
+leggevi	45141	84b7:ac
+leggevo	17747	84b7:aa
+leggi	1983	5139:45;84b7:a5;84b7:bc
+leggiadra		1666:2
+leggiadre		1666:4
+leggiadri		1666:3
+leggiadrissima		1666:7
+leggiadrissime		1666:8
+leggiadrissimi		1666:6
+leggiadrissimo		1666:5
+leggiadro		1666:1
+leggiamo	19830	84b7:a3;84b7:b9;84b7:bf
+leggiate		84b7:c1
+leggibile	48953	1667:9
+leggibili		1667:a
+leggibilissima		1667:7
+leggibilissime		1667:8
+leggibilissimi		1667:6
+leggibilissimo		1667:5
+leggibilità		513c:46
+leggii		513b:26
+leggio		513b:27
+leggo	4844	84b7:ba
+leggon		84b7:bd
+leggono	16636	84b7:bd
+leghe	28596	512d:45
+legherai		84ba:99
+legheran		84ba:9a
+legheranno		84ba:9a
+legherebbe		84ba:95
+legherebber		84ba:94
+legherebbero		84ba:94
+legherei		84ba:91
+legheremmo		84ba:90
+legheremo		84ba:96
+leghereste		84ba:92
+legheresti		84ba:93
+legherete		84ba:98
+legherà		84ba:9b
+legherò		84ba:97
+leghi	24664	84ba:a7;84ba:bc;84ba:c0;84ba:c2;84ba:c4
+leghiamo	32269	84ba:a3;84ba:b9;84ba:bf
+leghiate		84ba:c1
+leghin		84ba:a6;84ba:c3
+leghino		84ba:a6;84ba:c3
+leghismi		513d:26
+leghismo		513d:27
+leghista		1668:1;1668:2;513e:27;513e:44
+leghiste		1668:4;513e:45
+leghisti		1668:3;513e:26
+legifera		84bc:a5;84bc:be
+legiferai		84bc:9e
+legiferammo		84bc:9d
+legiferan		84bc:bd
+legiferando		84bc:9c
+legiferano		84bc:bd
+legiferar		84bc:a8
+legiferare		84bc:a8
+legiferaron		84bc:a1
+legiferarono		84bc:a1
+legiferasse		84bc:b4
+legiferasser		84bc:b3
+legiferassero		84bc:b3
+legiferassi		84bc:b0;84bc:b2
+legiferassimo		84bc:af
+legiferaste		84bc:9f;84bc:b1
+legiferasti		84bc:a0
+legiferata		84bc:b6
+legiferate		84bc:a4;84bc:b5;84bc:bb
+legiferati		84bc:b7
+legiferato		84bc:b8
+legiferava		84bc:ae
+legiferavamo		84bc:a9
+legiferavan		84bc:ad
+legiferavano		84bc:ad
+legiferavate		84bc:ab
+legiferavi		84bc:ac
+legiferavo		84bc:aa
+legifererai		84bc:99
+legifereran		84bc:9a
+legifereranno		84bc:9a
+legifererebbe		84bc:95
+legifererebber		84bc:94
+legifererebbero		84bc:94
+legifererei		84bc:91
+legifereremmo		84bc:90
+legifereremo		84bc:96
+legiferereste		84bc:92
+legifereresti		84bc:93
+legifererete		84bc:98
+legifererà		84bc:9b
+legifererò		84bc:97
+legiferi		84bc:a7;84bc:bc;84bc:c0;84bc:c2;84bc:c4
+legiferiamo		84bc:a3;84bc:b9;84bc:bf
+legiferiate		84bc:c1
+legiferin		84bc:c3
+legiferino		84bc:a6;84bc:c3
+legifero		84bc:ba
+legiferò		84bc:a2
+legionari		1669:3;5140:26
+legionaria		1669:2
+legionarie		1669:4
+legionario		1669:1;5140:27
+legione	14846	513f:44
+legioni	24655	513f:45
+legislativa		166b:2
+legislative		166b:4
+legislativi		166b:3
+legislativissima		166b:7
+legislativissime		166b:8
+legislativissimi		166b:6
+legislativissimo		166b:5
+legislativo	47304	166b:1
+legislatore		166a:1;5141:27
+legislatori		166a:3;5141:26
+legislatrice		166a:2;5141:44
+legislatrici		166a:4;5141:45
+legislatura		5142:44
+legislature		5142:45
+legislazione	35430	5143:44
+legislazioni		5143:45
+legismi		8cda:26
+legismo		8cda:27
+legista		8cdb:27;8cdb:44;8ce2:1;8ce2:2
+legiste		8cdb:45;8ce2:4
+legisti		8cdb:26;8ce2:3
+legittima	6987	166c:2;84bd:a5;84bd:be
+legittimai		84bd:9e
+legittimamente	45230	2d2e:28
+legittimammo		84bd:9d
+legittiman		84bd:bd
+legittimando		84bd:9c
+legittimano		84bd:bd
+legittimar		84bd:a8
+legittimare		84bd:a8
+legittimaron		84bd:a1
+legittimarono		84bd:a1
+legittimasse		84bd:b4
+legittimasser		84bd:b3
+legittimassero		84bd:b3
+legittimassi		84bd:b0;84bd:b2
+legittimassimo		84bd:af
+legittimaste		84bd:9f;84bd:b1
+legittimasti		84bd:a0
+legittimata		84bd:b6
+legittimate		84bd:a4;84bd:b5;84bd:bb
+legittimati		84bd:b7
+legittimato		84bd:b8
+legittimava		84bd:ae
+legittimavamo		84bd:a9
+legittimavan		84bd:ad
+legittimavano		84bd:ad
+legittimavate		84bd:ab
+legittimavi		84bd:ac
+legittimavo		84bd:aa
+legittimazione		5144:44
+legittimazioni		5144:45
+legittime	42326	166c:4
+legittimerai		84bd:99
+legittimeran		84bd:9a
+legittimeranno		84bd:9a
+legittimerebbe		84bd:95
+legittimerebber		84bd:94
+legittimerebbero		84bd:94
+legittimerei		84bd:91
+legittimeremmo		84bd:90
+legittimeremo		84bd:96
+legittimereste		84bd:92
+legittimeresti		84bd:93
+legittimerete		84bd:98
+legittimerà		84bd:9b
+legittimerò		84bd:97
+legittimi	28161	166c:3;84bd:a7;84bd:bc;84bd:c0;84bd:c2;84bd:c4
+legittimiamo		84bd:a3;84bd:b9;84bd:bf
+legittimiate		84bd:c1
+legittimin		84bd:c3
+legittimino		84bd:a6;84bd:c3
+legittimismi		5145:26
+legittimismo		5145:27
+legittimissima		166c:7
+legittimissime		166c:8
+legittimissimi		166c:6
+legittimissimo		166c:5
+legittimista		166d:1;166d:2;5146:27;5146:44
+legittimiste		166d:4;5146:45
+legittimisti		166d:3;5146:26
+legittimità		5147:46
+legittimo	9554	166c:1;84bd:ba
+legittimò		84bd:a2
+legna	7760	5148:44;8dc5:a5;8dc5:be
+legnai		8dc5:9e
+legname	21885	514a:27
+legnami		514a:26
+legnammo		8dc5:9d
+legnan		8dc5:bd
+legnando		8dc5:9c
+legnano		8dc5:bd
+legnar		8dc5:a8
+legnare		8dc5:a8
+legnaron		8dc5:a1
+legnarono		8dc5:a1
+legnasse		8dc5:b4
+legnasser		8dc5:b3
+legnassero		8dc5:b3
+legnassi		8dc5:b0;8dc5:b2
+legnassimo		8dc5:af
+legnaste		8dc5:9f;8dc5:b1
+legnasti		8dc5:a0
+legnata		8dc5:b6;8f19:44
+legnate		8dc5:a4;8dc5:b5;8dc5:bb;8f19:45
+legnati		8dc5:b7
+legnato		8dc5:b8
+legnava		8dc5:ae
+legnavamo		8dc5:a9
+legnavan		8dc5:ad
+legnavano		8dc5:ad
+legnavate		8dc5:ab
+legnavi		8dc5:ac
+legnavo		8dc5:aa
+legne		5148:45
+legnerai		8dc5:99
+legneran		8dc5:9a
+legneranno		8dc5:9a
+legnerebbe		8dc5:95
+legnerebber		8dc5:94
+legnerebbero		8dc5:94
+legnerei		8dc5:91
+legneremmo		8dc5:90
+legneremo		8dc5:96
+legnereste		8dc5:92
+legneresti		8dc5:93
+legnerete		8dc5:98
+legnerà		8dc5:9b
+legnerò		8dc5:97
+legni		5149:26;8dc5:a7;8dc5:bc;8dc5:c0;8dc5:c2;8dc5:c4
+legniamo		8dc5:a3;8dc5:b9;8dc5:bf
+legniate		8dc5:c1
+legnin		8dc5:c3
+legnino		8dc5:a6;8dc5:c3
+legno	3193	5149:27;8dc5:ba
+legnosa		166e:2
+legnose		166e:4
+legnosi		166e:3
+legnoso		166e:1
+legnò		8dc5:a2
+lego	13339	84ba:ba
+legume		514b:27
+legumi		514b:26
+leguminosa		166f:2;514c:44
+leguminose		166f:4;514c:45
+leguminosi		166f:3
+leguminoso		166f:1
+legò		84ba:a2
+lehendakari		514d:48
+lei	56	7c1a:5e;7c1b:60
+leitmotiv		514e:49
+lembi		514f:26
+lembo	41538	514f:27
+lemma		5150:27
+lemmi		5150:26
+lena	6243	1670:2
+lene		1670:4
+lenendo		84be:9c
+leni	38588	1670:3
+leniamo		84be:a3;84be:b9;84be:bf
+leniate		84be:c1
+lenii		84be:9e
+lenimmo		84be:9d
+leninismi		5151:26
+leninismo		5151:27
+leninista		1671:1;1671:2;5152:27;5152:44
+leniniste		1671:4;5152:45
+leninisti		1671:3;5152:26
+lenir		84be:a8
+lenirai		84be:99
+leniran		84be:9a
+leniranno		84be:9a
+lenire	47006	84be:a8
+lenirebbe		84be:95
+lenirebber		84be:94
+lenirebbero		84be:94
+lenirei		84be:91
+leniremmo		84be:90
+leniremo		84be:96
+lenireste		84be:92
+leniresti		84be:93
+lenirete		84be:98
+leniron		84be:a1
+lenirono		84be:a1
+lenirà		84be:9b
+lenirò		84be:97
+lenisca		84be:a7;84be:c0;84be:c2;84be:c4
+leniscan		84be:a6;84be:c3
+leniscano		84be:a6;84be:c3
+lenisce		84be:be
+lenisci		84be:a5;84be:bc
+lenisco		84be:ba
+leniscon		84be:bd
+leniscono		84be:bd
+lenisse		84be:b4
+lenisser		84be:b3
+lenissero		84be:b3
+lenissi		84be:b0;84be:b2
+lenissima		1670:7
+lenissime		1670:8
+lenissimi		1670:6
+lenissimo		1670:5;84be:af
+leniste		84be:9f;84be:b1
+lenisti		84be:a0
+lenita		84be:b6
+lenite		84be:a4;84be:b5;84be:bb
+leniti		84be:b7
+lenito		84be:b8
+leniva		84be:ae
+lenivamo		84be:a9
+lenivan		84be:ad
+lenivano		84be:ad
+lenivate		84be:ab
+lenivi		84be:ac
+lenivo		84be:aa
+lenizione		5153:44
+lenizioni		5153:45
+leno	39958	1670:1
+lenone		5154:27
+lenoni		5154:26
+lenta	8280	1672:2
+lentamente	2623	2d2f:28
+lente	11743	1672:4;5155:44
+lenti	7583	1672:3;5155:45;5156:26
+lenticchia		5157:44
+lenticchie	37193	5157:45
+lenticolare		1673:9
+lenticolari		1673:a
+lenticolarissima		1673:7
+lenticolarissime		1673:8
+lenticolarissimi		1673:6
+lenticolarissimo		1673:5
+lentiggine		5158:44
+lentiggini	26752	5158:45
+lentigginosa		1674:2
+lentigginose		1674:4
+lentigginosi		1674:3
+lentigginosissima		1674:7
+lentigginosissime		1674:8
+lentigginosissimi		1674:6
+lentigginosissimo		1674:5
+lentigginoso		1674:1
+lentischi		5159:26
+lentisco		5159:27
+lentissima		1672:7
+lentissime		1672:8
+lentissimi		1672:6
+lentissimo		1672:5
+lento	5004	1672:1;2d30:28;5156:27
+lenzuola	5993	515a:45
+lenzuoli		515a:26
+lenzuolo	15716	515a:27
+lenì		84be:a2
+leoncavallini		515c:26
+leoncavallino		515c:27
+leoncini		515d:26
+leoncino		515d:27
+leone	4230	515b:27
+leonese		1675:9;515e:16
+leonesi		1675:a;515e:15
+leonessa	35477	515b:44
+leonesse		515b:45
+leoni	8799	515b:26
+leopardata		1676:2
+leopardate		1676:4
+leopardati		1676:3
+leopardatissima		1676:7
+leopardatissime		1676:8
+leopardatissimi		1676:6
+leopardatissimo		1676:5
+leopardato		1676:1
+leopardi	35556	515f:26
+leopardo	19037	515f:27
+lepenista		1677:1;1677:2
+lepeniste		1677:4
+lepenisti		1677:3
+lepidotteri		5160:26
+lepidottero		5160:27
+lepre	20650	5161:44
+lepri	47282	5161:45
+leptone		8d70:27
+leptoni		8d70:26
+lercerai		84bf:99
+lerceran		84bf:9a
+lerceranno		84bf:9a
+lercerebbe		84bf:95
+lercerebber		84bf:94
+lercerebbero		84bf:94
+lercerei		84bf:91
+lerceremmo		84bf:90
+lerceremo		84bf:96
+lercereste		84bf:92
+lerceresti		84bf:93
+lercerete		84bf:98
+lercerà		84bf:9b
+lercerò		84bf:97
+lerci		1678:3;84bf:a7;84bf:bc;84bf:c0;84bf:c2;84bf:c4
+lercia		1678:2;84bf:a5;84bf:be
+lerciai		84bf:9e
+lerciammo		84bf:9d
+lerciamo		84bf:a3;84bf:b9;84bf:bf
+lercian		84bf:bd
+lerciando		84bf:9c
+lerciano		84bf:bd
+lerciar		84bf:a8
+lerciare		84bf:a8
+lerciaron		84bf:a1
+lerciarono		84bf:a1
+lerciasse		84bf:b4
+lerciasser		84bf:b3
+lerciassero		84bf:b3
+lerciassi		84bf:b0;84bf:b2
+lerciassimo		84bf:af
+lerciaste		84bf:9f;84bf:b1
+lerciasti		84bf:a0
+lerciata		84bf:b6
+lerciate		84bf:a4;84bf:b5;84bf:bb;84bf:c1
+lerciati		84bf:b7
+lerciato		84bf:b8
+lerciava		84bf:ae
+lerciavamo		84bf:a9
+lerciavan		84bf:ad
+lerciavano		84bf:ad
+lerciavate		84bf:ab
+lerciavi		84bf:ac
+lerciavo		84bf:aa
+lercie		1678:4
+lercin		84bf:a6;84bf:c3
+lercino		84bf:a6;84bf:c3
+lercio		1678:1;84bf:ba
+lerciò		84bf:a2
+lesa	41638	1679:2;84b8:b6
+lesbica	5208	167a:2;5162:44
+lesbiche	8328	167a:4;5162:45
+lesbici		167a:3
+lesbicissima		167a:7
+lesbicissime		167a:8
+lesbicissimi		167a:6
+lesbicissimo		167a:5
+lesbico	44049	167a:1
+lesbismi		5163:26
+lesbismo		5163:27
+lesbofila		8ded:44
+lesbofile		8ded:45
+lesbofili		8ded:26
+lesbofilia		8deb:44
+lesbofilica		8def:2
+lesbofiliche		8def:4
+lesbofilici		8def:3
+lesbofilicissima		8def:7
+lesbofilicissime		8def:8
+lesbofilicissimi		8def:6
+lesbofilicissimo		8def:5
+lesbofilico		8def:1
+lesbofilie		8deb:45
+lesbofilo		8ded:27
+lesbofoba		8dec:44
+lesbofobe		8dec:45
+lesbofobi		8dec:26
+lesbofobia		8dea:44
+lesbofobica		8dee:2
+lesbofobiche		8dee:4
+lesbofobici		8dee:3
+lesbofobicissima		8dee:7
+lesbofobicissime		8dee:8
+lesbofobicissimi		8dee:6
+lesbofobicissimo		8dee:5
+lesbofobico		8dee:1
+lesbofobie		8dea:45
+lesbofobo		8dec:27
+lese		1679:4;84b8:a2;84b8:b5
+lesero		84b8:a1
+lesga		167b:2;5164:44
+lesghe		167b:4;5164:45
+lesghi		167b:3;5164:26
+lesgo		167b:1;5164:27
+lesi		1679:3;84b8:9e;84b8:b7
+lesina		5165:44
+lesine		5165:45
+lesiona		84c0:a5;84c0:be
+lesionai		84c0:9e
+lesionammo		84c0:9d
+lesionan		84c0:bd
+lesionando		84c0:9c
+lesionano		84c0:bd
+lesionar		84c0:a8
+lesionare		84c0:a8
+lesionaron		84c0:a1
+lesionarono		84c0:a1
+lesionasse		84c0:b4
+lesionasser		84c0:b3
+lesionassero		84c0:b3
+lesionassi		84c0:b0;84c0:b2
+lesionassimo		84c0:af
+lesionaste		84c0:9f;84c0:b1
+lesionasti		84c0:a0
+lesionata		84c0:b6
+lesionate		84c0:a4;84c0:b5;84c0:bb
+lesionati		84c0:b7
+lesionato		84c0:b8
+lesionava		84c0:ae
+lesionavamo		84c0:a9
+lesionavan		84c0:ad
+lesionavano		84c0:ad
+lesionavate		84c0:ab
+lesionavi		84c0:ac
+lesionavo		84c0:aa
+lesione	12008	5166:44
+lesionerai		84c0:99
+lesioneran		84c0:9a
+lesioneranno		84c0:9a
+lesionerebbe		84c0:95
+lesionerebber		84c0:94
+lesionerebbero		84c0:94
+lesionerei		84c0:91
+lesioneremmo		84c0:90
+lesioneremo		84c0:96
+lesionereste		84c0:92
+lesioneresti		84c0:93
+lesionerete		84c0:98
+lesionerà		84c0:9b
+lesionerò		84c0:97
+lesioni	8547	5166:45;84c0:a7;84c0:bc;84c0:c0;84c0:c2;84c0:c4
+lesioniamo		84c0:a3;84c0:b9;84c0:bf
+lesioniate		84c0:c1
+lesionin		84c0:c3
+lesionino		84c0:a6;84c0:c3
+lesiono		84c0:ba
+lesionò		84c0:a2
+lesissima		1679:7
+lesissime		1679:8
+lesissimi		1679:6
+lesissimo		1679:5
+lesiva		167c:2
+lesive		167c:4
+lesivi		167c:3
+lesivissima		167c:7
+lesivissime		167c:8
+lesivissimi		167c:6
+lesivissimo		167c:5
+lesivo		167c:1
+leso		1679:1;84b8:b8
+lesothiana		167d:2;5167:44
+lesothiane		167d:4;5167:45
+lesothiani		167d:3;5167:26
+lesothiano		167d:1;5167:27
+lessa		167e:2;84c1:a5;84c1:be
+lessai		84c1:9e
+lessammo		84c1:9d
+lessan		84c1:bd
+lessando		84c1:9c
+lessano		84c1:bd
+lessar		84c1:a8
+lessare		84c1:a8
+lessaron		84c1:a1
+lessarono		84c1:a1
+lessasse		84c1:b4
+lessasser		84c1:b3
+lessassero		84c1:b3
+lessassi		84c1:b0;84c1:b2
+lessassimo		84c1:af
+lessaste		84c1:9f;84c1:b1
+lessasti		84c1:a0
+lessata		84c1:b6
+lessate		84c1:a4;84c1:b5;84c1:bb
+lessati		84c1:b7
+lessato		84c1:b8
+lessava		84c1:ae
+lessavamo		84c1:a9
+lessavan		84c1:ad
+lessavano		84c1:ad
+lessavate		84c1:ab
+lessavi		84c1:ac
+lessavo		84c1:aa
+lesse	38454	167e:4;84b7:a2
+lessema		5168:27
+lessemi		5168:26
+lesser		84b7:a1
+lesserai		84c1:99
+lesseran		84c1:9a
+lesseranno		84c1:9a
+lesserebbe		84c1:95
+lesserebber		84c1:94
+lesserebbero		84c1:94
+lesserei		84c1:91
+lesseremmo		84c1:90
+lesseremo		84c1:96
+lessereste		84c1:92
+lesseresti		84c1:93
+lesserete		84c1:98
+lessero		84b7:a1
+lesserà		84c1:9b
+lesserò		84c1:97
+lessi	28841	167e:3;84b7:9e;84c1:a7;84c1:bc;84c1:c0;84c1:c2;84c1:c4
+lessiamo		84c1:a3;84c1:b9;84c1:bf
+lessiate		84c1:c1
+lessica		167f:2
+lessicale		1680:9
+lessicali		1680:a
+lessicalissima		1680:7
+lessicalissime		1680:8
+lessicalissimi		1680:6
+lessicalissimo		1680:5
+lessicalizzazione		516a:44
+lessicalizzazioni		516a:45
+lessicalmente		2d31:28
+lessiche		167f:4
+lessici		167f:3;5169:26
+lessicissima		167f:7
+lessicissime		167f:8
+lessicissimi		167f:6
+lessicissimo		167f:5
+lessico		167f:1;5169:27
+lessicografa		516b:44
+lessicografe		516b:45
+lessicografi		516b:26
+lessicografia		516c:44
+lessicografica		1681:2
+lessicografiche		1681:4
+lessicografici		1681:3
+lessicograficissima		1681:7
+lessicograficissime		1681:8
+lessicograficissimi		1681:6
+lessicograficissimo		1681:5
+lessicografico		1681:1
+lessicografie		516c:45
+lessicografo		516b:27
+lessicologa		516d:44
+lessicologhe		516d:45
+lessicologhi		516d:26
+lessicologi		516d:26
+lessicologia		516e:44
+lessicologica		1682:2
+lessicologiche		1682:4
+lessicologici		1682:3
+lessicologico		1682:1
+lessicologie		516e:45
+lessicologo		516d:27
+lessin		84c1:c3
+lessino		84c1:a6;84c1:c3
+lessissima		167e:7
+lessissime		167e:8
+lessissimi		167e:6
+lessissimo		167e:5
+lesso	41884	167e:1;84c1:ba
+lessò		84c1:a2
+lesta		1683:2
+leste		1683:4
+lestezza		8fbb:44
+lestezze		8fbb:45
+lesti		1683:3
+lestissima		1683:7
+lestissime		1683:8
+lestissimi		1683:6
+lestissimo		1683:5
+lesto		1683:1
+lestofante		516f:27
+lestofanti		516f:26
+letale	6221	1684:9
+letali	14756	1684:a
+letalissima		1684:7
+letalissime		1684:8
+letalissimi		1684:6
+letalissimo		1684:5
+letalità		5170:46
+letame	18728	5171:27
+letami		5171:26
+letarghi		5172:26
+letargia		5173:44
+letargica		1685:2
+letargiche		1685:4
+letargici		1685:3
+letargicissima		1685:7
+letargicissime		1685:8
+letargicissimi		1685:6
+letargicissimo		1685:5
+letargico		1685:1
+letargie		5173:45
+letargo	31777	5172:27
+letica		84c2:a5;84c2:be
+leticai		84c2:9e
+leticammo		84c2:9d
+letican		84c2:bd
+leticando		84c2:9c
+leticano		84c2:bd
+leticar		84c2:a8
+leticare		84c2:a8
+leticaron		84c2:a1
+leticarono		84c2:a1
+leticasse		84c2:b4
+leticasser		84c2:b3
+leticassero		84c2:b3
+leticassi		84c2:b0;84c2:b2
+leticassimo		84c2:af
+leticaste		84c2:9f;84c2:b1
+leticasti		84c2:a0
+leticata		84c2:b6
+leticate		84c2:a4;84c2:b5;84c2:bb
+leticati		84c2:b7
+leticato		84c2:b8
+leticava		84c2:ae
+leticavamo		84c2:a9
+leticavan		84c2:ad
+leticavano		84c2:ad
+leticavate		84c2:ab
+leticavi		84c2:ac
+leticavo		84c2:aa
+leticherai		84c2:99
+leticheran		84c2:9a
+leticheranno		84c2:9a
+leticherebbe		84c2:95
+leticherebber		84c2:94
+leticherebbero		84c2:94
+leticherei		84c2:91
+leticheremmo		84c2:90
+leticheremo		84c2:96
+letichereste		84c2:92
+leticheresti		84c2:93
+leticherete		84c2:98
+leticherà		84c2:9b
+leticherò		84c2:97
+letichi		84c2:a7;84c2:bc;84c2:c0;84c2:c2;84c2:c4
+letichiamo		84c2:a3;84c2:b9;84c2:bf
+letichiate		84c2:c1
+letichin		84c2:a6;84c2:c3
+letichino		84c2:a6;84c2:c3
+letico		84c2:ba
+leticò		84c2:a2
+letta	11719	1687:2;84b7:b6
+lette	25727	1687:4;84b7:b5
+lettera	1082	5176:44
+letterale	22135	1688:9
+letterali		1688:a
+letteralissima		1688:7
+letteralissime		1688:8
+letteralissimi		1688:6
+letteralissimo		1688:5
+letteralmente	3035	2d32:28
+letterari	44926	1689:3
+letteraria	29113	1689:2
+letterariamente		2d33:28
+letterarie		1689:4
+letterario	21690	1689:1
+letterata		168a:2
+letterate		168a:4
+letterati		168a:3;5177:26
+letteratissima		168a:7
+letteratissime		168a:8
+letteratissimi		168a:6
+letteratissimo		168a:5
+letterato		168a:1;5177:27
+letteratura	8002	5178:44
+letterature		5178:45
+lettere	1965	5176:45
+letti	6190	1687:3;5174:26;84b7:b7
+lettini		5179:26
+lettino	15567	5179:27
+lettissima		1687:7
+lettissime		1687:8
+lettissimi		1687:6
+lettissimo		1687:5
+letto	330	1687:1;5174:27;84b7:b8
+lettone	42412	168b:9;517a:16
+lettoni		168b:a;517a:15
+lettore	11145	1686:1;5175:27
+lettori	12486	1686:3;5175:26
+lettrice		1686:2;5175:44
+lettrici		1686:4;5175:45
+lettura	5647	517b:44
+letture	13662	517b:45
+leucemia	15832	517c:44
+leucemica		168c:2
+leucemiche		168c:4
+leucemici		168c:3
+leucemicissima		168c:7
+leucemicissime		168c:8
+leucemicissimi		168c:6
+leucemicissimo		168c:5
+leucemico		168c:1
+leucemie		517c:45
+leucocita		517d:27
+leucociti		517d:26
+leva	5377	517e:44;84c3:a5;84c3:be
+levai		84c3:9e
+levammo		84c3:9d
+levan		84c3:bd
+levando		84c3:9c
+levano	46345	84c3:bd
+levante		168d:9;517f:27
+levanti		168d:a;517f:26
+levantina		168e:2
+levantine		168e:4
+levantini		168e:3;5180:26
+levantinissima		168e:7
+levantinissime		168e:8
+levantinissimi		168e:6
+levantinissimo		168e:5
+levantino		168e:1;5180:27
+levantissima		168d:7
+levantissime		168d:8
+levantissimi		168d:6
+levantissimo		168d:5
+levar		84c3:a8
+levare	16421	84c3:a8
+levaron		84c3:a1
+levarono		84c3:a1
+levasse		84c3:b4
+levasser		84c3:b3
+levassero		84c3:b3
+levassi		84c3:b0;84c3:b2
+levassimo		84c3:af
+levaste		84c3:9f;84c3:b1
+levasti		84c3:a0
+levata		84c3:b6
+levate	18435	84c3:a4;84c3:b5;84c3:bb
+levati	3184	84c3:b7
+levato	26096	84c3:b8
+levatoi		168f:3
+levatoia		168f:2
+levatoie		168f:4
+levatoio		168f:1
+levatore		8d64:27
+levatori		8d64:26
+levatrice	30086	5181:44;8d64:44
+levatrici		5181:45;8d64:45
+levava		84c3:ae
+levavamo		84c3:a9
+levavan		84c3:ad
+levavano		84c3:ad
+levavate		84c3:ab
+levavi		84c3:ac
+levavo		84c3:aa
+leve	28405	517e:45
+leverai		84c3:99
+leveran		84c3:9a
+leveranno		84c3:9a
+leverebbe		84c3:95
+leverebber		84c3:94
+leverebbero		84c3:94
+leverei		84c3:91
+leveremmo		84c3:90
+leveremo		84c3:96
+levereste		84c3:92
+leveresti		84c3:93
+leverete		84c3:98
+leverà		84c3:9b
+leverò		84c3:97
+levi	9023	84c3:a7;84c3:bc;84c3:c0;84c3:c2;84c3:c4
+leviamo	23335	84c3:a3;84c3:b9;84c3:bf
+leviate		84c3:c1
+leviga		84c4:a5;84c4:be
+levigai		84c4:9e
+levigammo		84c4:9d
+levigan		84c4:bd
+levigando		84c4:9c
+levigano		84c4:bd
+levigar		84c4:a8
+levigare		84c4:a8
+levigaron		84c4:a1
+levigarono		84c4:a1
+levigasse		84c4:b4
+levigasser		84c4:b3
+levigassero		84c4:b3
+levigassi		84c4:b0;84c4:b2
+levigassimo		84c4:af
+levigaste		84c4:9f;84c4:b1
+levigasti		84c4:a0
+levigata		84c4:b6
+levigate		84c4:a4;84c4:b5;84c4:bb
+levigati		84c4:b7
+levigato		84c4:b8
+levigava		84c4:ae
+levigavamo		84c4:a9
+levigavan		84c4:ad
+levigavano		84c4:ad
+levigavate		84c4:ab
+levigavi		84c4:ac
+levigavo		84c4:aa
+levigherai		84c4:99
+levigheran		84c4:9a
+levigheranno		84c4:9a
+levigherebbe		84c4:95
+levigherebber		84c4:94
+levigherebbero		84c4:94
+levigherei		84c4:91
+levigheremmo		84c4:90
+levigheremo		84c4:96
+levighereste		84c4:92
+levigheresti		84c4:93
+levigherete		84c4:98
+levigherà		84c4:9b
+levigherò		84c4:97
+levighi		84c4:a7;84c4:bc;84c4:c0;84c4:c2;84c4:c4
+levighiamo		84c4:a3;84c4:b9;84c4:bf
+levighiate		84c4:c1
+levighin		84c4:a6;84c4:c3
+levighino		84c4:a6;84c4:c3
+levigo		84c4:ba
+levigò		84c4:a2
+levin	36133	84c3:c3
+levino		84c3:a6;84c3:c3
+levita		5182:16;84c5:a5;84c5:be
+levitai		84c5:9e
+levitammo		84c5:9d
+levitan		84c5:bd
+levitando		84c5:9c
+levitano		84c5:bd
+levitar		84c5:a8
+levitare	49160	84c5:a8
+levitaron		84c5:a1
+levitarono		84c5:a1
+levitasse		84c5:b4
+levitasser		84c5:b3
+levitassero		84c5:b3
+levitassi		84c5:b0;84c5:b2
+levitassimo		84c5:af
+levitaste		84c5:9f;84c5:b1
+levitasti		84c5:a0
+levitata		84c5:b6
+levitate		84c5:a4;84c5:b5;84c5:bb
+levitati		84c5:b7
+levitato		84c5:b8
+levitava		84c5:ae
+levitavamo		84c5:a9
+levitavan		84c5:ad
+levitavano		84c5:ad
+levitavate		84c5:ab
+levitavi		84c5:ac
+levitavo		84c5:aa
+levitazione		5183:44
+levitazioni		5183:45
+leviterai		84c5:99
+leviteran		84c5:9a
+leviteranno		84c5:9a
+leviterebbe		84c5:95
+leviterebber		84c5:94
+leviterebbero		84c5:94
+leviterei		84c5:91
+leviteremmo		84c5:90
+leviteremo		84c5:96
+levitereste		84c5:92
+leviteresti		84c5:93
+leviterete		84c5:98
+leviterà		84c5:9b
+leviterò		84c5:97
+leviti		5182:15;84c5:a7;84c5:bc;84c5:c0;84c5:c2;84c5:c4
+levitiamo		84c5:a3;84c5:b9;84c5:bf
+levitiate		84c5:c1
+levitin		84c5:c3
+levitino		84c5:a6;84c5:c3
+levito		84c5:ba
+levità		5184:46
+levitò		84c5:a2
+levo	19345	84c3:ba
+levrieri		5185:26
+levriero		5185:27
+levò		84c3:a2
+lezghiana		1690:2;5186:44
+lezghiane		1690:4;5186:45
+lezghiani		1690:3;5186:26
+lezghiano		1690:1;5186:27
+lezione	1304	5187:44
+lezioni	2667	5187:45
+leziosa		1691:2
+leziose		1691:4
+leziosi		1691:3
+leziosissima		1691:7
+leziosissime		1691:8
+leziosissimi		1691:6
+leziosissimo		1691:5
+leziosità		5188:46
+lezioso		1691:1
+lezzi		5189:26
+lezzo		5189:27
+lgbt	35919	1692:b;518a:4a
+lgtb		1693:b
+li	129	7c1d:64
+liana		518b:44
+liane		518b:45
+liba		84c6:a5;84c6:be
+libagione		518c:44
+libagioni		518c:45
+libai		84c6:9e
+libammo		84c6:9d
+liban		84c6:bd
+libando		84c6:9c
+libanese	30649	1694:9;518e:16
+libanesi		1694:a;518e:15
+libani		518d:26
+libano	23474	518d:27;7bd6:5c;84c6:bd
+libar		84c6:a8
+libare		84c6:a8
+libaron		84c6:a1
+libarono		84c6:a1
+libasse		84c6:b4
+libasser		84c6:b3
+libassero		84c6:b3
+libassi		84c6:b0;84c6:b2
+libassimo		84c6:af
+libaste		84c6:9f;84c6:b1
+libasti		84c6:a0
+libata		84c6:b6
+libate		84c6:a4;84c6:b5;84c6:bb
+libati		84c6:b7
+libato		84c6:b8
+libava		84c6:ae
+libavamo		84c6:a9
+libavan		84c6:ad
+libavano		84c6:ad
+libavate		84c6:ab
+libavi		84c6:ac
+libavo		84c6:aa
+libbra	35576	518f:44
+libbre	20914	518f:45
+libelli		5190:26
+libello		5190:27
+libellula	41813	5191:44
+libellule		5191:45
+libera	1269	1695:2;84c7:a5;84c7:be
+liberai		84c6:99;84c7:9e
+liberal		1697:b;5193:48;7bd7:5c
+liberal-democratica		1698:2
+liberal-democratiche		1698:4
+liberal-democratici		1698:3
+liberal-democraticissima		1698:7
+liberal-democraticissime		1698:8
+liberal-democraticissimi		1698:6
+liberal-democraticissimo		1698:5
+liberal-democratico		1698:1
+liberaldemocratica		1699:2;5194:44
+liberaldemocratiche		1699:4;5194:45
+liberaldemocratici		1699:3;5194:26
+liberaldemocraticissima		1699:7
+liberaldemocraticissime		1699:8
+liberaldemocraticissimi		1699:6
+liberaldemocraticissimo		1699:5
+liberaldemocratico		1699:1;5194:27
+liberale	17302	1696:9;5192:16
+liberali	18632	1696:a;5192:15
+liberalismi		5195:26
+liberalismo		5195:27
+liberalissima		1696:7
+liberalissime		1696:8
+liberalissimi		1696:6
+liberalissimo		1696:5
+liberalità		5196:46
+liberalizza		84c8:a5;84c8:be
+liberalizzai		84c8:9e
+liberalizzammo		84c8:9d
+liberalizzan		84c8:bd
+liberalizzando		84c8:9c
+liberalizzano		84c8:bd
+liberalizzar		84c8:a8
+liberalizzare		84c8:a8
+liberalizzaron		84c8:a1
+liberalizzarono		84c8:a1
+liberalizzasse		84c8:b4
+liberalizzasser		84c8:b3
+liberalizzassero		84c8:b3
+liberalizzassi		84c8:b0;84c8:b2
+liberalizzassimo		84c8:af
+liberalizzaste		84c8:9f;84c8:b1
+liberalizzasti		84c8:a0
+liberalizzata		84c8:b6
+liberalizzate		84c8:a4;84c8:b5;84c8:bb
+liberalizzati		84c8:b7
+liberalizzato		84c8:b8
+liberalizzava		84c8:ae
+liberalizzavamo		84c8:a9
+liberalizzavan		84c8:ad
+liberalizzavano		84c8:ad
+liberalizzavate		84c8:ab
+liberalizzavi		84c8:ac
+liberalizzavo		84c8:aa
+liberalizzazione		5197:44
+liberalizzazioni		5197:45
+liberalizzerai		84c8:99
+liberalizzeran		84c8:9a
+liberalizzeranno		84c8:9a
+liberalizzerebbe		84c8:95
+liberalizzerebber		84c8:94
+liberalizzerebbero		84c8:94
+liberalizzerei		84c8:91
+liberalizzeremmo		84c8:90
+liberalizzeremo		84c8:96
+liberalizzereste		84c8:92
+liberalizzeresti		84c8:93
+liberalizzerete		84c8:98
+liberalizzerà		84c8:9b
+liberalizzerò		84c8:97
+liberalizzi		84c8:a7;84c8:bc;84c8:c0;84c8:c2;84c8:c4
+liberalizziamo		84c8:a3;84c8:b9;84c8:bf
+liberalizziate		84c8:c1
+liberalizzin		84c8:c3
+liberalizzino		84c8:a6;84c8:c3
+liberalizzo		84c8:ba
+liberalizzò		84c8:a2
+liberamente	8412	2d34:28
+liberammo		84c7:9d
+liberan		84c6:9a;84c7:bd
+liberando	20676	84c7:9c
+liberanno		84c6:9a
+liberano	35089	84c7:bd
+liberar		84c7:a8
+liberare	4392	84c7:a8
+liberaron		84c7:a1
+liberarono		84c7:a1
+liberasse		84c7:b4
+liberasser		84c7:b3
+liberassero		84c7:b3
+liberassi		84c7:b0;84c7:b2
+liberassimo		84c7:af
+liberaste		84c7:9f;84c7:b1
+liberasti		84c7:a0
+liberata	9926	84c7:b6
+liberate	10888	84c7:a4;84c7:b5;84c7:bb
+liberati	8674	84c7:b7
+liberato	4395	84c7:b8
+liberatore		5198:27
+liberatori		169a:3;5198:26
+liberatoria	23550	169a:2
+liberatorie		169a:4
+liberatorio	29631	169a:1
+liberatrice		5198:44
+liberatrici		5198:45
+liberava		84c7:ae
+liberavamo		84c7:a9
+liberavan		84c7:ad
+liberavano		84c7:ad
+liberavate		84c7:ab
+liberavi		84c7:ac
+liberavo		84c7:aa
+liberazione	9035	5199:44
+liberazioni		5199:45
+libere	9126	1695:4
+liberebbe		84c6:95
+liberebber		84c6:94
+liberebbero		84c6:94
+liberei		84c6:91
+liberemmo		84c6:90
+liberemo		84c6:96
+libererai	26108	84c7:99
+libereran		84c7:9a
+libereranno	38521	84c7:9a
+libererebbe		84c7:95
+libererebber		84c7:94
+libererebbero		84c7:94
+libererei		84c7:91
+libereremmo		84c7:90
+libereremo	20711	84c7:96
+liberereste		84c7:92
+libereresti		84c7:93
+libererete		84c7:98
+libererà	27236	84c7:9b
+libererò	24395	84c7:97
+libereste		84c6:92
+liberesti		84c6:93
+liberete		84c6:98
+liberi	2647	1695:3;84c7:a7;84c7:bc;84c7:c0;84c7:c2;84c7:c4
+liberiamo	16847	84c7:a3;84c7:b9;84c7:bf
+liberiana		169b:2;519a:44
+liberiane		169b:4;519a:45
+liberiani		169b:3;519a:26
+liberiano		169b:1;519a:27
+liberiate		84c7:c1
+liberin		84c7:c3
+liberino		84c7:a6;84c7:c3
+liberismi		519b:26
+liberismo		519b:27
+liberissima		1695:7
+liberissime		1695:8
+liberissimi		1695:6
+liberissimo		1695:5
+liberista		169c:1;169c:2;519c:27;519c:44
+liberiste		169c:4;519c:45
+liberisti		169c:3;519c:26
+libero	850	1695:1;84c7:ba
+liberoscambismi		519d:26
+liberoscambismo		519d:27
+liberoscambista		169d:1;169d:2;519e:27;519e:44
+liberoscambiste		169d:4;519e:45
+liberoscambisti		169d:3;519e:26
+liberta	2472	169e:2;519f:44;84c9:a5;84c9:be
+libertai		84c9:9e
+libertammo		84c9:9d
+libertan		84c9:bd
+libertando		84c9:9c
+libertano		84c9:bd
+libertar		84c9:a8
+libertare		84c9:a8
+libertari		169f:3
+libertaria		169f:2
+libertarie		169f:4
+libertario		169f:1
+libertarismi		51a0:26
+libertarismo		51a0:27
+libertaron		84c9:a1
+libertarono		84c9:a1
+libertasse		84c9:b4
+libertasser		84c9:b3
+libertassero		84c9:b3
+libertassi		84c9:b0;84c9:b2
+libertassimo		84c9:af
+libertaste		84c9:9f;84c9:b1
+libertasti		84c9:a0
+libertata		84c9:b6
+libertate		84c9:a4;84c9:b5;84c9:bb
+libertati		84c9:b7
+libertato		84c9:b8
+libertava		84c9:ae
+libertavamo		84c9:a9
+libertavan		84c9:ad
+libertavano		84c9:ad
+libertavate		84c9:ab
+libertavi		84c9:ac
+libertavo		84c9:aa
+liberte		169e:4;519f:45
+liberterai		84c9:99
+liberteran		84c9:9a
+liberteranno		84c9:9a
+liberterebbe		84c9:95
+liberterebber		84c9:94
+liberterebbero		84c9:94
+liberterei		84c9:91
+liberteremmo		84c9:90
+liberteremo		84c9:96
+libertereste		84c9:92
+liberteresti		84c9:93
+liberterete		84c9:98
+liberterà		84c9:9b
+liberterò		84c9:97
+liberti		169e:3;519f:26;84c9:a7;84c9:bc;84c9:c0;84c9:c2;84c9:c4
+libertiamo		84c9:a3;84c9:b9;84c9:bf
+libertiate		84c9:c1
+liberticida		16a0:1;16a0:2;51a1:27;51a1:44
+liberticide		16a0:4;51a1:45
+liberticidi		16a0:3;51a1:26;51a2:26
+liberticidio		51a2:27
+libertin		84c9:c3
+libertina		16a1:2;51a3:44
+libertinaggi		51a4:26
+libertinaggio		51a4:27
+libertine		16a1:4;51a3:45
+libertini		16a1:3;51a3:26
+libertinissima		16a1:7
+libertinissime		16a1:8
+libertinissimi		16a1:6
+libertinissimo		16a1:5
+libertino	41204	16a1:1;51a3:27;84c9:a6;84c9:c3
+liberto		169e:1;519f:27;84c9:ba
+libertà	2090	51a5:46
+libertò		84c9:a2
+liberà		84c6:9b
+liberò		84c6:97;84c7:a2
+libi		84c6:a7;84c6:bc;84c6:c0;84c6:c2;84c6:c4
+libiamo		84c6:a3;84c6:b9;84c6:bf
+libiate		84c6:c1
+libica		16a2:2;51a6:44
+libiche		16a2:4;51a6:45
+libici		16a2:3;51a6:26
+libicissima		16a2:7
+libicissime		16a2:8
+libicissimi		16a2:6
+libicissimo		16a2:5
+libico		16a2:1;51a6:27
+libidinosa		16a3:2
+libidinose		16a3:4
+libidinosi		16a3:3
+libidinosissima		16a3:7
+libidinosissime		16a3:8
+libidinosissimi		16a3:6
+libidinosissimo		16a3:5
+libidinoso		16a3:1
+libido	29773	8f5c:46
+libin		84c6:c3
+libino		84c6:a6;84c6:c3
+libo		84c6:ba
+libra		84ca:a5;84ca:be
+librai		51a8:26;84ca:9e
+libraia		51a8:44
+libraie		51a8:45
+libraio		51a8:27
+librammo		84ca:9d
+libran		84ca:bd
+librando		84ca:9c
+librano		84ca:bd
+librar		84ca:a8
+librare		84ca:a8
+librari		16a4:3
+libraria		16a4:2
+librarie		16a4:4
+librario		16a4:1
+libraron		84ca:a1
+librarono		84ca:a1
+librasse		84ca:b4
+librasser		84ca:b3
+librassero		84ca:b3
+librassi		84ca:b0;84ca:b2
+librassimo		84ca:af
+libraste		84ca:9f;84ca:b1
+librasti		84ca:a0
+librata		84ca:b6
+librate		84ca:a4;84ca:b5;84ca:bb
+librati		84ca:b7
+librato		84ca:b8
+librava		84ca:ae
+libravamo		84ca:a9
+libravan		84ca:ad
+libravano		84ca:ad
+libravate		84ca:ab
+libravi		84ca:ac
+libravo		84ca:aa
+librerai		84ca:99
+libreran		84ca:9a
+libreranno		84ca:9a
+librerebbe		84ca:95
+librerebber		84ca:94
+librerebbero		84ca:94
+librerei		84ca:91
+libreremmo		84ca:90
+libreremo		84ca:96
+librereste		84ca:92
+libreresti		84ca:93
+librerete		84ca:98
+libreria	8138	51a9:44
+librerie	34196	51a9:45
+librerà		84ca:9b
+librerò		84ca:97
+libresca		16a5:2
+libresche		16a5:4
+libreschi		16a5:3
+libreschissima		16a5:7
+libreschissime		16a5:8
+libreschissimi		16a5:6
+libreschissimo		16a5:5
+libresco		16a5:1
+libretti	40350	51aa:26
+librettista		51ab:27;51ab:44
+librettiste		51ab:45
+librettisti		51ab:26
+libretto	7517	51aa:27
+libri	1481	51a7:26;84ca:a7;84ca:bc;84ca:c0;84ca:c2;84ca:c4
+libriamo		84ca:a3;84ca:b9;84ca:bf
+libriate		84ca:c1
+libriccini		51ac:26
+libriccino		51ac:27
+libricini		51ad:26
+libricino		51ad:27
+librin		84ca:c3
+librini		51ae:26
+librino		51ae:27;84ca:a6;84ca:c3
+libro	677	51a7:27;84ca:ba
+librone		51af:27
+libroni		51af:26
+librò		84ca:a2
+libò		84c6:a2
+liceale	21252	16a6:9;51b1:27
+liceali	27092	16a6:a;51b1:26
+licealissima		16a6:7
+licealissime		16a6:8
+licealissimi		16a6:6
+licealissimo		16a6:5
+licei		51b0:26
+liceità		51b2:46
+licenza	4153	51b3:44
+licenze	23677	51b3:45
+licenzi	17223	84cb:a7;84cb:bc;84cb:c0;84cb:c2;84cb:c4
+licenzia	21029	84cb:a5;84cb:be
+licenziai		84cb:9e
+licenziamenti	31107	51b4:26
+licenziamento	12533	51b4:27
+licenziammo		84cb:9d
+licenziamo		84cb:a3;84cb:b9;84cb:bf
+licenzian		84cb:bd
+licenziando	21504	84cb:9c
+licenziano	27697	84cb:bd
+licenziar		84cb:a8
+licenziare	5572	84cb:a8
+licenziaron		84cb:a1
+licenziarono		84cb:a1
+licenziasse		84cb:b4
+licenziasser		84cb:b3
+licenziassero		84cb:b3
+licenziassi		84cb:b0;84cb:b2
+licenziassimo		84cb:af
+licenziaste		84cb:9f;84cb:b1
+licenziasti		84cb:a0
+licenziata	4488	16a7:2;51b5:44;84cb:b6
+licenziate	37482	16a7:4;51b5:45;84cb:a4;84cb:b5;84cb:bb;84cb:c1
+licenziati	13574	16a7:3;51b5:26;84cb:b7
+licenziatissima		16a7:7
+licenziatissime		16a7:8
+licenziatissimi		16a7:6
+licenziatissimo		16a7:5
+licenziato	2382	16a7:1;51b5:27;84cb:b8
+licenziava		84cb:ae
+licenziavamo		84cb:a9
+licenziavan		84cb:ad
+licenziavano		84cb:ad
+licenziavate		84cb:ab
+licenziavi		84cb:ac
+licenziavo		84cb:aa
+licenzierai		84cb:99
+licenzieran		84cb:9a
+licenzieranno	27774	84cb:9a
+licenzierebbe		84cb:95
+licenzierebber		84cb:94
+licenzierebbero		84cb:94
+licenzierei		84cb:91
+licenzieremmo		84cb:90
+licenzieremo		84cb:96
+licenziereste		84cb:92
+licenzieresti		84cb:93
+licenzierete		84cb:98
+licenzierà	48280	84cb:9b
+licenzierò		84cb:97
+licenzin		84cb:a6;84cb:c3
+licenzino		84cb:a6;84cb:c3
+licenzio	11668	84cb:ba
+licenziosa		16a8:2
+licenziose		16a8:4
+licenziosi		16a8:3
+licenziosissima		16a8:7
+licenziosissime		16a8:8
+licenziosissimi		16a8:6
+licenziosissimo		16a8:5
+licenzioso		16a8:1
+licenziò		84cb:a2
+liceo	2010	51b0:27
+lichene		51b6:27
+licheni		51b6:26
+licita		84cc:a5;84cc:be
+licitai		84cc:9e
+licitammo		84cc:9d
+licitan		84cc:bd
+licitando		84cc:9c
+licitano		84cc:bd
+licitar		84cc:a8
+licitare		84cc:a8
+licitaron		84cc:a1
+licitarono		84cc:a1
+licitasse		84cc:b4
+licitasser		84cc:b3
+licitassero		84cc:b3
+licitassi		84cc:b0;84cc:b2
+licitassimo		84cc:af
+licitaste		84cc:9f;84cc:b1
+licitasti		84cc:a0
+licitata		84cc:b6
+licitate		84cc:a4;84cc:b5;84cc:bb
+licitati		84cc:b7
+licitato		84cc:b8
+licitava		84cc:ae
+licitavamo		84cc:a9
+licitavan		84cc:ad
+licitavano		84cc:ad
+licitavate		84cc:ab
+licitavi		84cc:ac
+licitavo		84cc:aa
+licitazione		51b7:44
+licitazioni		51b7:45
+liciterai		84cc:99
+liciteran		84cc:9a
+liciteranno		84cc:9a
+liciterebbe		84cc:95
+liciterebber		84cc:94
+liciterebbero		84cc:94
+liciterei		84cc:91
+liciteremmo		84cc:90
+liciteremo		84cc:96
+licitereste		84cc:92
+liciteresti		84cc:93
+liciterete		84cc:98
+liciterà		84cc:9b
+liciterò		84cc:97
+liciti		84cc:a7;84cc:bc;84cc:c0;84cc:c2;84cc:c4
+licitiamo		84cc:a3;84cc:b9;84cc:bf
+licitiate		84cc:c1
+licitin		84cc:c3
+licitino		84cc:a6;84cc:c3
+licito		84cc:ba
+licitò		84cc:a2
+lidera		84cd:a5;84cd:be
+liderai		84cd:9e
+liderammo		84cd:9d
+lideran		84cd:bd
+liderando		84cd:9c
+liderano		84cd:bd
+liderar		84cd:a8
+liderare		84cd:a8
+lideraron		84cd:a1
+liderarono		84cd:a1
+liderasse		84cd:b4
+liderasser		84cd:b3
+liderassero		84cd:b3
+liderassi		84cd:b0;84cd:b2
+liderassimo		84cd:af
+lideraste		84cd:9f;84cd:b1
+liderasti		84cd:a0
+liderata		84cd:b6
+liderate		84cd:a4;84cd:b5;84cd:bb
+liderati		84cd:b7
+liderato		84cd:b8
+liderava		84cd:ae
+lideravamo		84cd:a9
+lideravan		84cd:ad
+lideravano		84cd:ad
+lideravate		84cd:ab
+lideravi		84cd:ac
+lideravo		84cd:aa
+lidererai		84cd:99
+lidereran		84cd:9a
+lidereranno		84cd:9a
+lidererebbe		84cd:95
+lidererebber		84cd:94
+lidererebbero		84cd:94
+lidererei		84cd:91
+lidereremmo		84cd:90
+lidereremo		84cd:96
+liderereste		84cd:92
+lidereresti		84cd:93
+lidererete		84cd:98
+lidererà		84cd:9b
+lidererò		84cd:97
+lideri		84cd:a7;84cd:bc;84cd:c0;84cd:c2;84cd:c4
+lideriamo		84cd:a3;84cd:b9;84cd:bf
+lideriate		84cd:c1
+liderin		84cd:c3
+liderino		84cd:a6;84cd:c3
+lidero		84cd:ba
+liderò		84cd:a2
+lidi		16a9:3;51b8:26;51b9:26
+lidia	29184	16a9:2;51b9:44
+lidie		16a9:4;51b9:45
+lidio		16a9:1;51b9:27
+lido		51b8:27
+lieta	4582	16aa:2
+liete		16aa:4
+lieti	12203	16aa:3
+lietissima		16aa:7
+lietissime		16aa:8
+lietissimi		16aa:6
+lietissimo		16aa:5
+lieto	2897	16aa:1
+lieve	10560	16ab:9
+lievemente	35434	2d35:28
+lievi	29811	16ab:a
+lievieta		84ce:a5;84ce:be
+lievietai		84ce:9e
+lievietammo		84ce:9d
+lievietan		84ce:bd
+lievietando		84ce:9c
+lievietano		84ce:bd
+lievietar		84ce:a8
+lievietare		84ce:a8
+lievietaron		84ce:a1
+lievietarono		84ce:a1
+lievietasse		84ce:b4
+lievietasser		84ce:b3
+lievietassero		84ce:b3
+lievietassi		84ce:b0;84ce:b2
+lievietassimo		84ce:af
+lievietaste		84ce:9f;84ce:b1
+lievietasti		84ce:a0
+lievietata		84ce:b6
+lievietate		84ce:a4;84ce:b5;84ce:bb
+lievietati		84ce:b7
+lievietato		84ce:b8
+lievietava		84ce:ae
+lievietavamo		84ce:a9
+lievietavan		84ce:ad
+lievietavano		84ce:ad
+lievietavate		84ce:ab
+lievietavi		84ce:ac
+lievietavo		84ce:aa
+lievieterai		84ce:99
+lievieteran		84ce:9a
+lievieteranno		84ce:9a
+lievieterebbe		84ce:95
+lievieterebber		84ce:94
+lievieterebbero		84ce:94
+lievieterei		84ce:91
+lievieteremmo		84ce:90
+lievieteremo		84ce:96
+lievietereste		84ce:92
+lievieteresti		84ce:93
+lievieterete		84ce:98
+lievieterà		84ce:9b
+lievieterò		84ce:97
+lievieti		84ce:a7;84ce:bc;84ce:c0;84ce:c2;84ce:c4
+lievietiamo		84ce:a3;84ce:b9;84ce:bf
+lievietiate		84ce:c1
+lievietin		84ce:c3
+lievietino		84ce:a6;84ce:c3
+lievieto		84ce:ba
+lievietò		84ce:a2
+lievissima		16ab:7
+lievissime		16ab:8
+lievissimi		16ab:6
+lievissimo		16ab:5
+lievita		84cf:a5;84cf:be
+lievitai		84cf:9e
+lievitammo		84cf:9d
+lievitan		84cf:bd
+lievitando		84cf:9c
+lievitano		84cf:bd
+lievitar		84cf:a8
+lievitare		84cf:a8
+lievitaron		84cf:a1
+lievitarono		84cf:a1
+lievitasse		84cf:b4
+lievitasser		84cf:b3
+lievitassero		84cf:b3
+lievitassi		84cf:b0;84cf:b2
+lievitassimo		84cf:af
+lievitaste		84cf:9f;84cf:b1
+lievitasti		84cf:a0
+lievitata		84cf:b6
+lievitate		84cf:a4;84cf:b5;84cf:bb
+lievitati		84cf:b7
+lievitato		84cf:b8
+lievitava		84cf:ae
+lievitavamo		84cf:a9
+lievitavan		84cf:ad
+lievitavano		84cf:ad
+lievitavate		84cf:ab
+lievitavi		84cf:ac
+lievitavo		84cf:aa
+lievitazione		51bb:44
+lievitazioni		51bb:45
+lieviterai		84cf:99
+lieviteran		84cf:9a
+lieviteranno		84cf:9a
+lieviterebbe		84cf:95
+lieviterebber		84cf:94
+lieviterebbero		84cf:94
+lieviterei		84cf:91
+lieviteremmo		84cf:90
+lieviteremo		84cf:96
+lievitereste		84cf:92
+lieviteresti		84cf:93
+lieviterete		84cf:98
+lieviterà		84cf:9b
+lieviterò		84cf:97
+lieviti		51ba:26;84cf:a7;84cf:bc;84cf:c0;84cf:c2;84cf:c4
+lievitiamo		84cf:a3;84cf:b9;84cf:bf
+lievitiate		84cf:c1
+lievitin		84cf:c3
+lievitino		84cf:a6;84cf:c3
+lievito	27888	51ba:27;84cf:ba
+lievità		51bc:46
+lievitò		84cf:a2
+light	10328	16ac:b
+ligi		16ad:3
+ligia		16ad:2
+ligie		16ad:4
+ligio		16ad:1
+lignaggi		51bd:26
+lignaggio	34448	51bd:27
+lignea		16ae:2
+lignee		16ae:4
+lignei		16ae:3
+ligneissima		16ae:7
+ligneissime		16ae:8
+ligneissimi		16ae:6
+ligneissimo		16ae:5
+ligneo		16ae:1
+ligure		16af:9;51be:16
+liguri		16af:a;51be:15
+ligurissima		16af:7
+ligurissime		16af:8
+ligurissimi		16af:6
+ligurissimo		16af:5
+like	7430	51bf:49
+liliale		16b0:9
+liliali		16b0:a
+lilialissima		16b0:7
+lilialissime		16b0:8
+lilialissimi		16b0:6
+lilialissimo		16b0:5
+lillipuziana		16b1:2;51c0:44
+lillipuziane		16b1:4;51c0:45
+lillipuziani		16b1:3;51c0:26
+lillipuziano		16b1:1;51c0:27
+lima	15634	51c1:44;84d0:a5;84d0:be
+limacce		51c2:45
+limaccia		51c2:44
+limacciosa		16b2:2
+limacciose		16b2:4
+limacciosi		16b2:3
+limacciosissima		16b2:7
+limacciosissime		16b2:8
+limacciosissimi		16b2:6
+limacciosissimo		16b2:5
+limaccioso		16b2:1
+limai		84d0:9e
+limammo		84d0:9d
+liman		84d0:bd
+limando		84d0:9c
+limano		84d0:bd
+limar		84d0:a8
+limare		84d0:a8
+limaron		84d0:a1
+limarono		84d0:a1
+limasse		84d0:b4
+limasser		84d0:b3
+limassero		84d0:b3
+limassi		84d0:b0;84d0:b2
+limassimo		84d0:af
+limaste		84d0:9f;84d0:b1
+limasti		84d0:a0
+limata		84d0:b6
+limate		84d0:a4;84d0:b5;84d0:bb
+limati		84d0:b7
+limato		84d0:b8
+limava		84d0:ae
+limavamo		84d0:a9
+limavan		84d0:ad
+limavano		84d0:ad
+limavate		84d0:ab
+limavi		84d0:ac
+limavo		84d0:aa
+limbi		51c3:26
+limbo	20874	51c3:27
+lime	15429	51c1:45
+limerai		84d0:99
+limeran		84d0:9a
+limeranno		84d0:9a
+limerebbe		84d0:95
+limerebber		84d0:94
+limerebbero		84d0:94
+limerei		84d0:91
+limeremmo		84d0:90
+limeremo		84d0:96
+limereste		84d0:92
+limeresti		84d0:93
+limerete		84d0:98
+limerà		84d0:9b
+limerò		84d0:97
+limi		84d0:a7;84d0:bc;84d0:c0;84d0:c2;84d0:c4
+limiamo		84d0:a3;84d0:b9;84d0:bf
+limiate		84d0:c1
+limin		84d0:c3
+limino		84d0:a6;84d0:c3
+limita	18613	84d1:a5;84d1:be
+limitai		84d1:9e
+limitammo		84d1:9d
+limitan		84d1:bd
+limitando		84d1:9c
+limitano	33840	84d1:bd
+limitante		16b3:9
+limitanti		16b3:a
+limitar		84d1:a8
+limitare	13853	51c5:27;84d1:a8
+limitari		51c5:26
+limitaron		84d1:a1
+limitarono		84d1:a1
+limitasse		84d1:b4
+limitasser		84d1:b3
+limitassero		84d1:b3
+limitassi		84d1:b0;84d1:b2
+limitassimo		84d1:af
+limitaste		84d1:9f;84d1:b1
+limitasti		84d1:a0
+limitata	10660	16b4:2;84d1:b6
+limitatamente		2d36:28
+limitate	19191	16b4:4;84d1:a4;84d1:b5;84d1:bb
+limitati	17151	16b4:3;84d1:b7
+limitatissima		16b4:7
+limitatissime		16b4:8
+limitatissimi		16b4:6
+limitatissimo		16b4:5
+limitativa		16b5:2
+limitative		16b5:4
+limitativi		16b5:3
+limitativissima		16b5:7
+limitativissime		16b5:8
+limitativissimi		16b5:6
+limitativissimo		16b5:5
+limitativo		16b5:1
+limitato	10341	16b4:1;84d1:b8
+limitatore		51c6:27
+limitatori		51c6:26
+limitatrice		51c6:44
+limitatrici		51c6:45
+limitava		84d1:ae
+limitavamo		84d1:a9
+limitavan		84d1:ad
+limitavano		84d1:ad
+limitavate		84d1:ab
+limitavi		84d1:ac
+limitavo		84d1:aa
+limitazione		51c7:44
+limitazioni	30427	51c7:45
+limite	2578	51c4:27
+limiterai		84d1:99
+limiteran		84d1:9a
+limiteranno		84d1:9a
+limiterebbe		84d1:95
+limiterebber		84d1:94
+limiterebbero		84d1:94
+limiterei		84d1:91
+limiteremmo		84d1:90
+limiteremo		84d1:96
+limitereste		84d1:92
+limiteresti		84d1:93
+limiterete		84d1:98
+limiterà		84d1:9b
+limiterò	32914	84d1:97
+limiti	3520	51c4:26;84d1:a7;84d1:bc;84d1:c0;84d1:c2;84d1:c4
+limitiamo	33839	84d1:a3;84d1:b9;84d1:bf
+limitiate		84d1:c1
+limitin		84d1:c3
+limitino		84d1:a6;84d1:c3
+limito	27891	84d1:ba
+limitrofa		16b6:2
+limitrofe		16b6:4;16b7:9
+limitrofi		16b6:3;16b7:a;51c8:26
+limitrofissima		16b6:7
+limitrofissime		16b6:8
+limitrofissimi		16b6:6
+limitrofissimo		16b6:5
+limitrofo		16b6:1;51c8:27
+limitò		84d1:a2
+limo	33132	84d0:ba
+limone	7283	51c9:27
+limoni	19010	51c9:26
+limosa		16b8:2
+limose		16b8:4
+limosi		16b8:3
+limosina		16b9:2;51ca:44
+limosine		16b9:4;51ca:45
+limosini		16b9:3;51ca:26
+limosino		16b9:1;51ca:27
+limosissima		16b8:7
+limosissime		16b8:8
+limosissimi		16b8:6
+limosissimo		16b8:5
+limoso		16b8:1
+limousine	7077	51cb:46
+limpida	30775	16ba:2
+limpide		16ba:4
+limpidi		16ba:3
+limpidissima		16ba:7
+limpidissime		16ba:8
+limpidissimi		16ba:6
+limpidissimo		16ba:5
+limpido	25554	16ba:1
+limò		84d0:a2
+lince	28764	51cd:44
+lincerai		84d2:99
+linceran		84d2:9a
+linceranno		84d2:9a
+lincerebbe		84d2:95
+lincerebber		84d2:94
+lincerebbero		84d2:94
+lincerei		84d2:91
+linceremmo		84d2:90
+linceremo		84d2:96
+lincereste		84d2:92
+linceresti		84d2:93
+lincerete		84d2:98
+lincerà		84d2:9b
+lincerò		84d2:97
+linci		51cd:45;84d2:a7;84d2:bc;84d2:c0;84d2:c2;84d2:c4
+lincia		84d2:a5;84d2:be
+linciaggi		51ce:26
+linciaggio	42715	51ce:27
+linciai		84d2:9e
+linciammo		84d2:9d
+linciamo		84d2:a3;84d2:b9;84d2:bf
+lincian		84d2:bd
+linciando		84d2:9c
+linciano		84d2:bd
+linciar		84d2:a8
+linciare		84d2:a8
+linciaron		84d2:a1
+linciarono		84d2:a1
+linciasse		84d2:b4
+linciasser		84d2:b3
+linciassero		84d2:b3
+linciassi		84d2:b0;84d2:b2
+linciassimo		84d2:af
+linciaste		84d2:9f;84d2:b1
+linciasti		84d2:a0
+linciata		84d2:b6
+linciate		84d2:a4;84d2:b5;84d2:bb;84d2:c1
+linciati		84d2:b7
+linciato		84d2:b8
+linciatore		51cf:27
+linciatori		51cf:26
+linciatrice		51cf:44
+linciatrici		51cf:45
+linciava		84d2:ae
+linciavamo		84d2:a9
+linciavan		84d2:ad
+linciavano		84d2:ad
+linciavate		84d2:ab
+linciavi		84d2:ac
+linciavo		84d2:aa
+lincin		84d2:a6;84d2:c3
+lincino		84d2:a6;84d2:c3
+lincio		84d2:ba
+linciò		84d2:a2
+linda	3302	16bb:2
+linde		16bb:4
+lindi		16bb:3
+lindissima		16bb:7
+lindissime		16bb:8
+lindissimi		16bb:6
+lindissimo		16bb:5
+lindo	29575	16bb:1
+linea	1054	51d0:44
+lineamenti	29311	51d1:26
+lineamento		51d1:27
+linear		51d2:47
+lineare	28453	16bc:9;51d3:27
+lineari		16bc:a;51d3:26
+linearismi		51d4:26
+linearismo		51d4:27
+linearissima		16bc:7
+linearissime		16bc:8
+linearissimi		16bc:6
+linearissimo		16bc:5
+linearità		51d5:46
+linee	4525	51d0:45
+lineetta		51d6:44
+lineette		51d6:45
+linfa	23386	51d7:44
+linfatica		16bd:2
+linfatiche		16bd:4
+linfatici		16bd:3
+linfaticissima		16bd:7
+linfaticissime		16bd:8
+linfaticissimi		16bd:6
+linfaticissimo		16bd:5
+linfatico		16bd:1
+linfatismi		51d8:26
+linfatismo		51d8:27
+linfe		51d7:45
+linfocita		51d9:27
+linfociti		51d9:26
+linfoma	28414	8e66:27
+linfomi		8e66:26
+linfonodi	36574	51da:26
+linfonodo		51da:27
+lingala		16be:b;51db:27
+lingerie	20345	51dc:46
+lingotti	27287	51dd:26
+lingotto		51dd:27
+lingua	1519	51de:44
+linguaccia		51df:44
+linguaccie		51df:45
+linguacciuta		16bf:2
+linguacciute		16bf:4
+linguacciuti		16bf:3
+linguacciuto		16bf:1
+linguadociana		16c0:2;51e0:44
+linguadociane		16c0:4;51e0:45
+linguadociani		16c0:3;51e0:26
+linguadociano		16c0:1;51e0:27
+linguaggi		51e1:26
+linguaggio	4103	51e1:27
+lingue	7734	51de:45
+linguetta		51e2:44
+linguette		51e2:45
+linguista		16c1:1;16c1:2;51e3:27;51e3:44
+linguiste		16c1:4;51e3:45
+linguisti		16c1:3;51e3:26
+linguistica	35177	16c2:2;51e4:44
+linguisticamente		2d37:28
+linguistiche		16c2:4;51e4:45
+linguistici		16c2:3
+linguistico		16c2:1
+lini		51cc:26
+link	9217	51e5:49
+lino	18151	51cc:27
+liofilizza		84d3:a5;84d3:be
+liofilizzai		84d3:9e
+liofilizzammo		84d3:9d
+liofilizzan		84d3:bd
+liofilizzando		84d3:9c
+liofilizzano		84d3:bd
+liofilizzar		84d3:a8
+liofilizzare		84d3:a8
+liofilizzaron		84d3:a1
+liofilizzarono		84d3:a1
+liofilizzasse		84d3:b4
+liofilizzasser		84d3:b3
+liofilizzassero		84d3:b3
+liofilizzassi		84d3:b0;84d3:b2
+liofilizzassimo		84d3:af
+liofilizzaste		84d3:9f;84d3:b1
+liofilizzasti		84d3:a0
+liofilizzata		16c3:2;84d3:b6
+liofilizzate		16c3:4;84d3:a4;84d3:b5;84d3:bb
+liofilizzati		16c3:3;84d3:b7
+liofilizzato		16c3:1;84d3:b8
+liofilizzava		84d3:ae
+liofilizzavamo		84d3:a9
+liofilizzavan		84d3:ad
+liofilizzavano		84d3:ad
+liofilizzavate		84d3:ab
+liofilizzavi		84d3:ac
+liofilizzavo		84d3:aa
+liofilizzerai		84d3:99
+liofilizzeran		84d3:9a
+liofilizzeranno		84d3:9a
+liofilizzerebbe		84d3:95
+liofilizzerebber		84d3:94
+liofilizzerebbero		84d3:94
+liofilizzerei		84d3:91
+liofilizzeremmo		84d3:90
+liofilizzeremo		84d3:96
+liofilizzereste		84d3:92
+liofilizzeresti		84d3:93
+liofilizzerete		84d3:98
+liofilizzerà		84d3:9b
+liofilizzerò		84d3:97
+liofilizzi		84d3:a7;84d3:bc;84d3:c0;84d3:c2;84d3:c4
+liofilizziamo		84d3:a3;84d3:b9;84d3:bf
+liofilizziate		84d3:c1
+liofilizzin		84d3:c3
+liofilizzino		84d3:a6;84d3:c3
+liofilizzo		84d3:ba
+liofilizzò		84d3:a2
+lionese		51e6:16
+lionesi		51e6:15
+lipide		51e7:27
+lipidi		51e7:26
+lipidica		8fdc:2
+lipidiche		8fdc:4
+lipidici		8fdc:3
+lipidico		8fdc:1
+lipidogramma		8fd8:27
+lipidogrammi		8fd8:26
+lipidoplasti		8fe2:26
+lipidoplasto		8fe2:27
+lipoproteina		51e8:44
+lipoproteine		51e8:45
+liposuzione	39130	51e9:44
+liposuzioni		51e9:45
+liquame		51ea:27
+liquami		51ea:26
+liquefazione		51eb:44
+liquefazioni		51eb:45
+liquida	21652	16c4:2;84d4:a5;84d4:be
+liquidabile		16c5:9
+liquidabili		16c5:a
+liquidabilissima		16c5:7
+liquidabilissime		16c5:8
+liquidabilissimi		16c5:6
+liquidabilissimo		16c5:5
+liquidai		84d4:9e
+liquidammo		84d4:9d
+liquidan		84d4:bd
+liquidando		84d4:9c
+liquidano		84d4:bd
+liquidar		84d4:a8
+liquidare	29996	84d4:a8
+liquidaron		84d4:a1
+liquidarono		84d4:a1
+liquidasse		84d4:b4
+liquidasser		84d4:b3
+liquidassero		84d4:b3
+liquidassi		84d4:b0;84d4:b2
+liquidassimo		84d4:af
+liquidaste		84d4:9f;84d4:b1
+liquidasti		84d4:a0
+liquidata		16c6:2;84d4:b6
+liquidate		16c6:4;84d4:a4;84d4:b5;84d4:bb
+liquidati		16c6:3;84d4:b7
+liquidato	31179	16c6:1;84d4:b8
+liquidatore		51ed:27
+liquidatori		16c7:3;51ed:26
+liquidatoria		16c7:2
+liquidatorie		16c7:4
+liquidatorio		16c7:1
+liquidava		84d4:ae
+liquidavamo		84d4:a9
+liquidavan		84d4:ad
+liquidavano		84d4:ad
+liquidavate		84d4:ab
+liquidavi		84d4:ac
+liquidavo		84d4:aa
+liquidazione	17562	51ee:44
+liquidazioni		51ee:45
+liquide		16c4:4
+liquiderai		84d4:99
+liquideran		84d4:9a
+liquideranno		84d4:9a
+liquiderebbe		84d4:95
+liquiderebber		84d4:94
+liquiderebbero		84d4:94
+liquiderei		84d4:91
+liquideremmo		84d4:90
+liquideremo		84d4:96
+liquidereste		84d4:92
+liquideresti		84d4:93
+liquiderete		84d4:98
+liquiderà		84d4:9b
+liquiderò		84d4:97
+liquidi	11971	16c4:3;51ec:26;84d4:a7;84d4:bc;84d4:c0;84d4:c2;84d4:c4
+liquidiamo		84d4:a3;84d4:b9;84d4:bf
+liquidiate		84d4:c1
+liquidin		84d4:c3
+liquidino		84d4:a6;84d4:c3
+liquidissima		16c4:7
+liquidissime		16c4:8
+liquidissimi		16c4:6
+liquidissimo		16c4:5
+liquidità		51ef:46
+liquido	5731	16c4:1;51ec:27;84d4:ba
+liquidò		84d4:a2
+liquore	10260	51f0:27
+liquori	11301	51f0:26
+lira	19219	51f1:44
+lire	5437	51f1:45
+lirica	36919	16c8:2;51f2:44;51f3:44
+liricamente		2d38:28
+liriche		16c8:4;51f2:45;51f3:45
+lirici		16c8:3;51f2:26
+liricissima		16c8:7
+liricissime		16c8:8
+liricissimi		16c8:6
+liricissimo		16c8:5
+lirico		16c8:1;51f2:27
+lirismi		51f4:26
+lirismo		51f4:27
+lisa	2234	16c9:2
+lisandri		51f5:26
+lisandro		51f5:27
+lisce	30989	16ca:4
+liscerai		84d5:99
+lisceran		84d5:9a
+lisceranno		84d5:9a
+liscerebbe		84d5:95
+liscerebber		84d5:94
+liscerebbero		84d5:94
+liscerei		84d5:91
+lisceremmo		84d5:90
+lisceremo		84d5:96
+liscereste		84d5:92
+lisceresti		84d5:93
+liscerete		84d5:98
+liscerà		84d5:9b
+liscerò		84d5:97
+lisci	29161	16ca:3;84d5:a7;84d5:bc;84d5:c0;84d5:c2;84d5:c4
+liscia	6629	16ca:2;84d5:a5;84d5:be
+lisciai		84d5:9e
+lisciammo		84d5:9d
+lisciamo		84d5:a3;84d5:b9;84d5:bf
+liscian		84d5:bd
+lisciando		84d5:9c
+lisciano		84d5:bd
+lisciar		84d5:a8
+lisciare		84d5:a8
+lisciaron		84d5:a1
+lisciarono		84d5:a1
+lisciasse		84d5:b4
+lisciasser		84d5:b3
+lisciassero		84d5:b3
+lisciassi		84d5:b0;84d5:b2
+lisciassimo		84d5:af
+lisciaste		84d5:9f;84d5:b1
+lisciasti		84d5:a0
+lisciata		84d5:b6
+lisciate		84d5:a4;84d5:b5;84d5:bb;84d5:c1
+lisciati		84d5:b7
+lisciato		84d5:b8
+lisciava		84d5:ae
+lisciavamo		84d5:a9
+lisciavan		84d5:ad
+lisciavano		84d5:ad
+lisciavate		84d5:ab
+lisciavi		84d5:ac
+lisciavo		84d5:aa
+liscin		84d5:a6;84d5:c3
+liscino		84d5:a6;84d5:c3
+liscio	7236	16ca:1;84d5:ba
+lisciò		84d5:a2
+lise	14257	16c9:4
+lisi		16c9:3
+lisissima		16c9:7
+lisissime		16c9:8
+lisissimi		16c9:6
+lisissimo		16c9:5
+liso		16c9:1
+lista	862	51f6:44;84d6:a5;84d6:be
+listai		84d6:9e
+listammo		84d6:9d
+listan		84d6:bd
+listando		84d6:9c
+listano		84d6:bd
+listar		84d6:a8
+listare		84d6:a8
+listaron		84d6:a1
+listarono		84d6:a1
+listasse		84d6:b4
+listasser		84d6:b3
+listassero		84d6:b3
+listassi		84d6:b0;84d6:b2
+listassimo		84d6:af
+listaste		84d6:9f;84d6:b1
+listasti		84d6:a0
+listata		84d6:b6
+listate		84d6:a4;84d6:b5;84d6:bb
+listati		51f7:26;84d6:b7
+listato		51f7:27;84d6:b8
+listava		84d6:ae
+listavamo		84d6:a9
+listavan		84d6:ad
+listavano		84d6:ad
+listavate		84d6:ab
+listavi		84d6:ac
+listavo		84d6:aa
+liste	13012	51f6:45
+listerai		84d6:99
+listeran		84d6:9a
+listeranno		84d6:9a
+listerebbe		84d6:95
+listerebber		84d6:94
+listerebbero		84d6:94
+listerei		84d6:91
+listeremmo		84d6:90
+listeremo		84d6:96
+listereste		84d6:92
+listeresti		84d6:93
+listerete		84d6:98
+listerà		84d6:9b
+listerò		84d6:97
+listi		84d6:a7;84d6:bc;84d6:c0;84d6:c2;84d6:c4
+listiamo		84d6:a3;84d6:b9;84d6:bf
+listiate		84d6:c1
+listin		84d6:c3
+listini		51f8:26
+listino	43263	51f8:27;84d6:a6;84d6:c3
+listo		84d6:ba
+listone		51f9:27
+listoni		51f9:26
+listò		84d6:a2
+lite	7428	51fa:44
+liti	24741	51fa:45;51fb:26
+litica		16cb:2
+litiche		16cb:4
+litici		16cb:3
+liticissima		16cb:7
+liticissime		16cb:8
+liticissimi		16cb:6
+liticissimo		16cb:5
+litico		16cb:1
+litiga	23637	84d7:a5;84d7:be
+litigai		84d7:9e
+litigammo		84d7:9d
+litigan		84d7:bd
+litigando	8522	84d7:9c
+litigano	13033	84d7:bd
+litigante		51fc:27
+litiganti		51fc:26
+litigar		84d7:a8
+litigare	3395	84d7:a8
+litigaron		84d7:a1
+litigarono		84d7:a1
+litigasse		84d7:b4
+litigasser		84d7:b3
+litigassero		84d7:b3
+litigassi		84d7:b0;84d7:b2
+litigassimo		84d7:af
+litigaste		84d7:9f;84d7:b1
+litigasti		84d7:a0
+litigata	25456	84d7:b6
+litigate	15581	84d7:a4;84d7:b5;84d7:bb
+litigati		84d7:b7
+litigato	3687	84d7:b8
+litigava	40590	84d7:ae
+litigavamo	24339	84d7:a9
+litigavan		84d7:ad
+litigavano	22130	84d7:ad
+litigavate	42796	84d7:ab
+litigavi		84d7:ac
+litigavo		84d7:aa
+litigherai		84d7:99
+litigheran		84d7:9a
+litigheranno		84d7:9a
+litigherebbe		84d7:95
+litigherebber		84d7:94
+litigherebbero		84d7:94
+litigherei		84d7:91
+litigheremmo		84d7:90
+litigheremo	41262	84d7:96
+litighereste		84d7:92
+litigheresti		84d7:93
+litigherete		84d7:98
+litigherà		84d7:9b
+litigherò		84d7:97
+litighi	44238	84d7:a7;84d7:bc;84d7:c0;84d7:c2;84d7:c4
+litighiamo	13029	84d7:a3;84d7:b9;84d7:bf
+litighiate		84d7:c1
+litighin		84d7:a6;84d7:c3
+litighino		84d7:a6;84d7:c3
+litigi	16205	51fd:26
+litigio	8099	51fd:27
+litigiosa		16cc:2
+litigiose		16cc:4
+litigiosi		16cc:3
+litigiosissima		16cc:7
+litigiosissime		16cc:8
+litigiosissimi		16cc:6
+litigiosissimo		16cc:5
+litigiosità		51fe:46
+litigioso		16cc:1
+litigo	46200	84d7:ba
+litigò		84d7:a2
+litio	28032	51fb:27
+litografia		51ff:44
+litografica		16cd:2
+litografiche		16cd:4
+litografici		16cd:3
+litograficissima		16cd:7
+litograficissime		16cd:8
+litograficissimi		16cd:6
+litograficissimo		16cd:5
+litografico		16cd:1
+litografie		51ff:45
+litorale		16ce:9;5200:27
+litorali		16ce:a;5200:26
+litoralissima		16ce:7
+litoralissime		16ce:8
+litoralissimi		16ce:6
+litoralissimo		16ce:5
+litoranea		16cf:2
+litoranee		16cf:4
+litoranei		16cf:3
+litoraneo		16cf:1
+litri	7518	5201:26
+litro	14038	5201:27
+littori		16d0:3
+littoria		16d0:2
+littorie		16d0:4
+littorio		16d0:1
+lituana		16d1:2;5202:44
+lituane		16d1:4;5202:45
+lituani		16d1:3;5202:26
+lituano		16d1:1;5202:27
+liturgia		5203:44
+liturgica		16d2:2
+liturgiche		16d2:4
+liturgici		16d2:3
+liturgicissima		16d2:7
+liturgicissime		16d2:8
+liturgicissimi		16d2:6
+liturgicissimo		16d2:5
+liturgico		16d2:1
+liturgie		5203:45
+liuti		5204:26
+liuto	46694	5204:27
+live	10918	16d3:b;5205:49
+livella		84d8:a5;84d8:be
+livellai		84d8:9e
+livellamenti		5207:26
+livellamento		5207:27
+livellammo		84d8:9d
+livellan		84d8:bd
+livellando		84d8:9c
+livellano		84d8:bd
+livellar		84d8:a8
+livellare		84d8:a8
+livellaron		84d8:a1
+livellarono		84d8:a1
+livellasse		84d8:b4
+livellasser		84d8:b3
+livellassero		84d8:b3
+livellassi		84d8:b0;84d8:b2
+livellassimo		84d8:af
+livellaste		84d8:9f;84d8:b1
+livellasti		84d8:a0
+livellata		84d8:b6
+livellate		84d8:a4;84d8:b5;84d8:bb
+livellati		84d8:b7
+livellato		84d8:b8
+livellava		84d8:ae
+livellavamo		84d8:a9
+livellavan		84d8:ad
+livellavano		84d8:ad
+livellavate		84d8:ab
+livellavi		84d8:ac
+livellavo		84d8:aa
+livellerai		84d8:99
+livelleran		84d8:9a
+livelleranno		84d8:9a
+livellerebbe		84d8:95
+livellerebber		84d8:94
+livellerebbero		84d8:94
+livellerei		84d8:91
+livelleremmo		84d8:90
+livelleremo		84d8:96
+livellereste		84d8:92
+livelleresti		84d8:93
+livellerete		84d8:98
+livellerà		84d8:9b
+livellerò		84d8:97
+livelli	4385	5206:26;84d8:a7;84d8:bc;84d8:c0;84d8:c2;84d8:c4
+livelliamo		84d8:a3;84d8:b9;84d8:bf
+livelliate		84d8:c1
+livellin		84d8:c3
+livellino		84d8:a6;84d8:c3
+livello	1200	5206:27;84d8:ba
+livellò		84d8:a2
+livermorio		5208:27
+livida		16d4:2
+livide		16d4:4
+lividi	8059	16d4:3;5209:26
+lividissima		16d4:7
+lividissime		16d4:8
+lividissimi		16d4:6
+lividissimo		16d4:5
+livido	13535	16d4:1;5209:27
+livore		520a:27
+livori		520a:26
+livornese		520b:16
+livornesi		520b:15
+lo	20	2fdc:35;7c1d:61;7c1d:62;8c3f:131
+lobbista	35424	520d:27;520d:44
+lobbiste		520d:45
+lobbisti	40706	520d:26
+lobby	25041	520e:49
+lobi	30742	520c:26
+lobo	11777	520c:27
+loca	40905	84d9:a5;84d9:be
+locai		84d9:9e
+locale	1504	16d5:9;5210:27
+locali	3728	16d5:a;5210:26
+localini		5211:26
+localino		5211:27
+localismi		5212:26
+localismo		5212:27
+localissima		16d5:7
+localissime		16d5:8
+localissimi		16d5:6
+localissimo		16d5:5
+localista		8cce:1;8cce:2
+localiste		8cce:4
+localisti		8cce:3
+localistica		8ccf:2
+localistiche		8ccf:4
+localistici		8ccf:3
+localistico		8ccf:1
+località	25790	5213:46
+localizza	42883	84da:a5;84da:be
+localizzabile		16d6:9
+localizzabili		16d6:a
+localizzabilissima		16d6:7
+localizzabilissime		16d6:8
+localizzabilissimi		16d6:6
+localizzabilissimo		16d6:5
+localizzai		84da:9e
+localizzammo		84da:9d
+localizzan		84da:bd
+localizzando		84da:9c
+localizzano		84da:bd
+localizzar		84da:a8
+localizzare	9817	84da:a8
+localizzaron		84da:a1
+localizzarono		84da:a1
+localizzasse		84da:b4
+localizzasser		84da:b3
+localizzassero		84da:b3
+localizzassi		84da:b0;84da:b2
+localizzassimo		84da:af
+localizzaste		84da:9f;84da:b1
+localizzasti		84da:a0
+localizzata	34329	16d7:2;84da:b6
+localizzate	46532	16d7:4;84da:a4;84da:b5;84da:bb
+localizzati	42342	16d7:3;84da:b7
+localizzatissima		16d7:7
+localizzatissime		16d7:8
+localizzatissimi		16d7:6
+localizzatissimo		16d7:5
+localizzato	10145	16d7:1;84da:b8
+localizzava		84da:ae
+localizzavamo		84da:a9
+localizzavan		84da:ad
+localizzavano		84da:ad
+localizzavate		84da:ab
+localizzavi		84da:ac
+localizzavo		84da:aa
+localizzazione	14191	5214:44
+localizzazioni		5214:45
+localizzerai		84da:99
+localizzeran		84da:9a
+localizzeranno		84da:9a
+localizzerebbe		84da:95
+localizzerebber		84da:94
+localizzerebbero		84da:94
+localizzerei		84da:91
+localizzeremmo		84da:90
+localizzeremo		84da:96
+localizzereste		84da:92
+localizzeresti		84da:93
+localizzerete		84da:98
+localizzerà		84da:9b
+localizzerò		84da:97
+localizzi		84da:a7;84da:bc;84da:c0;84da:c2;84da:c4
+localizziamo		84da:a3;84da:b9;84da:bf
+localizziate		84da:c1
+localizzin		84da:c3
+localizzino		84da:a6;84da:c3
+localizzo		84da:ba
+localizzò		84da:a2
+localmente		2d39:28
+locammo		84d9:9d
+locan		84d9:bd
+locanda	10739	5215:44
+locande		5215:45
+locandiera		8f2a:44
+locandiere	43654	8f2a:27;8f2a:45
+locandieri		8f2a:26
+locandina	42819	5216:44
+locandine		5216:45
+locando		84d9:9c
+locano		84d9:bd
+locar		84d9:a8
+locare		84d9:a8
+locaron		84d9:a1
+locarono		84d9:a1
+locasse		84d9:b4
+locasser		84d9:b3
+locassero		84d9:b3
+locassi		84d9:b0;84d9:b2
+locassimo		84d9:af
+locaste		84d9:9f;84d9:b1
+locasti		84d9:a0
+locata		16d8:2;84d9:b6
+locatari		5218:26
+locataria		5218:44
+locatarie		5218:45
+locatario		5218:27
+locate		16d8:4;84d9:a4;84d9:b5;84d9:bb
+locati		16d8:3;84d9:b7
+location	20070	5219:46
+locativa		16d9:2
+locative		16d9:4
+locativi		16d9:3
+locativissima		16d9:7
+locativissime		16d9:8
+locativissimi		16d9:6
+locativissimo		16d9:5
+locativo		16d9:1
+locato		16d8:1;84d9:b8
+locatore		5217:27
+locatori		5217:26
+locatrice		5217:44
+locatrici		5217:45
+locava		84d9:ae
+locavamo		84d9:a9
+locavan		84d9:ad
+locavano		84d9:ad
+locavate		84d9:ab
+locavi		84d9:ac
+locavo		84d9:aa
+locazione	35345	521a:44
+locazioni		521a:45
+locherai		84d9:99
+locheran		84d9:9a
+locheranno		84d9:9a
+locherebbe		84d9:95
+locherebber		84d9:94
+locherebbero		84d9:94
+locherei		84d9:91
+locheremmo		84d9:90
+locheremo		84d9:96
+lochereste		84d9:92
+locheresti		84d9:93
+locherete		84d9:98
+locherà		84d9:9b
+locherò		84d9:97
+lochi		520f:26;84d9:a7;84d9:bc;84d9:c0;84d9:c2;84d9:c4
+lochiamo		84d9:a3;84d9:b9;84d9:bf
+lochiate		84d9:c1
+lochin		84d9:a6;84d9:c3
+lochino		84d9:a6;84d9:c3
+lockdown		521b:49
+loco	18729	520f:27;84d9:ba
+locomotiva	22079	521d:44
+locomotive		521d:45
+locomotore		1932:1;521c:27
+locomotori		1932:3;521c:26
+locomotrice		1932:2;521c:44
+locomotrici		1932:4;521c:45
+locomozione		521e:44
+locomozioni		521e:45
+locusta		521f:44
+locuste	34371	521f:45
+locutore		5220:27
+locutori		5220:26
+locuzione		5221:44
+locuzioni		5221:45
+locò		84d9:a2
+loda		84db:a5;84db:be
+lodai		84db:9e
+lodammo		84db:9d
+lodan		84db:bd
+lodando		84db:9c
+lodano		84db:bd
+lodar		84db:a8
+lodare	45617	84db:a8
+lodaron		84db:a1
+lodarono		84db:a1
+lodasse		84db:b4
+lodasser		84db:b3
+lodassero		84db:b3
+lodassi		84db:b0;84db:b2
+lodassimo		84db:af
+lodaste		84db:9f;84db:b1
+lodasti		84db:a0
+lodata		84db:b6
+lodate		84db:a4;84db:b5;84db:bb
+lodati		84db:b7
+lodato	12624	84db:b8
+lodava		84db:ae
+lodavamo		84db:a9
+lodavan		84db:ad
+lodavano		84db:ad
+lodavate		84db:ab
+lodavi		84db:ac
+lodavo		84db:aa
+lode	10792	5223:44
+loderai		84db:99
+loderan		84db:9a
+loderanno		84db:9a
+loderebbe		84db:95
+loderebber		84db:94
+loderebbero		84db:94
+loderei		84db:91
+loderemmo		84db:90
+loderemo		84db:96
+lodereste		84db:92
+loderesti		84db:93
+loderete		84db:98
+loderà		84db:9b
+loderò		84db:97
+lodevole	33638	16da:9
+lodevoli		16da:a
+lodevolissima		16da:7
+lodevolissime		16da:8
+lodevolissimi		16da:6
+lodevolissimo		16da:5
+lodi	17578	5222:26;5223:45;84db:a7;84db:bc;84db:c0;84db:c2;84db:c4
+lodiamo		84db:a3;84db:b9;84db:bf
+lodiate		84db:c1
+lodin		84db:c3
+lodino		84db:a6;84db:c3
+lodo		5222:27;84db:ba
+lodò		84db:a2
+logaritmi		5225:26
+logaritmo		5225:27
+logge		5226:45
+loggia	28008	5226:44
+loggiati		5227:26
+loggiato		5227:27
+loggione		5228:27
+loggioni		5228:26
+loggionista		5229:27;5229:44
+loggioniste		5229:45
+loggionisti		5229:26
+loghi		5224:26
+logica	5295	16db:2;522a:44
+logicamente	39457	2d3a:28
+logiche		16db:4;522a:45
+logici		16db:3
+logicissima		16db:7
+logicissime		16db:8
+logicissimi		16db:6
+logicissimo		16db:5
+logico	8945	16db:1
+logistica	27033	16dc:2;522b:44
+logistiche		16dc:4;522b:45
+logistici		16dc:3
+logistico	47721	16dc:1
+logo	13281	5224:27
+logora	42848	16dd:2;84dc:a5;84dc:be
+logorai		84dc:9e
+logoramenti		522c:26
+logoramento		522c:27
+logorammo		84dc:9d
+logoran		84dc:bd
+logorando		84dc:9c
+logorano		84dc:bd
+logorante		16de:9
+logoranti		16de:a
+logorantissima		16de:7
+logorantissime		16de:8
+logorantissimi		16de:6
+logorantissimo		16de:5
+logorar		84dc:a8
+logorare		84dc:a8
+logoraron		84dc:a1
+logorarono		84dc:a1
+logorasse		84dc:b4
+logorasser		84dc:b3
+logorassero		84dc:b3
+logorassi		84dc:b0;84dc:b2
+logorassimo		84dc:af
+logoraste		84dc:9f;84dc:b1
+logorasti		84dc:a0
+logorata		84dc:b6
+logorate		84dc:a4;84dc:b5;84dc:bb
+logorati		84dc:b7
+logorato		84dc:b8
+logoratore		16df:1;522d:27
+logoratori		16df:3;522d:26
+logoratrice		16df:2;522d:44
+logoratrici		16df:4;522d:45
+logorava		84dc:ae
+logoravamo		84dc:a9
+logoravan		84dc:ad
+logoravano		84dc:ad
+logoravate		84dc:ab
+logoravi		84dc:ac
+logoravo		84dc:aa
+logore		16dd:4
+logorerai		84dc:99
+logoreran		84dc:9a
+logoreranno		84dc:9a
+logorerebbe		84dc:95
+logorerebber		84dc:94
+logorerebbero		84dc:94
+logorerei		84dc:91
+logoreremmo		84dc:90
+logoreremo		84dc:96
+logorereste		84dc:92
+logoreresti		84dc:93
+logorerete		84dc:98
+logorerà		84dc:9b
+logorerò		84dc:97
+logori		16dd:3;84dc:a7;84dc:bc;84dc:c0;84dc:c2;84dc:c4;8d5c:26
+logoriamo		84dc:a3;84dc:b9;84dc:bf
+logoriate		84dc:c1
+logorin		84dc:c3
+logorino		84dc:a6;84dc:c3
+logorio		8d5c:27
+logorissima		16dd:7
+logorissime		16dd:8
+logorissimi		16dd:6
+logorissimo		16dd:5
+logoro		16dd:1;84dc:ba
+logorroica		16e0:2
+logorroiche		16e0:4
+logorroici		16e0:3
+logorroicissima		16e0:7
+logorroicissime		16e0:8
+logorroicissimi		16e0:6
+logorroicissimo		16e0:5
+logorroico		16e0:1
+logorò		84dc:a2
+logudorese		16e1:9;522e:16
+logudoresi		16e1:a;522e:15
+lombarda		16e3:2;5230:44
+lombarde		16e3:4;5230:45
+lombardi	35147	16e3:3;5230:26
+lombardissima		16e3:7
+lombardissime		16e3:8
+lombardissimi		16e3:6
+lombardissimo		16e3:5
+lombardo	45673	16e3:1;5230:27
+lombare	22970	16e2:9
+lombari		16e2:a
+lombarissima		16e2:7
+lombarissime		16e2:8
+lombarissimi		16e2:6
+lombarissimo		16e2:5
+lombi	44642	522f:26
+lombo		522f:27
+lombrichi		5231:26
+lombrico		5231:27
+londinese	30666	16e4:9;5232:16
+londinesi		16e4:a;5232:15
+loneos		5233:47
+longanima		16e6:2
+longanime		16e5:9;16e6:4
+longanimi		16e5:a;16e6:3
+longanimissima		16e5:7;16e6:7
+longanimissime		16e5:8;16e6:8
+longanimissimi		16e5:6;16e6:6
+longanimissimo		16e5:5;16e6:5
+longanimo		16e6:1
+longeva		16e7:2
+longeve		16e7:4
+longevi		16e7:3
+longevissima		16e7:7
+longevissime		16e7:8
+longevissimi		16e7:6
+longevissimo		16e7:5
+longevità	47730	5234:46
+longevo		16e7:1
+longilinea		16e8:2
+longilinee		16e8:4
+longilinei		16e8:3
+longilineissima		16e8:7
+longilineissime		16e8:8
+longilineissimi		16e8:6
+longilineissimo		16e8:5
+longilineo		16e8:1
+longitudinale		16e9:9
+longitudinali		16e9:a
+longitudinalissima		16e9:7
+longitudinalissime		16e9:8
+longitudinalissimi		16e9:6
+longitudinalissimo		16e9:5
+longitudinalmente		2d3b:28
+longitudine	31472	5235:44
+longitudini		5235:45
+longobarda		16ea:2;5236:44
+longobarde		16ea:4;5236:45
+longobardi		16ea:3;5236:26
+longobardissima		16ea:7
+longobardissime		16ea:8
+longobardissimi		16ea:6
+longobardissimo		16ea:5
+longobardo		16ea:1;5236:27
+lontana	2454	16eb:2
+lontanamente	9292	2d3c:28
+lontananza	13472	5237:44
+lontananze		5237:45
+lontane	10817	16eb:4
+lontani	3392	16eb:3
+lontanissima		16eb:7
+lontanissime		16eb:8
+lontanissimi		16eb:6
+lontanissimo	36352	16eb:5
+lontano	744	16eb:1;2d3d:28
+lontra	33632	5238:44
+lontre	45430	5238:45
+look	6650	5239:49
+loop	17962	523a:49
+loquace	26545	16ec:9
+loquaci		16ec:a
+loquacissima		16ec:7
+loquacissime		16ec:8
+loquacissimi		16ec:6
+loquacissimo		16ec:5
+loquacità		523b:46
+lord	2337	523c:49;523c:27
+lorda		16ed:2
+lorde	42804	16ed:4
+lordi		16ed:3
+lordissima		16ed:7
+lordissime		16ed:8
+lordissimi		16ed:6
+lordissimo		16ed:5
+lordo	44083	16ed:1
+lorena	30263	16ee:2;523d:44
+lorene		16ee:4;523d:45
+loreni		16ee:3;523d:26
+loreno		16ee:1;523d:27
+loro	125	16ef:17;2fdd:39;7c1a:5f;7c1b:5f;7c33:73
+loti		523e:26
+loto	26440	523e:27
+lotta	2253	5240:44;84dd:a5;84dd:be
+lottai		84dd:9e
+lottammo		84dd:9d
+lottan		84dd:bd
+lottando	9614	84dd:9c
+lottano	18923	84dd:bd
+lottar		84dd:a8
+lottare	3633	84dd:a8
+lottaron		84dd:a1
+lottarono		84dd:a1
+lottasse		84dd:b4
+lottasser		84dd:b3
+lottassero		84dd:b3
+lottassi		84dd:b0;84dd:b2
+lottassimo		84dd:af
+lottaste		84dd:9f;84dd:b1
+lottasti		84dd:a0
+lottata		84dd:b6
+lottate	43665	84dd:a4;84dd:b5;84dd:bb
+lottati		84dd:b7
+lottato	6554	84dd:b8
+lottatore	14596	5241:27
+lottatori	22399	5241:26
+lottatrice		5241:44
+lottatrici		5241:45
+lottava	34420	84dd:ae
+lottavamo		84dd:a9
+lottavan		84dd:ad
+lottavano	49917	84dd:ad
+lottavate		84dd:ab
+lottavi		84dd:ac
+lottavo		84dd:aa
+lotte	12863	5240:45
+lotterai		84dd:99
+lotteran		84dd:9a
+lotteranno		84dd:9a
+lotterebbe		84dd:95
+lotterebber		84dd:94
+lotterebbero		84dd:94
+lotterei		84dd:91
+lotteremmo		84dd:90
+lotteremo	42036	84dd:96
+lottereste		84dd:92
+lotteresti		84dd:93
+lotterete		84dd:98
+lotteria	6619	5242:44
+lotterie		5242:45
+lotterà		84dd:9b
+lotterò	46595	84dd:97
+lotti	16919	523f:26;84dd:a7;84dd:bc;84dd:c0;84dd:c2;84dd:c4
+lottiamo	20393	84dd:a3;84dd:b9;84dd:bf
+lottiate		84dd:c1
+lottin		84dd:c3
+lottino		84dd:a6;84dd:c3
+lottizzati		5244:26
+lottizzato		5244:27
+lottizzatore		5243:27
+lottizzatori		5243:26
+lottizzatrice		5243:44
+lottizzatrici		5243:45
+lottizzazione		5245:44
+lottizzazioni		5245:45
+lotto	7988	523f:27;84dd:ba
+lottò		84dd:a2
+lounge	29350	5246:49
+lozione	25228	5247:44
+lozioni		5247:45
+lp	41222	5248:47
+lsc		5249:41
+lsu		524a:41
+lubrica		16f0:2
+lubriche		16f0:4
+lubrici		16f0:3
+lubricissima		16f0:7
+lubricissime		16f0:8
+lubricissimi		16f0:6
+lubricissimo		16f0:5
+lubrico		16f0:1
+lubrifica		84de:a5;84de:be
+lubrificai		84de:9e
+lubrificammo		84de:9d
+lubrifican		84de:bd
+lubrificando		84de:9c
+lubrificano		84de:bd
+lubrificante	17020	16f1:9;524b:27
+lubrificanti		16f1:a;524b:26
+lubrificantissima		16f1:7
+lubrificantissime		16f1:8
+lubrificantissimi		16f1:6
+lubrificantissimo		16f1:5
+lubrificar		84de:a8
+lubrificare		84de:a8
+lubrificaron		84de:a1
+lubrificarono		84de:a1
+lubrificasse		84de:b4
+lubrificasser		84de:b3
+lubrificassero		84de:b3
+lubrificassi		84de:b0;84de:b2
+lubrificassimo		84de:af
+lubrificaste		84de:9f;84de:b1
+lubrificasti		84de:a0
+lubrificata		84de:b6
+lubrificate		84de:a4;84de:b5;84de:bb
+lubrificati		84de:b7
+lubrificato		84de:b8
+lubrificatore		16f2:1;524c:27
+lubrificatori		16f2:3;524c:26
+lubrificatrice		16f2:2;524c:44
+lubrificatrici		16f2:4;524c:45
+lubrificava		84de:ae
+lubrificavamo		84de:a9
+lubrificavan		84de:ad
+lubrificavano		84de:ad
+lubrificavate		84de:ab
+lubrificavi		84de:ac
+lubrificavo		84de:aa
+lubrificazione		524d:44
+lubrificazioni		524d:45
+lubrificherai		84de:99
+lubrificheran		84de:9a
+lubrificheranno		84de:9a
+lubrificherebbe		84de:95
+lubrificherebber		84de:94
+lubrificherebbero		84de:94
+lubrificherei		84de:91
+lubrificheremmo		84de:90
+lubrificheremo		84de:96
+lubrifichereste		84de:92
+lubrificheresti		84de:93
+lubrificherete		84de:98
+lubrificherà		84de:9b
+lubrificherò		84de:97
+lubrifichi		84de:a7;84de:bc;84de:c0;84de:c2;84de:c4
+lubrifichiamo		84de:a3;84de:b9;84de:bf
+lubrifichiate		84de:c1
+lubrifichin		84de:a6;84de:c3
+lubrifichino		84de:a6;84de:c3
+lubrifico		84de:ba
+lubrificò		84de:a2
+lucana		16f3:2;524f:44
+lucane		16f3:4;524f:45
+lucani		16f3:3;524f:26
+lucanissima		16f3:7
+lucanissime		16f3:8
+lucanissimi		16f3:6
+lucanissimo		16f3:5
+lucano		16f3:1;524f:27
+lucchese		5250:16
+lucchesi		5250:15
+lucchetti	33383	5251:26
+lucchetto	14019	5251:27
+lucci		5252:26
+luccica	34628	84df:a5;84df:be
+luccicai		84df:9e
+luccicammo		84df:9d
+luccican		84df:bd
+luccicando		84df:9c
+luccicano		84df:bd
+luccicante	21126	5253:27
+luccicanti	30867	5253:26
+luccicar		84df:a8
+luccicare		84df:a8
+luccicaron		84df:a1
+luccicarono		84df:a1
+luccicasse		84df:b4
+luccicasser		84df:b3
+luccicassero		84df:b3
+luccicassi		84df:b0;84df:b2
+luccicassimo		84df:af
+luccicaste		84df:9f;84df:b1
+luccicasti		84df:a0
+luccicata		84df:b6
+luccicate		84df:a4;84df:b5;84df:bb
+luccicati		84df:b7
+luccicato		84df:b8
+luccicava		84df:ae
+luccicavamo		84df:a9
+luccicavan		84df:ad
+luccicavano		84df:ad
+luccicavate		84df:ab
+luccicavi		84df:ac
+luccicavo		84df:aa
+luccicherai		84df:99
+luccicheran		84df:9a
+luccicheranno		84df:9a
+luccicherebbe		84df:95
+luccicherebber		84df:94
+luccicherebbero		84df:94
+luccicherei		84df:91
+luccicheremmo		84df:90
+luccicheremo		84df:96
+luccichereste		84df:92
+luccicheresti		84df:93
+luccicherete		84df:98
+luccicherà		84df:9b
+luccicherò		84df:97
+luccichi		5254:26;84df:a7;84df:bc;84df:c0;84df:c2;84df:c4
+luccichiamo		84df:a3;84df:b9;84df:bf
+luccichiate		84df:c1
+luccichin		84df:a6;84df:c3
+luccichino		84df:a6;84df:c3
+luccichio	34293	5254:27
+luccico		84df:ba
+luccicone		5255:27
+lucciconi		5255:26
+luccicò		84df:a2
+luccio		5252:27
+lucciola	38078	5256:44
+lucciole	27822	5256:45
+luce	735	524e:44
+lucente	26094	16f4:9
+lucentezza		5257:44
+lucentezze		5257:45
+lucenti	35487	16f4:a
+lucentissima		16f4:7
+lucentissime		16f4:8
+lucentissimi		16f4:6
+lucentissimo		16f4:5
+lucertola	14715	5258:44
+lucertole	28545	5258:45
+lucertolone		5259:27
+lucertoloni		5259:26
+luci	1931	524e:45
+lucida	13087	16f5:2;84e0:a5;84e0:be
+lucidai		84e0:9e
+lucidamente	29698	2d3e:28
+lucidammo		84e0:9d
+lucidan		84e0:bd
+lucidando		84e0:9c
+lucidano		84e0:bd
+lucidar		84e0:a8
+lucidare	26107	84e0:a8
+lucidaron		84e0:a1
+lucidarono		84e0:a1
+lucidasse		84e0:b4
+lucidasser		84e0:b3
+lucidassero		84e0:b3
+lucidassi		84e0:b0;84e0:b2
+lucidassimo		84e0:af
+lucidaste		84e0:9f;84e0:b1
+lucidasti		84e0:a0
+lucidata	43679	84e0:b6
+lucidate		84e0:a4;84e0:b5;84e0:bb
+lucidati		84e0:b7
+lucidato	48086	84e0:b8
+lucidava		84e0:ae
+lucidavamo		84e0:a9
+lucidavan		84e0:ad
+lucidavano		84e0:ad
+lucidavate		84e0:ab
+lucidavi		84e0:ac
+lucidavo		84e0:aa
+lucide	42118	16f5:4
+luciderai		84e0:99
+lucideran		84e0:9a
+lucideranno		84e0:9a
+luciderebbe		84e0:95
+luciderebber		84e0:94
+luciderebbero		84e0:94
+luciderei		84e0:91
+lucideremmo		84e0:90
+lucideremo		84e0:96
+lucidereste		84e0:92
+lucideresti		84e0:93
+luciderete		84e0:98
+luciderà		84e0:9b
+luciderò		84e0:97
+lucidi	26164	16f5:3;525a:26;84e0:a7;84e0:bc;84e0:c0;84e0:c2;84e0:c4
+lucidiamo		84e0:a3;84e0:b9;84e0:bf
+lucidiate		84e0:c1
+lucidin		84e0:c3
+lucidino		84e0:a6;84e0:c3
+lucidissima		16f5:7
+lucidissime		16f5:8
+lucidissimi		16f5:6
+lucidissimo		16f5:5
+lucidità	33858	525b:46
+lucido	9357	16f5:1;525a:27;84e0:ba
+lucidò		84e0:a2
+lucra		84e1:a5;84e1:be
+lucrai		84e1:9e
+lucrammo		84e1:9d
+lucran		84e1:bd
+lucrando		84e1:9c
+lucrano		84e1:bd
+lucrar		84e1:a8
+lucrare		84e1:a8
+lucraron		84e1:a1
+lucrarono		84e1:a1
+lucrasse		84e1:b4
+lucrasser		84e1:b3
+lucrassero		84e1:b3
+lucrassi		84e1:b0;84e1:b2
+lucrassimo		84e1:af
+lucraste		84e1:9f;84e1:b1
+lucrasti		84e1:a0
+lucrata		84e1:b6
+lucrate		84e1:a4;84e1:b5;84e1:bb
+lucrati		84e1:b7
+lucrativa		16f6:2
+lucrative		16f6:4
+lucrativi		16f6:3
+lucrativissima		16f6:7
+lucrativissime		16f6:8
+lucrativissimi		16f6:6
+lucrativissimo		16f6:5
+lucrativo		16f6:1
+lucrato		84e1:b8
+lucrava		84e1:ae
+lucravamo		84e1:a9
+lucravan		84e1:ad
+lucravano		84e1:ad
+lucravate		84e1:ab
+lucravi		84e1:ac
+lucravo		84e1:aa
+lucrerai		84e1:99
+lucreran		84e1:9a
+lucreranno		84e1:9a
+lucrerebbe		84e1:95
+lucrerebber		84e1:94
+lucrerebbero		84e1:94
+lucrerei		84e1:91
+lucreremmo		84e1:90
+lucreremo		84e1:96
+lucrereste		84e1:92
+lucreresti		84e1:93
+lucrerete		84e1:98
+lucrerà		84e1:9b
+lucrerò		84e1:97
+lucri		525c:26;84e1:a7;84e1:bc;84e1:c0;84e1:c2;84e1:c4
+lucriamo		84e1:a3;84e1:b9;84e1:bf
+lucriate		84e1:c1
+lucrin		84e1:c3
+lucrino		84e1:a6;84e1:c3
+lucro	38206	525c:27;84e1:ba
+lucrosa		16f7:2
+lucrose		16f7:4
+lucrosi		16f7:3
+lucrosissima		16f7:7
+lucrosissime		16f7:8
+lucrosissimi		16f7:6
+lucrosissimo		16f7:5
+lucroso		16f7:1
+lucrò		84e1:a2
+luculliana		16f8:2
+luculliane		16f8:4
+luculliani		16f8:3
+lucullianissima		16f8:7
+lucullianissime		16f8:8
+lucullianissimi		16f8:6
+lucullianissimo		16f8:5
+luculliano		16f8:1
+ludibrii		525d:26
+ludibrio		525d:27
+ludica		16f9:2
+ludiche		16f9:4
+ludici		16f9:3
+ludicissima		16f9:7
+ludicissime		16f9:8
+ludicissimi		16f9:6
+ludicissimo		16f9:5
+ludico		16f9:1
+ludoteca		525e:44
+ludoteche		525e:45
+luglio	4792	525f:27
+lugubre	42203	16fa:9;5260:27
+lugubri		16fa:a;5260:26
+lugubrissima		16fa:7
+lugubrissime		16fa:8
+lugubrissimi		16fa:6
+lugubrissimo		16fa:5
+lui	85	7c1a:5d
+lumaca	16697	5262:44
+lumache	18763	5262:45
+lume	19619	5261:27
+lumeggerai		84e2:99
+lumeggeran		84e2:9a
+lumeggeranno		84e2:9a
+lumeggerebbe		84e2:95
+lumeggerebber		84e2:94
+lumeggerebbero		84e2:94
+lumeggerei		84e2:91
+lumeggeremmo		84e2:90
+lumeggeremo		84e2:96
+lumeggereste		84e2:92
+lumeggeresti		84e2:93
+lumeggerete		84e2:98
+lumeggerà		84e2:9b
+lumeggerò		84e2:97
+lumeggi		84e2:a7;84e2:bc;84e2:c0;84e2:c2;84e2:c4
+lumeggia		84e2:a5;84e2:be
+lumeggiai		84e2:9e
+lumeggiammo		84e2:9d
+lumeggiamo		84e2:a3;84e2:b9;84e2:bf
+lumeggian		84e2:bd
+lumeggiando		84e2:9c
+lumeggiano		84e2:bd
+lumeggiar		84e2:a8
+lumeggiare		84e2:a8
+lumeggiaron		84e2:a1
+lumeggiarono		84e2:a1
+lumeggiasse		84e2:b4
+lumeggiasser		84e2:b3
+lumeggiassero		84e2:b3
+lumeggiassi		84e2:b0;84e2:b2
+lumeggiassimo		84e2:af
+lumeggiaste		84e2:9f;84e2:b1
+lumeggiasti		84e2:a0
+lumeggiata		84e2:b6
+lumeggiate		84e2:a4;84e2:b5;84e2:bb;84e2:c1
+lumeggiati		84e2:b7
+lumeggiato		84e2:b8
+lumeggiava		84e2:ae
+lumeggiavamo		84e2:a9
+lumeggiavan		84e2:ad
+lumeggiavano		84e2:ad
+lumeggiavate		84e2:ab
+lumeggiavi		84e2:ac
+lumeggiavo		84e2:aa
+lumeggin		84e2:a6;84e2:c3
+lumeggino		84e2:a6;84e2:c3
+lumeggio		84e2:ba
+lumeggiò		84e2:a2
+lumi		5261:26
+lumicini		5263:26
+lumicino		5263:27
+luminare		5265:27
+luminari		5265:26
+luminaria		5266:44
+luminarie		5266:45
+luminescente		16fb:9
+luminescenti		16fb:a
+luminescentissima		16fb:7
+luminescentissime		16fb:8
+luminescentissimi		16fb:6
+luminescentissimo		16fb:5
+lumini		5264:26
+luministica		16fc:2
+luministiche		16fc:4
+luministici		16fc:3
+luministico		16fc:1
+lumino		5264:27
+luminosa	12187	16fd:2
+luminose	24377	16fd:4
+luminosi	23514	16fd:3
+luminosissima		16fd:7
+luminosissime		16fd:8
+luminosissimi		16fd:6
+luminosissimo		16fd:5
+luminosità		5267:46
+luminoso	10399	16fd:1
+luna	1286	5268:44
+lunare	14813	16fe:9
+lunari	35416	16fe:a
+lunarissima		16fe:7
+lunarissime		16fe:8
+lunarissimi		16fe:6
+lunarissimo		16fe:5
+lunata		16ff:2
+lunate		16ff:4
+lunati		16ff:3
+lunatica	29103	1700:2
+lunatiche		1700:4
+lunatici		1700:3
+lunaticissima		1700:7
+lunaticissime		1700:8
+lunaticissimi		1700:6
+lunaticissimo		1700:5
+lunatico	23089	1700:1
+lunatissima		16ff:7
+lunatissime		16ff:8
+lunatissimi		16ff:6
+lunatissimo		16ff:5
+lunato		16ff:1
+lune	17296	5268:45
+lunedì	4818	5269:49
+lunga	1203	1701:2
+lungagnone		526a:27
+lungagnoni		526a:26
+lungamente		2d3f:28
+lungarni		526b:26
+lungarno		526b:27
+lunghe	5222	1701:4
+lunghezza	9580	526c:44
+lunghezze	33598	526c:45
+lunghi	4735	1701:3
+lunghissima	27035	1701:7
+lunghissime		1701:8
+lunghissimi		1701:6
+lunghissimo	32765	1701:5
+lungi	24234	2d40:28
+lungimirante	41348	1702:9
+lungimiranti		1702:a
+lungimirantissima		1702:7
+lungimirantissime		1702:8
+lungimirantissimi		1702:6
+lungimirantissimo		1702:5
+lungo	707	1701:1;7b5d:54
+lungodegente		526d:27
+lungodegenti		526d:26
+lungolago		526e:49
+lungometraggi		526f:26
+lungometraggio		526f:27
+lunotti		5270:26
+lunotto		5270:27
+luoghi	5055	5271:26
+luogo	1081	5271:27
+luogotenente	20792	5272:27
+luogotenenti		5272:26
+lupa	37402	5273:44
+lupacchiotti		8d95:26
+lupacchiotto		8d95:27
+lupanare		5274:27
+lupanari		5274:26
+lupe	28826	5273:45
+lupesca		1703:2
+lupesche		1703:4
+lupeschi		1703:3
+lupeschissima		1703:7
+lupeschissime		1703:8
+lupeschissimi		1703:6
+lupeschissimo		1703:5
+lupesco		1703:1
+lupetti		5275:26
+lupetto	49140	5275:27
+lupi	4814	5273:26
+lupina		1704:2
+lupine		1704:4
+lupini		1704:3
+lupino		1704:1
+lupo	2249	5273:27
+luppoli		5276:26
+luppolo		5276:27
+lurida	15895	1705:2
+luride	33947	1705:4
+luridi	27745	1705:3
+luridissima		1705:7
+luridissime		1705:8
+luridissimi		1705:6
+luridissimo		1705:5
+lurido	12325	1705:1
+lusaziana		1706:2;5277:44
+lusaziane		1706:4;5277:45
+lusaziani		1706:3;5277:26
+lusaziano		1706:1;5277:27
+lusinga	30142	8e8e:44;8ec2:a5;8ec2:be
+lusingai		8ec2:9e
+lusingammo		8ec2:9d
+lusingan		8ec2:bd
+lusingando		8ec2:9c
+lusingano		8ec2:bd
+lusingar		8ec2:a8
+lusingare		8ec2:a8
+lusingaron		8ec2:a1
+lusingarono		8ec2:a1
+lusingasse		8ec2:b4
+lusingasser		8ec2:b3
+lusingassero		8ec2:b3
+lusingassi		8ec2:b0;8ec2:b2
+lusingassimo		8ec2:af
+lusingaste		8ec2:9f;8ec2:b1
+lusingasti		8ec2:a0
+lusingata	15539	8ec2:b6
+lusingate		8ec2:a4;8ec2:b5;8ec2:bb
+lusingati		8ec2:b7
+lusingato	12403	8ec2:b8
+lusingava		8ec2:ae
+lusingavamo		8ec2:a9
+lusingavan		8ec2:ad
+lusingavano		8ec2:ad
+lusingavate		8ec2:ab
+lusingavi		8ec2:ac
+lusingavo		8ec2:aa
+lusinghe	33230	8e8e:45
+lusingherai		8ec2:99
+lusingheran		8ec2:9a
+lusingheranno		8ec2:9a
+lusingherebbe		8ec2:95
+lusingherebber		8ec2:94
+lusingherebbero		8ec2:94
+lusingherei		8ec2:91
+lusingheremmo		8ec2:90
+lusingheremo		8ec2:96
+lusinghereste		8ec2:92
+lusingheresti		8ec2:93
+lusingherete		8ec2:98
+lusingherà		8ec2:9b
+lusingherò		8ec2:97
+lusinghi		8ec2:a7;8ec2:bc;8ec2:c0;8ec2:c2;8ec2:c4
+lusinghiamo		8ec2:a3;8ec2:b9;8ec2:bf
+lusinghiate		8ec2:c1
+lusinghiera		1707:2
+lusinghiere		1707:4
+lusinghieri		1707:3;5278:26
+lusinghierissima		1707:7
+lusinghierissime		1707:8
+lusinghierissimi		1707:6
+lusinghierissimo		1707:5
+lusinghiero	28647	1707:1;5278:27
+lusinghin		8ec2:a6;8ec2:c3
+lusinghino		8ec2:a6;8ec2:c3
+lusingo		8ec2:ba
+lusingò		8ec2:a2
+lusismi		5279:26
+lusismo		5279:27
+lusitana		1708:2;527a:44
+lusitane		1708:4;527a:45
+lusitani		1708:3;527a:26
+lusitano		1708:1;527a:27
+lusofona		1709:2;527b:44
+lusofone		1709:4;527b:45
+lusofoni		1709:3;527b:26
+lusofono		1709:1;527b:27
+lussa		84e3:a5;84e3:be
+lussai		84e3:9e
+lussammo		84e3:9d
+lussan		84e3:bd
+lussando		84e3:9c
+lussano		84e3:bd
+lussar		84e3:a8
+lussare		84e3:a8
+lussaron		84e3:a1
+lussarono		84e3:a1
+lussasse		84e3:b4
+lussasser		84e3:b3
+lussassero		84e3:b3
+lussassi		84e3:b0;84e3:b2
+lussassimo		84e3:af
+lussaste		84e3:9f;84e3:b1
+lussasti		84e3:a0
+lussata		84e3:b6
+lussate		84e3:a4;84e3:b5;84e3:bb
+lussati		84e3:b7
+lussato		84e3:b8
+lussava		84e3:ae
+lussavamo		84e3:a9
+lussavan		84e3:ad
+lussavano		84e3:ad
+lussavate		84e3:ab
+lussavi		84e3:ac
+lussavo		84e3:aa
+lussazione		527d:44
+lussazioni		527d:45
+lussemburghese		170a:9;527e:16
+lussemburghesi		170a:a;527e:15
+lusserai		84e3:99
+lusseran		84e3:9a
+lusseranno		84e3:9a
+lusserebbe		84e3:95
+lusserebber		84e3:94
+lusserebbero		84e3:94
+lusserei		84e3:91
+lusseremmo		84e3:90
+lusseremo		84e3:96
+lussereste		84e3:92
+lusseresti		84e3:93
+lusserete		84e3:98
+lusserà		84e3:9b
+lusserò		84e3:97
+lussi		527c:26;84e3:a7;84e3:bc;84e3:c0;84e3:c2;84e3:c4
+lussiamo		84e3:a3;84e3:b9;84e3:bf
+lussiate		84e3:c1
+lussin		84e3:c3
+lussino		84e3:a6;84e3:c3
+lusso	4694	527c:27;84e3:ba
+lussuosa	29956	170b:2
+lussuose		170b:4
+lussuosi		170b:3
+lussuosissima		170b:7
+lussuosissime		170b:8
+lussuosissimi		170b:6
+lussuosissimo		170b:5
+lussuoso	25078	170b:1
+lussureggerai		84e4:99
+lussureggeran		84e4:9a
+lussureggeranno		84e4:9a
+lussureggerebbe		84e4:95
+lussureggerebber		84e4:94
+lussureggerebbero		84e4:94
+lussureggerei		84e4:91
+lussureggeremmo		84e4:90
+lussureggeremo		84e4:96
+lussureggereste		84e4:92
+lussureggeresti		84e4:93
+lussureggerete		84e4:98
+lussureggerà		84e4:9b
+lussureggerò		84e4:97
+lussureggi		84e4:a7;84e4:bc;84e4:c0;84e4:c2;84e4:c4
+lussureggia		84e4:a5;84e4:be
+lussureggiai		84e4:9e
+lussureggiammo		84e4:9d
+lussureggiamo		84e4:a3;84e4:b9;84e4:bf
+lussureggian		84e4:bd
+lussureggiando		84e4:9c
+lussureggiano		84e4:bd
+lussureggiante		170c:9
+lussureggianti		170c:a
+lussureggiantissima		170c:7
+lussureggiantissime		170c:8
+lussureggiantissimi		170c:6
+lussureggiantissimo		170c:5
+lussureggiar		84e4:a8
+lussureggiare		84e4:a8
+lussureggiaron		84e4:a1
+lussureggiarono		84e4:a1
+lussureggiasse		84e4:b4
+lussureggiasser		84e4:b3
+lussureggiassero		84e4:b3
+lussureggiassi		84e4:b0;84e4:b2
+lussureggiassimo		84e4:af
+lussureggiaste		84e4:9f;84e4:b1
+lussureggiasti		84e4:a0
+lussureggiata		84e4:b6
+lussureggiate		84e4:a4;84e4:b5;84e4:bb;84e4:c1
+lussureggiati		84e4:b7
+lussureggiato		84e4:b8
+lussureggiava		84e4:ae
+lussureggiavamo		84e4:a9
+lussureggiavan		84e4:ad
+lussureggiavano		84e4:ad
+lussureggiavate		84e4:ab
+lussureggiavi		84e4:ac
+lussureggiavo		84e4:aa
+lussureggin		84e4:a6;84e4:c3
+lussureggino		84e4:a6;84e4:c3
+lussureggio		84e4:ba
+lussureggiò		84e4:a2
+lussuria	15557	527f:44
+lussurie		527f:45
+lussuriosa		170d:2
+lussuriose		170d:4
+lussuriosi		170d:3
+lussuriosissima		170d:7
+lussuriosissime		170d:8
+lussuriosissimi		170d:6
+lussuriosissimo		170d:5
+lussurioso		170d:1
+lussò		84e3:a2
+lustra		170e:2;84e5:a5;84e5:be
+lustrai		84e5:9e
+lustrale		170f:9
+lustrali		170f:a
+lustralissima		170f:7
+lustralissime		170f:8
+lustralissimi		170f:6
+lustralissimo		170f:5
+lustrammo		84e5:9d
+lustran		84e5:bd
+lustrando		84e5:9c
+lustrano		84e5:bd
+lustrar		84e5:a8
+lustrare		84e5:a8
+lustraron		84e5:a1
+lustrarono		84e5:a1
+lustrasse		84e5:b4
+lustrasser		84e5:b3
+lustrassero		84e5:b3
+lustrassi		84e5:b0;84e5:b2
+lustrassimo		84e5:af
+lustraste		84e5:9f;84e5:b1
+lustrasti		84e5:a0
+lustrata		84e5:b6
+lustrate		84e5:a4;84e5:b5;84e5:bb
+lustrati		84e5:b7
+lustrato		84e5:b8
+lustrava		84e5:ae
+lustravamo		84e5:a9
+lustravan		84e5:ad
+lustravano		84e5:ad
+lustravate		84e5:ab
+lustravi		84e5:ac
+lustravo		84e5:aa
+lustre		170e:4
+lustrerai		84e5:99
+lustreran		84e5:9a
+lustreranno		84e5:9a
+lustrerebbe		84e5:95
+lustrerebber		84e5:94
+lustrerebbero		84e5:94
+lustrerei		84e5:91
+lustreremmo		84e5:90
+lustreremo		84e5:96
+lustrereste		84e5:92
+lustreresti		84e5:93
+lustrerete		84e5:98
+lustrerà		84e5:9b
+lustrerò		84e5:97
+lustri		170e:3;5280:26;84e5:a7;84e5:bc;84e5:c0;84e5:c2;84e5:c4
+lustriamo		84e5:a3;84e5:b9;84e5:bf
+lustriate		84e5:c1
+lustrin		84e5:c3
+lustrini	30158	5281:26
+lustrino		5281:27;84e5:a6;84e5:c3
+lustrissima		170e:7
+lustrissime		170e:8
+lustrissimi		170e:6
+lustrissimo		170e:5
+lustro		170e:1;5280:27;84e5:ba
+lustrò		84e5:a2
+luterana		1710:2;5282:44
+luterane		1710:4;5282:45
+luteranesimi		5283:26
+luteranesimo		5283:27
+luterani		1710:3;5282:26
+luteranissima		1710:7
+luteranissime		1710:8
+luteranissimi		1710:6
+luteranissimo		1710:5
+luterano		1710:1;5282:27
+lutezi		5284:26
+lutezio		5284:27
+lutti		5285:26
+lutto	5348	5285:27
+luttuosa		1711:2
+luttuose		1711:4
+luttuosi		1711:3
+luttuosissima		1711:7
+luttuosissime		1711:8
+luttuosissimi		1711:6
+luttuosissimo		1711:5
+luttuoso		1711:1
+luzoniana		1712:2;5286:44
+luzoniane		1712:4;5286:45
+luzoniani		1712:3;5286:26
+luzoniano		1712:1;5286:27
+là	588	2d41:28
+lì	326	2d42:28

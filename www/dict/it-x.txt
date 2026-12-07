@@ -1,0 +1,58 @@
+x	3995	7b25:4d
+xeno		72a2:27
+xenofoba		2980:2;72a3:44
+xenofobe		2980:4;72a3:45
+xenofobi		2980:3;72a3:26
+xenofobia		72a4:44
+xenofobica		2981:2
+xenofobiche		2981:4
+xenofobici		2981:3
+xenofobicissima		2981:7
+xenofobicissime		2981:8
+xenofobicissimi		2981:6
+xenofobicissimo		2981:5
+xenofobico		2981:1
+xenofobie		72a4:45
+xenofobissima		2980:7
+xenofobissime		2980:8
+xenofobissimi		2980:6
+xenofobissimo		2980:5
+xenofobo		2980:1;72a3:27
+xenon		72a5:27
+xenotrapianti		72a6:26
+xenotrapianto		72a6:27
+xhosa		2982:b;72a7:48
+xi	26241	7b26:4d
+xii		7b27:4d
+xiii	21259	7b28:4d
+xilofoni		72a8:26
+xilofono		72a8:27
+xilografia		72a9:44
+xilografie		72a9:45
+xiv	39926	7b29:4d
+xix	32406	7b2a:4d
+xl		7b2b:4d
+xv	40228	7b2c:4d
+xvi	34872	7b2d:4d
+xvii	47971	7b2e:4d
+xviii	49063	7b2f:4d
+xx	17990	7b30:4d
+xxi	38153	7b31:4d
+xxii		7b32:4d
+xxiii		7b33:4d
+xxiv		7b34:4d
+xxix		7b35:4d
+xxv		7b36:4d
+xxvi		7b37:4d
+xxvii		7b38:4d
+xxviii		7b39:4d
+xxx		7b3a:4d
+xxxi		7b3b:4d
+xxxii		7b3c:4d
+xxxiii		7b3d:4d
+xxxiv		7b3e:4d
+xxxix		7b3f:4d
+xxxv		7b40:4d
+xxxvi		7b41:4d
+xxxvii		7b42:4d
+xxxviii		7b43:4d

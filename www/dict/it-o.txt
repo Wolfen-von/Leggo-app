@@ -1,0 +1,5417 @@
+o	68	2fc6:2b
+oasi	23085	58b9:46
+obbedendo		858c:9c
+obbediamo		858c:a3;858c:b9;858c:bf
+obbediate		858c:c1
+obbedienza	18168	58ba:44
+obbedienze		58ba:45
+obbedii		858c:9e
+obbedimmo		858c:9d
+obbedir		858c:a8
+obbedirai		858c:99
+obbediran		858c:9a
+obbediranno		858c:9a
+obbedire	10617	858c:a8
+obbedirebbe		858c:95
+obbedirebber		858c:94
+obbedirebbero		858c:94
+obbedirei		858c:91
+obbediremmo		858c:90
+obbediremo		858c:96
+obbedireste		858c:92
+obbediresti		858c:93
+obbedirete		858c:98
+obbediron		858c:a1
+obbedirono		858c:a1
+obbedirà		858c:9b
+obbedirò		858c:97
+obbedisca		858c:a7;858c:c0;858c:c2;858c:c4
+obbediscan		858c:a6;858c:c3
+obbediscano		858c:a6;858c:c3
+obbedisce	29757	858c:be
+obbedisci	21386	858c:a5;858c:bc
+obbedisco	32988	858c:ba
+obbediscon		858c:bd
+obbediscono	39409	858c:bd
+obbedisse		858c:b4
+obbedisser		858c:b3
+obbedissero		858c:b3
+obbedissi		858c:b0;858c:b2
+obbedissimo		858c:af
+obbediste		858c:9f;858c:b1
+obbedisti		858c:a0
+obbedita		858c:b6
+obbedite	34178	858c:a4;858c:b5;858c:bb
+obbediti		858c:b7
+obbedito	32197	858c:b8
+obbediva		858c:ae
+obbedivamo		858c:a9
+obbedivan		858c:ad
+obbedivano		858c:ad
+obbedivate		858c:ab
+obbedivi		858c:ac
+obbedivo		858c:aa
+obbedì		858c:a2
+obbiettivi	36826	58bb:26
+obbiettivo	12787	58bb:27
+obbiezione		58bc:44
+obbiezioni		58bc:45
+obbliga	15809	858d:a5;858d:be
+obbligai		858d:9e
+obbligammo		858d:9d
+obbligan		858d:bd
+obbligando	34650	858d:9c
+obbligano	41570	858d:bd
+obbligar		858d:a8
+obbligare	26759	858d:a8
+obbligaron		858d:a1
+obbligarono		858d:a1
+obbligasse		858d:b4
+obbligasser		858d:b3
+obbligassero		858d:b3
+obbligassi		858d:b0;858d:b2
+obbligassimo		858d:af
+obbligaste		858d:9f;858d:b1
+obbligasti		858d:a0
+obbligata	8593	1a6c:2;58be:44;858d:b6
+obbligate	42986	1a6c:4;58be:45;858d:a4;858d:b5;858d:bb
+obbligati	12882	1a6c:3;58be:26;858d:b7
+obbligatissima		1a6c:7
+obbligatissime		1a6c:8
+obbligatissimi		1a6c:6
+obbligatissimo		1a6c:5
+obbligato	5293	1a6c:1;58be:27;858d:b8
+obbligatori	44740	1a6d:3
+obbligatoria	21212	1a6d:2
+obbligatoriamente		2da2:28
+obbligatorie	43505	1a6d:4
+obbligatorietà		58bf:46
+obbligatorio	14469	1a6d:1
+obbligava		858d:ae
+obbligavamo		858d:a9
+obbligavan		858d:ad
+obbligavano		858d:ad
+obbligavate		858d:ab
+obbligavi		858d:ac
+obbligavo		858d:aa
+obbligazionari		1a6e:3;58c1:26
+obbligazionaria		1a6e:2;58c1:44
+obbligazionarie		1a6e:4;58c1:45
+obbligazionario		1a6e:1;58c1:27
+obbligazione		58c0:44
+obbligazioni	22713	58c0:45
+obbligazionista		58c2:27;58c2:44
+obbligazioniste		58c2:45
+obbligazionisti		58c2:26
+obbligherai		858d:99
+obbligheran		858d:9a
+obbligheranno		858d:9a
+obbligherebbe		858d:95
+obbligherebber		858d:94
+obbligherebbero		858d:94
+obbligherei		858d:91
+obbligheremmo		858d:90
+obbligheremo		858d:96
+obblighereste		858d:92
+obbligheresti		858d:93
+obbligherete		858d:98
+obbligherà		858d:9b
+obbligherò		858d:97
+obblighi	13540	58bd:26;858d:a7;858d:bc;858d:c0;858d:c2;858d:c4
+obblighiamo		858d:a3;858d:b9;858d:bf
+obblighiate		858d:c1
+obblighin		858d:a6;858d:c3
+obblighino		858d:a6;858d:c3
+obbligo	6500	58bd:27;858d:ba
+obbligò		858d:a2
+obbrobriosa		1a6f:2
+obbrobriose		1a6f:4
+obbrobriosi		1a6f:3
+obbrobriosissima		1a6f:7
+obbrobriosissime		1a6f:8
+obbrobriosissimi		1a6f:6
+obbrobriosissimo		1a6f:5
+obbrobrioso		1a6f:1
+obelischi		58c3:26
+obelisco	44816	58c3:27
+oberata		1a70:2
+oberate		1a70:4
+oberati		1a70:3
+oberatissima		1a70:7
+oberatissime		1a70:8
+oberatissimi		1a70:6
+oberatissimo		1a70:5
+oberato		1a70:1
+obesa	42810	1a71:2
+obese		1a71:4
+obesi	35748	1a71:3;58c4:26
+obesissima		1a71:7
+obesissime		1a71:8
+obesissimi		1a71:6
+obesissimo		1a71:5
+obesità		58c5:46
+obeso	31811	1a71:1;58c4:27
+obice		58c6:27
+obici		58c6:26
+obiettiva	35115	1a72:2
+obiettivamente		2da3:28
+obiettive		1a72:4
+obiettivi	5524	1a72:3;58c8:26
+obiettivissima		1a72:7
+obiettivissime		1a72:8
+obiettivissimi		1a72:6
+obiettivissimo		1a72:5
+obiettività		58c9:46
+obiettivo	1635	1a72:1;58c8:27
+obiettore		58c7:27
+obiettori		58c7:26
+obiettrice		58c7:44
+obiettrici		58c7:45
+obiezione	4097	58ca:44
+obiezioni	13245	58ca:45
+oblast		58cb:46;58cb:49
+oblast'		58cc:46;58cc:49
+oblazione		58cd:44
+oblazioni		58cd:45
+obli		58ce:26
+oblio	17538	58ce:27
+obliqua		1a73:2
+obliquamente		2da4:28
+oblique		1a73:4
+obliqui		1a73:3
+obliquissima		1a73:7
+obliquissime		1a73:8
+obliquissimi		1a73:6
+obliquissimo		1a73:5
+obliquo		1a73:1
+oblitera		858e:a5;858e:be
+obliterai		858e:9e
+obliterammo		858e:9d
+obliteran		858e:bd
+obliterando		858e:9c
+obliterano		858e:bd
+obliterar		858e:a8
+obliterare		858e:a8
+obliteraron		858e:a1
+obliterarono		858e:a1
+obliterasse		858e:b4
+obliterasser		858e:b3
+obliterassero		858e:b3
+obliterassi		858e:b0;858e:b2
+obliterassimo		858e:af
+obliteraste		858e:9f;858e:b1
+obliterasti		858e:a0
+obliterata		858e:b6
+obliterate		858e:a4;858e:b5;858e:bb
+obliterati		858e:b7
+obliterato		858e:b8
+obliterava		858e:ae
+obliteravamo		858e:a9
+obliteravan		858e:ad
+obliteravano		858e:ad
+obliteravate		858e:ab
+obliteravi		858e:ac
+obliteravo		858e:aa
+oblitererai		858e:99
+oblitereran		858e:9a
+oblitereranno		858e:9a
+oblitererebbe		858e:95
+oblitererebber		858e:94
+oblitererebbero		858e:94
+oblitererei		858e:91
+oblitereremmo		858e:90
+oblitereremo		858e:96
+obliterereste		858e:92
+oblitereresti		858e:93
+oblitererete		858e:98
+oblitererà		858e:9b
+oblitererò		858e:97
+obliteri		858e:a7;858e:bc;858e:c0;858e:c2;858e:c4
+obliteriamo		858e:a3;858e:b9;858e:bf
+obliteriate		858e:c1
+obliterin		858e:c3
+obliterino		858e:a6;858e:c3
+oblitero		858e:ba
+obliterò		858e:a2
+obnubila		858f:a5;858f:be
+obnubilai		858f:9e
+obnubilammo		858f:9d
+obnubilan		858f:bd
+obnubilando		858f:9c
+obnubilano		858f:bd
+obnubilar		858f:a8
+obnubilare		858f:a8
+obnubilaron		858f:a1
+obnubilarono		858f:a1
+obnubilasse		858f:b4
+obnubilasser		858f:b3
+obnubilassero		858f:b3
+obnubilassi		858f:b0;858f:b2
+obnubilassimo		858f:af
+obnubilaste		858f:9f;858f:b1
+obnubilasti		858f:a0
+obnubilata		858f:b6
+obnubilate		858f:a4;858f:b5;858f:bb
+obnubilati		858f:b7
+obnubilato		858f:b8
+obnubilava		858f:ae
+obnubilavamo		858f:a9
+obnubilavan		858f:ad
+obnubilavano		858f:ad
+obnubilavate		858f:ab
+obnubilavi		858f:ac
+obnubilavo		858f:aa
+obnubilerai		858f:99
+obnubileran		858f:9a
+obnubileranno		858f:9a
+obnubilerebbe		858f:95
+obnubilerebber		858f:94
+obnubilerebbero		858f:94
+obnubilerei		858f:91
+obnubileremmo		858f:90
+obnubileremo		858f:96
+obnubilereste		858f:92
+obnubileresti		858f:93
+obnubilerete		858f:98
+obnubilerà		858f:9b
+obnubilerò		858f:97
+obnubili		858f:a7;858f:bc;858f:c0;858f:c2;858f:c4
+obnubiliamo		858f:a3;858f:b9;858f:bf
+obnubiliate		858f:c1
+obnubilin		858f:c3
+obnubilino		858f:a6;858f:c3
+obnubilo		858f:ba
+obnubilò		858f:a2
+oboe	32075	58cf:27
+oboi		58cf:26
+oboli		58d0:26
+obolo		58d0:27
+obsolescenza		58d1:44
+obsolescenze		58d1:45
+obsoleta	44227	1a74:2
+obsolete		1a74:4
+obsoleti	48518	1a74:3
+obsoletissima		1a74:7
+obsoletissime		1a74:8
+obsoletissimi		1a74:6
+obsoletissimo		1a74:5
+obsoleto	32832	1a74:1
+oca	8413	58d2:44
+ocarina		58d3:44
+ocarine		58d3:45
+occasiona		8590:a5;8590:be
+occasionai		8590:9e
+occasionale	16240	1a75:9
+occasionali	25146	1a75:a
+occasionalissima		1a75:7
+occasionalissime		1a75:8
+occasionalissimi		1a75:6
+occasionalissimo		1a75:5
+occasionalmente	20926	2da5:28
+occasionammo		8590:9d
+occasionan		8590:bd
+occasionando		8590:9c
+occasionano		8590:bd
+occasionar		8590:a8
+occasionare		8590:a8
+occasionaron		8590:a1
+occasionarono		8590:a1
+occasionasse		8590:b4
+occasionasser		8590:b3
+occasionassero		8590:b3
+occasionassi		8590:b0;8590:b2
+occasionassimo		8590:af
+occasionaste		8590:9f;8590:b1
+occasionasti		8590:a0
+occasionata		8590:b6
+occasionate		8590:a4;8590:b5;8590:bb
+occasionati		8590:b7
+occasionato		8590:b8
+occasionava		8590:ae
+occasionavamo		8590:a9
+occasionavan		8590:ad
+occasionavano		8590:ad
+occasionavate		8590:ab
+occasionavi		8590:ac
+occasionavo		8590:aa
+occasione	1157	58d4:44
+occasionerai		8590:99
+occasioneran		8590:9a
+occasioneranno		8590:9a
+occasionerebbe		8590:95
+occasionerebber		8590:94
+occasionerebbero		8590:94
+occasionerei		8590:91
+occasioneremmo		8590:90
+occasioneremo		8590:96
+occasionereste		8590:92
+occasioneresti		8590:93
+occasionerete		8590:98
+occasionerà		8590:9b
+occasionerò		8590:97
+occasioni	6437	58d4:45;8590:a7;8590:bc;8590:c0;8590:c2;8590:c4
+occasioniamo		8590:a3;8590:b9;8590:bf
+occasioniate		8590:c1
+occasionin		8590:c3
+occasionino		8590:a6;8590:c3
+occasiono		8590:ba
+occasionò		8590:a2
+occhettiana		1a76:2;58d5:44
+occhettiane		1a76:4;58d5:45
+occhettiani		1a76:3;58d5:26
+occhettianissima		1a76:7
+occhettianissime		1a76:8
+occhettianissimi		1a76:6
+occhettianissimo		1a76:5
+occhettiano		1a76:1;58d5:27
+occhi	428	58d6:26
+occhiaia		58d7:44
+occhiaie	42816	58d7:45
+occhiale		1a77:9;58d8:27
+occhialetti		58d9:26
+occhialetto		58d9:27
+occhiali	2502	1a77:a;58d8:26;58da:26
+occhialini	44923	58db:26
+occhialino		58db:27
+occhialissima		1a77:7
+occhialissime		1a77:8
+occhialissimi		1a77:6
+occhialissimo		1a77:5
+occhialone		58dc:27
+occhialoni		58dc:26
+occhialuta		1a78:2
+occhialute		1a78:4
+occhialuti		1a78:3
+occhialutissima		1a78:7
+occhialutissime		1a78:8
+occhialutissimi		1a78:6
+occhialutissimo		1a78:5
+occhialuto		1a78:1
+occhiata	917	1a79:2;58dd:44
+occhiate	32595	1a79:4;58dd:45
+occhiati		1a79:3
+occhiatissima		1a79:7
+occhiatissime		1a79:8
+occhiatissimi		1a79:6
+occhiatissimo		1a79:5
+occhiato		1a79:1
+occhieggerai		8591:99
+occhieggeran		8591:9a
+occhieggeranno		8591:9a
+occhieggerebbe		8591:95
+occhieggerebber		8591:94
+occhieggerebbero		8591:94
+occhieggerei		8591:91
+occhieggeremmo		8591:90
+occhieggeremo		8591:96
+occhieggereste		8591:92
+occhieggeresti		8591:93
+occhieggerete		8591:98
+occhieggerà		8591:9b
+occhieggerò		8591:97
+occhieggi		8591:a7;8591:bc;8591:c0;8591:c2;8591:c4
+occhieggia		8591:a5;8591:be
+occhieggiai		8591:9e
+occhieggiammo		8591:9d
+occhieggiamo		8591:a3;8591:b9;8591:bf
+occhieggian		8591:bd
+occhieggiando		8591:9c
+occhieggiano		8591:bd
+occhieggiar		8591:a8
+occhieggiare		8591:a8
+occhieggiaron		8591:a1
+occhieggiarono		8591:a1
+occhieggiasse		8591:b4
+occhieggiasser		8591:b3
+occhieggiassero		8591:b3
+occhieggiassi		8591:b0;8591:b2
+occhieggiassimo		8591:af
+occhieggiaste		8591:9f;8591:b1
+occhieggiasti		8591:a0
+occhieggiata		8591:b6
+occhieggiate		8591:a4;8591:b5;8591:bb;8591:c1
+occhieggiati		8591:b7
+occhieggiato		8591:b8
+occhieggiava		8591:ae
+occhieggiavamo		8591:a9
+occhieggiavan		8591:ad
+occhieggiavano		8591:ad
+occhieggiavate		8591:ab
+occhieggiavi		8591:ac
+occhieggiavo		8591:aa
+occhieggin		8591:a6;8591:c3
+occhieggino		8591:a6;8591:c3
+occhieggio		8591:ba
+occhieggiò		8591:a2
+occhielli		58de:26
+occhiello	33178	58de:27
+occhietti	30275	58df:26
+occhietto		58df:27
+occhio	810	58d6:27
+occhiolini		58e0:26
+occhiolino	15788	58e0:27
+occhione		58e1:27
+occhioni	21242	58e1:26
+occhiuta		1a7a:2
+occhiute		1a7a:4
+occhiuti		1a7a:3
+occhiutissima		1a7a:7
+occhiutissime		1a7a:8
+occhiutissimi		1a7a:6
+occhiutissimo		1a7a:5
+occhiuto		1a7a:1
+occidentale	7112	1a7b:9
+occidentali	15731	1a7b:a
+occidentalissima		1a7b:7
+occidentalissime		1a7b:8
+occidentalissimi		1a7b:6
+occidentalissimo		1a7b:5
+occidentalizza		8592:a5;8592:be
+occidentalizzai		8592:9e
+occidentalizzammo		8592:9d
+occidentalizzan		8592:bd
+occidentalizzando		8592:9c
+occidentalizzano		8592:bd
+occidentalizzar		8592:a8
+occidentalizzare		8592:a8
+occidentalizzaron		8592:a1
+occidentalizzarono		8592:a1
+occidentalizzasse		8592:b4
+occidentalizzasser		8592:b3
+occidentalizzassero		8592:b3
+occidentalizzassi		8592:b0;8592:b2
+occidentalizzassimo		8592:af
+occidentalizzaste		8592:9f;8592:b1
+occidentalizzasti		8592:a0
+occidentalizzata		8592:b6
+occidentalizzate		8592:a4;8592:b5;8592:bb
+occidentalizzati		8592:b7
+occidentalizzato		8592:b8
+occidentalizzava		8592:ae
+occidentalizzavamo		8592:a9
+occidentalizzavan		8592:ad
+occidentalizzavano		8592:ad
+occidentalizzavate		8592:ab
+occidentalizzavi		8592:ac
+occidentalizzavo		8592:aa
+occidentalizzazione		58e2:44
+occidentalizzazioni		58e2:45
+occidentalizzerai		8592:99
+occidentalizzeran		8592:9a
+occidentalizzeranno		8592:9a
+occidentalizzerebbe		8592:95
+occidentalizzerebber		8592:94
+occidentalizzerebbero		8592:94
+occidentalizzerei		8592:91
+occidentalizzeremmo		8592:90
+occidentalizzeremo		8592:96
+occidentalizzereste		8592:92
+occidentalizzeresti		8592:93
+occidentalizzerete		8592:98
+occidentalizzerà		8592:9b
+occidentalizzerò		8592:97
+occidentalizzi		8592:a7;8592:bc;8592:c0;8592:c2;8592:c4
+occidentalizziamo		8592:a3;8592:b9;8592:bf
+occidentalizziate		8592:c1
+occidentalizzin		8592:c3
+occidentalizzino		8592:a6;8592:c3
+occidentalizzo		8592:ba
+occidentalizzò		8592:a2
+occidente	13660	58e3:27
+occitana		1a7c:2;58e4:44
+occitane		1a7c:4;58e4:45
+occitani		1a7c:3;58e4:26
+occitanismi		58e5:26
+occitanismo		58e5:27
+occitanista		1a7d:1;1a7d:2;58e6:27;58e6:44
+occitaniste		1a7d:4;58e6:45
+occitanisti		1a7d:3;58e6:26
+occitano		1a7c:1;58e4:27;7be7:5c
+occluda		8593:a7;8593:c0;8593:c2;8593:c4
+occludan		8593:a6;8593:c3
+occludano		8593:a6;8593:c3
+occlude		8593:be
+occludemmo		8593:9d
+occludendo		8593:9c
+occluder		8593:a8
+occluderai		8593:99
+occluderan		8593:9a
+occluderanno		8593:9a
+occludere		8593:a8
+occluderebbe		8593:95
+occluderebber		8593:94
+occluderebbero		8593:94
+occluderei		8593:91
+occluderemmo		8593:90
+occluderemo		8593:96
+occludereste		8593:92
+occluderesti		8593:93
+occluderete		8593:98
+occluderà		8593:9b
+occluderò		8593:97
+occludesse		8593:b4
+occludesser		8593:b3
+occludessero		8593:b3
+occludessi		8593:b0;8593:b2
+occludessimo		8593:af
+occludeste		8593:9f;8593:b1
+occludesti		8593:a0
+occludete		8593:a4;8593:bb
+occludeva		8593:ae
+occludevamo		8593:a9
+occludevan		8593:ad
+occludevano		8593:ad
+occludevate		8593:ab
+occludevi		8593:ac
+occludevo		8593:aa
+occludi		8593:a5;8593:bc
+occludiamo		8593:a3;8593:b9;8593:bf
+occludiate		8593:c1
+occludo		8593:ba
+occludon		8593:bd
+occludono		8593:bd
+occlusa		8593:b6
+occluse		8593:a2;8593:b5
+occluser		8593:a1
+occlusero		8593:a1
+occlusi		8593:9e;8593:b7
+occlusione		58e7:44
+occlusioni		58e7:45
+occlusiva		1a7e:2;8f1d:44
+occlusive		1a7e:4;8f1d:45
+occlusivi		1a7e:3
+occlusivo		1a7e:1
+occluso		8593:b8
+occorra		8594:a7;8594:c0;8594:c2;8594:c4
+occorran		8594:a6;8594:c3
+occorrano		8594:a6;8594:c3
+occorre	6599	8594:be
+occorremmo		8594:9d
+occorrendo		8594:9c
+occorrente	35841	1a7f:9
+occorrenti		1a7f:a
+occorrentissima		1a7f:7
+occorrentissime		1a7f:8
+occorrentissimi		1a7f:6
+occorrentissimo		1a7f:5
+occorrer		8594:a8
+occorrerai		8594:99
+occorreran		8594:9a
+occorreranno		8594:9a
+occorrere		8594:a8
+occorrerebbe		8594:95
+occorrerebber		8594:94
+occorrerebbero		8594:94
+occorrerei		8594:91
+occorreremmo		8594:90
+occorreremo		8594:96
+occorrereste		8594:92
+occorreresti		8594:93
+occorrerete		8594:98
+occorrerà		8594:9b
+occorrerò		8594:97
+occorresse		8594:b4
+occorresser		8594:b3
+occorressero		8594:b3
+occorressi		8594:b0;8594:b2
+occorressimo		8594:af
+occorreste		8594:9f;8594:b1
+occorresti		8594:a0
+occorrete		8594:a4;8594:bb
+occorreva	41549	8594:ae
+occorrevamo		8594:a9
+occorrevan		8594:ad
+occorrevano		8594:ad
+occorrevate		8594:ab
+occorrevi		8594:ac
+occorrevo		8594:aa
+occorri		8594:a5;8594:bc
+occorriamo		8594:a3;8594:b9;8594:bf
+occorriate		8594:c1
+occorro		8594:ba
+occorron		8594:bd
+occorrono	25506	8594:bd
+occorsa		8594:b6
+occorse		8594:a2;8594:b5
+occorser		8594:a1
+occorsero		8594:a1
+occorsi		8594:9e;8594:b7
+occorso		8594:b8
+occulta		1a80:2
+occultabile		1a81:9
+occultabili		1a81:a
+occultabilissima		1a81:7
+occultabilissime		1a81:8
+occultabilissimi		1a81:6
+occultabilissimo		1a81:5
+occultamenti		58e8:26
+occultamento	19053	58e8:27
+occultazione		58e9:44
+occultazioni		58e9:45
+occulte		1a80:4
+occulti		1a80:3
+occultissima		1a80:7
+occultissime		1a80:8
+occultissimi		1a80:6
+occultissimo		1a80:5
+occulto	23792	1a80:1
+occupa	3797	8595:a5;8595:be
+occupabile		1a82:9
+occupabili		1a82:a
+occupai		8595:9e
+occupammo		8595:9d
+occupan		8595:bd
+occupando	5686	8595:9c
+occupano	12609	8595:bd
+occupante	49742	1a83:9;58ea:16
+occupanti	39046	1a83:a;58ea:15
+occupar		8595:a8
+occupare	8352	8595:a8
+occuparon		8595:a1
+occuparono		8595:a1
+occupasse	28137	8595:b4
+occupasser		8595:b3
+occupassero		8595:b3
+occupassi	28175	8595:b0;8595:b2
+occupassimo		8595:af
+occupaste		8595:9f;8595:b1
+occupasti		8595:a0
+occupata	3452	1a84:2;8595:b6
+occupate	12406	1a84:4;8595:a4;8595:b5;8595:bb
+occupati	4236	1a84:3;8595:b7
+occupatissima		1a84:7
+occupatissime		1a84:8
+occupatissimi		1a84:6
+occupatissimo		1a84:5
+occupato	1966	1a84:1;8595:b8
+occupava	13678	8595:ae
+occupavamo		8595:a9
+occupavan		8595:ad
+occupavano	44722	8595:ad
+occupavate		8595:ab
+occupavi	49404	8595:ac
+occupavo	27652	8595:aa
+occupazionale		1a85:9
+occupazionali		1a85:a
+occupazionalissima		1a85:7
+occupazionalissime		1a85:8
+occupazionalissimi		1a85:6
+occupazionalissimo		1a85:5
+occupazione	9766	58eb:44
+occupazioni	49219	58eb:45
+occuperai	18603	8595:99
+occuperan		8595:9a
+occuperanno	21542	8595:9a
+occuperebbe		8595:95
+occuperebber		8595:94
+occuperebbero		8595:94
+occuperei		8595:91
+occuperemmo		8595:90
+occuperemo	8470	8595:96
+occupereste		8595:92
+occuperesti		8595:93
+occuperete	41268	8595:98
+occuperà	11937	8595:9b
+occuperò	7591	8595:97
+occupi	4046	8595:a7;8595:bc;8595:c0;8595:c2;8595:c4
+occupiamo	8194	8595:a3;8595:b9;8595:bf
+occupiate		8595:c1
+occupin		8595:c3
+occupino	27211	8595:a6;8595:c3
+occupo	2745	8595:ba
+occupò		8595:a2
+oceani	15762	58ec:26
+oceanica		1a86:2
+oceaniche		1a86:4
+oceanici		1a86:3
+oceanicissima		1a86:7
+oceanicissime		1a86:8
+oceanicissimi		1a86:6
+oceanicissimo		1a86:5
+oceanico		1a86:1
+oceano	3090	58ec:27
+oceanografia		8da7:44
+oceanografica		1a87:2
+oceanografiche		1a87:4
+oceanografici		1a87:3
+oceanograficissima		1a87:7
+oceanograficissime		1a87:8
+oceanograficissimi		1a87:6
+oceanograficissimo		1a87:5
+oceanografico		1a87:1
+oceanografie		8da7:45
+ocellotti		58ed:26
+ocellotto		58ed:27
+ocelot		58ee:49
+ocelottoi		58ef:26
+ocelottoo		58ef:27
+oche	19885	58d2:45
+ocse		58f0:47;58f0:41
+oculare	11645	1a88:9
+oculari	16153	1a88:a
+ocularissima		1a88:7
+ocularissime		1a88:8
+ocularissimi		1a88:6
+ocularissimo		1a88:5
+oculata		1a89:2
+oculate		1a89:4
+oculati		1a89:3
+oculatissima		1a89:7
+oculatissime		1a89:8
+oculatissimi		1a89:6
+oculatissimo		1a89:5
+oculato		1a89:1
+oculista	35310	58f1:27;58f1:44
+oculiste		58f1:45
+oculisti		58f1:26
+oculistica		1a8a:2
+oculistiche		1a8a:4
+oculistici		1a8a:3
+oculistico		1a8a:1
+od	27281	2fc6:2b
+oda	40477	7c68:a7;7c68:c0;7c68:c2;7c68:c4
+odalisca		58f3:44
+odalische		58f3:45
+odan		7c68:a6;7c68:c3
+odano		7c68:a6;7c68:c3
+ode	36145	58f2:44;7c68:be
+odi	3605	58f2:45;7c68:a5;7c68:bc;8596:a7;8596:bc;8596:c0;8596:c2;8596:c4
+odia	2616	8596:a5;8596:be
+odiai		8596:9e
+odiammo		8596:9d
+odiamo	15395	8596:a3;8596:b9;8596:bf
+odian		8596:bd
+odiando	45400	8596:9c
+odiano	5727	8596:bd
+odiar		8596:a8
+odiare	7521	8596:a8
+odiaron		8596:a1
+odiarono		8596:a1
+odiasse	28965	8596:b4
+odiasser		8596:b3
+odiassero		8596:b3
+odiassi	18675	8596:b0;8596:b2
+odiassimo		8596:af
+odiaste		8596:9f;8596:b1
+odiasti		8596:a0
+odiata	22659	8596:b6
+odiate	20634	8596:a4;8596:b5;8596:bb;8596:c1
+odiati	39387	8596:b7
+odiato	8091	8596:b8
+odiava	7778	8596:ae
+odiavamo	49108	8596:a9
+odiavan		8596:ad
+odiavano	22803	8596:ad
+odiavate		8596:ab
+odiavi	20102	8596:ac
+odiavo	8726	8596:aa
+odierai	29434	8596:99
+odieran		8596:9a
+odieranno	33603	8596:9a
+odierebbe	44072	8596:95
+odierebber		8596:94
+odierebbero		8596:94
+odierei	26864	8596:91
+odieremmo		8596:90
+odieremo		8596:96
+odiereste		8596:92
+odieresti		8596:93
+odierete		8596:98
+odierna	32172	1a8b:2
+odierne		1a8b:4
+odierni		1a8b:3
+odiernissima		1a8b:7
+odiernissime		1a8b:8
+odiernissimi		1a8b:6
+odiernissimo		1a8b:5
+odierno	43177	1a8b:1
+odierà	35739	8596:9b
+odierò		8596:97
+odii	25499	58f4:26
+odin	22322	8596:a6;8596:c3
+odino	11329	8596:a6;8596:c3
+odio	775	58f4:27;8596:ba
+odiosa	20987	1a8c:2
+odiose	47413	1a8c:4
+odiosi	42473	1a8c:3;58f5:26
+odiosissima		1a8c:7
+odiosissime		1a8c:8
+odiosissimi		1a8c:6
+odiosissimo		1a8c:5
+odioso	14504	1a8c:1;58f5:27
+odissea	28069	58f6:44
+odissee		58f6:45
+odiò		8596:a2
+odo	13393	7c68:ba
+odon		7c68:bd
+odono		7c68:bd
+odontoiatria		58f7:44
+odontoiatrica		1a8d:2
+odontoiatriche		1a8d:4
+odontoiatrici		1a8d:3
+odontoiatricissima		1a8d:7
+odontoiatricissime		1a8d:8
+odontoiatricissimi		1a8d:6
+odontoiatricissimo		1a8d:5
+odontoiatrico		1a8d:1
+odontoiatrie		58f7:45
+odontologia		58f8:44
+odontologie		58f8:45
+odontotecnica		58f9:44;58fa:44
+odontotecniche		58f9:45;58fa:45
+odontotecnici		58f9:26
+odontotecnico		58f9:27
+odora	15535	8597:a5;8597:be
+odorai		8597:9e
+odorammo		8597:9d
+odoran		8597:bd
+odorando		8597:9c
+odorano	45876	8597:bd
+odorar		8597:a8
+odorare	43286	8597:a8
+odoraron		8597:a1
+odorarono		8597:a1
+odorasse		8597:b4
+odorasser		8597:b3
+odorassero		8597:b3
+odorassi		8597:b0;8597:b2
+odorassimo		8597:af
+odoraste		8597:9f;8597:b1
+odorasti		8597:a0
+odorata		8597:b6
+odorate		8597:a4;8597:b5;8597:bb
+odorati		8597:b7
+odorato		8597:b8
+odorava	49276	8597:ae
+odoravamo		8597:a9
+odoravan		8597:ad
+odoravano		8597:ad
+odoravate		8597:ab
+odoravi		8597:ac
+odoravo		8597:aa
+odore	1497	58fb:27
+odorerai		8597:99
+odoreran		8597:9a
+odoreranno		8597:9a
+odorerebbe		8597:95
+odorerebber		8597:94
+odorerebbero		8597:94
+odorerei		8597:91
+odoreremmo		8597:90
+odoreremo		8597:96
+odorereste		8597:92
+odoreresti		8597:93
+odorerete		8597:98
+odorerà		8597:9b
+odorerò		8597:97
+odori	12748	58fb:26;8597:a7;8597:bc;8597:c0;8597:c2;8597:c4
+odoriamo		8597:a3;8597:b9;8597:bf
+odoriate		8597:c1
+odorin		8597:c3
+odorino	42862	8597:a6;8597:c3
+odoro		8597:ba
+odorosa		1a8e:2
+odorose		1a8e:4
+odorosi		1a8e:3
+odorosissima		1a8e:7
+odorosissime		1a8e:8
+odorosissimi		1a8e:6
+odorosissimo		1a8e:5
+odoroso		1a8e:1
+odorò		8597:a2
+offenda	32184	8599:a7;8599:c0;8599:c2;8599:c4
+offendan		8599:a6;8599:c3
+offendano		8599:a6;8599:c3
+offende	16663	8599:be
+offendemmo		8599:9d
+offendendo		8599:9c
+offender		8599:a8
+offenderai		8599:99
+offenderan		8599:9a
+offenderanno		8599:9a
+offendere	12896	8599:a8
+offenderebbe		8599:95
+offenderebber		8599:94
+offenderebbero		8599:94
+offenderei		8599:91
+offenderemmo		8599:90
+offenderemo		8599:96
+offendereste		8599:92
+offenderesti		8599:93
+offenderete		8599:98
+offenderà		8599:9b
+offenderò		8599:97
+offendesse		8599:b4
+offendesser		8599:b3
+offendessero		8599:b3
+offendessi		8599:b0;8599:b2
+offendessimo		8599:af
+offendeste		8599:9f;8599:b1
+offendesti		8599:a0
+offendete		8599:a4;8599:bb
+offendeva		8599:ae
+offendevamo		8599:a9
+offendevan		8599:ad
+offendevano		8599:ad
+offendevate		8599:ab
+offendevi		8599:ac
+offendevo		8599:aa
+offendi	28837	8599:a5;8599:bc
+offendiamo		8599:a3;8599:b9;8599:bf
+offendiate		8599:c1
+offendo	30510	8599:ba
+offendon		8599:bd
+offendono	45199	8599:bd
+offensiva	13125	1a8f:2;58fc:44
+offensive	30851	1a8f:4;58fc:45
+offensivi	42442	1a8f:3
+offensivissima		1a8f:7
+offensivissime		1a8f:8
+offensivissimi		1a8f:6
+offensivissimo		1a8f:5
+offensivo	8872	1a8f:1
+offerente	19994	1a90:9;58fd:27
+offerenti		1a90:a;58fd:26
+offerta	1382	58fe:44;8598:b6
+offerte	6851	58fe:45;8598:b5
+offerti	18461	8598:b7
+offerto	2154	8598:b8
+offesa	3142	1a91:2;58ff:44;8599:b6
+offese	27454	1a91:4;58ff:45;8599:a2;8599:b5
+offeser		8599:a1
+offesero		8599:a1
+offesi	41937	1a91:3;8599:9e;8599:b7
+offesissima		1a91:7
+offesissime		1a91:8
+offesissimi		1a91:6
+offesissimo		1a91:5
+offeso	7486	1a91:1;8599:b8
+officiale		27c1:9;6ff1:16
+officiali		27c1:a;6ff1:15
+officialissima		27c1:7
+officialissime		27c1:8
+officialissimi		27c1:6
+officialissimo		27c1:5
+officiante		1a92:9;5900:27
+officianti		1a92:a;5900:26
+officiantissima		1a92:7
+officiantissime		1a92:8
+officiantissimi		1a92:6
+officiantissimo		1a92:5
+officina	8589	5901:44
+officinale		1a93:9
+officinali		1a93:a
+officinalissima		1a93:7
+officinalissime		1a93:8
+officinalissimi		1a93:6
+officinalissimo		1a93:5
+officine	49774	5901:45
+offra	17015	8598:a7;8598:c0;8598:c2;8598:c4
+offran		8598:a6;8598:c3
+offrano		8598:a6;8598:c3
+offre	3596	8598:be
+offrendo	7128	8598:9c
+offri	8687	8598:a5;8598:bc
+offriamo	11761	8598:a3;8598:b9;8598:bf
+offriate		8598:c1
+offrii		8598:9e
+offrimmo		8598:9d
+offrir		8598:a8
+offrirai	43813	8598:99
+offriran		8598:9a
+offriranno	34674	8598:9a
+offrire	3655	8598:a8
+offrirebbe		8598:95
+offrirebber		8598:94
+offrirebbero		8598:94
+offrirei	31199	8598:91
+offriremmo		8598:90
+offriremo	37634	8598:96
+offrireste		8598:92
+offriresti		8598:93
+offrirete		8598:98
+offriron		8598:a1
+offrirono	47451	8598:a1
+offrirà	35139	8598:9b
+offrirò	25422	8598:97
+offrisse	42834	8598:b4
+offrisser		8598:b3
+offrissero		8598:b3
+offrissi	39599	8598:b0;8598:b2
+offrissimo		8598:af
+offriste		8598:9f;8598:b1
+offristi		8598:a0
+offrite	25881	8598:a4;8598:bb
+offriva	29163	8598:ae
+offrivamo		8598:a9
+offrivan		8598:ad
+offrivano	48612	8598:ad
+offrivate		8598:ab
+offrivi		8598:ac
+offrivo		8598:aa
+offro	3365	8598:ba
+offron		8598:bd
+offrono	12180	8598:bd
+offrì	31619	8598:a2
+offshoring		5902:49
+oftalmica		1a94:2
+oftalmiche		1a94:4
+oftalmici		1a94:3
+oftalmicissima		1a94:7
+oftalmicissime		1a94:8
+oftalmicissimi		1a94:6
+oftalmicissimo		1a94:5
+oftalmico		1a94:1
+oftalmologa		5903:44
+oftalmologe		5903:45
+oftalmologi		5903:26
+oftalmologia		5904:44
+oftalmologica		1a95:2
+oftalmologiche		1a95:4
+oftalmologici		1a95:3
+oftalmologico		1a95:1
+oftalmologie		5904:45
+oftalmologo		5903:27
+oganesson		5905:27
+oggetta		1a96:2
+oggette		1a96:4
+oggetti	3036	1a96:3;5906:26
+oggettini		5907:26
+oggettino		5907:27
+oggettissima		1a96:7
+oggettissime		1a96:8
+oggettissimi		1a96:6
+oggettissimo		1a96:5
+oggettiva	44302	1a97:2;859a:a5;859a:be
+oggettivai		859a:9e
+oggettivamente	44262	2da6:28
+oggettivammo		859a:9d
+oggettivan		859a:bd
+oggettivando		859a:9c
+oggettivano		859a:bd
+oggettivar		859a:a8
+oggettivare		859a:a8
+oggettivaron		859a:a1
+oggettivarono		859a:a1
+oggettivasse		859a:b4
+oggettivasser		859a:b3
+oggettivassero		859a:b3
+oggettivassi		859a:b0;859a:b2
+oggettivassimo		859a:af
+oggettivaste		859a:9f;859a:b1
+oggettivasti		859a:a0
+oggettivata		859a:b6
+oggettivate		859a:a4;859a:b5;859a:bb
+oggettivati		859a:b7
+oggettivato		859a:b8
+oggettivava		859a:ae
+oggettivavamo		859a:a9
+oggettivavan		859a:ad
+oggettivavano		859a:ad
+oggettivavate		859a:ab
+oggettivavi		859a:ac
+oggettivavo		859a:aa
+oggettive		1a97:4
+oggettiverai		859a:99
+oggettiveran		859a:9a
+oggettiveranno		859a:9a
+oggettiverebbe		859a:95
+oggettiverebber		859a:94
+oggettiverebbero		859a:94
+oggettiverei		859a:91
+oggettiveremmo		859a:90
+oggettiveremo		859a:96
+oggettivereste		859a:92
+oggettiveresti		859a:93
+oggettiverete		859a:98
+oggettiverà		859a:9b
+oggettiverò		859a:97
+oggettivi		1a97:3;859a:a7;859a:bc;859a:c0;859a:c2;859a:c4
+oggettiviamo		859a:a3;859a:b9;859a:bf
+oggettiviate		859a:c1
+oggettivin		859a:c3
+oggettivino		859a:a6;859a:c3
+oggettivissima		1a97:7
+oggettivissime		1a97:8
+oggettivissimi		1a97:6
+oggettivissimo		1a97:5
+oggettività		5908:46
+oggettivo	46859	1a97:1;859a:ba
+oggettivò		859a:a2
+oggetto	2962	1a96:1;5906:27
+oggettuale		1a98:9
+oggettuali		1a98:a
+oggettualissima		1a98:7
+oggettualissime		1a98:8
+oggettualissimi		1a98:6
+oggettualissimo		1a98:5
+oggi	236	2da7:28
+oggigiorno	9987	2da8:28
+ogiva		5909:44
+ogivale		1a99:9
+ogivali		1a99:a
+ogivalissima		1a99:7
+ogivalissime		1a99:8
+ogivalissimi		1a99:6
+ogivalissimo		1a99:5
+ogive		5909:45
+ogliastrina		1a9a:2
+ogliastrine		1a9a:4
+ogliastrini		1a9a:3
+ogliastrino		1a9a:1
+ogm	49849	8df0:4b
+ogni	179	2fe1:3e
+ogniqualvolta		2fa4:2a
+ognuna	7623	7c3f:69
+ognuno	1725	7c3f:6a
+oidi		590a:26
+oidio		590a:27
+ok	62	2ffe:43;590b:46
+okay	281	2da9:28
+olandese	11580	1a9b:9;590c:16
+olandesi	22060	1a9b:a;590c:15
+olbiese		8e10:16;8e11:9
+olbiesi		8e10:15;8e11:a
+oleaginosa		1a9c:2
+oleaginose		1a9c:4
+oleaginosi		1a9c:3
+oleaginoso		1a9c:1
+oleandri		590d:26
+oleandro		590d:27
+oleari		1a9d:3
+olearia		1a9d:2
+olearie		1a9d:4
+oleario		1a9d:1
+oleata		1a9e:2
+oleate		1a9e:4
+oleati		1a9e:3
+oleatissima		1a9e:7
+oleatissime		1a9e:8
+oleatissimi		1a9e:6
+oleatissimo		1a9e:5
+oleato		1a9e:1
+oleodotti		590e:26
+oleodotto	35585	590e:27
+oleografica		1a9f:2
+oleografiche		1a9f:4
+oleografici		1a9f:3
+oleograficissima		1a9f:7
+oleograficissime		1a9f:8
+oleograficissimi		1a9f:6
+oleograficissimo		1a9f:5
+oleografico		1a9f:1
+oleosa		1aa0:2
+oleose		1aa0:4
+oleosi		1aa0:3
+oleosissima		1aa0:7
+oleosissime		1aa0:8
+oleosissimi		1aa0:6
+oleosissimo		1aa0:5
+oleoso		1aa0:1
+olfatori		1aa1:3
+olfatoria		1aa1:2
+olfatorie		1aa1:4
+olfatorio		1aa1:1
+olfatta		1aa2:2
+olfatte		1aa2:4
+olfatti		1aa2:3;590f:26
+olfattissima		1aa2:7
+olfattissime		1aa2:8
+olfattissimi		1aa2:6
+olfattissimo		1aa2:5
+olfattiva		1aa3:2
+olfattive		1aa3:4
+olfattivi		1aa3:3
+olfattivissima		1aa3:7
+olfattivissime		1aa3:8
+olfattivissimi		1aa3:6
+olfattivissimo		1aa3:5
+olfattivo		1aa3:1
+olfatto	20213	1aa2:1;590f:27
+oli	21626	5910:26;859b:a7;859b:bc;859b:c0;859b:c2;859b:c4
+olia		859b:a5;859b:be
+oliai		859b:9e
+oliammo		859b:9d
+oliamo		859b:a3;859b:b9;859b:bf
+olian		859b:bd
+oliando		859b:9c
+oliano		859b:bd
+oliar		859b:a8
+oliare		859b:a8
+oliaron		859b:a1
+oliarono		859b:a1
+oliasse		859b:b4
+oliasser		859b:b3
+oliassero		859b:b3
+oliassi		859b:b0;859b:b2
+oliassimo		859b:af
+oliaste		859b:9f;859b:b1
+oliasti		859b:a0
+oliata		1aa4:2;859b:b6
+oliate		1aa4:4;859b:a4;859b:b5;859b:bb;859b:c1
+oliati		1aa4:3;859b:b7
+oliatissima		1aa4:7
+oliatissime		1aa4:8
+oliatissimi		1aa4:6
+oliatissimo		1aa4:5
+oliato		1aa4:1;859b:b8
+oliava		859b:ae
+oliavamo		859b:a9
+oliavan		859b:ad
+oliavano		859b:ad
+oliavate		859b:ab
+oliavi		859b:ac
+oliavo		859b:aa
+oliera		5911:44
+olierai		859b:99
+olieran		859b:9a
+olieranno		859b:9a
+oliere		5911:45
+olierebbe		859b:95
+olierebber		859b:94
+olierebbero		859b:94
+olierei		859b:91
+olieremmo		859b:90
+olieremo		859b:96
+oliereste		859b:92
+olieresti		859b:93
+olierete		859b:98
+olierà		859b:9b
+olierò		859b:97
+oligarca		5912:16
+oligarchi		5912:15
+oligarchia		5913:44
+oligarchica		1aa5:2
+oligarchiche		1aa5:4
+oligarchici		1aa5:3
+oligarchicissima		1aa5:7
+oligarchicissime		1aa5:8
+oligarchicissimi		1aa5:6
+oligarchicissimo		1aa5:5
+oligarchico		1aa5:1
+oligarchie		5913:45
+oligocene		5914:27
+oligoceni		5914:26
+oligocenica		1aa6:2
+oligoceniche		1aa6:4
+oligocenici		1aa6:3
+oligocenicissima		1aa6:7
+oligocenicissime		1aa6:8
+oligocenicissimi		1aa6:6
+oligocenicissimo		1aa6:5
+oligocenico		1aa6:1
+oligoelementi		5915:26
+oligoelemento		5915:27
+oligominerale		1aa7:9
+oligominerali		1aa7:a
+oligomineralissima		1aa7:7
+oligomineralissime		1aa7:8
+oligomineralissimi		1aa7:6
+oligomineralissimo		1aa7:5
+oligopoli		5916:26
+oligopolio		5916:27
+oligopolistica		1aa8:2
+oligopolistiche		1aa8:4
+oligopolistici		1aa8:3
+oligopolistico		1aa8:1
+olii		5910:26
+olimpi		1aa9:3
+olimpia		1aa9:2
+olimpiade		5917:44
+olimpiadi	9858	5917:45
+olimpica	26660	1aaa:2
+olimpiche		1aaa:4
+olimpici	40376	1aaa:3
+olimpicissima		1aaa:7
+olimpicissime		1aaa:8
+olimpicissimi		1aaa:6
+olimpicissimo		1aaa:5
+olimpico	23069	1aaa:1
+olimpie		1aa9:4
+olimpio		1aa9:1
+olimpionica		1aab:2
+olimpioniche		1aab:4
+olimpionici		1aab:3
+olimpionicissima		1aab:7
+olimpionicissime		1aab:8
+olimpionicissimi		1aab:6
+olimpionicissimo		1aab:5
+olimpionico		1aab:1
+olin	44503	859b:a6;859b:c3
+olino		859b:a6;859b:c3
+olio	3311	5910:27;859b:ba
+olistica		1aac:2
+olistiche		1aac:4
+olistici		1aac:3
+olistico		1aac:1
+oliva	15814	5918:44
+olivastra		1aad:2
+olivastre		1aad:4
+olivastri		1aad:3
+olivastrissima		1aad:7
+olivastrissime		1aad:8
+olivastrissimi		1aad:6
+olivastrissimo		1aad:5
+olivastro		1aad:1
+olive	7605	5918:45
+oliveti		591a:26
+oliveto		591a:27
+olivi		5919:26
+olivo		5919:27
+oliò		859b:a2
+olla		591b:44
+olle		591b:45
+olmi		591c:26;591d:26
+olmio		591d:27
+olmo	34762	591c:27
+olocausti		591e:26
+olocausto	18412	591e:27
+olografia		591f:44
+olografica	44811	1aae:2
+olografiche		1aae:4
+olografici		1aae:3
+olograficissima		1aae:7
+olograficissime		1aae:8
+olograficissimi		1aae:6
+olograficissimo		1aae:5
+olografico	36867	1aae:1
+olografie		591f:45
+ologramma	21326	5920:27
+ologrammi	17382	5920:26
+olona		5921:44
+olone		5921:45
+olp		5922:41
+oltraggerai		859c:99
+oltraggeran		859c:9a
+oltraggeranno		859c:9a
+oltraggerebbe		859c:95
+oltraggerebber		859c:94
+oltraggerebbero		859c:94
+oltraggerei		859c:91
+oltraggeremmo		859c:90
+oltraggeremo		859c:96
+oltraggereste		859c:92
+oltraggeresti		859c:93
+oltraggerete		859c:98
+oltraggerà		859c:9b
+oltraggerò		859c:97
+oltraggi		5923:26;859c:a7;859c:bc;859c:c0;859c:c2;859c:c4
+oltraggia		859c:a5;859c:be
+oltraggiai		859c:9e
+oltraggiammo		859c:9d
+oltraggiamo		859c:a3;859c:b9;859c:bf
+oltraggian		859c:bd
+oltraggiando		859c:9c
+oltraggiano		859c:bd
+oltraggiar		859c:a8
+oltraggiare		859c:a8
+oltraggiaron		859c:a1
+oltraggiarono		859c:a1
+oltraggiasse		859c:b4
+oltraggiasser		859c:b3
+oltraggiassero		859c:b3
+oltraggiassi		859c:b0;859c:b2
+oltraggiassimo		859c:af
+oltraggiaste		859c:9f;859c:b1
+oltraggiasti		859c:a0
+oltraggiata		859c:b6
+oltraggiate		859c:a4;859c:b5;859c:bb;859c:c1
+oltraggiati		859c:b7
+oltraggiato		859c:b8
+oltraggiava		859c:ae
+oltraggiavamo		859c:a9
+oltraggiavan		859c:ad
+oltraggiavano		859c:ad
+oltraggiavate		859c:ab
+oltraggiavi		859c:ac
+oltraggiavo		859c:aa
+oltraggin		859c:a6;859c:c3
+oltraggino		859c:a6;859c:c3
+oltraggio	12134	5923:27;859c:ba
+oltraggiosa	46414	1aaf:2
+oltraggiose		1aaf:4
+oltraggiosi		1aaf:3
+oltraggiosissima		1aaf:7
+oltraggiosissime		1aaf:8
+oltraggiosissimi		1aaf:6
+oltraggiosissimo		1aaf:5
+oltraggioso	20053	1aaf:1
+oltraggiò		859c:a2
+oltralpe		2daa:28
+oltranzismi		5924:26
+oltranzismo		5924:27
+oltranzista		1ab0:1;1ab0:2;5925:27;5925:44
+oltranziste		1ab0:4;5925:45
+oltranzisti		1ab0:3;5925:26
+oltranzistica		1ab1:2
+oltranzistiche		1ab1:4
+oltranzistici		1ab1:3
+oltranzistico		1ab1:1
+oltre	787	2dab:28;7b61:54
+oltremare	30262	1ab2:9;1ab2:b;2dac:28;5926:27
+oltremari		1ab2:a
+oltreoceana		1ab3:2
+oltreoceane		1ab3:4
+oltreoceani		1ab3:3
+oltreoceano	16763	1ab3:1;1ab3:b;2dad:28;5927:27
+oltrepassa	38352	859d:a5;859d:be
+oltrepassai		859d:9e
+oltrepassammo		859d:9d
+oltrepassan		859d:bd
+oltrepassando	36339	859d:9c
+oltrepassano		859d:bd
+oltrepassar		859d:a8
+oltrepassare	11785	859d:a8
+oltrepassaron		859d:a1
+oltrepassarono		859d:a1
+oltrepassasse		859d:b4
+oltrepassasser		859d:b3
+oltrepassassero		859d:b3
+oltrepassassi		859d:b0;859d:b2
+oltrepassassimo		859d:af
+oltrepassaste		859d:9f;859d:b1
+oltrepassasti		859d:a0
+oltrepassata		859d:b6
+oltrepassate		859d:a4;859d:b5;859d:bb
+oltrepassati		859d:b7
+oltrepassato	11387	859d:b8
+oltrepassava		859d:ae
+oltrepassavamo		859d:a9
+oltrepassavan		859d:ad
+oltrepassavano		859d:ad
+oltrepassavate		859d:ab
+oltrepassavi		859d:ac
+oltrepassavo		859d:aa
+oltrepasserai		859d:99
+oltrepasseran		859d:9a
+oltrepasseranno		859d:9a
+oltrepasserebbe		859d:95
+oltrepasserebber		859d:94
+oltrepasserebbero		859d:94
+oltrepasserei		859d:91
+oltrepasseremmo		859d:90
+oltrepasseremo		859d:96
+oltrepassereste		859d:92
+oltrepasseresti		859d:93
+oltrepasserete		859d:98
+oltrepasserà		859d:9b
+oltrepasserò		859d:97
+oltrepassi	48334	859d:a7;859d:bc;859d:c0;859d:c2;859d:c4
+oltrepassiamo		859d:a3;859d:b9;859d:bf
+oltrepassiate		859d:c1
+oltrepassin		859d:c3
+oltrepassino		859d:a6;859d:c3
+oltrepasso		859d:ba
+oltrepassò		859d:a2
+oltretutto	11796	2dae:28
+omaccione	41368	5929:27
+omaccioni		5929:26
+omaggi	16598	592a:26
+omaggio	6617	592a:27
+omanita		1ab4:1;1ab4:2;592b:27;592b:44
+omanite		1ab4:4;592b:45
+omaniti		1ab4:3;592b:26
+omayyade		1ab5:9;592c:16
+omayyadi		1ab5:a;592c:15
+ombelicale	25741	1ab6:9
+ombelicali		1ab6:a
+ombelicalissima		1ab6:7
+ombelicalissime		1ab6:8
+ombelicalissimi		1ab6:6
+ombelicalissimo		1ab6:5
+ombelichi		592d:26
+ombelico	17627	592d:27
+ombra	2560	592e:44
+ombre	7056	592e:45
+ombreggerai		859f:99
+ombreggeran		859f:9a
+ombreggeranno		859f:9a
+ombreggerebbe		859f:95
+ombreggerebber		859f:94
+ombreggerebbero		859f:94
+ombreggerei		859f:91
+ombreggeremmo		859f:90
+ombreggeremo		859f:96
+ombreggereste		859f:92
+ombreggeresti		859f:93
+ombreggerete		859f:98
+ombreggerà		859f:9b
+ombreggerò		859f:97
+ombreggi		859f:a7;859f:bc;859f:c0;859f:c2;859f:c4
+ombreggia		859f:a5;859f:be
+ombreggiai		859f:9e
+ombreggiammo		859f:9d
+ombreggiamo		859f:a3;859f:b9;859f:bf
+ombreggian		859f:bd
+ombreggiando		859f:9c
+ombreggiano		859f:bd
+ombreggiar		859f:a8
+ombreggiare		859f:a8
+ombreggiaron		859f:a1
+ombreggiarono		859f:a1
+ombreggiasse		859f:b4
+ombreggiasser		859f:b3
+ombreggiassero		859f:b3
+ombreggiassi		859f:b0;859f:b2
+ombreggiassimo		859f:af
+ombreggiaste		859f:9f;859f:b1
+ombreggiasti		859f:a0
+ombreggiata		859f:b6
+ombreggiate		859f:a4;859f:b5;859f:bb;859f:c1
+ombreggiati		859f:b7
+ombreggiato		859f:b8
+ombreggiava		859f:ae
+ombreggiavamo		859f:a9
+ombreggiavan		859f:ad
+ombreggiavano		859f:ad
+ombreggiavate		859f:ab
+ombreggiavi		859f:ac
+ombreggiavo		859f:aa
+ombreggin		859f:a6;859f:c3
+ombreggino		859f:a6;859f:c3
+ombreggio		859f:ba
+ombreggiò		859f:a2
+ombrella		1ab7:2
+ombrelle		1ab7:4
+ombrelli	36401	1ab7:3;592f:26
+ombrellini		5930:26
+ombrellino		5930:27
+ombrello	9765	1ab7:1;592f:27
+ombrellone		5931:27
+ombrelloni		5931:26
+ombrosa		1ab8:2
+ombrose		1ab8:4
+ombrosi		1ab8:3
+ombrosissima		1ab8:7
+ombrosissime		1ab8:8
+ombrosissimi		1ab8:6
+ombrosissimo		1ab8:5
+ombrosità		5932:46
+ombroso		1ab8:1
+omelia		5933:44
+omelie		5933:45
+omeomorfa		1ab9:2
+omeomorfe		1ab9:4
+omeomorfi		1ab9:3
+omeomorfo		1ab9:1
+omeopata		5934:27;5934:44
+omeopate		5934:45
+omeopati		5934:26
+omeopatia		5935:44
+omeopatica		1aba:2
+omeopatiche		1aba:4
+omeopatici		1aba:3
+omeopaticissima		1aba:7
+omeopaticissime		1aba:8
+omeopaticissimi		1aba:6
+omeopaticissimo		1aba:5
+omeopatico		1aba:1
+omeopatie		5935:45
+omeostatica		1abb:2
+omeostatiche		1abb:4
+omeostatici		1abb:3
+omeostaticissima		1abb:7
+omeostaticissime		1abb:8
+omeostaticissimi		1abb:6
+omeostaticissimo		1abb:5
+omeostatico		1abb:1
+omerica		1abc:2
+omeriche		1abc:4
+omerici		1abc:3
+omericissima		1abc:7
+omericissime		1abc:8
+omericissimi		1abc:6
+omericissimo		1abc:5
+omerico		1abc:1
+omertà		5936:46
+omessa		859e:b6
+omesse		859e:b5
+omessi		859e:b7
+omesso	21888	859e:b8
+ometta		859e:a7;859e:c0;859e:c2;859e:c4
+omettan		859e:a6;859e:c3
+omettano		859e:a6;859e:c3
+omette		859e:be
+omettemmo		859e:9d
+omettendo		859e:9c
+ometter		859e:a8
+ometterai		859e:99
+ometteran		859e:9a
+ometteranno		859e:9a
+omettere	42999	859e:a8
+ometterebbe		859e:95
+ometterebber		859e:94
+ometterebbero		859e:94
+ometterei		859e:91
+ometteremmo		859e:90
+ometteremo		859e:96
+omettereste		859e:92
+ometteresti		859e:93
+ometterete		859e:98
+ometterà		859e:9b
+ometterò		859e:97
+omettesse		859e:b4
+omettesser		859e:b3
+omettessero		859e:b3
+omettessi		859e:b0;859e:b2
+omettessimo		859e:af
+ometteste		859e:9f;859e:b1
+omettesti		859e:a0
+omettete		859e:a4;859e:bb
+ometteva		859e:ae
+omettevamo		859e:a9
+omettevan		859e:ad
+omettevano		859e:ad
+omettevate		859e:ab
+omettevi		859e:ac
+omettevo		859e:aa
+ometti	45084	5937:26;859e:a5;859e:bc
+omettiamo		859e:a3;859e:b9;859e:bf
+omettiate		859e:c1
+ometto	7431	5937:27;859e:ba
+ometton		859e:bd
+omettono		859e:bd
+omicida	6973	1abd:1;1abd:2;5938:27;5938:44
+omicide		1abd:4;5938:45
+omicidi	1851	1abd:3;5938:26;5939:26
+omicidio	652	5939:27
+omini	33602	5928:26;593a:26
+ominide		593b:27
+ominidi	41660	593b:26
+omino	20261	593a:27
+omise		859e:a2
+omiser		859e:a1
+omisero		859e:a1
+omisi		859e:9e
+omissione	24161	593c:44
+omissioni		593c:45
+omo	20239	5928:27
+omoerotica		1abe:2
+omoerotiche		1abe:4
+omoerotici		1abe:3
+omoeroticissima		1abe:7
+omoeroticissime		1abe:8
+omoeroticissimi		1abe:6
+omoeroticissimo		1abe:5
+omoerotico		1abe:1
+omofoba		1abf:2;593d:44
+omofobe		1abf:4;593d:45
+omofobi		1abf:3;593d:26
+omofobia	46635	593e:44
+omofobica		1ac0:2
+omofobiche		1ac0:4
+omofobici		1ac0:3
+omofobicissima		1ac0:7
+omofobicissime		1ac0:8
+omofobicissimi		1ac0:6
+omofobicissimo		1ac0:5
+omofobico		1ac0:1
+omofobie		593e:45
+omofobo	35501	1abf:1;593d:27
+omofona		1ac1:2
+omofone		1ac1:4
+omofoni		1ac1:3;593f:26
+omofonia		5940:44
+omofonica		1ac2:2
+omofoniche		1ac2:4
+omofonici		1ac2:3
+omofonicissima		1ac2:7
+omofonicissime		1ac2:8
+omofonicissimi		1ac2:6
+omofonicissimo		1ac2:5
+omofonico		1ac2:1
+omofonie		5940:45
+omofono		1ac1:1;593f:27
+omogenea		1ac3:2
+omogenee		1ac3:4
+omogenei		1ac3:3;5941:26
+omogeneissima		1ac3:7
+omogeneissime		1ac3:8
+omogeneissimi		1ac3:6
+omogeneissimo		1ac3:5
+omogeneità		5942:46
+omogeneizza		85a0:a5;85a0:be
+omogeneizzai		85a0:9e
+omogeneizzammo		85a0:9d
+omogeneizzan		85a0:bd
+omogeneizzando		85a0:9c
+omogeneizzano		85a0:bd
+omogeneizzar		85a0:a8
+omogeneizzare		85a0:a8
+omogeneizzaron		85a0:a1
+omogeneizzarono		85a0:a1
+omogeneizzasse		85a0:b4
+omogeneizzasser		85a0:b3
+omogeneizzassero		85a0:b3
+omogeneizzassi		85a0:b0;85a0:b2
+omogeneizzassimo		85a0:af
+omogeneizzaste		85a0:9f;85a0:b1
+omogeneizzasti		85a0:a0
+omogeneizzata		1ac4:2;85a0:b6
+omogeneizzate		1ac4:4;85a0:a4;85a0:b5;85a0:bb
+omogeneizzati		1ac4:3;5943:26;85a0:b7
+omogeneizzatissima		1ac4:7
+omogeneizzatissime		1ac4:8
+omogeneizzatissimi		1ac4:6
+omogeneizzatissimo		1ac4:5
+omogeneizzato		1ac4:1;5943:27;85a0:b8
+omogeneizzava		85a0:ae
+omogeneizzavamo		85a0:a9
+omogeneizzavan		85a0:ad
+omogeneizzavano		85a0:ad
+omogeneizzavate		85a0:ab
+omogeneizzavi		85a0:ac
+omogeneizzavo		85a0:aa
+omogeneizzazione		5944:44
+omogeneizzazioni		5944:45
+omogeneizzerai		85a0:99
+omogeneizzeran		85a0:9a
+omogeneizzeranno		85a0:9a
+omogeneizzerebbe		85a0:95
+omogeneizzerebber		85a0:94
+omogeneizzerebbero		85a0:94
+omogeneizzerei		85a0:91
+omogeneizzeremmo		85a0:90
+omogeneizzeremo		85a0:96
+omogeneizzereste		85a0:92
+omogeneizzeresti		85a0:93
+omogeneizzerete		85a0:98
+omogeneizzerà		85a0:9b
+omogeneizzerò		85a0:97
+omogeneizzi		85a0:a7;85a0:bc;85a0:c0;85a0:c2;85a0:c4
+omogeneizziamo		85a0:a3;85a0:b9;85a0:bf
+omogeneizziate		85a0:c1
+omogeneizzin		85a0:c3
+omogeneizzino		85a0:a6;85a0:c3
+omogeneizzo		85a0:ba
+omogeneizzò		85a0:a2
+omogeneo		1ac3:1;5941:27
+omogenitoriale		8c52:9
+omogenitoriali		8c52:a
+omogenitorialità		8c41:46
+omografa		1ac5:2
+omografe		1ac5:4
+omografi		1ac5:3;5945:26
+omografia		5946:44
+omografica		1ac6:2
+omografiche		1ac6:4
+omografici		1ac6:3
+omograficissima		1ac6:7
+omograficissime		1ac6:8
+omograficissimi		1ac6:6
+omograficissimo		1ac6:5
+omografico		1ac6:1
+omografie		5946:45
+omografo		1ac5:1;5945:27
+omologa		1ac7:2;5947:44;85a1:a5;85a1:be
+omologabile		1ac8:9
+omologabili		1ac8:a
+omologabilissima		1ac8:7
+omologabilissime		1ac8:8
+omologabilissimi		1ac8:6
+omologabilissimo		1ac8:5
+omologai		85a1:9e
+omologammo		85a1:9d
+omologan		85a1:bd
+omologando		85a1:9c
+omologano		85a1:bd
+omologar		85a1:a8
+omologare		85a1:a8
+omologaron		85a1:a1
+omologarono		85a1:a1
+omologasse		85a1:b4
+omologasser		85a1:b3
+omologassero		85a1:b3
+omologassi		85a1:b0;85a1:b2
+omologassimo		85a1:af
+omologaste		85a1:9f;85a1:b1
+omologasti		85a1:a0
+omologata		85a1:b6
+omologate		85a1:a4;85a1:b5;85a1:bb
+omologati		85a1:b7
+omologato		85a1:b8
+omologava		85a1:ae
+omologavamo		85a1:a9
+omologavan		85a1:ad
+omologavano		85a1:ad
+omologavate		85a1:ab
+omologavi		85a1:ac
+omologavo		85a1:aa
+omologazione		5948:44
+omologazioni		5948:45
+omologhe		1ac7:4;5947:45
+omologherai		85a1:99
+omologheran		85a1:9a
+omologheranno		85a1:9a
+omologherebbe		85a1:95
+omologherebber		85a1:94
+omologherebbero		85a1:94
+omologherei		85a1:91
+omologheremmo		85a1:90
+omologheremo		85a1:96
+omologhereste		85a1:92
+omologheresti		85a1:93
+omologherete		85a1:98
+omologherà		85a1:9b
+omologherò		85a1:97
+omologhi		1ac7:3;5947:26;85a1:a7;85a1:bc;85a1:c0;85a1:c2;85a1:c4
+omologhiamo		85a1:a3;85a1:b9;85a1:bf
+omologhiate		85a1:c1
+omologhin		85a1:a6;85a1:c3
+omologhino		85a1:a6;85a1:c3
+omologhissima		1ac7:7
+omologhissime		1ac7:8
+omologhissimi		1ac7:6
+omologhissimo		1ac7:5
+omologi		5947:26
+omologia		5949:44
+omologica		1ac9:2
+omologiche		1ac9:4
+omologici		1ac9:3
+omologico		1ac9:1
+omologie		5949:45
+omologo		1ac7:1;5947:27;85a1:ba
+omologò		85a1:a2
+omomaterna		8db2:2
+omomaterne		8db2:4
+omomaterni		8db2:3
+omomaternità		8c45:46
+omomaterno		8db2:1
+omomorfa		1aca:2
+omomorfe		1aca:4
+omomorfi		1aca:3
+omomorfismi		594a:26
+omomorfismo		594a:27
+omomorfo		1aca:1
+omone	26022	594b:27
+omoni		594b:26
+omonima		1acb:2
+omonime		1acb:4
+omonimi		1acb:3;594c:26
+omonimia		594d:44
+omonimie		594d:45
+omonimissima		1acb:7
+omonimissime		1acb:8
+omonimissimi		1acb:6
+omonimissimo		1acb:5
+omonimo	47196	1acb:1;594c:27
+omoparentale		8c53:9
+omoparentali		8c53:a
+omoparentalità		8c43:46
+omopaterna		8db1:2
+omopaterne		8db1:4
+omopaterni		8db1:3
+omopaternità		8c44:46
+omopaterno		8db1:1
+omosessuale	10048	1acc:9;594e:16
+omosessuali	13473	1acc:a;594e:15
+omosessualissima		1acc:7
+omosessualissime		1acc:8
+omosessualissimi		1acc:6
+omosessualissimo		1acc:5
+omosessualità	29134	594f:46
+omuncoli		5950:26
+omuncolo	37468	5950:27
+on-line	27690	1acd:b;1ace:b
+oncologa		5951:44
+oncologhe		5951:45
+oncologhi		5951:26
+oncologi		5951:26
+oncologia	33494	5952:44
+oncologica		1acf:2
+oncologiche		1acf:4
+oncologici		1acf:3
+oncologico		1acf:1
+oncologie		5952:45
+oncologo	30296	5951:27
+onda	2748	5953:44
+ondata	10635	5954:44
+ondate	31299	5954:45
+onde	4521	5953:45
+ondeggerai		85a2:99
+ondeggeran		85a2:9a
+ondeggeranno		85a2:9a
+ondeggerebbe		85a2:95
+ondeggerebber		85a2:94
+ondeggerebbero		85a2:94
+ondeggerei		85a2:91
+ondeggeremmo		85a2:90
+ondeggeremo		85a2:96
+ondeggereste		85a2:92
+ondeggeresti		85a2:93
+ondeggerete		85a2:98
+ondeggerà		85a2:9b
+ondeggerò		85a2:97
+ondeggi		85a2:a7;85a2:bc;85a2:c0;85a2:c2;85a2:c4
+ondeggia	45291	85a2:a5;85a2:be
+ondeggiai		85a2:9e
+ondeggiamenti		5955:26
+ondeggiamento		5955:27
+ondeggiammo		85a2:9d
+ondeggiamo		85a2:a3;85a2:b9;85a2:bf
+ondeggian		85a2:bd
+ondeggiando		85a2:9c
+ondeggiano		85a2:bd
+ondeggiante		1ad0:9
+ondeggianti		1ad0:a
+ondeggiantissima		1ad0:7
+ondeggiantissime		1ad0:8
+ondeggiantissimi		1ad0:6
+ondeggiantissimo		1ad0:5
+ondeggiar		85a2:a8
+ondeggiare	45052	85a2:a8
+ondeggiaron		85a2:a1
+ondeggiarono		85a2:a1
+ondeggiasse		85a2:b4
+ondeggiasser		85a2:b3
+ondeggiassero		85a2:b3
+ondeggiassi		85a2:b0;85a2:b2
+ondeggiassimo		85a2:af
+ondeggiaste		85a2:9f;85a2:b1
+ondeggiasti		85a2:a0
+ondeggiata		85a2:b6
+ondeggiate		85a2:a4;85a2:b5;85a2:bb;85a2:c1
+ondeggiati		85a2:b7
+ondeggiato		85a2:b8
+ondeggiava		85a2:ae
+ondeggiavamo		85a2:a9
+ondeggiavan		85a2:ad
+ondeggiavano		85a2:ad
+ondeggiavate		85a2:ab
+ondeggiavi		85a2:ac
+ondeggiavo		85a2:aa
+ondeggin		85a2:a6;85a2:c3
+ondeggino		85a2:a6;85a2:c3
+ondeggio		85a2:ba
+ondeggiò		85a2:a2
+ondosa		1ad1:2
+ondose		1ad1:4
+ondosi		1ad1:3
+ondosissima		1ad1:7
+ondosissime		1ad1:8
+ondosissimi		1ad1:6
+ondosissimo		1ad1:5
+ondoso		1ad1:1
+ondula		85a3:a5;85a3:be
+ondulai		85a3:9e
+ondulammo		85a3:9d
+ondulan		85a3:bd
+ondulando		85a3:9c
+ondulano		85a3:bd
+ondular		85a3:a8
+ondulare		85a3:a8
+ondularon		85a3:a1
+ondularono		85a3:a1
+ondulasse		85a3:b4
+ondulasser		85a3:b3
+ondulassero		85a3:b3
+ondulassi		85a3:b0;85a3:b2
+ondulassimo		85a3:af
+ondulaste		85a3:9f;85a3:b1
+ondulasti		85a3:a0
+ondulata		1ad2:2;85a3:b6
+ondulate		1ad2:4;85a3:a4;85a3:b5;85a3:bb
+ondulati		1ad2:3;85a3:b7
+ondulatissima		1ad2:7
+ondulatissime		1ad2:8
+ondulatissimi		1ad2:6
+ondulatissimo		1ad2:5
+ondulato		1ad2:1;85a3:b8
+ondulatori		1ad3:3
+ondulatoria		1ad3:2
+ondulatorie		1ad3:4
+ondulatorio		1ad3:1
+ondulava		85a3:ae
+ondulavamo		85a3:a9
+ondulavan		85a3:ad
+ondulavano		85a3:ad
+ondulavate		85a3:ab
+ondulavi		85a3:ac
+ondulavo		85a3:aa
+ondulazione		5956:44
+ondulazioni		5956:45
+ondulerai		85a3:99
+onduleran		85a3:9a
+onduleranno		85a3:9a
+ondulerebbe		85a3:95
+ondulerebber		85a3:94
+ondulerebbero		85a3:94
+ondulerei		85a3:91
+onduleremmo		85a3:90
+onduleremo		85a3:96
+ondulereste		85a3:92
+onduleresti		85a3:93
+ondulerete		85a3:98
+ondulerà		85a3:9b
+ondulerò		85a3:97
+onduli		85a3:a7;85a3:bc;85a3:c0;85a3:c2;85a3:c4
+onduliamo		85a3:a3;85a3:b9;85a3:bf
+onduliate		85a3:c1
+ondulin		85a3:c3
+ondulino		85a3:a6;85a3:c3
+ondulo		85a3:ba
+ondulò		85a3:a2
+onere	30396	5957:27
+oneri		5957:26
+onerosa		1ad4:2
+onerose		1ad4:4
+onerosi		1ad4:3
+onerosissima		1ad4:7
+onerosissime		1ad4:8
+onerosissimi		1ad4:6
+onerosissimo		1ad4:5
+oneroso		1ad4:1
+onesta	3536	1ad5:2
+onestamente	2975	2daf:28
+oneste	22508	1ad5:4
+onesti	5089	1ad5:3;5958:26
+onestissima		1ad5:7
+onestissime		1ad5:8
+onestissimi		1ad5:6
+onestissimo		1ad5:5
+onesto	2707	1ad5:1;5958:27
+onestà	10464	5959:46
+ong	37272	595a:4c
+onirica		1ad6:2
+oniriche		1ad6:4
+onirici		1ad6:3
+oniricissima		1ad6:7
+oniricissime		1ad6:8
+oniricissimi		1ad6:6
+oniricissimo		1ad6:5
+onirico		1ad6:1
+online	3143	1ace:b
+onnicomprensiva		1ad7:2
+onnicomprensive		1ad7:4
+onnicomprensivi		1ad7:3
+onnicomprensivissima		1ad7:7
+onnicomprensivissime		1ad7:8
+onnicomprensivissimi		1ad7:6
+onnicomprensivissimo		1ad7:5
+onnicomprensivo		1ad7:1
+onnipotente	7901	1ad8:9;595b:27
+onnipotenti		1ad8:a;595b:26
+onnipotentissima		1ad8:7
+onnipotentissime		1ad8:8
+onnipotentissimi		1ad8:6
+onnipotentissimo		1ad8:5
+onnipresente		1ad9:9
+onnipresenti		1ad9:a
+onnipresentissima		1ad9:7
+onnipresentissime		1ad9:8
+onnipresentissimi		1ad9:6
+onnipresentissimo		1ad9:5
+onnisciente	47930	1ada:9
+onniscienti		1ada:a
+onniscientissima		1ada:7
+onniscientissime		1ada:8
+onniscientissimi		1ada:6
+onniscientissimo		1ada:5
+onniveggente		1adb:9
+onniveggenti		1adb:a
+onniveggentissima		1adb:7
+onniveggentissime		1adb:8
+onniveggentissimi		1adb:6
+onniveggentissimo		1adb:5
+onnivora		1adc:2;595c:44
+onnivore		1adc:4;595c:45
+onnivori		1adc:3;595c:26
+onnivorismi		8ca1:26
+onnivorismo		8ca1:27
+onnivorissima		1adc:7
+onnivorissime		1adc:8
+onnivorissimi		1adc:6
+onnivorissimo		1adc:5
+onnivoro		1adc:1;595c:27
+onomastica		1add:2
+onomastiche		1add:4
+onomastici		1add:3
+onomasticissima		1add:7
+onomasticissime		1add:8
+onomasticissimi		1add:6
+onomasticissimo		1add:5
+onomastico		1add:1
+onomatopeia		595d:44
+onomatopeica		1ade:2
+onomatopeiche		1ade:4
+onomatopeici		1ade:3
+onomatopeicissima		1ade:7
+onomatopeicissime		1ade:8
+onomatopeicissimi		1ade:6
+onomatopeicissimo		1ade:5
+onomatopeico		1ade:1
+onomatopeie		595d:45
+onora	25186	85a4:a5;85a4:be
+onorabile		1adf:9
+onorabili		1adf:a
+onorabilissima		1adf:7
+onorabilissime		1adf:8
+onorabilissimi		1adf:6
+onorabilissimo		1adf:5
+onorabilità		595f:46
+onorai		85a4:9e
+onorammo		85a4:9d
+onoran		85a4:bd
+onorando		85a4:9c
+onorano		85a4:bd
+onorar		85a4:a8
+onorare	9840	85a4:a8
+onorari		1ae0:3
+onoraria		1ae0:2
+onorarie		1ae0:4
+onorarii		5960:26
+onorario	19422	1ae0:1;5960:27
+onoraron		85a4:a1
+onorarono		85a4:a1
+onorasse		85a4:b4
+onorasser		85a4:b3
+onorassero		85a4:b3
+onorassi		85a4:b0;85a4:b2
+onorassimo		85a4:af
+onoraste		85a4:9f;85a4:b1
+onorasti		85a4:a0
+onorata	13193	1ae1:2;85a4:b6
+onoratamente		2db0:28
+onorate	48959	1ae1:4;85a4:a4;85a4:b5;85a4:bb
+onorati	19111	1ae1:3;85a4:b7
+onoratissima		1ae1:7
+onoratissime		1ae1:8
+onoratissimi		1ae1:6
+onoratissimo		1ae1:5
+onorato	7046	1ae1:1;85a4:b8
+onorava		85a4:ae
+onoravamo		85a4:a9
+onoravan		85a4:ad
+onoravano		85a4:ad
+onoravate		85a4:ab
+onoravi		85a4:ac
+onoravo		85a4:aa
+onore	758	595e:27
+onorerai		85a4:99
+onoreran		85a4:9a
+onoreranno		85a4:9a
+onorerebbe		85a4:95
+onorerebber		85a4:94
+onorerebbero		85a4:94
+onorerei		85a4:91
+onoreremmo		85a4:90
+onoreremo		85a4:96
+onorereste		85a4:92
+onoreresti		85a4:93
+onorerete		85a4:98
+onorerà		85a4:9b
+onorerò		85a4:97
+onorevole	7270	c71:9;5961:16
+onorevoli	29409	c71:a;5961:15
+onorevolissima		c71:7
+onorevolissime		c71:8
+onorevolissimi		c71:6
+onorevolissimo		c71:5
+onori	14385	595e:26;85a4:a7;85a4:bc;85a4:c0;85a4:c2;85a4:c4
+onoriamo	38199	85a4:a3;85a4:b9;85a4:bf
+onoriate		85a4:c1
+onorifica		1ae2:2
+onorificamente		2db1:28
+onorificenza	36039	5962:44
+onorificenze		5962:45
+onorifiche		1ae2:4
+onorifici		1ae2:3
+onorificienza		5963:44
+onorificienze		5963:45
+onorificissima		1ae2:7
+onorificissime		1ae2:8
+onorificissimi		1ae2:6
+onorificissimo		1ae2:5
+onorifico		1ae2:1
+onorin		85a4:c3
+onorino		85a4:a6;85a4:c3
+onoro		85a4:ba
+onorò		85a4:a2
+ontogenesi		5964:46
+ontologica		1ae3:2
+ontologiche		1ae3:4
+ontologici		1ae3:3
+ontologico		1ae3:1
+onu	11560	5965:41
+onusta		1ae4:2
+onuste		1ae4:4
+onusti		1ae4:3
+onustissima		1ae4:7
+onustissime		1ae4:8
+onustissimi		1ae4:6
+onustissimo		1ae4:5
+onusto		1ae4:1
+opa		5966:46
+opaca		1ae5:2
+opacamente		2db2:28
+opache		1ae5:4
+opachi		1ae5:3
+opacità		5967:46
+opaco		1ae5:1
+opec		5968:41
+opera	1650	5969:44;85a5:a5;85a5:be
+operabile		1ae6:9
+operabili		1ae6:a
+operabilissima		1ae6:7
+operabilissime		1ae6:8
+operabilissimi		1ae6:6
+operabilissimo		1ae6:5
+operabilità		596a:46
+operai	6836	1ae7:3;596b:26;85a5:9e
+operaia	20475	1ae7:2;596b:44
+operaie	40353	1ae7:4;596b:45
+operaio	11500	1ae7:1;596b:27
+operaista		596c:27;596c:44
+operaiste		596c:45
+operaisti		596c:26
+operammo		85a5:9d
+operan		85a5:bd
+operando	18584	85a5:9c
+operano	23534	85a5:bd
+operante		1ae8:9
+operanti		1ae8:a
+operantissima		1ae8:7
+operantissime		1ae8:8
+operantissimi		1ae8:6
+operantissimo		1ae8:5
+operar		85a5:a8
+operare	7317	85a5:a8
+operaron		85a5:a1
+operarono		85a5:a1
+operasse		85a5:b4
+operasser		85a5:b3
+operassero		85a5:b3
+operassi		85a5:b0;85a5:b2
+operassimo		85a5:af
+operaste		85a5:9f;85a5:b1
+operasti		85a5:a0
+operata	20106	1aea:2;596d:44;85a5:b6
+operate		1aea:4;596d:45;85a5:a4;85a5:b5;85a5:bb
+operati		1aea:3;596d:26;85a5:b7
+operatissima		1aea:7
+operatissime		1aea:8
+operatissimi		1aea:6
+operatissimo		1aea:5
+operativa	9627	1aeb:2
+operativamente		2db3:28
+operative	33711	1aeb:4
+operativi	15308	1aeb:3
+operativissima		1aeb:7
+operativissime		1aeb:8
+operativissimi		1aeb:6
+operativissimo		1aeb:5
+operatività		596f:46
+operativo	7766	1aeb:1
+operato	8809	1aea:1;596d:27;85a5:b8
+operatore	10443	1ae9:1;596e:27
+operatori	19914	1ae9:3;1aec:3;596e:26
+operatoria	4506	1aec:2
+operatorie	41942	1aec:4
+operatorio	26392	1aec:1
+operatrice	41998	1ae9:2;596e:44
+operatrici		1ae9:4;596e:45
+operava		85a5:ae
+operavamo		85a5:a9
+operavan		85a5:ad
+operavano		85a5:ad
+operavate		85a5:ab
+operavi		85a5:ac
+operavo		85a5:aa
+operazionale		8dba:9
+operazionali		8dba:a
+operazione	1363	5970:44
+operazioni	4231	5970:45
+opere	5668	5969:45
+opererai		85a5:99
+opereran		85a5:9a
+opereranno		85a5:9a
+opererebbe		85a5:95
+opererebber		85a5:94
+opererebbero		85a5:94
+opererei		85a5:91
+opereremmo		85a5:90
+opereremo		85a5:96
+operereste		85a5:92
+opereresti		85a5:93
+opererete		85a5:98
+opererà		85a5:9b
+opererò		85a5:97
+operetta		5971:44
+operette		5971:45
+operettistica		1aed:2
+operettistiche		1aed:4
+operettistici		1aed:3
+operettistico		1aed:1
+operi	37912	85a5:a7;85a5:bc;85a5:c0;85a5:c2;85a5:c4
+operiamo	31965	85a5:a3;85a5:b9;85a5:bf
+operiate		85a5:c1
+operin		85a5:c3
+operino		85a5:a6;85a5:c3
+operista		5972:27;5972:44
+operiste		5972:45
+operisti		5972:26
+operistica		1aee:2
+operistiche		1aee:4
+operistici		1aee:3
+operistico		1aee:1
+opero	35647	85a5:ba
+operosa		1aef:2
+operose		1aef:4
+operosi		1aef:3
+operosissima		1aef:7
+operosissime		1aef:8
+operosissimi		1aef:6
+operosissimo		1aef:5
+operosità		5973:46
+operoso		1aef:1
+operò		85a5:a2
+opina		85a6:a5;85a6:be
+opinabile		1af0:9
+opinabili		1af0:a
+opinabilissima		1af0:7
+opinabilissime		1af0:8
+opinabilissimi		1af0:6
+opinabilissimo		1af0:5
+opinai		85a6:9e
+opinammo		85a6:9d
+opinan		85a6:bd
+opinando		85a6:9c
+opinano		85a6:bd
+opinar		85a6:a8
+opinare		85a6:a8
+opinaron		85a6:a1
+opinarono		85a6:a1
+opinasse		85a6:b4
+opinasser		85a6:b3
+opinassero		85a6:b3
+opinassi		85a6:b0;85a6:b2
+opinassimo		85a6:af
+opinaste		85a6:9f;85a6:b1
+opinasti		85a6:a0
+opinata		85a6:b6
+opinate		85a6:a4;85a6:b5;85a6:bb
+opinati		85a6:b7
+opinato		85a6:b8
+opinava		85a6:ae
+opinavamo		85a6:a9
+opinavan		85a6:ad
+opinavano		85a6:ad
+opinavate		85a6:ab
+opinavi		85a6:ac
+opinavo		85a6:aa
+opinerai		85a6:99
+opineran		85a6:9a
+opineranno		85a6:9a
+opinerebbe		85a6:95
+opinerebber		85a6:94
+opinerebbero		85a6:94
+opinerei		85a6:91
+opineremmo		85a6:90
+opineremo		85a6:96
+opinereste		85a6:92
+opineresti		85a6:93
+opinerete		85a6:98
+opinerà		85a6:9b
+opinerò		85a6:97
+opini		85a6:a7;85a6:bc;85a6:c0;85a6:c2;85a6:c4
+opiniamo		85a6:a3;85a6:b9;85a6:bf
+opiniate		85a6:c1
+opinin		85a6:c3
+opinino		85a6:a6;85a6:c3
+opinione	2220	5974:44
+opinioni	7126	5974:45
+opinionista		5975:27;5975:44
+opinioniste		5975:45
+opinionisti		5975:26
+opino		85a6:ba
+opinò		85a6:a2
+oppio	13666	5976:27
+oppioide		8d80:27;8d81:9
+oppioidi		8d80:26;8d81:a
+oppone	19359	85a7:be
+opponemmo		85a7:9d
+opponendo	47810	85a7:9c
+opponente		5977:16
+opponenti		5977:15
+opponesse		85a7:b4
+opponesser		85a7:b3
+opponessero		85a7:b3
+opponessi		85a7:b0;85a7:b2
+opponessimo		85a7:af
+opponeste		85a7:9f;85a7:b1
+opponesti		85a7:a0
+opponete		85a7:a4;85a7:bb
+opponeva		85a7:ae
+opponevamo		85a7:a9
+opponevan		85a7:ad
+opponevano		85a7:ad
+opponevate		85a7:ab
+opponevi		85a7:ac
+opponevo		85a7:aa
+opponga	47916	85a7:a7;85a7:c0;85a7:c2;85a7:c4
+oppongan		85a7:a6;85a7:c3
+oppongano		85a7:a6;85a7:c3
+oppongo	22769	85a7:ba
+oppongon		85a7:bd
+oppongono	37133	85a7:bd
+opponi	41661	85a7:a5;85a7:bc
+opponiamo		85a7:a3;85a7:b9;85a7:bf
+opponiate		85a7:c1
+opponibile		1af1:9
+opponibili		1af1:a
+opponibilissima		1af1:7
+opponibilissime		1af1:8
+opponibilissimi		1af1:6
+opponibilissimo		1af1:5
+opporr		85a7:a8
+opporrai		85a7:99
+opporran		85a7:9a
+opporranno		85a7:9a
+opporre	22308	85a7:a8
+opporrebbe		85a7:95
+opporrebber		85a7:94
+opporrebbero		85a7:94
+opporrei		85a7:91
+opporremmo		85a7:90
+opporremo		85a7:96
+opporreste		85a7:92
+opporresti		85a7:93
+opporrete		85a7:98
+opporrà		85a7:9b
+opporrò		85a7:97
+opportuna	45492	1af2:2
+opportunamente	39460	2db4:28
+opportune		1af2:4
+opportuni		1af2:3
+opportunismi		5978:26
+opportunismo		5978:27
+opportunissima		1af2:7
+opportunissime		1af2:8
+opportunissimi		1af2:6
+opportunissimo		1af2:5
+opportunista	28540	1af3:1;1af3:2;5979:27;5979:44
+opportuniste		1af3:4;5979:45
+opportunisti		1af3:3;5979:26
+opportunistica		1af4:2
+opportunistiche		1af4:4
+opportunistici		1af4:3
+opportunistico		1af4:1
+opportunità	2833	597a:46
+opportuno	9461	1af2:1
+oppose		85a7:a2
+opposer		85a7:a1
+opposero		85a7:a1
+opposi		85a7:9e
+oppositore		1af5:1;597b:27
+oppositori	36326	1af5:3;597b:26
+oppositrice		1af5:2;597b:44
+oppositrici		1af5:4;597b:45
+opposizione	13860	597c:44
+opposizioni		597c:45
+opposta	11472	1af6:2;85a7:b6
+opposte	27309	1af6:4;85a7:b5
+opposti	17546	1af6:3;597d:26;85a7:b7
+oppostissima		1af6:7
+oppostissime		1af6:8
+oppostissimi		1af6:6
+oppostissimo		1af6:5
+opposto	5424	1af6:1;597d:27;85a7:b8
+oppressa	40217	1af8:2;85a8:b6
+oppresse		1af8:4;85a8:a2;85a8:b5
+oppresser		85a8:a1
+oppressero		85a8:a1
+oppressi	28223	1af8:3;597f:26;85a8:9e;85a8:b7
+oppressione	20473	5980:44
+oppressioni		5980:45
+oppressissima		1af8:7
+oppressissime		1af8:8
+oppressissimi		1af8:6
+oppressissimo		1af8:5
+oppressiva		1af9:2
+oppressive		1af9:4
+oppressivi		1af9:3
+oppressivissima		1af9:7
+oppressivissime		1af9:8
+oppressivissimi		1af9:6
+oppressivissimo		1af9:5
+oppressivo		1af9:1
+oppresso	31700	1af8:1;597f:27;85a8:b8
+oppressore		1af7:1;597e:27
+oppressori	46583	1af7:3;597e:26
+opprima		85a8:a7;85a8:c0;85a8:c2;85a8:c4
+oppriman		85a8:a6;85a8:c3
+opprimano		85a8:a6;85a8:c3
+opprime	43460	85a8:be
+opprimemmo		85a8:9d
+opprimendo		85a8:9c
+opprimente	24504	1afa:9;2db5:28
+opprimenti		1afa:a
+opprimentissima		1afa:7
+opprimentissime		1afa:8
+opprimentissimi		1afa:6
+opprimentissimo		1afa:5
+opprimer		85a8:a8
+opprimerai		85a8:99
+opprimeran		85a8:9a
+opprimeranno		85a8:9a
+opprimere		85a8:a8
+opprimerebbe		85a8:95
+opprimerebber		85a8:94
+opprimerebbero		85a8:94
+opprimerei		85a8:91
+opprimeremmo		85a8:90
+opprimeremo		85a8:96
+opprimereste		85a8:92
+opprimeresti		85a8:93
+opprimerete		85a8:98
+opprimerà		85a8:9b
+opprimerò		85a8:97
+opprimesse		85a8:b4
+opprimesser		85a8:b3
+opprimessero		85a8:b3
+opprimessi		85a8:b0;85a8:b2
+opprimessimo		85a8:af
+opprimeste		85a8:9f;85a8:b1
+opprimesti		85a8:a0
+opprimete		85a8:a4;85a8:bb
+opprimeva		85a8:ae
+opprimevamo		85a8:a9
+opprimevan		85a8:ad
+opprimevano		85a8:ad
+opprimevate		85a8:ab
+opprimevi		85a8:ac
+opprimevo		85a8:aa
+opprimi		85a8:a5;85a8:bc
+opprimiamo		85a8:a3;85a8:b9;85a8:bf
+opprimiate		85a8:c1
+opprimitrice		1af7:2;597e:44
+opprimitrici		1af7:4;597e:45
+opprimo		85a8:ba
+opprimon		85a8:bd
+opprimono		85a8:bd
+oppure	859	2fc7:2b
+opta		85a9:a5;85a9:be
+optai		85a9:9e
+optammo		85a9:9d
+optan		85a9:bd
+optando		85a9:9c
+optano		85a9:bd
+optar		85a9:a8
+optare	49199	85a9:a8
+optaron		85a9:a1
+optarono		85a9:a1
+optasse		85a9:b4
+optasser		85a9:b3
+optassero		85a9:b3
+optassi		85a9:b0;85a9:b2
+optassimo		85a9:af
+optaste		85a9:9f;85a9:b1
+optasti		85a9:a0
+optata		85a9:b6
+optate		85a9:a4;85a9:b5;85a9:bb
+optati		85a9:b7
+optato	32297	85a9:b8
+optava		85a9:ae
+optavamo		85a9:a9
+optavan		85a9:ad
+optavano		85a9:ad
+optavate		85a9:ab
+optavi		85a9:ac
+optavo		85a9:aa
+opterai		85a9:99
+opteran		85a9:9a
+opteranno		85a9:9a
+opterebbe		85a9:95
+opterebber		85a9:94
+opterebbero		85a9:94
+opterei		85a9:91
+opteremmo		85a9:90
+opteremo		85a9:96
+optereste		85a9:92
+opteresti		85a9:93
+opterete		85a9:98
+opterà		85a9:9b
+opterò		85a9:97
+opti		85a9:a7;85a9:bc;85a9:c0;85a9:c2;85a9:c4
+optiamo		85a9:a3;85a9:b9;85a9:bf
+optiate		85a9:c1
+optin		85a9:c3
+optino		85a9:a6;85a9:c3
+opto		85a9:ba
+optò		85a9:a2
+opulenta		1afb:2
+opulente		1afb:4
+opulenti		1afb:3;5981:26
+opulentissima		1afb:7
+opulentissime		1afb:8
+opulentissimi		1afb:6
+opulentissimo		1afb:5
+opulento		1afb:1;5981:27
+opulenza		5982:44
+opulenze		5982:45
+opuscoli	28976	5983:26
+opuscolo	22343	5983:27
+opzionale		1afc:9
+opzionali		1afc:a
+opzionalissima		1afc:7
+opzionalissime		1afc:8
+opzionalissimi		1afc:6
+opzionalissimo		1afc:5
+opzione	4741	5984:44
+opzioni	4890	5984:45
+or	7470	2db6:28
+ora	55	2db7:28;5985:44;85aa:a5;85aa:be
+oracoli		5987:26
+oracolo	16558	5987:27
+orafi		5988:26
+orafo		5988:27
+orai		85aa:9e
+orale	12208	1afd:9
+orali	46062	1afd:a
+oralissima		1afd:7
+oralissime		1afd:8
+oralissimi		1afd:6
+oralissimo		1afd:5
+oralità		5989:46
+oralmente		2db8:28
+oramai	14627	2db9:28
+orammo		85aa:9d
+oran		85aa:bd
+orando		85aa:9c
+oranghi		598a:26
+orangista		598d:27;598d:44
+orangiste		598d:45
+orangisti		598d:26
+orango		598a:27
+orangutan		598b:49
+orangutani		598c:26
+orangutano		598c:27
+orano		85aa:bd
+orar		85aa:a8
+orare		85aa:a8
+orari	6178	1afe:3;598e:26
+oraria	40974	1afe:2
+orarie	47843	1afe:4
+orario	3410	1afe:1;598e:27
+oraron		85aa:a1
+orarono		85aa:a1
+orasse		85aa:b4
+orasser		85aa:b3
+orassero		85aa:b3
+orassi		85aa:b0;85aa:b2
+orassimo		85aa:af
+oraste		85aa:9f;85aa:b1
+orasti		85aa:a0
+orata		85aa:b6
+orate		85aa:a4;85aa:b5;85aa:bb
+orati		85aa:b7
+orato		85aa:b8
+oratora		1aff:2
+oratore	23513	1aff:4;598f:27
+oratori	48216	1aff:3;1b00:3;598f:26;5990:26
+oratoria		1b00:2;5991:44
+oratoriale		1b01:9
+oratoriali		1b01:a
+oratorialissima		1b01:7
+oratorialissime		1b01:8
+oratorialissimi		1b01:6
+oratorialissimo		1b01:5
+oratorie		1b00:4;5991:45
+oratorio		1b00:1;5990:27
+oratorissima		1aff:7
+oratorissime		1aff:8
+oratorissimi		1aff:6
+oratorissimo		1aff:5
+oratoro		1aff:1
+oratrice		598f:44
+oratrici		598f:45
+orava		85aa:ae
+oravamo		85aa:a9
+oravan		85aa:ad
+oravano		85aa:ad
+oravate		85aa:ab
+oravi		85aa:ac
+oravo		85aa:aa
+orazione		5992:44
+orazioni		5992:45
+orba		1b02:2
+orbe		1b02:4
+orbi		1b02:3
+orbissima		1b02:7
+orbissime		1b02:8
+orbissimi		1b02:6
+orbissimo		1b02:5
+orbita	6526	5993:44;85ab:a5;85ab:be
+orbitai		85ab:9e
+orbitale	31893	1b03:9
+orbitali		1b03:a
+orbitalissima		1b03:7
+orbitalissime		1b03:8
+orbitalissimi		1b03:6
+orbitalissimo		1b03:5
+orbitammo		85ab:9d
+orbitan		85ab:bd
+orbitando		85ab:9c
+orbitano		85ab:bd
+orbitar		85ab:a8
+orbitare		85ab:a8
+orbitaron		85ab:a1
+orbitarono		85ab:a1
+orbitasse		85ab:b4
+orbitasser		85ab:b3
+orbitassero		85ab:b3
+orbitassi		85ab:b0;85ab:b2
+orbitassimo		85ab:af
+orbitaste		85ab:9f;85ab:b1
+orbitasti		85ab:a0
+orbitata		85ab:b6
+orbitate		85ab:a4;85ab:b5;85ab:bb
+orbitati		85ab:b7
+orbitato		85ab:b8
+orbitava		85ab:ae
+orbitavamo		85ab:a9
+orbitavan		85ab:ad
+orbitavano		85ab:ad
+orbitavate		85ab:ab
+orbitavi		85ab:ac
+orbitavo		85ab:aa
+orbite	22843	5993:45
+orbiterai		85ab:99
+orbiteran		85ab:9a
+orbiteranno		85ab:9a
+orbiterebbe		85ab:95
+orbiterebber		85ab:94
+orbiterebbero		85ab:94
+orbiterei		85ab:91
+orbiteremmo		85ab:90
+orbiteremo		85ab:96
+orbitereste		85ab:92
+orbiteresti		85ab:93
+orbiterete		85ab:98
+orbiterà		85ab:9b
+orbiterò		85ab:97
+orbiti		85ab:a7;85ab:bc;85ab:c0;85ab:c2;85ab:c4
+orbitiamo		85ab:a3;85ab:b9;85ab:bf
+orbitiate		85ab:c1
+orbitin		85ab:c3
+orbitino		85ab:a6;85ab:c3
+orbito		85ab:ba
+orbitò		85ab:a2
+orbo		1b02:1
+orca	25397	5994:44
+orche	28516	5994:45
+orchestra	7548	5996:44
+orchestrale		1b04:9
+orchestrali		1b04:a
+orchestralissima		1b04:7
+orchestralissime		1b04:8
+orchestralissimi		1b04:6
+orchestralissimo		1b04:5
+orchestrazione		5997:44
+orchestrazioni		5997:45
+orchestre		5996:45
+orchi	21919	5995:26
+orchidea	21176	5998:44
+orchidee	23072	5998:45
+orco	15078	5995:27
+ordendo		85ac:9c
+ordiamo		85ac:a3;85ac:b9;85ac:bf
+ordiate		85ac:c1
+ordigni	29186	5999:26
+ordigno	16614	5999:27
+ordii		85ac:9e
+ordimmo		85ac:9d
+ordina	8374	85ad:a5;85ad:be
+ordinai		85ad:9e
+ordinale		1b05:9
+ordinali		1b05:a
+ordinalissima		1b05:7
+ordinalissime		1b05:8
+ordinalissimi		1b05:6
+ordinalissimo		1b05:5
+ordinamenti		599b:26
+ordinamento		599b:27
+ordinammo		85ad:9d
+ordinan		85ad:bd
+ordinando	20541	85ad:9c
+ordinano	34187	85ad:bd
+ordinanza	10017	599c:44
+ordinanze		599c:45
+ordinar		85ad:a8
+ordinare	4575	85ad:a8
+ordinari	37401	1b06:3;599d:26
+ordinaria	16361	1b06:2
+ordinariamente		2dba:28
+ordinarie	37811	1b06:4
+ordinario	13542	1b06:1;599d:27
+ordinaron		85ad:a1
+ordinarono		85ad:a1
+ordinasse		85ad:b4
+ordinasser		85ad:b3
+ordinassero		85ad:b3
+ordinassi		85ad:b0;85ad:b2
+ordinassimo		85ad:af
+ordinaste		85ad:9f;85ad:b1
+ordinasti		85ad:a0
+ordinata	16164	1b07:2;85ad:b6
+ordinatamente		2dbb:28
+ordinate	18779	1b07:4;85ad:a4;85ad:b5;85ad:bb
+ordinati	23692	1b07:3;85ad:b7
+ordinatissima		1b07:7
+ordinatissime		1b07:8
+ordinatissimi		1b07:6
+ordinatissimo		1b07:5
+ordinativa		1b08:2
+ordinative		1b08:4
+ordinativi		1b08:3;599f:26
+ordinativissima		1b08:7
+ordinativissime		1b08:8
+ordinativissimi		1b08:6
+ordinativissimo		1b08:5
+ordinativo		1b08:1;599f:27
+ordinato	2002	1b07:1;85ad:b8
+ordinatore		599e:27
+ordinatori		599e:26
+ordinatrice		599e:44
+ordinatrici		599e:45
+ordinava	46878	85ad:ae
+ordinavamo		85ad:a9
+ordinavan		85ad:ad
+ordinavano		85ad:ad
+ordinavate		85ad:ab
+ordinavi		85ad:ac
+ordinavo		85ad:aa
+ordinazione	18819	59a0:44
+ordinazioni	25173	59a0:45
+ordine	801	599a:27
+ordinerai		85ad:99
+ordineran		85ad:9a
+ordineranno		85ad:9a
+ordinerebbe		85ad:95
+ordinerebber		85ad:94
+ordinerebbero		85ad:94
+ordinerei		85ad:91
+ordineremmo		85ad:90
+ordineremo	49384	85ad:96
+ordinereste		85ad:92
+ordineresti		85ad:93
+ordinerete		85ad:98
+ordinerà		85ad:9b
+ordinerò	33965	85ad:97
+ordini	1297	599a:26;85ad:a7;85ad:bc;85ad:c0;85ad:c2;85ad:c4
+ordiniamo	15405	85ad:a3;85ad:b9;85ad:bf
+ordiniate		85ad:c1
+ordinin		85ad:c3
+ordinino		85ad:a6;85ad:c3
+ordino	6552	85ad:ba
+ordinò	30315	85ad:a2
+ordir		85ac:a8
+ordirai		85ac:99
+ordiran		85ac:9a
+ordiranno		85ac:9a
+ordire		85ac:a8
+ordirebbe		85ac:95
+ordirebber		85ac:94
+ordirebbero		85ac:94
+ordirei		85ac:91
+ordiremmo		85ac:90
+ordiremo		85ac:96
+ordireste		85ac:92
+ordiresti		85ac:93
+ordirete		85ac:98
+ordiron		85ac:a1
+ordirono		85ac:a1
+ordirà		85ac:9b
+ordirò		85ac:97
+ordisca		85ac:a7;85ac:c0;85ac:c2;85ac:c4
+ordiscan		85ac:a6;85ac:c3
+ordiscano		85ac:a6;85ac:c3
+ordisce		85ac:be
+ordisci		85ac:a5;85ac:bc
+ordisco		85ac:ba
+ordiscon		85ac:bd
+ordiscono		85ac:bd
+ordisse		85ac:b4
+ordisser		85ac:b3
+ordissero		85ac:b3
+ordissi		85ac:b0;85ac:b2
+ordissimo		85ac:af
+ordiste		85ac:9f;85ac:b1
+ordisti		85ac:a0
+ordita		1b09:2;85ac:b6
+ordite		1b09:4;85ac:a4;85ac:b5;85ac:bb
+orditi		1b09:3;59a1:26;85ac:b7
+orditissima		1b09:7
+orditissime		1b09:8
+orditissimi		1b09:6
+orditissimo		1b09:5
+ordito		1b09:1;59a1:27;85ac:b8
+ordiva		85ac:ae
+ordivamo		85ac:a9
+ordivan		85ac:ad
+ordivano		85ac:ad
+ordivate		85ac:ab
+ordivi		85ac:ac
+ordivo		85ac:aa
+ordoviciana		1b0a:2
+ordoviciane		1b0a:4
+ordoviciani		1b0a:3;59a2:26
+ordoviciano		1b0a:1;59a2:27
+ordì		85ac:a2
+ore	408	5985:45
+orecchi	15121	59a4:26
+orecchia		59a3:44
+orecchiabile	36018	1b0b:9
+orecchiabili		1b0b:a
+orecchiabilissima		1b0b:7
+orecchiabilissime		1b0b:8
+orecchiabilissimi		1b0b:6
+orecchiabilissimo		1b0b:5
+orecchie	2324	59a3:45;59a4:45
+orecchini	9134	59a5:26
+orecchino	15669	59a5:27
+orecchio	3477	59a4:27
+orefice		59a6:27
+orefici		59a6:26
+orerai		85aa:99
+oreran		85aa:9a
+oreranno		85aa:9a
+orerebbe		85aa:95
+orerebber		85aa:94
+orerebbero		85aa:94
+orerei		85aa:91
+oreremmo		85aa:90
+oreremo		85aa:96
+orereste		85aa:92
+oreresti		85aa:93
+orerete		85aa:98
+orerà		85aa:9b
+orerò		85aa:97
+orfana	18390	1b0c:2;59a7:44
+orfane		1b0c:4;59a7:45
+orfanelli	47444	59a8:26
+orfanello		59a8:27
+orfani	10896	1b0c:3;59a7:26
+orfanissima		1b0c:7
+orfanissime		1b0c:8
+orfanissimi		1b0c:6
+orfanissimo		1b0c:5
+orfano	12198	1b0c:1;59a7:27
+orfanotrofi		59a9:26
+orfanotrofio	8973	59a9:27
+orfica		1b0d:2
+orfiche		1b0d:4
+orfici		1b0d:3
+orficissima		1b0d:7
+orficissime		1b0d:8
+orficissimi		1b0d:6
+orficissimo		1b0d:5
+orfico		1b0d:1
+organetti		59ac:26
+organetto		59ac:27
+organi	5069	59ab:26
+organica	20243	1b0e:2
+organicamente		2dbc:28
+organiche	38512	1b0e:4
+organici	30845	1b0e:3;59ad:26
+organicissima		1b0e:7
+organicissime		1b0e:8
+organicissimi		1b0e:6
+organicissimo		1b0e:5
+organico	18520	1b0e:1;59ad:27
+organigramma		59ae:27
+organigrammi		59ae:26
+organismi	20421	59af:26
+organismo	9861	59af:27
+organista		59b0:27;59b0:44
+organiste		59b0:45
+organisti		59b0:26
+organistica		1b0f:2
+organistiche		1b0f:4
+organistici		1b0f:3
+organistico		1b0f:1
+organizazione		59b1:44
+organizazioni		59b1:45
+organizza	10183	85ae:a5;85ae:be
+organizzai		85ae:9e
+organizzammo		85ae:9d
+organizzan		85ae:bd
+organizzando	7216	85ae:9c
+organizzano	24427	85ae:bd
+organizzar		85ae:a8
+organizzare	3063	85ae:a8
+organizzaron		85ae:a1
+organizzarono		85ae:a1
+organizzasse		85ae:b4
+organizzasser		85ae:b3
+organizzassero		85ae:b3
+organizzassi		85ae:b0;85ae:b2
+organizzassimo		85ae:af
+organizzaste		85ae:9f;85ae:b1
+organizzasti		85ae:a0
+organizzata	10807	1b10:2;85ae:b6
+organizzate	23468	1b10:4;85ae:a4;85ae:b5;85ae:bb
+organizzati	17283	1b10:3;85ae:b7
+organizzatissima		1b10:7
+organizzatissime		1b10:8
+organizzatissimi		1b10:6
+organizzatissimo		1b10:5
+organizzativa		1b11:2
+organizzative		1b11:4
+organizzativi		1b11:3
+organizzativissima		1b11:7
+organizzativissime		1b11:8
+organizzativissimi		1b11:6
+organizzativissimo		1b11:5
+organizzativo		1b11:1
+organizzato	2632	1b10:1;85ae:b8
+organizzatore	23049	59b2:27
+organizzatori	32867	59b2:26
+organizzatrice	31172	59b2:44
+organizzatrici		59b2:45
+organizzava	37219	85ae:ae
+organizzavamo		85ae:a9
+organizzavan		85ae:ad
+organizzavano		85ae:ad
+organizzavate		85ae:ab
+organizzavi		85ae:ac
+organizzavo		85ae:aa
+organizzazione	3158	59b3:44
+organizzazioni	14263	59b3:45
+organizzerai		85ae:99
+organizzeran		85ae:9a
+organizzeranno		85ae:9a
+organizzerebbe		85ae:95
+organizzerebber		85ae:94
+organizzerebbero		85ae:94
+organizzerei		85ae:91
+organizzeremmo		85ae:90
+organizzeremo	23600	85ae:96
+organizzereste		85ae:92
+organizzeresti		85ae:93
+organizzerete		85ae:98
+organizzerà		85ae:9b
+organizzerò	31231	85ae:97
+organizzi	17466	85ae:a7;85ae:bc;85ae:c0;85ae:c2;85ae:c4
+organizziamo	14891	85ae:a3;85ae:b9;85ae:bf
+organizziate		85ae:c1
+organizzin		85ae:c3
+organizzino		85ae:a6;85ae:c3
+organizzo	14508	85ae:ba
+organizzò		85ae:a2
+organo	9849	59ab:27
+organolettica		1b12:2
+organolettiche		1b12:4
+organolettici		1b12:3
+organoletticissima		1b12:7
+organoletticissime		1b12:8
+organoletticissimi		1b12:6
+organoletticissimo		1b12:5
+organolettico		1b12:1
+organuli		8fcd:26
+organulo		8fcd:27
+orgasmi	21298	59b4:26
+orgasmo	8970	59b4:27
+orge	31499	59aa:45
+orgia	14105	59aa:44
+orgiastica		1b13:2
+orgiastiche		1b13:4
+orgiastici		1b13:3
+orgiasticissima		1b13:7
+orgiasticissime		1b13:8
+orgiasticissimi		1b13:6
+orgiasticissimo		1b13:5
+orgiastico		1b13:1
+orgogli		59b5:26
+orgoglio	3636	59b5:27
+orgogliosa	4602	1b14:2;59b6:44
+orgogliose		1b14:4;59b6:45
+orgogliosi	8203	1b14:3;59b6:26
+orgogliosissima		1b14:7
+orgogliosissime		1b14:8
+orgogliosissimi		1b14:6
+orgogliosissimo		1b14:5
+orgoglioso	3155	1b14:1;59b6:27
+orgolese		1b15:9
+orgolesi		1b15:a
+ori	15466	5986:26;85aa:a7;85aa:bc;85aa:c0;85aa:c2;85aa:c4
+oriamo		85aa:a3;85aa:b9;85aa:bf
+oriate		85aa:c1
+orienta		85af:a5;85af:be
+orientai		85af:9e
+orientale	8188	1b16:9
+orientaleggiante		1b17:9
+orientaleggianti		1b17:a
+orientaleggiantissima		1b17:7
+orientaleggiantissime		1b17:8
+orientaleggiantissimi		1b17:6
+orientaleggiantissimo		1b17:5
+orientali	20146	1b16:a
+orientalismi		59b7:26
+orientalismo		59b7:27
+orientalissima		1b16:7
+orientalissime		1b16:8
+orientalissimi		1b16:6
+orientalissimo		1b16:5
+orientalista		1b18:1;1b18:2;59b8:27;59b8:44
+orientaliste		1b18:4;59b8:45
+orientalisti		1b18:3;59b8:26
+orientalizza		8ec4:a5;8ec4:be
+orientalizzai		8ec4:9e
+orientalizzammo		8ec4:9d
+orientalizzan		8ec4:bd
+orientalizzando		8ec4:9c
+orientalizzano		8ec4:bd
+orientalizzante		8ebb:9
+orientalizzanti		8ebb:a
+orientalizzar		8ec4:a8
+orientalizzare		8ec4:a8
+orientalizzaron		8ec4:a1
+orientalizzarono		8ec4:a1
+orientalizzasse		8ec4:b4
+orientalizzasser		8ec4:b3
+orientalizzassero		8ec4:b3
+orientalizzassi		8ec4:b0;8ec4:b2
+orientalizzassimo		8ec4:af
+orientalizzaste		8ec4:9f;8ec4:b1
+orientalizzasti		8ec4:a0
+orientalizzata		8ec4:b6
+orientalizzate		8ec4:a4;8ec4:b5;8ec4:bb
+orientalizzati		8ec4:b7
+orientalizzato		8ec4:b8
+orientalizzava		8ec4:ae
+orientalizzavamo		8ec4:a9
+orientalizzavan		8ec4:ad
+orientalizzavano		8ec4:ad
+orientalizzavate		8ec4:ab
+orientalizzavi		8ec4:ac
+orientalizzavo		8ec4:aa
+orientalizzazione		8eae:44
+orientalizzazioni		8eae:45
+orientalizzerai		8ec4:99
+orientalizzeran		8ec4:9a
+orientalizzeranno		8ec4:9a
+orientalizzerebbe		8ec4:95
+orientalizzerebber		8ec4:94
+orientalizzerebbero		8ec4:94
+orientalizzerei		8ec4:91
+orientalizzeremmo		8ec4:90
+orientalizzeremo		8ec4:96
+orientalizzereste		8ec4:92
+orientalizzeresti		8ec4:93
+orientalizzerete		8ec4:98
+orientalizzerà		8ec4:9b
+orientalizzerò		8ec4:97
+orientalizzi		8ec4:a7;8ec4:bc;8ec4:c0;8ec4:c2;8ec4:c4
+orientalizziamo		8ec4:a3;8ec4:b9;8ec4:bf
+orientalizziate		8ec4:c1
+orientalizzin		8ec4:c3
+orientalizzino		8ec4:a6;8ec4:c3
+orientalizzo		8ec4:ba
+orientalizzò		8ec4:a2
+orientamenti		59b9:26
+orientamento	11266	59b9:27
+orientammo		85af:9d
+orientan		85af:bd
+orientando		85af:9c
+orientano		85af:bd
+orientar		85af:a8
+orientare		85af:a8
+orientaron		85af:a1
+orientarono		85af:a1
+orientasse		85af:b4
+orientasser		85af:b3
+orientassero		85af:b3
+orientassi		85af:b0;85af:b2
+orientassimo		85af:af
+orientaste		85af:9f;85af:b1
+orientasti		85af:a0
+orientata		1b19:2;85af:b6
+orientate		1b19:4;85af:a4;85af:b5;85af:bb
+orientati		1b19:3;85af:b7
+orientatissima		1b19:7
+orientatissime		1b19:8
+orientatissimi		1b19:6
+orientatissimo		1b19:5
+orientativa		1b1a:2
+orientative		1b1a:4
+orientativi		1b1a:3
+orientativissima		1b1a:7
+orientativissime		1b1a:8
+orientativissimi		1b1a:6
+orientativissimo		1b1a:5
+orientativo		1b1a:1
+orientato		1b19:1;85af:b8
+orientatore		72f4:27
+orientatori		72f4:26
+orientava		85af:ae
+orientavamo		85af:a9
+orientavan		85af:ad
+orientavano		85af:ad
+orientavate		85af:ab
+orientavi		85af:ac
+orientavo		85af:aa
+orientazione		59ba:44
+orientazioni		59ba:45
+oriente	7654	59bb:27
+orienterai		85af:99
+orienteran		85af:9a
+orienteranno		85af:9a
+orienterebbe		85af:95
+orienterebber		85af:94
+orienterebbero		85af:94
+orienterei		85af:91
+orienteremmo		85af:90
+orienteremo		85af:96
+orientereste		85af:92
+orienteresti		85af:93
+orienterete		85af:98
+orienterà		85af:9b
+orienterò		85af:97
+orienti		85af:a7;85af:bc;85af:c0;85af:c2;85af:c4
+orientiamo		85af:a3;85af:b9;85af:bf
+orientiate		85af:c1
+orientin		85af:c3
+orientino		85af:a6;85af:c3
+oriento		85af:ba
+orientò		85af:a2
+orifizi		59bc:26
+orifizio	42336	59bc:27
+origami	35828	59bd:49
+origina		85b0:a5;85b0:be
+originai		85b0:9e
+originale	2775	1b1b:9;59bf:27
+originali	8900	1b1b:a;59bf:26
+originalissima		1b1b:7
+originalissime		1b1b:8
+originalissimi		1b1b:6
+originalissimo		1b1b:5
+originalità	42980	59c0:46
+originalmente		2dbd:28
+originammo		85b0:9d
+originan		85b0:bd
+originando		85b0:9c
+originano		85b0:bd
+originar		85b0:a8
+originare		85b0:a8
+originari	34496	1b1c:3
+originaria	21158	1b1c:2
+originariamente	25142	2dbe:28
+originarie		1b1c:4
+originario	17013	1b1c:1
+originaron		85b0:a1
+originarono		85b0:a1
+originasse		85b0:b4
+originasser		85b0:b3
+originassero		85b0:b3
+originassi		85b0:b0;85b0:b2
+originassimo		85b0:af
+originaste		85b0:9f;85b0:b1
+originasti		85b0:a0
+originata		85b0:b6
+originate		85b0:a4;85b0:b5;85b0:bb
+originati		85b0:b7
+originato		85b0:b8
+originava		85b0:ae
+originavamo		85b0:a9
+originavan		85b0:ad
+originavano		85b0:ad
+originavate		85b0:ab
+originavi		85b0:ac
+originavo		85b0:aa
+origine	4812	59be:44
+originerai		85b0:99
+origineran		85b0:9a
+origineranno		85b0:9a
+originerebbe		85b0:95
+originerebber		85b0:94
+originerebbero		85b0:94
+originerei		85b0:91
+origineremmo		85b0:90
+origineremo		85b0:96
+originereste		85b0:92
+origineresti		85b0:93
+originerete		85b0:98
+originerà		85b0:9b
+originerò		85b0:97
+origini	8794	59be:45;85b0:a7;85b0:bc;85b0:c0;85b0:c2;85b0:c4
+originiamo		85b0:a3;85b0:b9;85b0:bf
+originiate		85b0:c1
+originin		85b0:c3
+originino		85b0:a6;85b0:c3
+origino		85b0:ba
+originò		85b0:a2
+orin	47436	85aa:c3
+orina		59c1:44;85b1:a5;85b1:be
+orinai		85b1:9e
+orinammo		85b1:9d
+orinan		85b1:bd
+orinando		85b1:9c
+orinano		85b1:bd
+orinar		85b1:a8
+orinare		85b1:a8
+orinaron		85b1:a1
+orinarono		85b1:a1
+orinasse		85b1:b4
+orinasser		85b1:b3
+orinassero		85b1:b3
+orinassi		85b1:b0;85b1:b2
+orinassimo		85b1:af
+orinaste		85b1:9f;85b1:b1
+orinasti		85b1:a0
+orinata		85b1:b6
+orinate		85b1:a4;85b1:b5;85b1:bb
+orinati		85b1:b7
+orinato		85b1:b8
+orinava		85b1:ae
+orinavamo		85b1:a9
+orinavan		85b1:ad
+orinavano		85b1:ad
+orinavate		85b1:ab
+orinavi		85b1:ac
+orinavo		85b1:aa
+orine		59c1:45
+orinerai		85b1:99
+orineran		85b1:9a
+orineranno		85b1:9a
+orinerebbe		85b1:95
+orinerebber		85b1:94
+orinerebbero		85b1:94
+orinerei		85b1:91
+orineremmo		85b1:90
+orineremo		85b1:96
+orinereste		85b1:92
+orineresti		85b1:93
+orinerete		85b1:98
+orinerà		85b1:9b
+orinerò		85b1:97
+orini		85b1:a7;85b1:bc;85b1:c0;85b1:c2;85b1:c4
+oriniamo		85b1:a3;85b1:b9;85b1:bf
+oriniate		85b1:c1
+orinin		85b1:c3
+orinino		85b1:a6;85b1:c3
+orino		85aa:a6;85aa:c3;85b1:ba
+orinò		85b1:a2
+oristanese		1b1d:9
+oristanesi		1b1d:a
+oriunda		8f02:2
+oriunde		8f02:4
+oriundi		59c2:26;8f02:3
+oriundo		59c2:27;8f02:1
+orizzontale	19466	1b1e:9;59c4:44
+orizzontali	49864	1b1e:a;59c4:45
+orizzontalissima		1b1e:7
+orizzontalissime		1b1e:8
+orizzontalissimi		1b1e:6
+orizzontalissimo		1b1e:5
+orizzontalmente		2dbf:28
+orizzonte	10723	59c3:27
+orizzonti	19742	59c3:26
+orli		59c5:26
+orlo	8692	59c5:27
+orma		59c6:44
+ormai	869	2dc0:28
+orme	12020	59c6:45
+ormeggerai		85b2:99
+ormeggeran		85b2:9a
+ormeggeranno		85b2:9a
+ormeggerebbe		85b2:95
+ormeggerebber		85b2:94
+ormeggerebbero		85b2:94
+ormeggerei		85b2:91
+ormeggeremmo		85b2:90
+ormeggeremo		85b2:96
+ormeggereste		85b2:92
+ormeggeresti		85b2:93
+ormeggerete		85b2:98
+ormeggerà		85b2:9b
+ormeggerò		85b2:97
+ormeggi	42489	85b2:a7;85b2:bc;85b2:c0;85b2:c2;85b2:c4
+ormeggia		85b2:a5;85b2:be
+ormeggiai		85b2:9e
+ormeggiammo		85b2:9d
+ormeggiamo		85b2:a3;85b2:b9;85b2:bf
+ormeggian		85b2:bd
+ormeggiando		85b2:9c
+ormeggiano		85b2:bd
+ormeggiar		85b2:a8
+ormeggiare		85b2:a8
+ormeggiaron		85b2:a1
+ormeggiarono		85b2:a1
+ormeggiasse		85b2:b4
+ormeggiasser		85b2:b3
+ormeggiassero		85b2:b3
+ormeggiassi		85b2:b0;85b2:b2
+ormeggiassimo		85b2:af
+ormeggiaste		85b2:9f;85b2:b1
+ormeggiasti		85b2:a0
+ormeggiata		85b2:b6
+ormeggiate		85b2:a4;85b2:b5;85b2:bb;85b2:c1
+ormeggiati		85b2:b7
+ormeggiato		85b2:b8
+ormeggiava		85b2:ae
+ormeggiavamo		85b2:a9
+ormeggiavan		85b2:ad
+ormeggiavano		85b2:ad
+ormeggiavate		85b2:ab
+ormeggiavi		85b2:ac
+ormeggiavo		85b2:aa
+ormeggin		85b2:a6;85b2:c3
+ormeggino		85b2:a6;85b2:c3
+ormeggio		85b2:ba
+ormeggiò		85b2:a2
+ormonale	28489	1b1f:9
+ormonali	42680	1b1f:a
+ormonalissima		1b1f:7
+ormonalissime		1b1f:8
+ormonalissimi		1b1f:6
+ormonalissimo		1b1f:5
+ormone	28731	59c7:27
+ormoni	9069	59c7:26
+ormonica		1b20:2
+ormoniche		1b20:4
+ormonichi		1b20:3
+ormonico		1b20:1
+ormonoterapia		59c8:44
+ormonoterapie		59c8:45
+orna		85b3:a5;85b3:be
+ornai		85b3:9e
+ornamentale		1b21:9
+ornamentali		1b21:a
+ornamentalissima		1b21:7
+ornamentalissime		1b21:8
+ornamentalissimi		1b21:6
+ornamentalissimo		1b21:5
+ornamenti	47865	59c9:26
+ornamento	38896	59c9:27
+ornammo		85b3:9d
+ornan		85b3:bd
+ornando		85b3:9c
+ornano		85b3:bd
+ornar		85b3:a8
+ornare		85b3:a8
+ornaron		85b3:a1
+ornarono		85b3:a1
+ornasse		85b3:b4
+ornasser		85b3:b3
+ornassero		85b3:b3
+ornassi		85b3:b0;85b3:b2
+ornassimo		85b3:af
+ornaste		85b3:9f;85b3:b1
+ornasti		85b3:a0
+ornata		1b22:2;85b3:b6
+ornate		1b22:4;85b3:a4;85b3:b5;85b3:bb
+ornati		1b22:3;85b3:b7
+ornatissima		1b22:7
+ornatissime		1b22:8
+ornatissimi		1b22:6
+ornatissimo		1b22:5
+ornato		1b22:1;85b3:b8
+ornava		85b3:ae
+ornavamo		85b3:a9
+ornavan		85b3:ad
+ornavano		85b3:ad
+ornavate		85b3:ab
+ornavi		85b3:ac
+ornavo		85b3:aa
+ornerai		85b3:99
+orneran		85b3:9a
+orneranno		85b3:9a
+ornerebbe		85b3:95
+ornerebber		85b3:94
+ornerebbero		85b3:94
+ornerei		85b3:91
+orneremmo		85b3:90
+orneremo		85b3:96
+ornereste		85b3:92
+orneresti		85b3:93
+ornerete		85b3:98
+ornerà		85b3:9b
+ornerò		85b3:97
+orni		85b3:a7;85b3:bc;85b3:c0;85b3:c2;85b3:c4
+orniamo		85b3:a3;85b3:b9;85b3:bf
+orniate		85b3:c1
+ornin		85b3:c3
+ornino		85b3:a6;85b3:c3
+ornitologa		59ca:44
+ornitologhe		59ca:45
+ornitologhi		59ca:26
+ornitologi		59ca:26
+ornitologia		59cb:44
+ornitologica		1b23:2
+ornitologiche		1b23:4
+ornitologici		1b23:3
+ornitologico		1b23:1
+ornitologie		59cb:45
+ornitologo		59ca:27
+orno		85b3:ba
+ornò		85b3:a2
+oro	1148	5986:27;85aa:ba
+orobica		1b24:2
+orobiche		1b24:4
+orobici		1b24:3
+orobicissima		1b24:7
+orobicissime		1b24:8
+orobicissimi		1b24:6
+orobicissimo		1b24:5
+orobico		1b24:1
+orografia		59cc:44
+orografica		1b25:2
+orograficamente		8e32:28
+orografiche		1b25:4
+orografici		1b25:3
+orograficissima		1b25:7
+orograficissime		1b25:8
+orograficissimi		1b25:6
+orograficissimo		1b25:5
+orografico		1b25:1
+orografie		59cc:45
+orologi	8764	59cd:26
+orologini		59ce:26
+orologino		59ce:27
+orologio	2024	59cd:27
+oroscopi		59cf:26
+oroscopo	23664	59cf:27
+orotellese		1b26:9
+orotellesi		1b26:a
+orpelli		59d0:26
+orpello		59d0:27
+orrenda	11134	1b27:2
+orrende	26375	1b27:4
+orrendi	23509	1b27:3;59d1:26
+orrendissima		1b27:7
+orrendissime		1b27:8
+orrendissimi		1b27:6
+orrendissimo		1b27:5
+orrendo	9224	1b27:1;59d1:27
+orribile	1429	1b28:9
+orribili	5022	1b28:a
+orribilissima		1b28:7
+orribilissime		1b28:8
+orribilissimi		1b28:6
+orribilissimo		1b28:5
+orribilmente	28865	2dc1:28
+orrida		1b29:2
+orride		1b29:4
+orridi		1b29:3
+orridissima		1b29:7
+orridissime		1b29:8
+orridissimi		1b29:6
+orridissimo		1b29:5
+orrido	43284	1b29:1
+orripilante	44466	1b2a:9
+orripilanti		1b2a:a
+orripilantissima		1b2a:7
+orripilantissime		1b2a:8
+orripilantissimi		1b2a:6
+orripilantissimo		1b2a:5
+orrore	6579	59d2:27
+orrori	14493	59d2:26
+orsa	19891	59d3:44
+orsacchiotti	40802	59d4:26
+orsacchiotto	12182	59d4:27
+orse		59d3:45
+orsetti	23780	59d5:26
+orsetto	14917	59d5:27
+orsi	7224	59d3:26
+orso	3244	59d3:27
+orsolina		59d6:44
+orsoline		59d6:45
+orsono		2dc2:28
+ortaggi	44465	59d8:26
+ortaggio		59d8:27
+ortensia		59d9:44
+ortensie	44693	59d9:45
+orti		59d7:26
+ortica		59da:44
+orticelli		59db:26
+orticello		59db:27
+ortiche	37957	59da:45
+orticola		1b2b:2
+orticole		1b2b:4
+orticoli		1b2b:3
+orticolissima		1b2b:7
+orticolissime		1b2b:8
+orticolissimi		1b2b:6
+orticolissimo		1b2b:5
+orticolo		1b2b:1
+orticoltura		72f8:44
+orticolture		72f8:45
+orto	14165	59d7:27
+ortodossa	38947	1b2c:2;59dc:44
+ortodosse		1b2c:4;59dc:45
+ortodossi	38289	1b2c:3;59dc:26
+ortodossia		59dd:44
+ortodossie		59dd:45
+ortodossissima		1b2c:7
+ortodossissime		1b2c:8
+ortodossissimi		1b2c:6
+ortodossissimo		1b2c:5
+ortodosso	27127	1b2c:1;59dc:27
+ortoepia		59de:44
+ortoepie		59de:45
+ortofrutticola		1b2d:2
+ortofrutticole		1b2d:4
+ortofrutticoli		1b2d:3
+ortofrutticolissima		1b2d:7
+ortofrutticolissime		1b2d:8
+ortofrutticolissimi		1b2d:6
+ortofrutticolissimo		1b2d:5
+ortofrutticolo		1b2d:1
+ortogonale		1b2e:9
+ortogonali		1b2e:a
+ortogonalissima		1b2e:7
+ortogonalissime		1b2e:8
+ortogonalissimi		1b2e:6
+ortogonalissimo		1b2e:5
+ortografia	26444	59df:44
+ortografica		1b2f:2
+ortografiche		1b2f:4
+ortografici		1b2f:3
+ortograficissima		1b2f:7
+ortograficissime		1b2f:8
+ortograficissimi		1b2f:6
+ortograficissimo		1b2f:5
+ortografico		1b2f:1
+ortografie		59df:45
+ortolana		59e0:44
+ortolane		59e0:45
+ortolani		59e0:26
+ortolano		59e0:27
+ortopedia	29266	59e1:44
+ortopedica		1b30:2
+ortopediche		1b30:4
+ortopedici		1b30:3
+ortopedicissima		1b30:7
+ortopedicissime		1b30:8
+ortopedicissimi		1b30:6
+ortopedicissimo		1b30:5
+ortopedico	28385	1b30:1
+ortopedie		59e1:45
+ortostatica		1b31:2
+ortostatiche		1b31:4
+ortostatici		1b31:3
+ortostaticissima		1b31:7
+ortostaticissime		1b31:8
+ortostaticissimi		1b31:6
+ortostaticissimo		1b31:5
+ortostatico		1b31:1
+orunese		1b32:9
+orunesi		1b32:a
+orzata		59e3:44
+orzate		59e3:45
+orzi		59e2:26
+orzo	31052	59e2:27
+orò		85aa:a2
+osa	9215	85b4:a5;85b4:be
+osai		85b4:9e
+osammo		85b4:9d
+osan		85b4:bd
+osando		85b4:9c
+osanna		59e4:49
+osano	29694	85b4:bd
+osar		85b4:a8
+osare	7415	85b4:a8
+osaron		85b4:a1
+osarono		85b4:a1
+osasse		85b4:b4
+osasser		85b4:b3
+osassero		85b4:b3
+osassi		85b4:b0;85b4:b2
+osassimo		85b4:af
+osaste		85b4:9f;85b4:b1
+osasti		85b4:a0
+osata		85b4:b6
+osate	13307	85b4:a4;85b4:b5;85b4:bb
+osati		85b4:b7
+osato	9320	85b4:b8
+osava		85b4:ae
+osavamo		85b4:a9
+osavan		85b4:ad
+osavano		85b4:ad
+osavate		85b4:ab
+osavi		85b4:ac
+osavo		85b4:aa
+osca		1b33:2;59e5:44
+osce		59e6:41
+oscena	30355	1b34:2
+oscene	35660	1b34:4
+osceni	24165	1b34:3
+oscenissima		1b34:7
+oscenissime		1b34:8
+oscenissimi		1b34:6
+oscenissimo		1b34:5
+oscenità	34054	59e7:46
+osceno	18876	1b34:1
+osche		1b33:4;59e5:45
+oschi		1b33:3;59e5:26
+osci		1b33:3;59e5:26
+oscilla	40831	85b5:a5;85b5:be
+oscillai		85b5:9e
+oscillammo		85b5:9d
+oscillan		85b5:bd
+oscillando		85b5:9c
+oscillano		85b5:bd
+oscillante		1b35:9
+oscillanti		1b35:a
+oscillar		85b5:a8
+oscillare	38438	85b5:a8
+oscillaron		85b5:a1
+oscillarono		85b5:a1
+oscillasse		85b5:b4
+oscillasser		85b5:b3
+oscillassero		85b5:b3
+oscillassi		85b5:b0;85b5:b2
+oscillassimo		85b5:af
+oscillaste		85b5:9f;85b5:b1
+oscillasti		85b5:a0
+oscillata		85b5:b6
+oscillate		85b5:a4;85b5:b5;85b5:bb
+oscillati		85b5:b7
+oscillato		85b5:b8
+oscillatori		1b36:3
+oscillatoria		1b36:2
+oscillatorie		1b36:4
+oscillatorio		1b36:1
+oscillava		85b5:ae
+oscillavamo		85b5:a9
+oscillavan		85b5:ad
+oscillavano		85b5:ad
+oscillavate		85b5:ab
+oscillavi		85b5:ac
+oscillavo		85b5:aa
+oscillazione	42725	59e8:44
+oscillazioni		59e8:45
+oscillerai		85b5:99
+oscilleran		85b5:9a
+oscilleranno		85b5:9a
+oscillerebbe		85b5:95
+oscillerebber		85b5:94
+oscillerebbero		85b5:94
+oscillerei		85b5:91
+oscilleremmo		85b5:90
+oscilleremo		85b5:96
+oscillereste		85b5:92
+oscilleresti		85b5:93
+oscillerete		85b5:98
+oscillerà		85b5:9b
+oscillerò		85b5:97
+oscilli		85b5:a7;85b5:bc;85b5:c0;85b5:c2;85b5:c4
+oscilliamo		85b5:a3;85b5:b9;85b5:bf
+oscilliate		85b5:c1
+oscillin		85b5:c3
+oscillino		85b5:a6;85b5:c3
+oscillo		85b5:ba
+oscillografi		59e9:26
+oscillografia		59ea:44
+oscillografica		1b37:2
+oscillografiche		1b37:4
+oscillografici		1b37:3
+oscillograficissima		1b37:7
+oscillograficissime		1b37:8
+oscillograficissimi		1b37:6
+oscillograficissimo		1b37:5
+oscillografico		1b37:1
+oscillografie		59ea:45
+oscillografo		59e9:27
+oscilloscopi		59eb:26
+oscilloscopio		59eb:27
+oscillò		85b5:a2
+oscissima		1b33:7
+oscissime		1b33:8
+oscissimi		1b33:6
+oscissimo		1b33:5
+osco		1b33:1;59e5:27
+osco-umbra		1b38:2
+osco-umbre		1b38:4
+osco-umbri		1b38:3
+osco-umbro		1b38:1
+oscura	6631	1b39:2;85b6:a5;85b6:be
+oscurai		85b6:9e
+oscuramenti		59ec:26
+oscuramento		59ec:27
+oscurammo		85b6:9d
+oscuran		85b6:bd
+oscurando		85b6:9c
+oscurano		85b6:bd
+oscurantismi		59ed:26
+oscurantismo		59ed:27
+oscurantista		1b3a:1;1b3a:2;59ee:27;59ee:44
+oscurantiste		1b3a:4;59ee:45
+oscurantisti		1b3a:3;59ee:26
+oscurar		85b6:a8
+oscurare	40748	85b6:a8
+oscuraron		85b6:a1
+oscurarono		85b6:a1
+oscurasse		85b6:b4
+oscurasser		85b6:b3
+oscurassero		85b6:b3
+oscurassi		85b6:b0;85b6:b2
+oscurassimo		85b6:af
+oscuraste		85b6:9f;85b6:b1
+oscurasti		85b6:a0
+oscurata		85b6:b6
+oscurate		85b6:a4;85b6:b5;85b6:bb
+oscurati	35631	85b6:b7
+oscurato	32807	85b6:b8
+oscurava		85b6:ae
+oscuravamo		85b6:a9
+oscuravan		85b6:ad
+oscuravano		85b6:ad
+oscuravate		85b6:ab
+oscuravi		85b6:ac
+oscuravo		85b6:aa
+oscure	15419	1b39:4
+oscurerai		85b6:99
+oscureran		85b6:9a
+oscureranno		85b6:9a
+oscurerebbe		85b6:95
+oscurerebber		85b6:94
+oscurerebbero		85b6:94
+oscurerei		85b6:91
+oscureremmo		85b6:90
+oscureremo		85b6:96
+oscurereste		85b6:92
+oscureresti		85b6:93
+oscurerete		85b6:98
+oscurerà		85b6:9b
+oscurerò		85b6:97
+oscuri	11380	1b39:3;85b6:a7;85b6:bc;85b6:c0;85b6:c2;85b6:c4
+oscuriamo		85b6:a3;85b6:b9;85b6:bf
+oscuriate		85b6:c1
+oscurin		85b6:c3
+oscurino		85b6:a6;85b6:c3
+oscurissima		1b39:7
+oscurissime		1b39:8
+oscurissimi		1b39:6
+oscurissimo		1b39:5
+oscurità	5897	59ef:46
+oscuro	3457	1b39:1;85b6:ba
+oscurò		85b6:a2
+oserai		85b4:99
+oseran		85b4:9a
+oseranno		85b4:9a
+oserebbe	29986	85b4:95
+oserebber		85b4:94
+oserebbero		85b4:94
+oserei	14997	85b4:91
+oseremmo		85b4:90
+oseremo		85b4:96
+osereste		85b4:92
+oseresti	36909	85b4:93
+oserete		85b4:98
+oserà	41831	85b4:9b
+oserò		85b4:97
+osi	5061	85b4:a7;85b4:bc;85b4:c0;85b4:c2;85b4:c4
+osiamo		85b4:a3;85b4:b9;85b4:bf
+osiate		85b4:c1
+osin		85b4:c3
+osino		85b4:a6;85b4:c3
+osmi		59f0:26
+osmio		59f0:27
+osmosi		59f1:46
+oso	13571	85b4:ba
+ospedale	642	59f2:27
+ospedali	6651	59f2:26
+ospedaliera	47429	1b3b:2
+ospedaliere		1b3b:4
+ospedalieri		1b3b:3;59f3:26
+ospedalierissima		1b3b:7
+ospedalierissime		1b3b:8
+ospedalierissimi		1b3b:6
+ospedalierissimo		1b3b:5
+ospedaliero	34744	1b3b:1;59f3:27
+ospita	21827	85b7:a5;85b7:be
+ospitai		85b7:9e
+ospitale	31312	1b3d:9
+ospitali		1b3d:a
+ospitaliera		1b3e:2
+ospitaliere		1b3e:4
+ospitalieri		1b3e:3;59f5:26
+ospitaliero		1b3e:1;59f5:27
+ospitalissima		1b3d:7
+ospitalissime		1b3d:8
+ospitalissimi		1b3d:6
+ospitalissimo		1b3d:5
+ospitalità	14893	59f6:46
+ospitammo		85b7:9d
+ospitan		85b7:bd
+ospitando	48979	85b7:9c
+ospitano		85b7:bd
+ospitar		85b7:a8
+ospitare	15521	85b7:a8
+ospitaron		85b7:a1
+ospitarono		85b7:a1
+ospitasse		85b7:b4
+ospitasser		85b7:b3
+ospitassero		85b7:b3
+ospitassi		85b7:b0;85b7:b2
+ospitassimo		85b7:af
+ospitaste		85b7:9f;85b7:b1
+ospitasti		85b7:a0
+ospitata		1b3f:2;85b7:b6
+ospitate		1b3f:4;85b7:a4;85b7:b5;85b7:bb
+ospitati		1b3f:3;85b7:b7
+ospitato	21615	1b3f:1;85b7:b8
+ospitava		85b7:ae
+ospitavamo		85b7:a9
+ospitavan		85b7:ad
+ospitavano		85b7:ad
+ospitavate		85b7:ab
+ospitavi		85b7:ac
+ospitavo		85b7:aa
+ospite	2361	1b3c:9;59f4:16
+ospiterai		85b7:99
+ospiteran		85b7:9a
+ospiteranno		85b7:9a
+ospiterebbe		85b7:95
+ospiterebber		85b7:94
+ospiterebbero		85b7:94
+ospiterei		85b7:91
+ospiteremmo		85b7:90
+ospiteremo		85b7:96
+ospitereste		85b7:92
+ospiteresti		85b7:93
+ospiterete		85b7:98
+ospiterà		85b7:9b
+ospiterò		85b7:97
+ospiti	2132	1b3c:a;59f4:15;85b7:a7;85b7:bc;85b7:c0;85b7:c2;85b7:c4
+ospitiamo		85b7:a3;85b7:b9;85b7:bf
+ospitiate		85b7:c1
+ospitin		85b7:c3
+ospitino		85b7:a6;85b7:c3
+ospitissima		1b3c:7
+ospitissime		1b3c:8
+ospitissimi		1b3c:6
+ospitissimo		1b3c:5
+ospito		85b7:ba
+ospitò		85b7:a2
+ossa	2230	59f7:45
+ossalati		59f8:26
+ossalato		59f8:27
+ossalica		1b40:2
+ossaliche		1b40:4
+ossalici		1b40:3
+ossalicissima		1b40:7
+ossalicissime		1b40:8
+ossalicissimi		1b40:6
+ossalicissimo		1b40:5
+ossalico		1b40:1
+ossari		59f9:26
+ossario		59f9:27
+ossea	26145	1b41:2
+ossee		1b41:4
+ossei	48905	1b41:3
+osseo	17702	1b41:1
+ossequi	28379	85b8:a7;85b8:bc;85b8:c0;85b8:c2;85b8:c4
+ossequia		85b8:a5;85b8:be
+ossequiai		85b8:9e
+ossequiammo		85b8:9d
+ossequiamo		85b8:a3;85b8:b9;85b8:bf
+ossequian		85b8:bd
+ossequiando		85b8:9c
+ossequiano		85b8:bd
+ossequiar		85b8:a8
+ossequiare		85b8:a8
+ossequiaron		85b8:a1
+ossequiarono		85b8:a1
+ossequiasse		85b8:b4
+ossequiasser		85b8:b3
+ossequiassero		85b8:b3
+ossequiassi		85b8:b0;85b8:b2
+ossequiassimo		85b8:af
+ossequiaste		85b8:9f;85b8:b1
+ossequiasti		85b8:a0
+ossequiata		85b8:b6
+ossequiate		85b8:a4;85b8:b5;85b8:bb;85b8:c1
+ossequiati		85b8:b7
+ossequiato		85b8:b8
+ossequiava		85b8:ae
+ossequiavamo		85b8:a9
+ossequiavan		85b8:ad
+ossequiavano		85b8:ad
+ossequiavate		85b8:ab
+ossequiavi		85b8:ac
+ossequiavo		85b8:aa
+ossequiente		1b42:9
+ossequienti		1b42:a
+ossequientissima		1b42:7
+ossequientissime		1b42:8
+ossequientissimi		1b42:6
+ossequientissimo		1b42:5
+ossequierai		85b8:99
+ossequieran		85b8:9a
+ossequieranno		85b8:9a
+ossequierebbe		85b8:95
+ossequierebber		85b8:94
+ossequierebbero		85b8:94
+ossequierei		85b8:91
+ossequieremmo		85b8:90
+ossequieremo		85b8:96
+ossequiereste		85b8:92
+ossequieresti		85b8:93
+ossequierete		85b8:98
+ossequierà		85b8:9b
+ossequierò		85b8:97
+ossequin		85b8:a6;85b8:c3
+ossequino		85b8:a6;85b8:c3
+ossequio		85b8:ba
+ossequiosa		1b43:2
+ossequiose		1b43:4
+ossequiosi		1b43:3
+ossequiosissima		1b43:7
+ossequiosissime		1b43:8
+ossequiosissimi		1b43:6
+ossequiosissimo		1b43:5
+ossequioso		1b43:1
+ossequiò		85b8:a2
+osserva	8133	85b9:a5;85b9:be
+osservabile		1b44:9
+osservabili		1b44:a
+osservai		85b9:9e
+osservammo		85b9:9d
+osservan		85b9:bd
+osservando	7908	85b9:9c
+osservano	22182	85b9:bd
+osservante		1b45:9
+osservanti		1b45:a
+osservantissima		1b45:7
+osservantissime		1b45:8
+osservantissimi		1b45:6
+osservantissimo		1b45:5
+osservanza		59fa:44
+osservanze		59fa:45
+osservar		85b9:a8
+osservare	6092	85b9:a8
+osservaron		85b9:a1
+osservarono		85b9:a1
+osservasse		85b9:b4
+osservasser		85b9:b3
+osservassero		85b9:b3
+osservassi		85b9:b0;85b9:b2
+osservassimo		85b9:af
+osservaste		85b9:9f;85b9:b1
+osservasti		85b9:a0
+osservata	22626	85b9:b6
+osservate	14730	85b9:a4;85b9:b5;85b9:bb
+osservati	30995	85b9:b7
+osservativa		1b47:2
+osservative		1b47:4
+osservativi		1b47:3
+osservativo		1b47:1
+osservato	9723	85b9:b8
+osservatore	14312	1b46:1;59fb:27
+osservatori	20378	1b46:3;1b48:3;59fb:26;59fc:26
+osservatoria		1b48:2
+osservatorie		1b48:4
+osservatorio	21778	1b48:1;59fc:27
+osservatrice		1b46:2;59fb:44
+osservatrici		1b46:4;59fb:45
+osservava	31200	85b9:ae
+osservavamo		85b9:a9
+osservavan		85b9:ad
+osservavano		85b9:ad
+osservavate		85b9:ab
+osservavi		85b9:ac
+osservavo	32187	85b9:aa
+osservazione	4995	59fd:44
+osservazioni	16187	59fd:45
+osserverai		85b9:99
+osserveran		85b9:9a
+osserveranno		85b9:9a
+osserverebbe		85b9:95
+osserverebber		85b9:94
+osserverebbero		85b9:94
+osserverei		85b9:91
+osserveremmo		85b9:90
+osserveremo		85b9:96
+osservereste		85b9:92
+osserveresti		85b9:93
+osserverete		85b9:98
+osserverà		85b9:9b
+osserverò		85b9:97
+osservi	19475	85b9:a7;85b9:bc;85b9:c0;85b9:c2;85b9:c4
+osserviamo	24114	85b9:a3;85b9:b9;85b9:bf
+osserviate		85b9:c1
+osservin		85b9:c3
+osservino		85b9:a6;85b9:c3
+osservo	17187	85b9:ba
+osservò		85b9:a2
+ossessa		1b49:2
+ossesse		1b49:4
+ossessi		1b49:3;59fe:26
+ossessiona	45857	85ba:a5;85ba:be
+ossessionai		85ba:9e
+ossessionammo		85ba:9d
+ossessionan		85ba:bd
+ossessionando		85ba:9c
+ossessionano		85ba:bd
+ossessionante		1b4a:9
+ossessionanti		1b4a:a
+ossessionar		85ba:a8
+ossessionare		85ba:a8
+ossessionaron		85ba:a1
+ossessionarono		85ba:a1
+ossessionasse		85ba:b4
+ossessionasser		85ba:b3
+ossessionassero		85ba:b3
+ossessionassi		85ba:b0;85ba:b2
+ossessionassimo		85ba:af
+ossessionaste		85ba:9f;85ba:b1
+ossessionasti		85ba:a0
+ossessionata	10512	1b4b:2;85ba:b6
+ossessionate		1b4b:4;85ba:a4;85ba:b5;85ba:bb
+ossessionati	22088	1b4b:3;85ba:b7
+ossessionato	6316	1b4b:1;85ba:b8
+ossessionava		85ba:ae
+ossessionavamo		85ba:a9
+ossessionavan		85ba:ad
+ossessionavano		85ba:ad
+ossessionavate		85ba:ab
+ossessionavi		85ba:ac
+ossessionavo		85ba:aa
+ossessione	6885	59ff:44
+ossessionerai		85ba:99
+ossessioneran		85ba:9a
+ossessioneranno		85ba:9a
+ossessionerebbe		85ba:95
+ossessionerebber		85ba:94
+ossessionerebbero		85ba:94
+ossessionerei		85ba:91
+ossessioneremmo		85ba:90
+ossessioneremo		85ba:96
+ossessionereste		85ba:92
+ossessioneresti		85ba:93
+ossessionerete		85ba:98
+ossessionerà		85ba:9b
+ossessionerò		85ba:97
+ossessioni	32745	59ff:45;85ba:a7;85ba:bc;85ba:c0;85ba:c2;85ba:c4
+ossessioniamo		85ba:a3;85ba:b9;85ba:bf
+ossessioniate		85ba:c1
+ossessionin		85ba:c3
+ossessionino		85ba:a6;85ba:c3
+ossessiono		85ba:ba
+ossessionò		85ba:a2
+ossessissima		1b49:7
+ossessissime		1b49:8
+ossessissimi		1b49:6
+ossessissimo		1b49:5
+ossessiva	32957	1b4c:2
+ossessivamente		2dc3:28
+ossessive		1b4c:4
+ossessivi		1b4c:3;5a00:26
+ossessivissima		1b4c:7
+ossessivissime		1b4c:8
+ossessivissimi		1b4c:6
+ossessivissimo		1b4c:5
+ossessivo	21017	1b4c:1;5a00:27
+ossesso		1b49:1;59fe:27
+osseta		1b4d:2;5a01:44
+ossete		1b4d:4;5a01:45
+osseti		1b4d:3;5a01:26
+osseto		1b4d:1;5a01:27
+ossi	39679	59f7:26
+ossia	15082	2fc8:2b
+ossiacetilenica		1b4e:2
+ossiacetileniche		1b4e:4
+ossiacetilenici		1b4e:3
+ossiacetilenicissima		1b4e:7
+ossiacetilenicissime		1b4e:8
+ossiacetilenicissimi		1b4e:6
+ossiacetilenicissimo		1b4e:5
+ossiacetilenico		1b4e:1
+ossicini		5a02:26
+ossicino		5a02:27
+ossida		85bb:a5;85bb:be
+ossidai		85bb:9e
+ossidammo		85bb:9d
+ossidan		85bb:bd
+ossidando		85bb:9c
+ossidano		85bb:bd
+ossidante		1b4f:9;5a04:27
+ossidanti		1b4f:a;5a04:26
+ossidar		85bb:a8
+ossidare		85bb:a8
+ossidaron		85bb:a1
+ossidarono		85bb:a1
+ossidasse		85bb:b4
+ossidasser		85bb:b3
+ossidassero		85bb:b3
+ossidassi		85bb:b0;85bb:b2
+ossidassimo		85bb:af
+ossidaste		85bb:9f;85bb:b1
+ossidasti		85bb:a0
+ossidata		85bb:b6
+ossidate		85bb:a4;85bb:b5;85bb:bb
+ossidati		85bb:b7
+ossidato		85bb:b8
+ossidava		85bb:ae
+ossidavamo		85bb:a9
+ossidavan		85bb:ad
+ossidavano		85bb:ad
+ossidavate		85bb:ab
+ossidavi		85bb:ac
+ossidavo		85bb:aa
+ossidazione		5a05:44
+ossidazioni		5a05:45
+ossiderai		85bb:99
+ossideran		85bb:9a
+ossideranno		85bb:9a
+ossiderebbe		85bb:95
+ossiderebber		85bb:94
+ossiderebbero		85bb:94
+ossiderei		85bb:91
+ossideremmo		85bb:90
+ossideremo		85bb:96
+ossidereste		85bb:92
+ossideresti		85bb:93
+ossiderete		85bb:98
+ossiderà		85bb:9b
+ossiderò		85bb:97
+ossidi		5a03:26;85bb:a7;85bb:bc;85bb:c0;85bb:c2;85bb:c4
+ossidiamo		85bb:a3;85bb:b9;85bb:bf
+ossidiate		85bb:c1
+ossidin		85bb:c3
+ossidino		85bb:a6;85bb:c3
+ossido	29784	5a03:27;85bb:ba
+ossidrica	30505	1b50:2
+ossidriche		1b50:4
+ossidrici		1b50:3
+ossidricissima		1b50:7
+ossidricissime		1b50:8
+ossidricissimi		1b50:6
+ossidricissimo		1b50:5
+ossidrico		1b50:1
+ossidò		85bb:a2
+ossifica		85bc:a5;85bc:be
+ossificai		85bc:9e
+ossificammo		85bc:9d
+ossifican		85bc:bd
+ossificando		85bc:9c
+ossificano		85bc:bd
+ossificar		85bc:a8
+ossificare		85bc:a8
+ossificaron		85bc:a1
+ossificarono		85bc:a1
+ossificasse		85bc:b4
+ossificasser		85bc:b3
+ossificassero		85bc:b3
+ossificassi		85bc:b0;85bc:b2
+ossificassimo		85bc:af
+ossificaste		85bc:9f;85bc:b1
+ossificasti		85bc:a0
+ossificata		85bc:b6
+ossificate		85bc:a4;85bc:b5;85bc:bb
+ossificati		85bc:b7
+ossificato		85bc:b8
+ossificava		85bc:ae
+ossificavamo		85bc:a9
+ossificavan		85bc:ad
+ossificavano		85bc:ad
+ossificavate		85bc:ab
+ossificavi		85bc:ac
+ossificavo		85bc:aa
+ossificazione		5a06:44
+ossificazioni		5a06:45
+ossificherai		85bc:99
+ossificheran		85bc:9a
+ossificheranno		85bc:9a
+ossificherebbe		85bc:95
+ossificherebber		85bc:94
+ossificherebbero		85bc:94
+ossificherei		85bc:91
+ossificheremmo		85bc:90
+ossificheremo		85bc:96
+ossifichereste		85bc:92
+ossificheresti		85bc:93
+ossificherete		85bc:98
+ossificherà		85bc:9b
+ossificherò		85bc:97
+ossifichi		85bc:a7;85bc:bc;85bc:c0;85bc:c2;85bc:c4
+ossifichiamo		85bc:a3;85bc:b9;85bc:bf
+ossifichiate		85bc:c1
+ossifichin		85bc:a6;85bc:c3
+ossifichino		85bc:a6;85bc:c3
+ossifico		85bc:ba
+ossificò		85bc:a2
+ossigena		85bd:a5;85bd:be
+ossigenai		85bd:9e
+ossigenammo		85bd:9d
+ossigenan		85bd:bd
+ossigenando		85bd:9c
+ossigenano		85bd:bd
+ossigenar		85bd:a8
+ossigenare		85bd:a8
+ossigenaron		85bd:a1
+ossigenarono		85bd:a1
+ossigenasse		85bd:b4
+ossigenasser		85bd:b3
+ossigenassero		85bd:b3
+ossigenassi		85bd:b0;85bd:b2
+ossigenassimo		85bd:af
+ossigenaste		85bd:9f;85bd:b1
+ossigenasti		85bd:a0
+ossigenata	42164	85bd:b6
+ossigenate		85bd:a4;85bd:b5;85bd:bb
+ossigenati		85bd:b7
+ossigenato		85bd:b8
+ossigenava		85bd:ae
+ossigenavamo		85bd:a9
+ossigenavan		85bd:ad
+ossigenavano		85bd:ad
+ossigenavate		85bd:ab
+ossigenavi		85bd:ac
+ossigenavo		85bd:aa
+ossigenazione		5a08:44
+ossigenazioni		5a08:45
+ossigenerai		85bd:99
+ossigeneran		85bd:9a
+ossigeneranno		85bd:9a
+ossigenerebbe		85bd:95
+ossigenerebber		85bd:94
+ossigenerebbero		85bd:94
+ossigenerei		85bd:91
+ossigeneremmo		85bd:90
+ossigeneremo		85bd:96
+ossigenereste		85bd:92
+ossigeneresti		85bd:93
+ossigenerete		85bd:98
+ossigenerà		85bd:9b
+ossigenerò		85bd:97
+ossigeni		5a07:26;85bd:a7;85bd:bc;85bd:c0;85bd:c2;85bd:c4
+ossigeniamo		85bd:a3;85bd:b9;85bd:bf
+ossigeniate		85bd:c1
+ossigenin		85bd:c3
+ossigenino		85bd:a6;85bd:c3
+ossigeno	3976	5a07:27;85bd:ba
+ossigenò		85bd:a2
+ossimori		5a09:26
+ossimoro		5a09:27
+ossitocina	46530	5a0a:44
+ossitocine		5a0a:45
+osso	3733	59f7:27
+ossuta		1b51:2
+ossute		1b51:4
+ossuti		1b51:3
+ossutissima		1b51:7
+ossutissime		1b51:8
+ossutissimi		1b51:6
+ossutissimo		1b51:5
+ossuto	38982	1b51:1
+ostacola	33121	85be:a5;85be:be
+ostacolai		85be:9e
+ostacolammo		85be:9d
+ostacolan		85be:bd
+ostacolando	32464	85be:9c
+ostacolano		85be:bd
+ostacolar		85be:a8
+ostacolare	20468	85be:a8
+ostacolaron		85be:a1
+ostacolarono		85be:a1
+ostacolasse		85be:b4
+ostacolasser		85be:b3
+ostacolassero		85be:b3
+ostacolassi		85be:b0;85be:b2
+ostacolassimo		85be:af
+ostacolaste		85be:9f;85be:b1
+ostacolasti		85be:a0
+ostacolata		85be:b6
+ostacolate		85be:a4;85be:b5;85be:bb
+ostacolati		85be:b7
+ostacolato	25602	85be:b8
+ostacolava		85be:ae
+ostacolavamo		85be:a9
+ostacolavan		85be:ad
+ostacolavano		85be:ad
+ostacolavate		85be:ab
+ostacolavi		85be:ac
+ostacolavo		85be:aa
+ostacolerai		85be:99
+ostacoleran		85be:9a
+ostacoleranno		85be:9a
+ostacolerebbe		85be:95
+ostacolerebber		85be:94
+ostacolerebbero		85be:94
+ostacolerei		85be:91
+ostacoleremmo		85be:90
+ostacoleremo		85be:96
+ostacolereste		85be:92
+ostacoleresti		85be:93
+ostacolerete		85be:98
+ostacolerà		85be:9b
+ostacolerò		85be:97
+ostacoli	8609	5a0c:26;85be:a7;85be:bc;85be:c0;85be:c2;85be:c4
+ostacoliamo		85be:a3;85be:b9;85be:bf
+ostacoliate		85be:c1
+ostacolin		85be:c3
+ostacolino		85be:a6;85be:c3
+ostacolo	7354	5a0c:27;85be:ba
+ostacolò		85be:a2
+ostaggi	4686	5a0d:26
+ostaggio	4432	5a0d:27
+ostativa		1b52:2
+ostative		1b52:4
+ostativi		1b52:3
+ostativissima		1b52:7
+ostativissime		1b52:8
+ostativissimi		1b52:6
+ostativissimo		1b52:5
+ostativo		1b52:1
+oste	27251	5a0b:27
+osteggerai		85bf:99
+osteggeran		85bf:9a
+osteggeranno		85bf:9a
+osteggerebbe		85bf:95
+osteggerebber		85bf:94
+osteggerebbero		85bf:94
+osteggerei		85bf:91
+osteggeremmo		85bf:90
+osteggeremo		85bf:96
+osteggereste		85bf:92
+osteggeresti		85bf:93
+osteggerete		85bf:98
+osteggerà		85bf:9b
+osteggerò		85bf:97
+osteggi		85bf:a7;85bf:bc;85bf:c0;85bf:c2;85bf:c4
+osteggia		85bf:a5;85bf:be
+osteggiai		85bf:9e
+osteggiammo		85bf:9d
+osteggiamo		85bf:a3;85bf:b9;85bf:bf
+osteggian		85bf:bd
+osteggiando		85bf:9c
+osteggiano		85bf:bd
+osteggiar		85bf:a8
+osteggiare		85bf:a8
+osteggiaron		85bf:a1
+osteggiarono		85bf:a1
+osteggiasse		85bf:b4
+osteggiasser		85bf:b3
+osteggiassero		85bf:b3
+osteggiassi		85bf:b0;85bf:b2
+osteggiassimo		85bf:af
+osteggiaste		85bf:9f;85bf:b1
+osteggiasti		85bf:a0
+osteggiata		85bf:b6
+osteggiate		85bf:a4;85bf:b5;85bf:bb;85bf:c1
+osteggiati		85bf:b7
+osteggiato		85bf:b8
+osteggiava		85bf:ae
+osteggiavamo		85bf:a9
+osteggiavan		85bf:ad
+osteggiavano		85bf:ad
+osteggiavate		85bf:ab
+osteggiavi		85bf:ac
+osteggiavo		85bf:aa
+osteggin		85bf:a6;85bf:c3
+osteggino		85bf:a6;85bf:c3
+osteggio		85bf:ba
+osteggiò		85bf:a2
+ostelli		5a0e:26
+ostello	23198	5a0e:27
+ostensibile		1b53:9
+ostensibili		1b53:a
+ostensibilissima		1b53:7
+ostensibilissime		1b53:8
+ostensibilissimi		1b53:6
+ostensibilissimo		1b53:5
+ostensibilmente		2dc4:28
+ostenta		85c0:a5;85c0:be
+ostentai		85c0:9e
+ostentammo		85c0:9d
+ostentan		85c0:bd
+ostentando		85c0:9c
+ostentano		85c0:bd
+ostentar		85c0:a8
+ostentare		85c0:a8
+ostentaron		85c0:a1
+ostentarono		85c0:a1
+ostentasse		85c0:b4
+ostentasser		85c0:b3
+ostentassero		85c0:b3
+ostentassi		85c0:b0;85c0:b2
+ostentassimo		85c0:af
+ostentaste		85c0:9f;85c0:b1
+ostentasti		85c0:a0
+ostentata		85c0:b6
+ostentate		85c0:a4;85c0:b5;85c0:bb
+ostentati		85c0:b7
+ostentato		85c0:b8
+ostentava		85c0:ae
+ostentavamo		85c0:a9
+ostentavan		85c0:ad
+ostentavano		85c0:ad
+ostentavate		85c0:ab
+ostentavi		85c0:ac
+ostentavo		85c0:aa
+ostentazione		5a0f:44
+ostentazioni		5a0f:45
+ostenterai		85c0:99
+ostenteran		85c0:9a
+ostenteranno		85c0:9a
+ostenterebbe		85c0:95
+ostenterebber		85c0:94
+ostenterebbero		85c0:94
+ostenterei		85c0:91
+ostenteremmo		85c0:90
+ostenteremo		85c0:96
+ostentereste		85c0:92
+ostenteresti		85c0:93
+ostenterete		85c0:98
+ostenterà		85c0:9b
+ostenterò		85c0:97
+ostenti		85c0:a7;85c0:bc;85c0:c0;85c0:c2;85c0:c4
+ostentiamo		85c0:a3;85c0:b9;85c0:bf
+ostentiate		85c0:c1
+ostentin		85c0:c3
+ostentino		85c0:a6;85c0:c3
+ostento		85c0:ba
+ostentò		85c0:a2
+osteomielite		8de2:44
+osteomieliti		8de2:45
+osteoporosi		8f74:46
+osteria	27567	5a10:44
+osterie		5a10:45
+ostetrica	18013	1b54:2;5a11:44;5a12:44
+ostetriche		1b54:4;5a11:45;5a12:45
+ostetrici		1b54:3;5a11:26
+ostetricia	29832	5a13:46
+ostetricissima		1b54:7
+ostetricissime		1b54:8
+ostetricissimi		1b54:6
+ostetricissimo		1b54:5
+ostetrico	43187	1b54:1;5a11:27
+osti		5a0b:26
+ostia	32574	5a14:44
+ostiaca		1b55:2;5a15:44
+ostiache		1b55:4;5a15:45
+ostiaci		1b55:3;5a15:26
+ostiacissima		1b55:7
+ostiacissime		1b55:8
+ostiacissimi		1b55:6
+ostiacissimo		1b55:5
+ostiaco		1b55:1;5a15:27
+ostica		1b56:2
+ostiche		1b56:4
+ostici		1b56:3
+osticissima		1b56:7
+osticissime		1b56:8
+osticissimi		1b56:6
+osticissimo		1b56:5
+ostico		1b56:1
+ostie		5a14:45
+ostile	8990	1b57:9
+ostili	16420	1b57:a
+ostilissima		1b57:7
+ostilissime		1b57:8
+ostilissimi		1b57:6
+ostilissimo		1b57:5
+ostilità	19659	5a16:46
+ostinata	25134	1b58:2
+ostinate		1b58:4
+ostinati		1b58:3;5a17:26
+ostinatissima		1b58:7
+ostinatissime		1b58:8
+ostinatissimi		1b58:6
+ostinatissimo		1b58:5
+ostinato	18822	1b58:1;5a17:27
+ostinazione	38429	5a18:44
+ostinazioni		5a18:45
+ostracismi		5a19:26
+ostracismo		5a19:27
+ostreicoltura		5a1a:44
+ostreicolture		5a1a:45
+ostrica	22167	5a1b:44
+ostriche	13379	5a1b:45
+ostrogota		1b59:2;5a1c:44
+ostrogote		1b59:4;5a1c:45
+ostrogoti		1b59:3;5a1c:26
+ostrogotica		1b5a:2
+ostrogotiche		1b5a:4
+ostrogotici		1b5a:3
+ostrogoticissima		1b5a:7
+ostrogoticissime		1b5a:8
+ostrogoticissimi		1b5a:6
+ostrogoticissimo		1b5a:5
+ostrogotico		1b5a:1
+ostrogoto		1b59:1;5a1c:27
+ostrua		85c1:a7;85c1:c0;85c1:c2;85c1:c4
+ostruan		85c1:a6;85c1:c3
+ostruano		85c1:a6;85c1:c3
+ostrue		85c1:be
+ostruendo		85c1:9c
+ostruente		1b5b:9
+ostruenti		1b5b:a
+ostrui		85c1:a5;85c1:bc
+ostruiamo		85c1:a3;85c1:b9;85c1:bf
+ostruiate		85c1:c1
+ostruii		85c1:9e
+ostruimmo		85c1:9d
+ostruir		85c1:a8
+ostruirai		85c1:99
+ostruiran		85c1:9a
+ostruiranno		85c1:9a
+ostruire		85c1:a8
+ostruirebbe		85c1:95
+ostruirebber		85c1:94
+ostruirebbero		85c1:94
+ostruirei		85c1:91
+ostruiremmo		85c1:90
+ostruiremo		85c1:96
+ostruireste		85c1:92
+ostruiresti		85c1:93
+ostruirete		85c1:98
+ostruiron		85c1:a1
+ostruirono		85c1:a1
+ostruirà		85c1:9b
+ostruirò		85c1:97
+ostruisse		85c1:b4
+ostruisser		85c1:b3
+ostruissero		85c1:b3
+ostruissi		85c1:b0;85c1:b2
+ostruissimo		85c1:af
+ostruiste		85c1:9f;85c1:b1
+ostruisti		85c1:a0
+ostruita		85c1:b6
+ostruite		85c1:a4;85c1:b5;85c1:bb
+ostruiti		85c1:b7
+ostruito		85c1:b8
+ostruiva		85c1:ae
+ostruivamo		85c1:a9
+ostruivan		85c1:ad
+ostruivano		85c1:ad
+ostruivate		85c1:ab
+ostruivi		85c1:ac
+ostruivo		85c1:aa
+ostruo		85c1:ba
+ostruon		85c1:bd
+ostruono		85c1:bd
+ostruzione	19356	5a1d:44
+ostruzioni		5a1d:45
+ostruzionismi		5a1e:26
+ostruzionismo	34584	5a1e:27
+ostruzionista		1b5c:1;1b5c:2;5a1f:27;5a1f:44
+ostruzioniste		1b5c:4;5a1f:45
+ostruzionisti		1b5c:3;5a1f:26
+ostruzionistica		1b5d:2
+ostruzionistiche		1b5d:4
+ostruzionistici		1b5d:3
+ostruzionistico		1b5d:1
+ostruì		85c1:a2
+osò		85b4:a2
+otre		5a20:27
+otri		5a20:26
+ottaedri		5a21:26
+ottaedro		5a21:27
+ottagonale		1b5e:9
+ottagonali		1b5e:a
+ottagonalissima		1b5e:7
+ottagonalissime		1b5e:8
+ottagonalissimi		1b5e:6
+ottagonalissimo		1b5e:5
+ottagoni		5a22:26
+ottagono		5a22:27
+ottant'	38848	767d:4d
+ottant'anni		767d:4d+32ef:26
+ottanta	11318	767d:4d
+ottantacinque		767f:4d
+ottantacinquemila		7680:4d
+ottantacinquesima		1b5f:11
+ottantacinquesime		1b5f:13
+ottantacinquesimi		1b5f:12
+ottantacinquesimo		1b5f:10
+ottantadue		7681:4d
+ottantaduemila		7682:4d
+ottantaduesima		1b60:11
+ottantaduesime		1b60:13
+ottantaduesimi		1b60:12
+ottantaduesimo		1b60:10
+ottantamila		767e:4d
+ottantanove		7683:4d
+ottantanovemila		7684:4d
+ottantanovesima		1b61:11
+ottantanovesime		1b61:13
+ottantanovesimi		1b61:12
+ottantanovesimo		1b61:10
+ottantaquattresima		1b62:11
+ottantaquattresime		1b62:13
+ottantaquattresimi		1b62:12
+ottantaquattresimo		1b62:10
+ottantaquattro		7685:4d
+ottantaquattromila		7686:4d
+ottantasei		7687:4d
+ottantaseiesima		1b63:11
+ottantaseiesime		1b63:13
+ottantaseiesimi		1b63:12
+ottantaseiesimo		1b63:10
+ottantaseimila		7688:4d
+ottantasette		7689:4d
+ottantasettemila		768a:4d
+ottantasettesima		1b64:11
+ottantasettesime		1b64:13
+ottantasettesimi		1b64:12
+ottantasettesimo		1b64:10
+ottantatreesima		1b65:11
+ottantatreesime		1b65:13
+ottantatreesimi		1b65:12
+ottantatreesimo		1b65:10
+ottantatremila		768c:4d
+ottantatré		768b:4d
+ottantenne		1b66:9
+ottantenni		1b66:a
+ottantennissima		1b66:7
+ottantennissime		1b66:8
+ottantennissimi		1b66:6
+ottantennissimo		1b66:5
+ottantesima		1b67:11
+ottantesime		1b67:13
+ottantesimi		1b67:12
+ottantesimo		1b67:10
+ottantina		5a23:44
+ottantine		5a23:45
+ottantottesima		1b68:11
+ottantottesime		1b68:13
+ottantottesimi		1b68:12
+ottantottesimo		1b68:10
+ottantotto		768d:4d
+ottantottomila		768e:4d
+ottantun		7b1c:50
+ottantuna		7b1c:52
+ottantunesima		1b69:11
+ottantunesime		1b69:13
+ottantunesimi		1b69:12
+ottantunesimo		1b69:10
+ottantuno		7b1d:51
+ottantunomila		7b1e:4d
+ottava	15593	1b6a:11;5a25:44
+ottave		1b6a:13;5a25:45
+ottavi		1b6a:12;5a24:26
+ottavo	11710	1b6a:10;5a24:27
+ottenemmo		85c2:9d
+ottenendo	19932	85c2:9c
+ottener		85c2:a8
+ottenere	1396	85c2:a8
+ottenesse		85c2:b4
+ottenesser		85c2:b3
+ottenessero		85c2:b3
+ottenessi		85c2:b0;85c2:b2
+ottenessimo		85c2:af
+otteneste		85c2:9f;85c2:b1
+ottenesti		85c2:a0
+ottenete	36654	85c2:a4;85c2:bb
+otteneva		85c2:ae
+ottenevamo		85c2:a9
+ottenevan		85c2:ad
+ottenevano		85c2:ad
+ottenevate		85c2:ab
+ottenevi		85c2:ac
+ottenevo		85c2:aa
+ottenga	22152	85c2:a7;85c2:c0;85c2:c2;85c2:c4
+ottengan		85c2:a6;85c2:c3
+ottengano		85c2:a6;85c2:c3
+ottengo	11147	85c2:ba
+ottengon		85c2:bd
+ottengono	16339	85c2:bd
+otteniamo	15357	85c2:a3;85c2:b9;85c2:bf
+otteniate		85c2:c1
+ottenibile		1b6b:9
+ottenibili		1b6b:a
+ottenibilissima		1b6b:7
+ottenibilissime		1b6b:8
+ottenibilissimi		1b6b:6
+ottenibilissimo		1b6b:5
+ottenimenti		5a26:26
+ottenimento		5a26:27
+ottenne	23351	1b6c:9;85c2:a2
+ottenner		85c2:a1
+ottennero		85c2:a1
+ottenni	41625	1b6c:a;85c2:9e
+ottennissima		1b6c:7
+ottennissime		1b6c:8
+ottennissimi		1b6c:6
+ottennissimo		1b6c:5
+ottentotta		1b6d:2;5a27:44
+ottentotte		1b6d:4;5a27:45
+ottentotti		1b6d:3;5a27:26
+ottentotto		1b6d:1;5a27:27
+ottenuta	19761	1b6e:2;85c2:b6
+ottenute	31315	1b6e:4;85c2:b5
+ottenuti	28057	1b6e:3;85c2:b7
+ottenuto	2135	1b6e:1;85c2:b8
+otterrai	12382	85c2:99
+otterran		85c2:9a
+otterranno	35016	85c2:9a
+otterrebbe		85c2:95
+otterrebber		85c2:94
+otterrebbero		85c2:94
+otterrei		85c2:91
+otterremmo		85c2:90
+otterremo	15032	85c2:96
+otterreste		85c2:92
+otterresti		85c2:93
+otterrete	26393	85c2:98
+otterrà	21646	85c2:9b
+otterrò	25270	85c2:97
+ottica	19024	1b6f:2;5a28:44
+otticamente		2dc5:28
+ottiche	42457	1b6f:4;5a28:45
+ottici		1b6f:3;5a29:26
+otticissima		1b6f:7
+otticissime		1b6f:8
+otticissimi		1b6f:6
+otticissimo		1b6f:5
+ottico	24008	1b6f:1;5a29:27
+ottiene	6592	85c2:be
+ottieni	9188	85c2:a5;85c2:bc
+ottima	1329	1b70:2
+ottimale	29529	1b71:9
+ottimali		1b71:a
+ottimalissima		1b71:7
+ottimalissime		1b71:8
+ottimalissimi		1b71:6
+ottimalissimo		1b71:5
+ottimamente		2dc6:28
+ottime	6108	1b70:4
+ottimi	6232	1b70:3;5a2a:26
+ottimismi		5a2b:26
+ottimismo	16193	5a2b:27
+ottimissima		1b70:7
+ottimissime		1b70:8
+ottimissimi		1b70:6
+ottimissimo		1b70:5
+ottimista	9032	1b72:1;1b72:2;5a2c:27;5a2c:44
+ottimiste		1b72:4;5a2c:45
+ottimisti	24316	1b72:3;5a2c:26
+ottimistica		1b73:2
+ottimistiche		1b73:4
+ottimistici		1b73:3
+ottimistico		1b73:1
+ottimizza		85c3:a5;85c3:be
+ottimizzai		85c3:9e
+ottimizzammo		85c3:9d
+ottimizzan		85c3:bd
+ottimizzando		85c3:9c
+ottimizzano		85c3:bd
+ottimizzar		85c3:a8
+ottimizzare		85c3:a8
+ottimizzaron		85c3:a1
+ottimizzarono		85c3:a1
+ottimizzasse		85c3:b4
+ottimizzasser		85c3:b3
+ottimizzassero		85c3:b3
+ottimizzassi		85c3:b0;85c3:b2
+ottimizzassimo		85c3:af
+ottimizzaste		85c3:9f;85c3:b1
+ottimizzasti		85c3:a0
+ottimizzata		85c3:b6
+ottimizzate		85c3:a4;85c3:b5;85c3:bb
+ottimizzati		85c3:b7
+ottimizzato		85c3:b8
+ottimizzava		85c3:ae
+ottimizzavamo		85c3:a9
+ottimizzavan		85c3:ad
+ottimizzavano		85c3:ad
+ottimizzavate		85c3:ab
+ottimizzavi		85c3:ac
+ottimizzavo		85c3:aa
+ottimizzazione		5a2d:44
+ottimizzazioni		5a2d:45
+ottimizzerai		85c3:99
+ottimizzeran		85c3:9a
+ottimizzeranno		85c3:9a
+ottimizzerebbe		85c3:95
+ottimizzerebber		85c3:94
+ottimizzerebbero		85c3:94
+ottimizzerei		85c3:91
+ottimizzeremmo		85c3:90
+ottimizzeremo		85c3:96
+ottimizzereste		85c3:92
+ottimizzeresti		85c3:93
+ottimizzerete		85c3:98
+ottimizzerà		85c3:9b
+ottimizzerò		85c3:97
+ottimizzi		85c3:a7;85c3:bc;85c3:c0;85c3:c2;85c3:c4
+ottimizziamo		85c3:a3;85c3:b9;85c3:bf
+ottimizziate		85c3:c1
+ottimizzin		85c3:c3
+ottimizzino		85c3:a6;85c3:c3
+ottimizzo		85c3:ba
+ottimizzò		85c3:a2
+ottimo	655	1b70:1;5a2a:27
+otto	1040	7690:4d
+ottobre	5205	5a2e:27
+ottobri		5a2e:26
+ottocentenari		1b74:3;5a2f:26
+ottocentenaria		1b74:2
+ottocentenarie		1b74:4
+ottocentenario		1b74:1;5a2f:27
+ottocentesca		1b75:2
+ottocentesche		1b75:4
+ottocenteschi		1b75:3
+ottocenteschissima		1b75:7
+ottocenteschissime		1b75:8
+ottocenteschissimi		1b75:6
+ottocenteschissimo		1b75:5
+ottocentesco		1b75:1
+ottocento	25346	5a30:27;7691:4d
+ottocentocinquanta		76ed:4d
+ottocentocinquantacinque		76f5:4d
+ottocentocinquantacinquemila		76f6:4d
+ottocentocinquantadue		76ef:4d
+ottocentocinquantaduemila		76f0:4d
+ottocentocinquantamila		76ee:4d
+ottocentocinquantanove		76fd:4d
+ottocentocinquantanovemila		76fe:4d
+ottocentocinquantaquattro		76f3:4d
+ottocentocinquantaquattromila		76f4:4d
+ottocentocinquantasei		76f7:4d
+ottocentocinquantaseimila		76f8:4d
+ottocentocinquantasette		76f9:4d
+ottocentocinquantasettemila		76fa:4d
+ottocentocinquantatremila		76f2:4d
+ottocentocinquantatré		76f1:4d
+ottocentocinquantotto		76fb:4d
+ottocentocinquantottomila		76fc:4d
+ottocentocinquantun		7750:50
+ottocentocinquantuna		7750:52
+ottocentocinquantuno		7751:51
+ottocentocinquantunomila		7752:4d
+ottocentocinque		7699:4d
+ottocentocinquemila		769a:4d
+ottocentodiciannove		76b5:4d
+ottocentodiciannovemila		76b6:4d
+ottocentodiciassette		76b1:4d
+ottocentodiciassettemila		76b2:4d
+ottocentodiciotto		76b3:4d
+ottocentodiciottomila		76b4:4d
+ottocentodieci		76a3:4d
+ottocentodiecimila		76a4:4d
+ottocentododici		76a7:4d
+ottocentododicimila		76a8:4d
+ottocentodue		7693:4d
+ottocentoduemila		7694:4d
+ottocentomila		775f:4d
+ottocentonovanta		7735:4d
+ottocentonovantacinque		773d:4d
+ottocentonovantacinquemila		773e:4d
+ottocentonovantadue		7737:4d
+ottocentonovantaduemila		7738:4d
+ottocentonovantamila		7736:4d
+ottocentonovantanove		7745:4d
+ottocentonovantanovemila		7746:4d
+ottocentonovantaquattro		773b:4d
+ottocentonovantaquattromila		773c:4d
+ottocentonovantasei		773f:4d
+ottocentonovantaseimila		7740:4d
+ottocentonovantasette		7741:4d
+ottocentonovantasettemila		7742:4d
+ottocentonovantatremila		773a:4d
+ottocentonovantatré		7739:4d
+ottocentonovantotto		7743:4d
+ottocentonovantottomila		7744:4d
+ottocentonovantun		775c:50
+ottocentonovantuna		775c:52
+ottocentonovantuno		775d:51
+ottocentonovantunomila		775e:4d
+ottocentonove		76a1:4d
+ottocentonovemila		76a2:4d
+ottocentoottanta		7723:4d
+ottocentoottantacinque		772b:4d
+ottocentoottantacinquemila		772c:4d
+ottocentoottantadue		7725:4d
+ottocentoottantaduemila		7726:4d
+ottocentoottantamila		7724:4d
+ottocentoottantanove		7733:4d
+ottocentoottantanovemila		7734:4d
+ottocentoottantaquattro		7729:4d
+ottocentoottantaquattromila		772a:4d
+ottocentoottantasei		772d:4d
+ottocentoottantaseimila		772e:4d
+ottocentoottantasette		772f:4d
+ottocentoottantasettemila		7730:4d
+ottocentoottantatremila		7728:4d
+ottocentoottantatré		7727:4d
+ottocentoottantotto		7731:4d
+ottocentoottantottomila		7732:4d
+ottocentoottantun		7759:50
+ottocentoottantuna		7759:52
+ottocentoottantuno		775a:51
+ottocentoottantunomila		775b:4d
+ottocentootto		769f:4d
+ottocentoottomila		76a0:4d
+ottocentoquaranta		76db:4d
+ottocentoquarantacinque		76e3:4d
+ottocentoquarantacinquemila		76e4:4d
+ottocentoquarantadue		76dd:4d
+ottocentoquarantaduemila		76de:4d
+ottocentoquarantamila		76dc:4d
+ottocentoquarantanove		76eb:4d
+ottocentoquarantanovemila		76ec:4d
+ottocentoquarantaquattro		76e1:4d
+ottocentoquarantaquattromila		76e2:4d
+ottocentoquarantasei		76e5:4d
+ottocentoquarantaseimila		76e6:4d
+ottocentoquarantasette		76e7:4d
+ottocentoquarantasettemila		76e8:4d
+ottocentoquarantatremila		76e0:4d
+ottocentoquarantatré		76df:4d
+ottocentoquarantotto		76e9:4d
+ottocentoquarantottomila		76ea:4d
+ottocentoquarantun		774d:50
+ottocentoquarantuna		774d:52
+ottocentoquarantuno		774e:51
+ottocentoquarantunomila		774f:4d
+ottocentoquattordici		76ab:4d
+ottocentoquattordicimila		76ac:4d
+ottocentoquattro		7697:4d
+ottocentoquattromila		7698:4d
+ottocentoquindici		76ad:4d
+ottocentoquindicimila		76ae:4d
+ottocentosedici		76af:4d
+ottocentosedicimila		76b0:4d
+ottocentosei		769b:4d
+ottocentoseimila		769c:4d
+ottocentosessanta		76ff:4d
+ottocentosessantacinque		7707:4d
+ottocentosessantacinquemila		7708:4d
+ottocentosessantadue		7701:4d
+ottocentosessantaduemila		7702:4d
+ottocentosessantamila		7700:4d
+ottocentosessantanove		770f:4d
+ottocentosessantanovemila		7710:4d
+ottocentosessantaquattro		7705:4d
+ottocentosessantaquattromila		7706:4d
+ottocentosessantasei		7709:4d
+ottocentosessantaseimila		770a:4d
+ottocentosessantasette		770b:4d
+ottocentosessantasettemila		770c:4d
+ottocentosessantatremila		7704:4d
+ottocentosessantatré		7703:4d
+ottocentosessantotto		770d:4d
+ottocentosessantottomila		770e:4d
+ottocentosessantun		7753:50
+ottocentosessantuna		7753:52
+ottocentosessantuno		7754:51
+ottocentosessantunomila		7755:4d
+ottocentosettanta		7711:4d
+ottocentosettantacinque		7719:4d
+ottocentosettantacinquemila		771a:4d
+ottocentosettantadue		7713:4d
+ottocentosettantaduemila		7714:4d
+ottocentosettantamila		7712:4d
+ottocentosettantanove		7721:4d
+ottocentosettantanovemila		7722:4d
+ottocentosettantaquattro		7717:4d
+ottocentosettantaquattromila		7718:4d
+ottocentosettantasei		771b:4d
+ottocentosettantaseimila		771c:4d
+ottocentosettantasette		771d:4d
+ottocentosettantasettemila		771e:4d
+ottocentosettantatremila		7716:4d
+ottocentosettantatré		7715:4d
+ottocentosettantotto		771f:4d
+ottocentosettantottomila		7720:4d
+ottocentosettantun		7756:50
+ottocentosettantuna		7756:52
+ottocentosettantuno		7757:51
+ottocentosettantunomila		7758:4d
+ottocentosette		769d:4d
+ottocentosettemila		769e:4d
+ottocentotredici		76a9:4d
+ottocentotredicimila		76aa:4d
+ottocentotremila		7696:4d
+ottocentotrenta		76c9:4d
+ottocentotrentacinque		76d1:4d
+ottocentotrentacinquemila		76d2:4d
+ottocentotrentadue		76cb:4d
+ottocentotrentaduemila		76cc:4d
+ottocentotrentamila		76ca:4d
+ottocentotrentanove		76d9:4d
+ottocentotrentanovemila		76da:4d
+ottocentotrentaquattro		76cf:4d
+ottocentotrentaquattromila		76d0:4d
+ottocentotrentasei		76d3:4d
+ottocentotrentaseimila		76d4:4d
+ottocentotrentasette		76d5:4d
+ottocentotrentasettemila		76d6:4d
+ottocentotrentatremila		76ce:4d
+ottocentotrentatré		76cd:4d
+ottocentotrentotto		76d7:4d
+ottocentotrentottomila		76d8:4d
+ottocentotrentun		774a:50
+ottocentotrentuna		774a:52
+ottocentotrentuno		774b:51
+ottocentotrentunomila		774c:4d
+ottocentotré		7695:4d
+ottocentouna		7692:4f;7692:53
+ottocentoundici		76a5:4d
+ottocentoundicimila		76a6:4d
+ottocentouno		7692:4e;7692:51
+ottocentoventi		76b7:4d
+ottocentoventicinque		76bf:4d
+ottocentoventicinquemila		76c0:4d
+ottocentoventidue		76b9:4d
+ottocentoventiduemila		76ba:4d
+ottocentoventimila		76b8:4d
+ottocentoventinove		76c7:4d
+ottocentoventinovemila		76c8:4d
+ottocentoventiquattro		76bd:4d
+ottocentoventiquattromila		76be:4d
+ottocentoventisei		76c1:4d
+ottocentoventiseimila		76c2:4d
+ottocentoventisette		76c3:4d
+ottocentoventisettemila		76c4:4d
+ottocentoventitremila		76bc:4d
+ottocentoventitré		76bb:4d
+ottocentoventotto		76c5:4d
+ottocentoventottomila		76c6:4d
+ottocentoventun		7747:50
+ottocentoventuna		7747:52
+ottocentoventuno		7748:51
+ottocentoventunomila		7749:4d
+ottomana		1b76:2;5a31:44
+ottomane		1b76:4;5a31:45
+ottomani		1b76:3;5a31:26
+ottomanissima		1b76:7
+ottomanissime		1b76:8
+ottomanissimi		1b76:6
+ottomanissimo		1b76:5
+ottomano	45734	1b76:1;5a31:27
+ottomila	38649	768f:4d
+ottone	20433	5a32:27
+ottoni		5a32:26
+ottuagenari		1b77:3
+ottuagenaria		1b77:2
+ottuagenarie		1b77:4
+ottuagenario		1b77:1
+ottura		85c4:a5;85c4:be
+otturai		85c4:9e
+otturammo		85c4:9d
+otturan		85c4:bd
+otturando		85c4:9c
+otturano		85c4:bd
+otturar		85c4:a8
+otturare		85c4:a8
+otturaron		85c4:a1
+otturarono		85c4:a1
+otturasse		85c4:b4
+otturasser		85c4:b3
+otturassero		85c4:b3
+otturassi		85c4:b0;85c4:b2
+otturassimo		85c4:af
+otturaste		85c4:9f;85c4:b1
+otturasti		85c4:a0
+otturata		85c4:b6
+otturate		85c4:a4;85c4:b5;85c4:bb
+otturati		85c4:b7
+otturato		85c4:b8
+otturava		85c4:ae
+otturavamo		85c4:a9
+otturavan		85c4:ad
+otturavano		85c4:ad
+otturavate		85c4:ab
+otturavi		85c4:ac
+otturavo		85c4:aa
+otturazione		5a33:44
+otturazioni	48231	5a33:45
+otturerai		85c4:99
+ottureran		85c4:9a
+ottureranno		85c4:9a
+otturerebbe		85c4:95
+otturerebber		85c4:94
+otturerebbero		85c4:94
+otturerei		85c4:91
+ottureremmo		85c4:90
+ottureremo		85c4:96
+otturereste		85c4:92
+ottureresti		85c4:93
+otturerete		85c4:98
+otturerà		85c4:9b
+otturerò		85c4:97
+otturi		85c4:a7;85c4:bc;85c4:c0;85c4:c2;85c4:c4
+otturiamo		85c4:a3;85c4:b9;85c4:bf
+otturiate		85c4:c1
+otturin		85c4:c3
+otturino		85c4:a6;85c4:c3
+otturo		85c4:ba
+otturò		85c4:a2
+ottusa	38862	1b78:2
+ottuse		1b78:4
+ottusi		1b78:3;5a34:26
+ottusissima		1b78:7
+ottusissime		1b78:8
+ottusissimi		1b78:6
+ottusissimo		1b78:5
+ottusità		5a35:46
+ottuso	24240	1b78:1;5a34:27
+output		5a36:46
+outsourcing		5a37:49
+ovaia		5a38:44
+ovaie	22922	5a38:45
+ovale	17513	1b79:9;5a39:27
+ovali		1b79:a;5a39:26
+ovalissima		1b79:7
+ovalissime		1b79:8
+ovalissimi		1b79:6
+ovalissimo		1b79:5
+ovatta		5a3a:44;85c5:a5;85c5:be
+ovattai		85c5:9e
+ovattammo		85c5:9d
+ovattan		85c5:bd
+ovattando		85c5:9c
+ovattano		85c5:bd
+ovattar		85c5:a8
+ovattare		85c5:a8
+ovattaron		85c5:a1
+ovattarono		85c5:a1
+ovattasse		85c5:b4
+ovattasser		85c5:b3
+ovattassero		85c5:b3
+ovattassi		85c5:b0;85c5:b2
+ovattassimo		85c5:af
+ovattaste		85c5:9f;85c5:b1
+ovattasti		85c5:a0
+ovattata		85c5:b6
+ovattate		85c5:a4;85c5:b5;85c5:bb
+ovattati		85c5:b7
+ovattato		85c5:b8
+ovattava		85c5:ae
+ovattavamo		85c5:a9
+ovattavan		85c5:ad
+ovattavano		85c5:ad
+ovattavate		85c5:ab
+ovattavi		85c5:ac
+ovattavo		85c5:aa
+ovatte		5a3a:45
+ovatterai		85c5:99
+ovatteran		85c5:9a
+ovatteranno		85c5:9a
+ovatterebbe		85c5:95
+ovatterebber		85c5:94
+ovatterebbero		85c5:94
+ovatterei		85c5:91
+ovatteremmo		85c5:90
+ovatteremo		85c5:96
+ovattereste		85c5:92
+ovatteresti		85c5:93
+ovatterete		85c5:98
+ovatterà		85c5:9b
+ovatterò		85c5:97
+ovatti		85c5:a7;85c5:bc;85c5:c0;85c5:c2;85c5:c4
+ovattiamo		85c5:a3;85c5:b9;85c5:bf
+ovattiate		85c5:c1
+ovattin		85c5:c3
+ovattino		85c5:a6;85c5:c3
+ovatto		85c5:ba
+ovattò		85c5:a2
+ovazione		5a3b:44
+ovazioni		5a3b:45
+ove	21493	2dc7:28;2fa5:2a
+overdose	6486	5a3c:44
+overdosi		5a3c:45
+ovest	2722	1b7a:b;5a3d:27
+ovetti		5a3e:26
+ovetto		5a3e:27
+ovina		1b7b:2
+ovine		1b7b:4
+ovini		1b7b:3
+ovinicoltura		5a3f:44
+ovinicolture		5a3f:45
+ovinissima		1b7b:7
+ovinissime		1b7b:8
+ovinissimi		1b7b:6
+ovinissimo		1b7b:5
+ovino		1b7b:1
+ovipara		1b7c:2
+ovipare		1b7c:4
+ovipari		1b7c:3
+oviparo		1b7c:1
+ovoidale		1b7e:9
+ovoidali		1b7e:a
+ovoide		1b7d:9
+ovoidi		1b7d:a
+ovoidissima		1b7d:7
+ovoidissime		1b7d:8
+ovoidissimi		1b7d:6
+ovoidissimo		1b7d:5
+ovulazione	36413	5a41:44
+ovulazioni		5a41:45
+ovuli	16961	5a40:26
+ovulo	28674	5a40:27
+ovunque	1142	2dc8:28
+ovvero	5980	2fc9:2b
+ovvi	37168	1b7f:3
+ovvia	13199	1b7f:2;85c6:a5;85c6:be
+ovviai		85c6:9e
+ovviamente	803	2dc9:28
+ovviammo		85c6:9d
+ovvian		85c6:bd
+ovviando		85c6:9c
+ovviano		85c6:bd
+ovviar		85c6:a8
+ovviare		85c6:a8
+ovviaron		85c6:a1
+ovviarono		85c6:a1
+ovviasse		85c6:b4
+ovviasser		85c6:b3
+ovviassero		85c6:b3
+ovviassi		85c6:b0;85c6:b2
+ovviassimo		85c6:af
+ovviaste		85c6:9f;85c6:b1
+ovviasti		85c6:a0
+ovviata		85c6:b6
+ovviate		85c6:a4;85c6:b5;85c6:bb
+ovviati		85c6:b7
+ovviato		85c6:b8
+ovviava		85c6:ae
+ovviavamo		85c6:a9
+ovviavan		85c6:ad
+ovviavano		85c6:ad
+ovviavate		85c6:ab
+ovviavi		85c6:ac
+ovviavo		85c6:aa
+ovvie	22936	1b7f:4
+ovvierai		85c6:99
+ovvieran		85c6:9a
+ovvieranno		85c6:9a
+ovvierebbe		85c6:95
+ovvierebber		85c6:94
+ovvierebbero		85c6:94
+ovvierei		85c6:91
+ovvieremmo		85c6:90
+ovvieremo		85c6:96
+ovviereste		85c6:92
+ovvieresti		85c6:93
+ovvierete		85c6:98
+ovvierà		85c6:9b
+ovvierò		85c6:97
+ovvietà		5a43:46
+ovvii		5a42:26;85c6:a7;85c6:bc;85c6:c0;85c6:c2;85c6:c4
+ovviiamo		85c6:a3;85c6:b9;85c6:bf
+ovviiate		85c6:c1
+ovviin		85c6:c3
+ovviino		85c6:a6;85c6:c3
+ovvio	1543	1b7f:1;5a42:27;85c6:ba
+ovviò		85c6:a2
+oxfordiana		1b80:2
+oxfordiane		1b80:4
+oxfordiani		1b80:3
+oxfordianissima		1b80:7
+oxfordianissime		1b80:8
+oxfordianissimi		1b80:6
+oxfordianissimo		1b80:5
+oxfordiano		1b80:1
+ozelot		58ee:49
+ozi		5a44:26
+ozierese		1b81:9
+ozieresi		1b81:a
+ozio	37396	5a44:27
+oziosa		1b82:2
+oziose		1b82:4
+oziosi		1b82:3
+oziosissima		1b82:7
+oziosissime		1b82:8
+oziosissimi		1b82:6
+oziosissimo		1b82:5
+ozioso		1b82:1
+ozoni		5a45:26
+ozono	29829	5a45:27

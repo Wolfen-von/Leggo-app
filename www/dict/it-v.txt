@@ -1,0 +1,7222 @@
+v	5495	7083:4b;7af7:4d
+v'	9336	7c5a:85
+va	63	7d9a:be
+va'	43960	7d9a:a5
+vaca		8bdb:a5;8bdb:be
+vacae		2832:9
+vacai		2832:a;8bdb:9e
+vacaissima		2832:7
+vacaissime		2832:8
+vacaissimi		2832:6
+vacaissimo		2832:5
+vacammo		8bdb:9d
+vacan		8bdb:bd
+vacando		8bdb:9c
+vacano		8bdb:bd
+vacante	24376	2833:9
+vacanti		2833:a
+vacantissima		2833:7
+vacantissime		2833:8
+vacantissimi		2833:6
+vacantissimo		2833:5
+vacanza	2170	7084:44
+vacanze	3689	7084:45
+vacanzieri		7085:26
+vacanziero		7085:27
+vacar		8bdb:a8
+vacare		8bdb:a8
+vacaron		8bdb:a1
+vacarono		8bdb:a1
+vacasse		8bdb:b4
+vacasser		8bdb:b3
+vacassero		8bdb:b3
+vacassi		8bdb:b0;8bdb:b2
+vacassimo		8bdb:af
+vacaste		8bdb:9f;8bdb:b1
+vacasti		8bdb:a0
+vacata		8bdb:b6
+vacate		8bdb:a4;8bdb:b5;8bdb:bb
+vacati		8bdb:b7
+vacato		8bdb:b8
+vacava		8bdb:ae
+vacavamo		8bdb:a9
+vacavan		8bdb:ad
+vacavano		8bdb:ad
+vacavate		8bdb:ab
+vacavi		8bdb:ac
+vacavo		8bdb:aa
+vacca	5477	7086:44
+vacche	16028	7086:45
+vaccina		8bdc:a5;8bdc:be
+vaccinai		8bdc:9e
+vaccinammo		8bdc:9d
+vaccinan		8bdc:bd
+vaccinando		8bdc:9c
+vaccinano		8bdc:bd
+vaccinar		8bdc:a8
+vaccinare	44344	8bdc:a8
+vaccinaron		8bdc:a1
+vaccinarono		8bdc:a1
+vaccinasse		8bdc:b4
+vaccinasser		8bdc:b3
+vaccinassero		8bdc:b3
+vaccinassi		8bdc:b0;8bdc:b2
+vaccinassimo		8bdc:af
+vaccinaste		8bdc:9f;8bdc:b1
+vaccinasti		8bdc:a0
+vaccinata	48925	8bdc:b6
+vaccinate		8bdc:a4;8bdc:b5;8bdc:bb
+vaccinati	41696	8bdc:b7
+vaccinato	35122	8bdc:b8
+vaccinava		8bdc:ae
+vaccinavamo		8bdc:a9
+vaccinavan		8bdc:ad
+vaccinavano		8bdc:ad
+vaccinavate		8bdc:ab
+vaccinavi		8bdc:ac
+vaccinavo		8bdc:aa
+vaccinazione	41768	7088:44
+vaccinazioni	33563	7088:45
+vaccinerai		8bdc:99
+vaccineran		8bdc:9a
+vaccineranno		8bdc:9a
+vaccinerebbe		8bdc:95
+vaccinerebber		8bdc:94
+vaccinerebbero		8bdc:94
+vaccinerei		8bdc:91
+vaccineremmo		8bdc:90
+vaccineremo		8bdc:96
+vaccinereste		8bdc:92
+vaccineresti		8bdc:93
+vaccinerete		8bdc:98
+vaccinerà		8bdc:9b
+vaccinerò		8bdc:97
+vaccini	17704	7087:26;8bdc:a7;8bdc:bc;8bdc:c0;8bdc:c2;8bdc:c4
+vacciniamo		8bdc:a3;8bdc:b9;8bdc:bf
+vacciniate		8bdc:c1
+vaccinica		2834:2
+vacciniche		2834:4
+vaccinici		2834:3
+vaccinicissima		2834:7
+vaccinicissime		2834:8
+vaccinicissimi		2834:6
+vaccinicissimo		2834:5
+vaccinico		2834:1
+vaccinin		8bdc:c3
+vaccinino		8bdc:a6;8bdc:c3
+vaccino	7825	7087:27;8bdc:ba
+vaccinò		8bdc:a2
+vacherai		8bdb:99
+vacheran		8bdb:9a
+vacheranno		8bdb:9a
+vacherebbe		8bdb:95
+vacherebber		8bdb:94
+vacherebbero		8bdb:94
+vacherei		8bdb:91
+vacheremmo		8bdb:90
+vacheremo		8bdb:96
+vachereste		8bdb:92
+vacheresti		8bdb:93
+vacherete		8bdb:98
+vacherà		8bdb:9b
+vacherò		8bdb:97
+vachi		8bdb:a7;8bdb:bc;8bdb:c0;8bdb:c2;8bdb:c4
+vachiamo		8bdb:a3;8bdb:b9;8bdb:bf
+vachiate		8bdb:c1
+vachin		8bdb:a6;8bdb:c3
+vachino		8bdb:a6;8bdb:c3
+vacilla	43000	8bdd:a5;8bdd:be
+vacillai		8bdd:9e
+vacillammo		8bdd:9d
+vacillan		8bdd:bd
+vacillando		8bdd:9c
+vacillano		8bdd:bd
+vacillar		8bdd:a8
+vacillare	35039	8bdd:a8
+vacillaron		8bdd:a1
+vacillarono		8bdd:a1
+vacillasse		8bdd:b4
+vacillasser		8bdd:b3
+vacillassero		8bdd:b3
+vacillassi		8bdd:b0;8bdd:b2
+vacillassimo		8bdd:af
+vacillaste		8bdd:9f;8bdd:b1
+vacillasti		8bdd:a0
+vacillata		8bdd:b6
+vacillate		8bdd:a4;8bdd:b5;8bdd:bb
+vacillati		8bdd:b7
+vacillato		8bdd:b8
+vacillava		8bdd:ae
+vacillavamo		8bdd:a9
+vacillavan		8bdd:ad
+vacillavano		8bdd:ad
+vacillavate		8bdd:ab
+vacillavi		8bdd:ac
+vacillavo		8bdd:aa
+vacillerai		8bdd:99
+vacilleran		8bdd:9a
+vacilleranno		8bdd:9a
+vacillerebbe		8bdd:95
+vacillerebber		8bdd:94
+vacillerebbero		8bdd:94
+vacillerei		8bdd:91
+vacilleremmo		8bdd:90
+vacilleremo		8bdd:96
+vacillereste		8bdd:92
+vacilleresti		8bdd:93
+vacillerete		8bdd:98
+vacillerà		8bdd:9b
+vacillerò		8bdd:97
+vacilli		8bdd:a7;8bdd:bc;8bdd:c0;8bdd:c2;8bdd:c4
+vacilliamo		8bdd:a3;8bdd:b9;8bdd:bf
+vacilliate		8bdd:c1
+vacillin		8bdd:c3
+vacillino		8bdd:a6;8bdd:c3
+vacillo		8bdd:ba
+vacillò		8bdd:a2
+vaco		8bdb:ba
+vacua		2835:2
+vacue		2835:4
+vacui		2835:3
+vacuissima		2835:7
+vacuissime		2835:8
+vacuissimi		2835:6
+vacuissimo		2835:5
+vacuità		7089:46
+vacuo		2835:1
+vacò		8bdb:a2
+vada	647	7d9a:a7;7d9a:c0;7d9a:c2;7d9a:c4
+vadan		7d9a:a6;7d9a:c3
+vadano	5937	7d9a:a6;7d9a:c3
+vademecum		708a:49
+vado	297	7d9a:ba
+vaffanculeggerai		8bde:99
+vaffanculeggeran		8bde:9a
+vaffanculeggeranno		8bde:9a
+vaffanculeggerebbe		8bde:95
+vaffanculeggerebber		8bde:94
+vaffanculeggerebbero		8bde:94
+vaffanculeggerei		8bde:91
+vaffanculeggeremmo		8bde:90
+vaffanculeggeremo		8bde:96
+vaffanculeggereste		8bde:92
+vaffanculeggeresti		8bde:93
+vaffanculeggerete		8bde:98
+vaffanculeggerà		8bde:9b
+vaffanculeggerò		8bde:97
+vaffanculeggi		8bde:a7;8bde:bc;8bde:c0;8bde:c2;8bde:c4
+vaffanculeggia		8bde:a5;8bde:be
+vaffanculeggiai		8bde:9e
+vaffanculeggiammo		8bde:9d
+vaffanculeggiamo		8bde:a3;8bde:b9;8bde:bf
+vaffanculeggian		8bde:bd
+vaffanculeggiando		8bde:9c
+vaffanculeggiano		8bde:bd
+vaffanculeggiar		8bde:a8
+vaffanculeggiare		8bde:a8
+vaffanculeggiaron		8bde:a1
+vaffanculeggiarono		8bde:a1
+vaffanculeggiasse		8bde:b4
+vaffanculeggiasser		8bde:b3
+vaffanculeggiassero		8bde:b3
+vaffanculeggiassi		8bde:b0;8bde:b2
+vaffanculeggiassimo		8bde:af
+vaffanculeggiaste		8bde:9f;8bde:b1
+vaffanculeggiasti		8bde:a0
+vaffanculeggiata		8bde:b6
+vaffanculeggiate		8bde:a4;8bde:b5;8bde:bb;8bde:c1
+vaffanculeggiati		8bde:b7
+vaffanculeggiato		8bde:b8
+vaffanculeggiava		8bde:ae
+vaffanculeggiavamo		8bde:a9
+vaffanculeggiavan		8bde:ad
+vaffanculeggiavano		8bde:ad
+vaffanculeggiavate		8bde:ab
+vaffanculeggiavi		8bde:ac
+vaffanculeggiavo		8bde:aa
+vaffanculeggin		8bde:a6;8bde:c3
+vaffanculeggino		8bde:a6;8bde:c3
+vaffanculeggio		8bde:ba
+vaffanculeggiò		8bde:a2
+vaga	9159	2836:2;708c:44;8bdf:a5;8bdf:be
+vagabonda	37624	2837:2;708d:44;8be0:a5;8be0:be
+vagabondaggi		708e:26
+vagabondaggio	41419	708e:27
+vagabondai		8be0:9e
+vagabondammo		8be0:9d
+vagabondan		8be0:bd
+vagabondando		8be0:9c
+vagabondano		8be0:bd
+vagabondar		8be0:a8
+vagabondare	41146	8be0:a8
+vagabondaron		8be0:a1
+vagabondarono		8be0:a1
+vagabondasse		8be0:b4
+vagabondasser		8be0:b3
+vagabondassero		8be0:b3
+vagabondassi		8be0:b0;8be0:b2
+vagabondassimo		8be0:af
+vagabondaste		8be0:9f;8be0:b1
+vagabondasti		8be0:a0
+vagabondata		8be0:b6
+vagabondate		8be0:a4;8be0:b5;8be0:bb
+vagabondati		8be0:b7
+vagabondato		8be0:b8
+vagabondava		8be0:ae
+vagabondavamo		8be0:a9
+vagabondavan		8be0:ad
+vagabondavano		8be0:ad
+vagabondavate		8be0:ab
+vagabondavi		8be0:ac
+vagabondavo		8be0:aa
+vagabonde		2837:4;708d:45
+vagabonderai		8be0:99
+vagabonderan		8be0:9a
+vagabonderanno		8be0:9a
+vagabonderebbe		8be0:95
+vagabonderebber		8be0:94
+vagabonderebbero		8be0:94
+vagabonderei		8be0:91
+vagabonderemmo		8be0:90
+vagabonderemo		8be0:96
+vagabondereste		8be0:92
+vagabonderesti		8be0:93
+vagabonderete		8be0:98
+vagabonderà		8be0:9b
+vagabonderò		8be0:97
+vagabondi	17629	2837:3;708d:26;8be0:a7;8be0:bc;8be0:c0;8be0:c2;8be0:c4
+vagabondiamo		8be0:a3;8be0:b9;8be0:bf
+vagabondiate		8be0:c1
+vagabondin		8be0:c3
+vagabondino		8be0:a6;8be0:c3
+vagabondissima		2837:7
+vagabondissime		2837:8
+vagabondissimi		2837:6
+vagabondissimo		2837:5
+vagabondo	10192	2837:1;708d:27;8be0:ba
+vagabondò		8be0:a2
+vagai		8bdf:9e
+vagamente	12477	2f60:28
+vagammo		8bdf:9d
+vagan		8bdf:bd
+vagando	30987	8bdf:9c
+vagano	27563	8bdf:bd
+vagar		8bdf:a8
+vagare	15002	8bdf:a8
+vagaron		8bdf:a1
+vagarono		8bdf:a1
+vagasse		8bdf:b4
+vagasser		8bdf:b3
+vagassero		8bdf:b3
+vagassi		8bdf:b0;8bdf:b2
+vagassimo		8bdf:af
+vagaste		8bdf:9f;8bdf:b1
+vagasti		8bdf:a0
+vagata		8bdf:b6
+vagate		8bdf:a4;8bdf:b5;8bdf:bb
+vagati		8bdf:b7
+vagato	30202	8bdf:b8
+vagava	32819	8bdf:ae
+vagavamo		8bdf:a9
+vagavan		8bdf:ad
+vagavano		8bdf:ad
+vagavate		8bdf:ab
+vagavi		8bdf:ac
+vagavo		8bdf:aa
+vaghe	39882	2836:4;708c:45
+vagheggerai		8be1:99
+vagheggeran		8be1:9a
+vagheggeranno		8be1:9a
+vagheggerebbe		8be1:95
+vagheggerebber		8be1:94
+vagheggerebbero		8be1:94
+vagheggerei		8be1:91
+vagheggeremmo		8be1:90
+vagheggeremo		8be1:96
+vagheggereste		8be1:92
+vagheggeresti		8be1:93
+vagheggerete		8be1:98
+vagheggerà		8be1:9b
+vagheggerò		8be1:97
+vagheggi		8be1:a7;8be1:bc;8be1:c0;8be1:c2;8be1:c4
+vagheggia		8be1:a5;8be1:be
+vagheggiai		8be1:9e
+vagheggiamenti		708f:26
+vagheggiamento		708f:27
+vagheggiammo		8be1:9d
+vagheggiamo		8be1:a3;8be1:b9;8be1:bf
+vagheggian		8be1:bd
+vagheggiando		8be1:9c
+vagheggiano		8be1:bd
+vagheggiar		8be1:a8
+vagheggiare		8be1:a8
+vagheggiaron		8be1:a1
+vagheggiarono		8be1:a1
+vagheggiasse		8be1:b4
+vagheggiasser		8be1:b3
+vagheggiassero		8be1:b3
+vagheggiassi		8be1:b0;8be1:b2
+vagheggiassimo		8be1:af
+vagheggiaste		8be1:9f;8be1:b1
+vagheggiasti		8be1:a0
+vagheggiata		8be1:b6
+vagheggiate		8be1:a4;8be1:b5;8be1:bb;8be1:c1
+vagheggiati		8be1:b7
+vagheggiato		8be1:b8
+vagheggiava		8be1:ae
+vagheggiavamo		8be1:a9
+vagheggiavan		8be1:ad
+vagheggiavano		8be1:ad
+vagheggiavate		8be1:ab
+vagheggiavi		8be1:ac
+vagheggiavo		8be1:aa
+vagheggin		8be1:a6;8be1:c3
+vagheggino		8be1:a6;8be1:c3
+vagheggio		8be1:ba
+vagheggiò		8be1:a2
+vagherai		8bdf:99
+vagheran		8bdf:9a
+vagheranno		8bdf:9a
+vagherebbe		8bdf:95
+vagherebber		8bdf:94
+vagherebbero		8bdf:94
+vagherei		8bdf:91
+vagheremmo		8bdf:90
+vagheremo		8bdf:96
+vaghereste		8bdf:92
+vagheresti		8bdf:93
+vagherete		8bdf:98
+vagherà		8bdf:9b
+vagherò		8bdf:97
+vaghi	28565	2836:3;708b:26;8bdf:a7;8bdf:bc;8bdf:c0;8bdf:c2;8bdf:c4
+vaghiamo		8bdf:a3;8bdf:b9;8bdf:bf
+vaghiate		8bdf:c1
+vaghin		8bdf:a6;8bdf:c3
+vaghino		8bdf:a6;8bdf:c3
+vaghissima		2836:7
+vaghissime		2836:8
+vaghissimi		2836:6
+vaghissimo		2836:5
+vagina	5393	7090:44
+vaginale	22637	2838:9
+vaginali	39038	2838:a
+vaginalissima		2838:7
+vaginalissime		2838:8
+vaginalissimi		2838:6
+vaginalissimo		2838:5
+vagine	25619	7090:45
+vagiti		7091:26
+vagito		7091:27
+vagli	41548	7092:26;8be2:a7;8be2:bc;8be2:c0;8be2:c2;8be2:c4
+vaglia	31028	8bda:c0;8bda:c2;8bda:c4;8be2:be
+vagliai		8be2:9e
+vagliammo		8be2:9d
+vagliamo		8be2:a3;8be2:b9;8be2:bf
+vaglian		8be2:bd
+vagliando	45980	8be2:9c
+vagliano		8bda:c3;8be2:bd
+vagliar		8be2:a8
+vagliare	44063	8be2:a8
+vagliaron		8be2:a1
+vagliarono		8be2:a1
+vagliasse		8be2:b4
+vagliasser		8be2:b3
+vagliassero		8be2:b3
+vagliassi		8be2:b0;8be2:b2
+vagliassimo		8be2:af
+vagliaste		8be2:9f;8be2:b1
+vagliasti		8be2:a0
+vagliata		8be2:b6
+vagliate		8be2:a4;8be2:b5;8be2:bb;8be2:c1
+vagliati		8be2:b7
+vagliato		8be2:b8
+vagliava		8be2:ae
+vagliavamo		8be2:a9
+vagliavan		8be2:ad
+vagliavano		8be2:ad
+vagliavate		8be2:ab
+vagliavi		8be2:ac
+vagliavo		8be2:aa
+vaglierai		8be2:99
+vaglieran		8be2:9a
+vaglieranno		8be2:9a
+vaglierebbe		8be2:95
+vaglierebber		8be2:94
+vaglierebbero		8be2:94
+vaglierei		8be2:91
+vaglieremmo		8be2:90
+vaglieremo		8be2:96
+vagliereste		8be2:92
+vaglieresti		8be2:93
+vaglierete		8be2:98
+vaglierà		8be2:9b
+vaglierò		8be2:97
+vaglii		8be2:a5
+vaglin		8be2:a6;8be2:c3
+vaglino		8be2:a6;8be2:c3
+vaglio		7092:27;8be2:ba
+vagliò		8be2:a2
+vago	11069	2836:1;708b:27;8bdf:ba
+vagoncini		7094:26
+vagoncino		7094:27
+vagone	11895	7093:27
+vagoni	21345	7093:26
+vagò		8bdf:a2
+vai	206	2839:3;7d9a:a5;7d9a:bc
+vaia		2839:2
+vaie		2839:4
+vaio		2839:1
+vaioli		7095:26
+vaiolo	17260	7095:27
+val	6927	7096:44;7097:46
+valacca		283a:2;7098:44
+valacche		283a:4;7098:45
+valacchi		283a:3;7098:26
+valacco		283a:1;7098:27
+valanga	17462	7099:44
+valanghe		7099:45
+valdese		283b:9;709a:16
+valdese-metodista		283c:1;283c:2
+valdese-metodiste		283c:4
+valdese-metodisti		283c:3
+valdesi		283b:a;709a:15
+valdismi		709b:26
+valdismo		709b:27
+valdo-metodista		283d:1;283d:2
+valdo-metodiste		283d:4
+valdo-metodisti		283d:3
+valdometodista		283e:1;283e:2
+valdometodiste		283e:4
+valdometodisti		283e:3
+valdostana		283f:2;709c:44
+valdostane		283f:4;709c:45
+valdostani		283f:3;709c:26
+valdostano		283f:1;709c:27
+vale	1020	8bda:be
+valemmo		8bda:9d
+valenciana		2840:2;709d:44
+valenciane		2840:4;709d:45
+valenciani		2840:3;709d:26
+valencianissima		2840:7
+valencianissime		2840:8
+valencianissimi		2840:6
+valencianissimo		2840:5
+valenciano		2840:1;709d:27
+valendo		8bda:9c
+valente	42248	2841:9;709e:27
+valenti		2841:a;709e:26
+valentissima		2841:7
+valentissime		2841:8
+valentissimi		2841:6
+valentissimo		2841:5
+valenza		709f:44
+valenzana		2842:2;70a0:44
+valenzane		2842:4;70a0:45
+valenzani		2842:3;70a0:26
+valenzanissima		2842:7
+valenzanissime		2842:8
+valenzanissimi		2842:6
+valenzanissimo		2842:5
+valenzano		2842:1;70a0:27
+valenze		709f:45
+valenzia		70a1:44
+valenziana		2843:2;70a2:44
+valenziane		2843:4;70a2:45
+valenziani		2843:3;70a2:26
+valenzianissima		2843:7
+valenzianissime		2843:8
+valenzianissimi		2843:6
+valenzianissimo		2843:5
+valenzianizza		8be3:a5;8be3:be
+valenzianizzai		8be3:9e
+valenzianizzammo		8be3:9d
+valenzianizzan		8be3:bd
+valenzianizzando		8be3:9c
+valenzianizzano		8be3:bd
+valenzianizzar		8be3:a8
+valenzianizzare		8be3:a8
+valenzianizzaron		8be3:a1
+valenzianizzarono		8be3:a1
+valenzianizzasse		8be3:b4
+valenzianizzasser		8be3:b3
+valenzianizzassero		8be3:b3
+valenzianizzassi		8be3:b0;8be3:b2
+valenzianizzassimo		8be3:af
+valenzianizzaste		8be3:9f;8be3:b1
+valenzianizzasti		8be3:a0
+valenzianizzata		8be3:b6
+valenzianizzate		8be3:a4;8be3:b5;8be3:bb
+valenzianizzati		8be3:b7
+valenzianizzato		8be3:b8
+valenzianizzava		8be3:ae
+valenzianizzavamo		8be3:a9
+valenzianizzavan		8be3:ad
+valenzianizzavano		8be3:ad
+valenzianizzavate		8be3:ab
+valenzianizzavi		8be3:ac
+valenzianizzavo		8be3:aa
+valenzianizzerai		8be3:99
+valenzianizzeran		8be3:9a
+valenzianizzeranno		8be3:9a
+valenzianizzerebbe		8be3:95
+valenzianizzerebber		8be3:94
+valenzianizzerebbero		8be3:94
+valenzianizzerei		8be3:91
+valenzianizzeremmo		8be3:90
+valenzianizzeremo		8be3:96
+valenzianizzereste		8be3:92
+valenzianizzeresti		8be3:93
+valenzianizzerete		8be3:98
+valenzianizzerà		8be3:9b
+valenzianizzerò		8be3:97
+valenzianizzi		8be3:a7;8be3:bc;8be3:c0;8be3:c2;8be3:c4
+valenzianizziamo		8be3:a3;8be3:b9;8be3:bf
+valenzianizziate		8be3:c1
+valenzianizzin		8be3:c3
+valenzianizzino		8be3:a6;8be3:c3
+valenzianizzo		8be3:ba
+valenzianizzò		8be3:a2
+valenziano		2843:1;70a2:27
+valenzie		70a1:45
+valer		8bda:a8
+valere	6710	8bda:a8
+valesse	17389	8bda:b4
+valesser		8bda:b3
+valessero		8bda:b3
+valessi		8bda:b0;8bda:b2
+valessimo		8bda:af
+valeste		8bda:9f;8bda:b1
+valesti		8bda:a0
+valete	45751	8bda:a4;8bda:bb
+valeva	7113	8bda:ae
+valevamo		8bda:a9
+valevan		8bda:ad
+valevano	37372	8bda:ad
+valevate		8bda:ab
+valevi		8bda:ac
+valevo		8bda:aa
+valevole		2844:9
+valevoli		2844:a
+valga	5821	2845:2;8bda:a7;8bda:c0;8bda:c2;8bda:c4
+valgan		8bda:a6;8bda:c3
+valgano	39179	8bda:a6;8bda:c3
+valghe		2845:4
+valghi		2845:3
+valghiamo		8bda:bf
+valghiate		8bda:c1
+valghissima		2845:7
+valghissime		2845:8
+valghissimi		2845:6
+valghissimo		2845:5
+valgo	14007	2845:1;8bda:ba
+valgon		8bda:bd
+valgono	7007	8bda:bd
+vali	9442	8bda:a5;8bda:bc
+valiamo		8bda:a3;8bda:b9;8bda:bf
+valiate		8bda:c1
+valica		8be4:a5;8be4:be
+valicabile		2846:9
+valicabili		2846:a
+valicabilissima		2846:7
+valicabilissime		2846:8
+valicabilissimi		2846:6
+valicabilissimo		2846:5
+valicai		8be4:9e
+valicammo		8be4:9d
+valican		8be4:bd
+valicando		8be4:9c
+valicano		8be4:bd
+valicar		8be4:a8
+valicare		8be4:a8
+valicaron		8be4:a1
+valicarono		8be4:a1
+valicasse		8be4:b4
+valicasser		8be4:b3
+valicassero		8be4:b3
+valicassi		8be4:b0;8be4:b2
+valicassimo		8be4:af
+valicaste		8be4:9f;8be4:b1
+valicasti		8be4:a0
+valicata		8be4:b6
+valicate		8be4:a4;8be4:b5;8be4:bb
+valicati		8be4:b7
+valicato		8be4:b8
+valicava		8be4:ae
+valicavamo		8be4:a9
+valicavan		8be4:ad
+valicavano		8be4:ad
+valicavate		8be4:ab
+valicavi		8be4:ac
+valicavo		8be4:aa
+valicherai		8be4:99
+valicheran		8be4:9a
+valicheranno		8be4:9a
+valicherebbe		8be4:95
+valicherebber		8be4:94
+valicherebbero		8be4:94
+valicherei		8be4:91
+valicheremmo		8be4:90
+valicheremo		8be4:96
+valichereste		8be4:92
+valicheresti		8be4:93
+valicherete		8be4:98
+valicherà		8be4:9b
+valicherò		8be4:97
+valichi		70a3:26;8be4:a7;8be4:bc;8be4:c0;8be4:c2;8be4:c4
+valichiamo		8be4:a3;8be4:b9;8be4:bf
+valichiate		8be4:c1
+valichin		8be4:a6;8be4:c3
+valichino		8be4:a6;8be4:c3
+valico		70a3:27;8be4:ba
+valicò		8be4:a2
+valida	6850	2847:2;8be5:a5;8be5:be
+validai		8be5:9e
+validamente		2f61:28
+validammo		8be5:9d
+validan		8be5:bd
+validando		8be5:9c
+validano		8be5:bd
+validar		8be5:a8
+validare		8be5:a8
+validaron		8be5:a1
+validarono		8be5:a1
+validasse		8be5:b4
+validasser		8be5:b3
+validassero		8be5:b3
+validassi		8be5:b0;8be5:b2
+validassimo		8be5:af
+validaste		8be5:9f;8be5:b1
+validasti		8be5:a0
+validata		8be5:b6
+validate		8be5:a4;8be5:b5;8be5:bb
+validati		8be5:b7
+validato		8be5:b8
+validava		8be5:ae
+validavamo		8be5:a9
+validavan		8be5:ad
+validavano		8be5:ad
+validavate		8be5:ab
+validavi		8be5:ac
+validavo		8be5:aa
+validazione		70a4:44
+validazioni		70a4:45
+valide	18206	2847:4
+validerai		8be5:99
+valideran		8be5:9a
+valideranno		8be5:9a
+validerebbe		8be5:95
+validerebber		8be5:94
+validerebbero		8be5:94
+validerei		8be5:91
+valideremmo		8be5:90
+valideremo		8be5:96
+validereste		8be5:92
+valideresti		8be5:93
+validerete		8be5:98
+validerà		8be5:9b
+validerò		8be5:97
+validi	18943	2847:3;8be5:a7;8be5:bc;8be5:c0;8be5:c2;8be5:c4
+validiamo		8be5:a3;8be5:b9;8be5:bf
+validiate		8be5:c1
+validin		8be5:c3
+validino		8be5:a6;8be5:c3
+validissima		2847:7
+validissime		2847:8
+validissimi		2847:6
+validissimo		2847:5
+validità	47609	70a5:46
+valido	6320	2847:1;8be5:ba
+validò		8be5:a2
+valige	16594	70a6:45
+valigia	3369	70a6:44
+vallata	30216	70a8:44
+vallate		70a8:45
+valle	4972	7096:44
+vallese		2848:9
+vallesi		2848:a
+valletti		70a9:26
+valletto	25460	70a9:27
+valli	22798	7096:45;70a7:26
+valligiana		2849:2;70aa:44
+valligiane		2849:4;70aa:45
+valligiani		2849:3;70aa:26
+valligianissima		2849:7
+valligianissime		2849:8
+valligianissimi		2849:6
+valligianissimo		2849:5
+valligiano		2849:1;70aa:27
+vallo	14403	70a7:27
+vallombrosiana		284a:2
+vallombrosiane		284a:4
+vallombrosiani		284a:3
+vallombrosianissima		284a:7
+vallombrosianissime		284a:8
+vallombrosianissimi		284a:6
+vallombrosianissimo		284a:5
+vallombrosiano		284a:1
+vallone		284b:9;70ab:16
+valloni		284b:a;70ab:15
+valor		70ad:49;70ac:27
+valore	1819	70ac:27
+valori	5823	70ac:26
+valorizza		8be6:a5;8be6:be
+valorizzai		8be6:9e
+valorizzammo		8be6:9d
+valorizzan		8be6:bd
+valorizzando		8be6:9c
+valorizzano		8be6:bd
+valorizzar		8be6:a8
+valorizzare		8be6:a8
+valorizzaron		8be6:a1
+valorizzarono		8be6:a1
+valorizzasse		8be6:b4
+valorizzasser		8be6:b3
+valorizzassero		8be6:b3
+valorizzassi		8be6:b0;8be6:b2
+valorizzassimo		8be6:af
+valorizzaste		8be6:9f;8be6:b1
+valorizzasti		8be6:a0
+valorizzata		8be6:b6
+valorizzate		8be6:a4;8be6:b5;8be6:bb
+valorizzati		8be6:b7
+valorizzato		8be6:b8
+valorizzava		8be6:ae
+valorizzavamo		8be6:a9
+valorizzavan		8be6:ad
+valorizzavano		8be6:ad
+valorizzavate		8be6:ab
+valorizzavi		8be6:ac
+valorizzavo		8be6:aa
+valorizzazione		70ae:44
+valorizzazioni		70ae:45
+valorizzerai		8be6:99
+valorizzeran		8be6:9a
+valorizzeranno		8be6:9a
+valorizzerebbe		8be6:95
+valorizzerebber		8be6:94
+valorizzerebbero		8be6:94
+valorizzerei		8be6:91
+valorizzeremmo		8be6:90
+valorizzeremo		8be6:96
+valorizzereste		8be6:92
+valorizzeresti		8be6:93
+valorizzerete		8be6:98
+valorizzerà		8be6:9b
+valorizzerò		8be6:97
+valorizzi		8be6:a7;8be6:bc;8be6:c0;8be6:c2;8be6:c4
+valorizziamo		8be6:a3;8be6:b9;8be6:bf
+valorizziate		8be6:c1
+valorizzin		8be6:c3
+valorizzino		8be6:a6;8be6:c3
+valorizzo		8be6:ba
+valorizzò		8be6:a2
+valorosa		284c:2
+valorosamente	46079	2f62:28
+valorose		284c:4
+valorosi	23758	284c:3
+valorosissima		284c:7
+valorosissime		284c:8
+valorosissimi		284c:6
+valorosissimo		284c:5
+valoroso	19408	284c:1
+valsa	7618	8bda:b6
+valse		8bda:a2;8bda:b5
+valser		8bda:a1
+valsero		8bda:a1
+valsi		8bda:9e;8bda:b7
+valso	34920	8bda:b8
+valtellinese		284d:9;70af:16
+valtellinesi		284d:a;70af:15
+valuta	15033	70b0:44;8bda:b6;8be7:a5;8be7:be
+valutabile		284e:9
+valutabili		284e:a
+valutabilissima		284e:7
+valutabilissime		284e:8
+valutabilissimi		284e:6
+valutabilissimo		284e:5
+valutai		8be7:9e
+valutammo		8be7:9d
+valutan		8be7:bd
+valutando	16646	8be7:9c
+valutano		8be7:bd
+valutar		8be7:a8
+valutare	7983	8be7:a8
+valutari		284f:3;70b1:26
+valutaria		284f:2;70b1:44
+valutarie		284f:4;70b1:45
+valutario		284f:1;70b1:27
+valutaron		8be7:a1
+valutarono		8be7:a1
+valutasse		8be7:b4
+valutasser		8be7:b3
+valutassero		8be7:b3
+valutassi		8be7:b0;8be7:b2
+valutassimo		8be7:af
+valutaste		8be7:9f;8be7:b1
+valutasti		8be7:a0
+valutata	40459	8be7:b6
+valutate		8be7:a4;8be7:b5;8be7:bb
+valutati		8be7:b7
+valutato	18842	8be7:b8
+valutatore		70b2:27
+valutatori		70b2:26
+valutatrice		70b2:44
+valutatrici		70b2:45
+valutava		8be7:ae
+valutavamo		8be7:a9
+valutavan		8be7:ad
+valutavano		8be7:ad
+valutavate		8be7:ab
+valutavi		8be7:ac
+valutavo		8be7:aa
+valutazione	5824	70b3:44
+valutazioni	17499	70b3:45
+valute		70b0:45;8bda:b5
+valuterai		8be7:99
+valuteran		8be7:9a
+valuteranno		8be7:9a
+valuterebbe		8be7:95
+valuterebber		8be7:94
+valuterebbero		8be7:94
+valuterei		8be7:91
+valuteremmo		8be7:90
+valuteremo	48273	8be7:96
+valutereste		8be7:92
+valuteresti		8be7:93
+valuterete		8be7:98
+valuterà		8be7:9b
+valuterò		8be7:97
+valuti	45518	8bda:b7;8be7:a7;8be7:bc;8be7:c0;8be7:c2;8be7:c4
+valutiamo	48043	8be7:a3;8be7:b9;8be7:bf
+valutiate		8be7:c1
+valutin		8be7:c3
+valutino		8be7:a6;8be7:c3
+valuto		8bda:b8;8be7:ba
+valutò		8be7:a2
+valva		70b4:44
+valvassini		70b5:26
+valvassino		70b5:27
+valvassore		70b6:27
+valvassori		70b6:26
+valve		70b4:45
+valvola	9470	70b7:44
+valvole	19769	70b7:45
+valzer	16437	70b8:49
+valzerini		70b9:26
+valzerino		70b9:27
+vamp		70ba:46
+vampeggerai		8be8:99
+vampeggeran		8be8:9a
+vampeggeranno		8be8:9a
+vampeggerebbe		8be8:95
+vampeggerebber		8be8:94
+vampeggerebbero		8be8:94
+vampeggerei		8be8:91
+vampeggeremmo		8be8:90
+vampeggeremo		8be8:96
+vampeggereste		8be8:92
+vampeggeresti		8be8:93
+vampeggerete		8be8:98
+vampeggerà		8be8:9b
+vampeggerò		8be8:97
+vampeggi		8be8:a7;8be8:bc;8be8:c0;8be8:c2;8be8:c4
+vampeggia		8be8:a5;8be8:be
+vampeggiai		8be8:9e
+vampeggiammo		8be8:9d
+vampeggiamo		8be8:a3;8be8:b9;8be8:bf
+vampeggian		8be8:bd
+vampeggiando		8be8:9c
+vampeggiano		8be8:bd
+vampeggiar		8be8:a8
+vampeggiare		8be8:a8
+vampeggiaron		8be8:a1
+vampeggiarono		8be8:a1
+vampeggiasse		8be8:b4
+vampeggiasser		8be8:b3
+vampeggiassero		8be8:b3
+vampeggiassi		8be8:b0;8be8:b2
+vampeggiassimo		8be8:af
+vampeggiaste		8be8:9f;8be8:b1
+vampeggiasti		8be8:a0
+vampeggiata		8be8:b6
+vampeggiate		8be8:a4;8be8:b5;8be8:bb;8be8:c1
+vampeggiati		8be8:b7
+vampeggiato		8be8:b8
+vampeggiava		8be8:ae
+vampeggiavamo		8be8:a9
+vampeggiavan		8be8:ad
+vampeggiavano		8be8:ad
+vampeggiavate		8be8:ab
+vampeggiavi		8be8:ac
+vampeggiavo		8be8:aa
+vampeggin		8be8:a6;8be8:c3
+vampeggino		8be8:a6;8be8:c3
+vampeggio		8be8:ba
+vampeggiò		8be8:a2
+vampiri	3740	70bb:26
+vampiristica		2850:2
+vampiristiche		2850:4
+vampiristici		2850:3
+vampiristico		2850:1
+vampiro	3599	70bb:27
+van	2921	7d9a:bd
+vana	26808	2851:2;70bc:44
+vanadi		70bd:26
+vanadio		70bd:27
+vanaglori		8be9:a7;8be9:bc;8be9:c0;8be9:c2;8be9:c4
+vanagloria		8be9:a5;8be9:be
+vanagloriai		8be9:9e
+vanagloriammo		8be9:9d
+vanagloriamo		8be9:a3;8be9:b9;8be9:bf
+vanaglorian		8be9:bd
+vanagloriando		8be9:9c
+vanagloriano		8be9:bd
+vanagloriar		8be9:a8
+vanagloriare		8be9:a8
+vanagloriaron		8be9:a1
+vanagloriarono		8be9:a1
+vanagloriasse		8be9:b4
+vanagloriasser		8be9:b3
+vanagloriassero		8be9:b3
+vanagloriassi		8be9:b0;8be9:b2
+vanagloriassimo		8be9:af
+vanagloriaste		8be9:9f;8be9:b1
+vanagloriasti		8be9:a0
+vanagloriata		8be9:b6
+vanagloriate		8be9:a4;8be9:b5;8be9:bb;8be9:c1
+vanagloriati		8be9:b7
+vanagloriato		8be9:b8
+vanagloriava		8be9:ae
+vanagloriavamo		8be9:a9
+vanagloriavan		8be9:ad
+vanagloriavano		8be9:ad
+vanagloriavate		8be9:ab
+vanagloriavi		8be9:ac
+vanagloriavo		8be9:aa
+vanaglorierai		8be9:99
+vanaglorieran		8be9:9a
+vanaglorieranno		8be9:9a
+vanaglorierebbe		8be9:95
+vanaglorierebber		8be9:94
+vanaglorierebbero		8be9:94
+vanaglorierei		8be9:91
+vanaglorieremmo		8be9:90
+vanaglorieremo		8be9:96
+vanagloriereste		8be9:92
+vanaglorieresti		8be9:93
+vanaglorierete		8be9:98
+vanaglorierà		8be9:9b
+vanaglorierò		8be9:97
+vanaglorin		8be9:a6;8be9:c3
+vanaglorino		8be9:a6;8be9:c3
+vanaglorio		8be9:ba
+vanagloriò		8be9:a2
+vanamente		2f63:28
+vancaziera		2852:2
+vancaziere		2852:4
+vancazieri		2852:3
+vancazierissima		2852:7
+vancazierissime		2852:8
+vancazierissimi		2852:6
+vancazierissimo		2852:5
+vancaziero		2852:1
+vandala		2853:2;70be:44
+vandale		2853:4;70be:45
+vandali	34201	2853:3;70be:26
+vandalica		2854:2
+vandaliche		2854:4
+vandalici	47650	2854:3
+vandalicissima		2854:7
+vandalicissime		2854:8
+vandalicissimi		2854:6
+vandalicissimo		2854:5
+vandalico		2854:1
+vandalismi		70bf:26
+vandalismo	20672	70bf:27
+vandalissima		2853:7
+vandalissime		2853:8
+vandalissimi		2853:6
+vandalissimo		2853:5
+vandalo		2853:1;70be:27
+vane	26893	2851:4;70bc:45
+vaneggerai		8bea:99
+vaneggeran		8bea:9a
+vaneggeranno		8bea:9a
+vaneggerebbe		8bea:95
+vaneggerebber		8bea:94
+vaneggerebbero		8bea:94
+vaneggerei		8bea:91
+vaneggeremmo		8bea:90
+vaneggeremo		8bea:96
+vaneggereste		8bea:92
+vaneggeresti		8bea:93
+vaneggerete		8bea:98
+vaneggerà		8bea:9b
+vaneggerò		8bea:97
+vaneggi		8bea:a7;8bea:bc;8bea:c0;8bea:c2;8bea:c4
+vaneggia		8bea:a5;8bea:be
+vaneggiai		8bea:9e
+vaneggiamenti		70c0:26
+vaneggiamento		70c0:27
+vaneggiammo		8bea:9d
+vaneggiamo		8bea:a3;8bea:b9;8bea:bf
+vaneggian		8bea:bd
+vaneggiando		8bea:9c
+vaneggiano		8bea:bd
+vaneggiar		8bea:a8
+vaneggiare		8bea:a8
+vaneggiaron		8bea:a1
+vaneggiarono		8bea:a1
+vaneggiasse		8bea:b4
+vaneggiasser		8bea:b3
+vaneggiassero		8bea:b3
+vaneggiassi		8bea:b0;8bea:b2
+vaneggiassimo		8bea:af
+vaneggiaste		8bea:9f;8bea:b1
+vaneggiasti		8bea:a0
+vaneggiata		8bea:b6
+vaneggiate		8bea:a4;8bea:b5;8bea:bb;8bea:c1
+vaneggiati		8bea:b7
+vaneggiato		8bea:b8
+vaneggiava		8bea:ae
+vaneggiavamo		8bea:a9
+vaneggiavan		8bea:ad
+vaneggiavano		8bea:ad
+vaneggiavate		8bea:ab
+vaneggiavi		8bea:ac
+vaneggiavo		8bea:aa
+vaneggin		8bea:a6;8bea:c3
+vaneggino		8bea:a6;8bea:c3
+vaneggio		8bea:ba
+vaneggiò		8bea:a2
+vanesi		2855:3
+vanesia		2855:2
+vanesie		2855:4
+vanesio		2855:1
+vanga	31591	8beb:a5;8beb:be
+vangai		8beb:9e
+vangammo		8beb:9d
+vangan		8beb:bd
+vangando		8beb:9c
+vangano		8beb:bd
+vangar		8beb:a8
+vangare		8beb:a8
+vangaron		8beb:a1
+vangarono		8beb:a1
+vangasse		8beb:b4
+vangasser		8beb:b3
+vangassero		8beb:b3
+vangassi		8beb:b0;8beb:b2
+vangassimo		8beb:af
+vangaste		8beb:9f;8beb:b1
+vangasti		8beb:a0
+vangata		8beb:b6
+vangate		8beb:a4;8beb:b5;8beb:bb
+vangati		8beb:b7
+vangato		8beb:b8
+vangava		8beb:ae
+vangavamo		8beb:a9
+vangavan		8beb:ad
+vangavano		8beb:ad
+vangavate		8beb:ab
+vangavi		8beb:ac
+vangavo		8beb:aa
+vangeli		70c1:26
+vangelo	18000	70c1:27
+vangherai		8beb:99
+vangheran		8beb:9a
+vangheranno		8beb:9a
+vangherebbe		8beb:95
+vangherebber		8beb:94
+vangherebbero		8beb:94
+vangherei		8beb:91
+vangheremmo		8beb:90
+vangheremo		8beb:96
+vanghereste		8beb:92
+vangheresti		8beb:93
+vangherete		8beb:98
+vangherà		8beb:9b
+vangherò		8beb:97
+vanghi		8beb:a7;8beb:bc;8beb:c0;8beb:c2;8beb:c4
+vanghiamo		8beb:a3;8beb:b9;8beb:bf
+vanghiate		8beb:c1
+vanghin		8beb:a6;8beb:c3
+vanghino		8beb:a6;8beb:c3
+vango		8beb:ba
+vangò		8beb:a2
+vani	36752	2851:3;70bc:26
+vanifica		8bec:a5;8bec:be
+vanificai		8bec:9e
+vanificammo		8bec:9d
+vanifican		8bec:bd
+vanificando		8bec:9c
+vanificano		8bec:bd
+vanificar		8bec:a8
+vanificare		8bec:a8
+vanificaron		8bec:a1
+vanificarono		8bec:a1
+vanificasse		8bec:b4
+vanificasser		8bec:b3
+vanificassero		8bec:b3
+vanificassi		8bec:b0;8bec:b2
+vanificassimo		8bec:af
+vanificaste		8bec:9f;8bec:b1
+vanificasti		8bec:a0
+vanificata		8bec:b6
+vanificate		8bec:a4;8bec:b5;8bec:bb
+vanificati		8bec:b7
+vanificato		8bec:b8
+vanificava		8bec:ae
+vanificavamo		8bec:a9
+vanificavan		8bec:ad
+vanificavano		8bec:ad
+vanificavate		8bec:ab
+vanificavi		8bec:ac
+vanificavo		8bec:aa
+vanificherai		8bec:99
+vanificheran		8bec:9a
+vanificheranno		8bec:9a
+vanificherebbe		8bec:95
+vanificherebber		8bec:94
+vanificherebbero		8bec:94
+vanificherei		8bec:91
+vanificheremmo		8bec:90
+vanificheremo		8bec:96
+vanifichereste		8bec:92
+vanificheresti		8bec:93
+vanificherete		8bec:98
+vanificherà		8bec:9b
+vanificherò		8bec:97
+vanifichi		8bec:a7;8bec:bc;8bec:c0;8bec:c2;8bec:c4
+vanifichiamo		8bec:a3;8bec:b9;8bec:bf
+vanifichiate		8bec:c1
+vanifichin		8bec:a6;8bec:c3
+vanifichino		8bec:a6;8bec:c3
+vanifico		8bec:ba
+vanificò		8bec:a2
+vaniglia	10780	70c2:44
+vaniglie		70c2:45
+vanissima		2851:7
+vanissime		2851:8
+vanissimi		2851:6
+vanissimo		2851:5
+vanitosa	41917	2856:2
+vanitose		2856:4
+vanitosi		2856:3
+vanitosissima		2856:7
+vanitosissime		2856:8
+vanitosissimi		2856:6
+vanitosissimo		2856:5
+vanitoso	28570	2856:1
+vanità	20250	70c3:46
+vanno	845	7d9a:bd
+vano	13576	2851:1;70bc:27
+vanta	23711	8bed:a5;8bed:be
+vantaggi	8010	70c5:26
+vantaggiata		2857:2
+vantaggiate		2857:4
+vantaggiati		2857:3
+vantaggiatissima		2857:7
+vantaggiatissime		2857:8
+vantaggiatissimi		2857:6
+vantaggiatissimo		2857:5
+vantaggiato		2857:1
+vantaggio	2735	70c5:27
+vantaggiosa	37909	2858:2
+vantaggiosamente		2f64:28
+vantaggiose		2858:4
+vantaggiosi		2858:3
+vantaggiosissima		2858:7
+vantaggiosissime		2858:8
+vantaggiosissimi		2858:6
+vantaggiosissimo		2858:5
+vantaggioso	22593	2858:1
+vantai		8bed:9e
+vantammo		8bed:9d
+vantan		8bed:bd
+vantando	34031	8bed:9c
+vantano		8bed:bd
+vantar		8bed:a8
+vantare	44048	8bed:a8
+vantaron		8bed:a1
+vantarono		8bed:a1
+vantasse		8bed:b4
+vantasser		8bed:b3
+vantassero		8bed:b3
+vantassi		8bed:b0;8bed:b2
+vantassimo		8bed:af
+vantaste		8bed:9f;8bed:b1
+vantasti		8bed:a0
+vantata		8bed:b6
+vantate		8bed:a4;8bed:b5;8bed:bb
+vantati		8bed:b7
+vantato	39121	8bed:b8
+vantava	31656	8bed:ae
+vantavamo		8bed:a9
+vantavan		8bed:ad
+vantavano		8bed:ad
+vantavate		8bed:ab
+vantavi		8bed:ac
+vantavo		8bed:aa
+vanterai		8bed:99
+vanteran		8bed:9a
+vanteranno		8bed:9a
+vanterebbe		8bed:95
+vanterebber		8bed:94
+vanterebbero		8bed:94
+vanterei		8bed:91
+vanteremmo		8bed:90
+vanteremo		8bed:96
+vantereste		8bed:92
+vanteresti		8bed:93
+vanterete		8bed:98
+vanterà		8bed:9b
+vanterò		8bed:97
+vanti	35489	70c4:26;8bed:a7;8bed:bc;8bed:c0;8bed:c2;8bed:c4
+vantiamo		8bed:a3;8bed:b9;8bed:bf
+vantiate		8bed:c1
+vantin		8bed:c3
+vantino		8bed:a6;8bed:c3
+vanto	25623	70c4:27;8bed:ba
+vantò		8bed:a2
+vanuateca		2859:2;70c6:44
+vanuateche		2859:4;70c6:45
+vanuatechi		2859:3
+vanuateci		70c6:26
+vanuateco		2859:1;70c6:27
+vanvitelliana		285a:2
+vanvitelliane		285a:4
+vanvitelliani		285a:3
+vanvitellianissima		285a:7
+vanvitellianissime		285a:8
+vanvitellianissimi		285a:6
+vanvitellianissimo		285a:5
+vanvitelliano		285a:1
+vapore	8615	70c7:27
+vaporetti		70c8:26
+vaporetto		70c8:27
+vapori	31456	70c7:26
+vaporizza		8bee:a5;8bee:be
+vaporizzai		8bee:9e
+vaporizzammo		8bee:9d
+vaporizzan		8bee:bd
+vaporizzando		8bee:9c
+vaporizzano		8bee:bd
+vaporizzar		8bee:a8
+vaporizzare		8bee:a8
+vaporizzaron		8bee:a1
+vaporizzarono		8bee:a1
+vaporizzasse		8bee:b4
+vaporizzasser		8bee:b3
+vaporizzassero		8bee:b3
+vaporizzassi		8bee:b0;8bee:b2
+vaporizzassimo		8bee:af
+vaporizzaste		8bee:9f;8bee:b1
+vaporizzasti		8bee:a0
+vaporizzata		8bee:b6
+vaporizzate		8bee:a4;8bee:b5;8bee:bb
+vaporizzati		8bee:b7
+vaporizzato		8bee:b8
+vaporizzava		8bee:ae
+vaporizzavamo		8bee:a9
+vaporizzavan		8bee:ad
+vaporizzavano		8bee:ad
+vaporizzavate		8bee:ab
+vaporizzavi		8bee:ac
+vaporizzavo		8bee:aa
+vaporizzerai		8bee:99
+vaporizzeran		8bee:9a
+vaporizzeranno		8bee:9a
+vaporizzerebbe		8bee:95
+vaporizzerebber		8bee:94
+vaporizzerebbero		8bee:94
+vaporizzerei		8bee:91
+vaporizzeremmo		8bee:90
+vaporizzeremo		8bee:96
+vaporizzereste		8bee:92
+vaporizzeresti		8bee:93
+vaporizzerete		8bee:98
+vaporizzerà		8bee:9b
+vaporizzerò		8bee:97
+vaporizzi		8bee:a7;8bee:bc;8bee:c0;8bee:c2;8bee:c4
+vaporizziamo		8bee:a3;8bee:b9;8bee:bf
+vaporizziate		8bee:c1
+vaporizzin		8bee:c3
+vaporizzino		8bee:a6;8bee:c3
+vaporizzo		8bee:ba
+vaporizzò		8bee:a2
+vaporosa		285b:2
+vaporose		285b:4
+vaporosi		285b:3
+vaporosissima		285b:7
+vaporosissime		285b:8
+vaporosissimi		285b:6
+vaporosissimo		285b:5
+vaporoso		285b:1
+vara		285c:2;8bef:a5;8bef:be
+varai		8bef:9e
+varammo		8bef:9d
+varan	46774	8bef:bd
+varando		8bef:9c
+varano		8bef:bd
+varar		8bef:a8
+varare		8bef:a8
+vararon		8bef:a1
+vararono		8bef:a1
+varasse		8bef:b4
+varasser		8bef:b3
+varassero		8bef:b3
+varassi		8bef:b0;8bef:b2
+varassimo		8bef:af
+varaste		8bef:9f;8bef:b1
+varasti		8bef:a0
+varata		8bef:b6
+varate		8bef:a4;8bef:b5;8bef:bb
+varati		8bef:b7
+varato		8bef:b8
+varava		8bef:ae
+varavamo		8bef:a9
+varavan		8bef:ad
+varavano		8bef:ad
+varavate		8bef:ab
+varavi		8bef:ac
+varavo		8bef:aa
+varca		8bf0:a5;8bf0:be
+varcai		8bf0:9e
+varcammo		8bf0:9d
+varcan		8bf0:bd
+varcando		8bf0:9c
+varcano		8bf0:bd
+varcar		8bf0:a8
+varcare	32218	8bf0:a8
+varcaron		8bf0:a1
+varcarono		8bf0:a1
+varcasse		8bf0:b4
+varcasser		8bf0:b3
+varcassero		8bf0:b3
+varcassi		8bf0:b0;8bf0:b2
+varcassimo		8bf0:af
+varcaste		8bf0:9f;8bf0:b1
+varcasti		8bf0:a0
+varcata		8bf0:b6
+varcate		8bf0:a4;8bf0:b5;8bf0:bb
+varcati		8bf0:b7
+varcato	33318	8bf0:b8
+varcava		8bf0:ae
+varcavamo		8bf0:a9
+varcavan		8bf0:ad
+varcavano		8bf0:ad
+varcavate		8bf0:ab
+varcavi		8bf0:ac
+varcavo		8bf0:aa
+varcherai		8bf0:99
+varcheran		8bf0:9a
+varcheranno		8bf0:9a
+varcherebbe		8bf0:95
+varcherebber		8bf0:94
+varcherebbero		8bf0:94
+varcherei		8bf0:91
+varcheremmo		8bf0:90
+varcheremo		8bf0:96
+varchereste		8bf0:92
+varcheresti		8bf0:93
+varcherete		8bf0:98
+varcherà		8bf0:9b
+varcherò		8bf0:97
+varchi		8bf0:a7;8bf0:bc;8bf0:c0;8bf0:c2;8bf0:c4
+varchiamo		8bf0:a3;8bf0:b9;8bf0:bf
+varchiate		8bf0:c1
+varchin		8bf0:c3
+varchino		8bf0:a6;8bf0:c3
+varco	14158	8bf0:ba
+varcò		8bf0:a2
+vare		285c:4
+varerai		8bef:99
+vareran		8bef:9a
+vareranno		8bef:9a
+varerebbe		8bef:95
+varerebber		8bef:94
+varerebbero		8bef:94
+varerei		8bef:91
+vareremmo		8bef:90
+vareremo		8bef:96
+varereste		8bef:92
+vareresti		8bef:93
+varerete		8bef:98
+varerà		8bef:9b
+varerò		8bef:97
+varesina		285d:2
+varesine		285d:4
+varesini		285d:3;70ca:26
+varesinissima		285d:7
+varesinissime		285d:8
+varesinissimi		285d:6
+varesinissimo		285d:5
+varesino		285d:1;70ca:27
+vari	5235	285c:3;285e:3;2fed:33;70c9:26;8bef:a7;8bef:bc;8bef:c0;8bef:c2;8bef:c4;8bf1:a7;8bf1:bc;8bf1:c0;8bf1:c2;8bf1:c4
+varia	25061	285e:2;8bf1:a5;8bf1:be
+variabile	21890	285f:9;70cb:44
+variabili	20082	285f:a;70cb:45
+variabilissima		285f:7
+variabilissime		285f:8
+variabilissimi		285f:6
+variabilissimo		285f:5
+variabilità		70cc:46
+variai		8bf1:9e
+variamente		2f65:28
+variammo		8bf1:9d
+variamo		8bef:a3;8bef:b9;8bef:bf;8bf1:a3;8bf1:b9;8bf1:bf
+varian		8bf1:bd
+variando		8bf1:9c
+variano		8bf1:bd
+variante	28879	2860:9;70cd:44
+varianti	44478	2860:a;70cd:45
+variantissima		2860:7
+variantissime		2860:8
+variantissimi		2860:6
+variantissimo		2860:5
+variar		8bf1:a8
+variare	32967	8bf1:a8
+variaron		8bf1:a1
+variarono		8bf1:a1
+variasse		8bf1:b4
+variasser		8bf1:b3
+variassero		8bf1:b3
+variassi		8bf1:b0;8bf1:b2
+variassimo		8bf1:af
+variaste		8bf1:9f;8bf1:b1
+variasti		8bf1:a0
+variata		2861:2;8bf1:b6
+variate		2861:4;8bef:c1;8bf1:a4;8bf1:b5;8bf1:bb;8bf1:c1
+variati		2861:3;8bf1:b7
+variatissima		2861:7
+variatissime		2861:8
+variatissimi		2861:6
+variatissimo		2861:5
+variato		2861:1;8bf1:b8
+variava		8bf1:ae
+variavamo		8bf1:a9
+variavan		8bf1:ad
+variavano		8bf1:ad
+variavate		8bf1:ab
+variavi		8bf1:ac
+variavo		8bf1:aa
+variazione	23901	70ce:44
+variazioni	22555	70ce:45
+varicella	28426	70cf:44
+varicelle		70cf:45
+varicosa		2862:2
+varicose		2862:4
+varicosi		2862:3
+varicosissima		2862:7
+varicosissime		2862:8
+varicosissimi		2862:6
+varicosissimo		2862:5
+varicoso		2862:1
+varie	5347	285e:4;2fed:34
+variegata		2863:2
+variegate		2863:4
+variegati		2863:3;70d0:26
+variegatissima		2863:7
+variegatissime		2863:8
+variegatissimi		2863:6
+variegatissimo		2863:5
+variegato		2863:1;70d0:27
+varierai		8bf1:99
+varieran		8bf1:9a
+varieranno		8bf1:9a
+varierebbe		8bf1:95
+varierebber		8bf1:94
+varierebbero		8bf1:94
+varierei		8bf1:91
+varieremmo		8bf1:90
+varieremo		8bf1:96
+variereste		8bf1:92
+varieresti		8bf1:93
+varierete		8bf1:98
+varierà		8bf1:9b
+varierò		8bf1:97
+varietà	15854	70d1:46
+varin		8bef:c3;8bf1:a6;8bf1:c3
+varino		8bef:a6;8bef:c3;8bf1:a6;8bf1:c3
+vario	35359	285e:1;8bf1:ba
+variola		8de3:44
+variole		8de3:45
+variopinta		2864:2
+variopinte		2864:4
+variopinti		2864:3
+variopintissima		2864:7
+variopintissime		2864:8
+variopintissimi		2864:6
+variopintissimo		2864:5
+variopinto		2864:1
+varissima		285c:7;285e:7
+varissime		285c:8;285e:8
+varissimi		285c:6;285e:6
+varissimo		285c:5;285e:5
+variò		8bf1:a2
+varo	46160	285c:1;70c9:27;8bef:ba
+varrai		8bda:99
+varran		8bda:9a
+varranno	46949	8bda:9a
+varrebbe	18929	8bda:95
+varrebber		8bda:94
+varrebbero		8bda:94
+varrei		8bda:91
+varremmo		8bda:90
+varremo		8bda:96
+varreste		8bda:92
+varresti		8bda:93
+varrete		8bda:98
+varrà	23137	8bda:9b
+varrò		8bda:97
+varò		8bef:a2
+vasariana		2865:2
+vasariane		2865:4
+vasariani		2865:3
+vasarianissima		2865:7
+vasarianissime		2865:8
+vasarianissimi		2865:6
+vasarianissimo		2865:5
+vasariano		2865:1
+vasca	3515	70d3:44
+vascelli	45196	70d4:26
+vascello	16060	70d4:27
+vasche	22838	70d3:45
+vascolare	26776	2866:9
+vascolari		2866:a
+vascolarissima		2866:7
+vascolarissime		2866:8
+vascolarissimi		2866:6
+vascolarissimo		2866:5
+vascone		70d5:27
+vasconi		70d5:26
+vasectomia	23195	70d6:44
+vasectomie		70d6:45
+vasectomizza		8bf2:a5;8bf2:be
+vasectomizzai		8bf2:9e
+vasectomizzammo		8bf2:9d
+vasectomizzan		8bf2:bd
+vasectomizzando		8bf2:9c
+vasectomizzano		8bf2:bd
+vasectomizzar		8bf2:a8
+vasectomizzare		8bf2:a8
+vasectomizzaron		8bf2:a1
+vasectomizzarono		8bf2:a1
+vasectomizzasse		8bf2:b4
+vasectomizzasser		8bf2:b3
+vasectomizzassero		8bf2:b3
+vasectomizzassi		8bf2:b0;8bf2:b2
+vasectomizzassimo		8bf2:af
+vasectomizzaste		8bf2:9f;8bf2:b1
+vasectomizzasti		8bf2:a0
+vasectomizzata		8bf2:b6
+vasectomizzate		8bf2:a4;8bf2:b5;8bf2:bb
+vasectomizzati		8bf2:b7
+vasectomizzato		8bf2:b8
+vasectomizzava		8bf2:ae
+vasectomizzavamo		8bf2:a9
+vasectomizzavan		8bf2:ad
+vasectomizzavano		8bf2:ad
+vasectomizzavate		8bf2:ab
+vasectomizzavi		8bf2:ac
+vasectomizzavo		8bf2:aa
+vasectomizzerai		8bf2:99
+vasectomizzeran		8bf2:9a
+vasectomizzeranno		8bf2:9a
+vasectomizzerebbe		8bf2:95
+vasectomizzerebber		8bf2:94
+vasectomizzerebbero		8bf2:94
+vasectomizzerei		8bf2:91
+vasectomizzeremmo		8bf2:90
+vasectomizzeremo		8bf2:96
+vasectomizzereste		8bf2:92
+vasectomizzeresti		8bf2:93
+vasectomizzerete		8bf2:98
+vasectomizzerà		8bf2:9b
+vasectomizzerò		8bf2:97
+vasectomizzi		8bf2:a7;8bf2:bc;8bf2:c0;8bf2:c2;8bf2:c4
+vasectomizziamo		8bf2:a3;8bf2:b9;8bf2:bf
+vasectomizziate		8bf2:c1
+vasectomizzin		8bf2:c3
+vasectomizzino		8bf2:a6;8bf2:c3
+vasectomizzo		8bf2:ba
+vasectomizzò		8bf2:a2
+vasellame		70d7:27
+vasellami		70d7:26
+vasellina		70d8:44
+vaselline		70d8:45
+vasetti		70d9:26
+vasetto	26110	70d9:27
+vasi	11959	70d2:26
+vaso	5656	70d2:27
+vassalla		2867:2
+vassallaggi		70db:26
+vassallaggio		70db:27
+vassalle		2867:4
+vassalli		2867:3;70da:26
+vassallissima		2867:7
+vassallissime		2867:8
+vassallissimi		2867:6
+vassallissimo		2867:5
+vassallo		2867:1;70da:27
+vassoi	30363	70dc:26
+vassoio	10566	70dc:27
+vasta	11773	2868:2
+vaste	37988	2868:4
+vasti		2868:3
+vastissima		2868:7
+vastissime		2868:8
+vastissimi		2868:6
+vastissimo		2868:5
+vastità		70dd:46
+vasto	14066	2868:1
+vate		70de:27
+vati		70de:26
+vaticana		2869:2
+vaticane		2869:4
+vaticani		2869:3
+vaticanissima		2869:7
+vaticanissime		2869:8
+vaticanissimi		2869:6
+vaticanissimo		2869:5
+vaticanista		70df:27;70df:44
+vaticaniste		70df:45
+vaticanisti		70df:26
+vaticano	13137	2869:1
+vaticanofila		286a:2
+vaticanofile		286a:4
+vaticanofili		286a:3
+vaticanofilissima		286a:7
+vaticanofilissime		286a:8
+vaticanofilissimi		286a:6
+vaticanofilissimo		286a:5
+vaticanofilo		286a:1
+vaticanologa		70e0:44
+vaticanologhe		70e0:45
+vaticanologhi		70e0:26
+vaticanologi		70e0:26
+vaticanologo		70e0:27
+vaticina		8bf3:a5;8bf3:be
+vaticinai		8bf3:9e
+vaticinammo		8bf3:9d
+vaticinan		8bf3:bd
+vaticinando		8bf3:9c
+vaticinano		8bf3:bd
+vaticinar		8bf3:a8
+vaticinare		8bf3:a8
+vaticinaron		8bf3:a1
+vaticinarono		8bf3:a1
+vaticinasse		8bf3:b4
+vaticinasser		8bf3:b3
+vaticinassero		8bf3:b3
+vaticinassi		8bf3:b0;8bf3:b2
+vaticinassimo		8bf3:af
+vaticinaste		8bf3:9f;8bf3:b1
+vaticinasti		8bf3:a0
+vaticinata		8bf3:b6
+vaticinate		8bf3:a4;8bf3:b5;8bf3:bb
+vaticinati		8bf3:b7
+vaticinato		8bf3:b8
+vaticinava		8bf3:ae
+vaticinavamo		8bf3:a9
+vaticinavan		8bf3:ad
+vaticinavano		8bf3:ad
+vaticinavate		8bf3:ab
+vaticinavi		8bf3:ac
+vaticinavo		8bf3:aa
+vaticinerai		8bf3:99
+vaticineran		8bf3:9a
+vaticineranno		8bf3:9a
+vaticinerebbe		8bf3:95
+vaticinerebber		8bf3:94
+vaticinerebbero		8bf3:94
+vaticinerei		8bf3:91
+vaticineremmo		8bf3:90
+vaticineremo		8bf3:96
+vaticinereste		8bf3:92
+vaticineresti		8bf3:93
+vaticinerete		8bf3:98
+vaticinerà		8bf3:9b
+vaticinerò		8bf3:97
+vaticini		70e1:26;8bf3:a7;8bf3:bc;8bf3:c0;8bf3:c2;8bf3:c4
+vaticiniamo		8bf3:a3;8bf3:b9;8bf3:bf
+vaticiniate		8bf3:c1
+vaticinin		8bf3:c3
+vaticinino		8bf3:a6;8bf3:c3
+vaticinio		70e1:27
+vaticino		8bf3:ba
+vaticinò		8bf3:a2
+vaudeville		70e2:27
+vaudevilles		70e2:26
+ve	905	7c5a:85
+vecchi	1427	286b:3;70e3:26
+vecchia	840	286b:2;70e3:44;70e4:44
+vecchiaia	13595	70e5:44
+vecchiaie		70e5:45
+vecchie	3169	286b:4;70e3:45;70e4:45
+vecchietti	26989	70e6:26
+vecchietto	13195	70e6:27
+vecchio	534	286b:1;70e3:27
+vecchione		70e7:27
+vecchioni		70e7:26
+vecchiotta		286c:2
+vecchiotte		286c:4
+vecchiotti		286c:3
+vecchiottissima		286c:7
+vecchiottissime		286c:8
+vecchiottissimi		286c:6
+vecchiottissimo		286c:5
+vecchiotto		286c:1
+vecchissima		286b:7
+vecchissime		286b:8
+vecchissimi		286b:6
+vecchissimo	47232	286b:5
+veda	2939	8bd8:a7;8bd8:c0;8bd8:c2;8bd8:c4
+vedan		8bd8:a6;8bd8:c3
+vedano	9093	8bd8:a6;8bd8:c3
+vede	708	8bd8:be
+vedemmo	22668	8bd8:9d
+vedendo	5083	8bd8:9c
+vedente		286d:9
+vedenti	47118	286d:a
+vedentissima		286d:7
+vedentissime		286d:8
+vedentissimi		286d:6
+vedentissimo		286d:5
+veder	11331	8bd8:a8
+vedere	182	8bd8:a8
+vedesse	7178	8bd8:b4
+vedesser		8bd8:b3
+vedessero	17213	8bd8:b3
+vedessi	7754	8bd8:b0;8bd8:b2
+vedessimo	26771	8bd8:af
+vedeste	34038	8bd8:9f;8bd8:b1
+vedesti		8bd8:a0
+vedete	1552	8bd8:a4;8bd8:bb
+vedetta	27219	8ed6:44
+vedette	42966	70e8:46;8ed6:45
+vedeva	5433	8bd8:ae
+vedevamo	14262	8bd8:a9
+vedevan		8bd8:ad
+vedevano	15296	8bd8:ad
+vedevate	43364	8bd8:ab
+vedevi	14573	8bd8:ac
+vedevo	3614	8bd8:aa
+vedi	393	8bd8:a5;8bd8:bc
+vediamo	353	8bd8:a3;8bd8:b9;8bd8:bf
+vediate	27282	8bd8:c1
+vedica		286e:2
+vediche		286e:4
+vedici		286e:3
+vedicissima		286e:7
+vedicissime		286e:8
+vedicissimi		286e:6
+vedicissimo		286e:5
+vedico		286e:1;8dbd:27
+vedo	364	8bd8:ba
+vedon		8bd8:bd
+vedono	2769	8bd8:bd
+vedova	4642	286f:2;70e9:44
+vedove	17139	286f:4;70e9:45
+vedovi		286f:3;70e9:26
+vedovile		2870:9
+vedovili		2870:a
+vedovilissima		2870:7
+vedovilissime		2870:8
+vedovilissimi		2870:6
+vedovilissimo		2870:5
+vedovissima		286f:7
+vedovissime		286f:8
+vedovissimi		286f:6
+vedovissimo		286f:5
+vedovo	19579	286f:1;70e9:27
+vedrai	1538	8bd8:99
+vedran		8bd8:9a
+vedranno	6756	8bd8:9a
+vedrebbe	20262	8bd8:95
+vedrebber		8bd8:94
+vedrebbero	40084	8bd8:94
+vedrei	25047	8bd8:91
+vedremmo	38242	8bd8:90
+vedremo	1850	8bd8:96
+vedreste		8bd8:92
+vedresti	24179	8bd8:93
+vedrete	5223	8bd8:98
+vedrà	4759	8bd8:9b
+vedrò	4997	8bd8:97
+veduta	36009	70ea:44;8bd8:b6
+vedute	19977	70ea:45;8bd8:b5
+veduti		8bd8:b7
+vedutista		70eb:27;70eb:44
+vedutiste		70eb:45
+vedutisti		70eb:26
+veduto	40843	8bd8:b8
+veemente		2871:9;2f66:28
+veementemente		2f67:28
+veementi		2871:a
+veementissima		2871:7
+veementissime		2871:8
+veementissimi		2871:6
+veementissimo		2871:5
+veemenza		70ec:44
+veemenze		70ec:45
+vegan		2872:b;70ed:48
+vegana	25400	2873:2;70ee:44
+vegane		2873:4;70ee:45
+veganesimi		70ef:26
+veganesimo		70ef:27
+vegani	34866	2873:3;70ee:26
+veganismi		70f0:26
+veganismo		70f0:27
+vegano	22111	2873:1;70ee:27
+vegeta	15204	2874:2;8bf4:a5;8bf4:be
+vegetai		8bf4:9e
+vegetale	14700	2875:9;70f1:27
+vegetali	29651	2875:a;70f1:26
+vegetalissima		2875:7
+vegetalissime		2875:8
+vegetalissimi		2875:6
+vegetalissimo		2875:5
+vegetammo		8bf4:9d
+vegetan		8bf4:bd
+vegetando		8bf4:9c
+vegetano		8bf4:bd
+vegetar		8bf4:a8
+vegetare		8bf4:a8
+vegetariana	19171	2876:2;70f2:44
+vegetariane		2876:4;70f2:45
+vegetarianesimi		70f3:26
+vegetarianesimo		70f3:27
+vegetariani	31160	2876:3;70f2:26
+vegetarianismi		70f4:26
+vegetarianismo		70f4:27
+vegetarianissima		2876:7
+vegetarianissime		2876:8
+vegetarianissimi		2876:6
+vegetarianissimo		2876:5
+vegetariano	15691	2876:1;70f2:27
+vegetaron		8bf4:a1
+vegetarono		8bf4:a1
+vegetasse		8bf4:b4
+vegetasser		8bf4:b3
+vegetassero		8bf4:b3
+vegetassi		8bf4:b0;8bf4:b2
+vegetassimo		8bf4:af
+vegetaste		8bf4:9f;8bf4:b1
+vegetasti		8bf4:a0
+vegetata		8bf4:b6
+vegetate		8bf4:a4;8bf4:b5;8bf4:bb
+vegetati		8bf4:b7
+vegetativa		2877:2
+vegetative		2877:4
+vegetativi		2877:3
+vegetativissima		2877:7
+vegetativissime		2877:8
+vegetativissimi		2877:6
+vegetativissimo		2877:5
+vegetativo	40942	2877:1
+vegetato		8bf4:b8
+vegetava		8bf4:ae
+vegetavamo		8bf4:a9
+vegetavan		8bf4:ad
+vegetavano		8bf4:ad
+vegetavate		8bf4:ab
+vegetavi		8bf4:ac
+vegetavo		8bf4:aa
+vegetazionale		70f6:44
+vegetazionali		70f6:45
+vegetazione	25053	70f5:44
+vegetazioni		70f5:45
+vegete		2874:4
+vegeterai		8bf4:99
+vegeteran		8bf4:9a
+vegeteranno		8bf4:9a
+vegeterebbe		8bf4:95
+vegeterebber		8bf4:94
+vegeterebbero		8bf4:94
+vegeterei		8bf4:91
+vegeteremmo		8bf4:90
+vegeteremo		8bf4:96
+vegetereste		8bf4:92
+vegeteresti		8bf4:93
+vegeterete		8bf4:98
+vegeterà		8bf4:9b
+vegeterò		8bf4:97
+vegeti		2874:3;8bf4:a7;8bf4:bc;8bf4:c0;8bf4:c2;8bf4:c4
+vegetiamo		8bf4:a3;8bf4:b9;8bf4:bf
+vegetiate		8bf4:c1
+vegetin		8bf4:c3
+vegetino		8bf4:a6;8bf4:c3
+vegetissima		2874:7
+vegetissime		2874:8
+vegetissimi		2874:6
+vegetissimo		2874:5
+vegeto	21984	2874:1;8bf4:ba
+vegetò		8bf4:a2
+veggente	18234	2878:9;70f7:27
+veggenti		2878:a;70f7:26
+veggentissima		2878:7
+veggentissime		2878:8
+veggentissimi		2878:6
+veggentissimo		2878:5
+vegli	49094	8bf5:a7;8bf5:bc;8bf5:c0;8bf5:c2;8bf5:c4
+veglia	9195	70f8:44;8bf5:be
+vegliai		8bf5:9e
+vegliammo		8bf5:9d
+vegliamo		8bf5:a3;8bf5:b9;8bf5:bf
+veglian		8bf5:bd
+vegliando		8bf5:9c
+vegliano		8bf5:bd
+vegliar		8bf5:a8
+vegliardi		70f9:26
+vegliardo		70f9:27
+vegliare	25104	8bf5:a8
+vegliaron		8bf5:a1
+vegliarono		8bf5:a1
+vegliasse		8bf5:b4
+vegliasser		8bf5:b3
+vegliassero		8bf5:b3
+vegliassi		8bf5:b0;8bf5:b2
+vegliassimo		8bf5:af
+vegliaste		8bf5:9f;8bf5:b1
+vegliasti		8bf5:a0
+vegliata		8bf5:b6
+vegliate		8bf5:a4;8bf5:b5;8bf5:bb;8bf5:c1
+vegliati		8bf5:b7
+vegliato	45879	8bf5:b8
+vegliava		8bf5:ae
+vegliavamo		8bf5:a9
+vegliavan		8bf5:ad
+vegliavano		8bf5:ad
+vegliavate		8bf5:ab
+vegliavi		8bf5:ac
+vegliavo		8bf5:aa
+veglie		70f8:45
+veglierai		8bf5:99
+veglieran		8bf5:9a
+veglieranno		8bf5:9a
+veglierebbe		8bf5:95
+veglierebber		8bf5:94
+veglierebbero		8bf5:94
+veglierei		8bf5:91
+veglieremmo		8bf5:90
+veglieremo		8bf5:96
+vegliereste		8bf5:92
+veglieresti		8bf5:93
+veglierete		8bf5:98
+veglierà		8bf5:9b
+veglierò		8bf5:97
+veglii		8bf5:a5
+veglin		8bf5:a6;8bf5:c3
+veglino		8bf5:a6;8bf5:c3
+veglio		8bf5:ba
+veglione		70fa:27
+veglioni		70fa:26
+vegliò		8bf5:a2
+veicola		8bf6:a5;8bf6:be
+veicolai		8bf6:9e
+veicolammo		8bf6:9d
+veicolan		8bf6:bd
+veicolando		8bf6:9c
+veicolano		8bf6:bd
+veicolar		8bf6:a8
+veicolare		2879:9;8bf6:a8
+veicolari		2879:a
+veicolarissima		2879:7
+veicolarissime		2879:8
+veicolarissimi		2879:6
+veicolarissimo		2879:5
+veicolaron		8bf6:a1
+veicolarono		8bf6:a1
+veicolasse		8bf6:b4
+veicolasser		8bf6:b3
+veicolassero		8bf6:b3
+veicolassi		8bf6:b0;8bf6:b2
+veicolassimo		8bf6:af
+veicolaste		8bf6:9f;8bf6:b1
+veicolasti		8bf6:a0
+veicolata		8bf6:b6
+veicolate		8bf6:a4;8bf6:b5;8bf6:bb
+veicolati		8bf6:b7
+veicolato		8bf6:b8
+veicolava		8bf6:ae
+veicolavamo		8bf6:a9
+veicolavan		8bf6:ad
+veicolavano		8bf6:ad
+veicolavate		8bf6:ab
+veicolavi		8bf6:ac
+veicolavo		8bf6:aa
+veicolerai		8bf6:99
+veicoleran		8bf6:9a
+veicoleranno		8bf6:9a
+veicolerebbe		8bf6:95
+veicolerebber		8bf6:94
+veicolerebbero		8bf6:94
+veicolerei		8bf6:91
+veicoleremmo		8bf6:90
+veicoleremo		8bf6:96
+veicolereste		8bf6:92
+veicoleresti		8bf6:93
+veicolerete		8bf6:98
+veicolerà		8bf6:9b
+veicolerò		8bf6:97
+veicoli	8722	70fb:26;8bf6:a7;8bf6:bc;8bf6:c0;8bf6:c2;8bf6:c4
+veicoliamo		8bf6:a3;8bf6:b9;8bf6:bf
+veicoliate		8bf6:c1
+veicolin		8bf6:c3
+veicolino		8bf6:a6;8bf6:c3
+veicolo	3679	70fb:27;8bf6:ba
+veicolò		8bf6:a2
+vela	11939	70fd:44;8bf7:a5;8bf7:be
+velai		8bf7:9e
+velammo		8bf7:9d
+velan		8bf7:bd
+velando		8bf7:9c
+velano		8bf7:bd
+velar		8bf7:a8
+velare		287a:9;8bf7:a8
+velari		287a:a
+velaron		8bf7:a1
+velarono		8bf7:a1
+velasse		8bf7:b4
+velasser		8bf7:b3
+velassero		8bf7:b3
+velassi		8bf7:b0;8bf7:b2
+velassimo		8bf7:af
+velaste		8bf7:9f;8bf7:b1
+velasti		8bf7:a0
+velata		287b:2;8bf7:b6
+velatamente		2f68:28
+velate		287b:4;8bf7:a4;8bf7:b5;8bf7:bb
+velati		287b:3;8bf7:b7
+velatini		70fe:26
+velatino		70fe:27
+velatissima		287b:7
+velatissime		287b:8
+velatissimi		287b:6
+velatissimo		287b:5
+velato		287b:1;8bf7:b8
+velava		8bf7:ae
+velavamo		8bf7:a9
+velavan		8bf7:ad
+velavano		8bf7:ad
+velavate		8bf7:ab
+velavi		8bf7:ac
+velavo		8bf7:aa
+vele	12509	70fd:45
+veleggerai		8bf8:99
+veleggeran		8bf8:9a
+veleggeranno		8bf8:9a
+veleggerebbe		8bf8:95
+veleggerebber		8bf8:94
+veleggerebbero		8bf8:94
+veleggerei		8bf8:91
+veleggeremmo		8bf8:90
+veleggeremo		8bf8:96
+veleggereste		8bf8:92
+veleggeresti		8bf8:93
+veleggerete		8bf8:98
+veleggerà		8bf8:9b
+veleggerò		8bf8:97
+veleggi		8bf8:a7;8bf8:bc;8bf8:c0;8bf8:c2;8bf8:c4
+veleggia		8bf8:a5;8bf8:be
+veleggiai		8bf8:9e
+veleggiammo		8bf8:9d
+veleggiamo		8bf8:a3;8bf8:b9;8bf8:bf
+veleggian		8bf8:bd
+veleggiando		8bf8:9c
+veleggiano		8bf8:bd
+veleggiar		8bf8:a8
+veleggiare		8bf8:a8
+veleggiaron		8bf8:a1
+veleggiarono		8bf8:a1
+veleggiasse		8bf8:b4
+veleggiasser		8bf8:b3
+veleggiassero		8bf8:b3
+veleggiassi		8bf8:b0;8bf8:b2
+veleggiassimo		8bf8:af
+veleggiaste		8bf8:9f;8bf8:b1
+veleggiasti		8bf8:a0
+veleggiata		8bf8:b6
+veleggiate		8bf8:a4;8bf8:b5;8bf8:bb;8bf8:c1
+veleggiati		8bf8:b7
+veleggiato		8bf8:b8
+veleggiava		8bf8:ae
+veleggiavamo		8bf8:a9
+veleggiavan		8bf8:ad
+veleggiavano		8bf8:ad
+veleggiavate		8bf8:ab
+veleggiavi		8bf8:ac
+veleggiavo		8bf8:aa
+veleggin		8bf8:a6;8bf8:c3
+veleggino		8bf8:a6;8bf8:c3
+veleggio		8bf8:ba
+veleggiò		8bf8:a2
+veleni	23233	70ff:26
+veleno	3129	70ff:27
+velenosa	19877	287c:2
+velenose	33995	287c:4
+velenosi	25648	287c:3
+velenosissima		287c:7
+velenosissime		287c:8
+velenosissimi		287c:6
+velenosissimo		287c:5
+velenoso	16976	287c:1
+velerai		8bf7:99
+veleran		8bf7:9a
+veleranno		8bf7:9a
+velerebbe		8bf7:95
+velerebber		8bf7:94
+velerebbero		8bf7:94
+velerei		8bf7:91
+veleremmo		8bf7:90
+veleremo		8bf7:96
+velereste		8bf7:92
+veleresti		8bf7:93
+velerete		8bf7:98
+velerà		8bf7:9b
+velerò		8bf7:97
+veli	30637	70fc:26;8bf7:a7;8bf7:bc;8bf7:c0;8bf7:c2;8bf7:c4
+veliamo		8bf7:a3;8bf7:b9;8bf7:bf
+veliate		8bf7:c1
+velica		287d:2
+veliche		287d:4
+velici		287d:3
+velicissima		287d:7
+velicissime		287d:8
+velicissimi		287d:6
+velicissimo		287d:5
+velico		287d:1
+veliera		287e:2
+veliere		287e:4
+velieri		287e:3;7100:26
+velierissima		287e:7
+velierissime		287e:8
+velierissimi		287e:6
+velierissimo		287e:5
+veliero		287e:1;7100:27
+velin		8bf7:c3
+velino		8bf7:a6;8bf7:c3
+velista		7101:27;7101:44
+veliste		7101:45
+velisti		7101:26
+velivoli	36107	7102:26
+velivolo	19364	7102:27
+velleitari		287f:3
+velleitaria		287f:2
+velleitarie		287f:4
+velleitario		287f:1
+velleitarismi		7104:26
+velleitarismo		7104:27
+velleità		7105:46
+velli		7103:26
+vellica		8bf9:a5;8bf9:be
+vellicai		8bf9:9e
+vellicammo		8bf9:9d
+vellican		8bf9:bd
+vellicando		8bf9:9c
+vellicano		8bf9:bd
+vellicar		8bf9:a8
+vellicare		8bf9:a8
+vellicaron		8bf9:a1
+vellicarono		8bf9:a1
+vellicasse		8bf9:b4
+vellicasser		8bf9:b3
+vellicassero		8bf9:b3
+vellicassi		8bf9:b0;8bf9:b2
+vellicassimo		8bf9:af
+vellicaste		8bf9:9f;8bf9:b1
+vellicasti		8bf9:a0
+vellicata		8bf9:b6
+vellicate		8bf9:a4;8bf9:b5;8bf9:bb
+vellicati		8bf9:b7
+vellicato		8bf9:b8
+vellicava		8bf9:ae
+vellicavamo		8bf9:a9
+vellicavan		8bf9:ad
+vellicavano		8bf9:ad
+vellicavate		8bf9:ab
+vellicavi		8bf9:ac
+vellicavo		8bf9:aa
+vellicherai		8bf9:99
+vellicheran		8bf9:9a
+vellicheranno		8bf9:9a
+vellicherebbe		8bf9:95
+vellicherebber		8bf9:94
+vellicherebbero		8bf9:94
+vellicherei		8bf9:91
+vellicheremmo		8bf9:90
+vellicheremo		8bf9:96
+vellichereste		8bf9:92
+vellicheresti		8bf9:93
+vellicherete		8bf9:98
+vellicherà		8bf9:9b
+vellicherò		8bf9:97
+vellichi		8bf9:a7;8bf9:bc;8bf9:c0;8bf9:c2;8bf9:c4
+vellichiamo		8bf9:a3;8bf9:b9;8bf9:bf
+vellichiate		8bf9:c1
+vellichin		8bf9:a6;8bf9:c3
+vellichino		8bf9:a6;8bf9:c3
+vellico		8bf9:ba
+vellicò		8bf9:a2
+vello		7103:27
+vellosa		2880:2
+vellose		2880:4
+vellosi		2880:3
+velloso		2880:1
+velluta		2881:2
+vellutata	47408	2882:2
+vellutate		2882:4
+vellutati		2882:3
+vellutatissima		2882:7
+vellutatissime		2882:8
+vellutatissimi		2882:6
+vellutatissimo		2882:5
+vellutato		2882:1
+vellute		2881:4
+velluti		2881:3;7106:26
+vellutissima		2881:7
+vellutissime		2881:8
+vellutissimi		2881:6
+vellutissimo		2881:5
+velluto	14249	2881:1;7106:27
+velo	9346	70fc:27;8bf7:ba
+veloce	864	2883:9
+velocemente	2055	2f69:28
+veloci	2696	2883:a
+velocissima	42836	2883:7
+velocissime		2883:8
+velocissimi		2883:6
+velocissimo	25865	2883:5
+velocista	31182	7107:27;7107:44
+velociste		7107:45
+velocisti		7107:26
+velocità	3408	7108:46
+velocizza		8dc8:a5;8dc8:be
+velocizzai		8dc8:9e
+velocizzammo		8dc8:9d
+velocizzan		8dc8:bd
+velocizzando		8dc8:9c
+velocizzano		8dc8:bd
+velocizzar		8dc8:a8
+velocizzare	22219	8dc8:a8
+velocizzaron		8dc8:a1
+velocizzarono		8dc8:a1
+velocizzasse		8dc8:b4
+velocizzasser		8dc8:b3
+velocizzassero		8dc8:b3
+velocizzassi		8dc8:b0;8dc8:b2
+velocizzassimo		8dc8:af
+velocizzaste		8dc8:9f;8dc8:b1
+velocizzasti		8dc8:a0
+velocizzata		8dc8:b6
+velocizzate		8dc8:a4;8dc8:b5;8dc8:bb
+velocizzati		8dc8:b7
+velocizzato		8dc8:b8
+velocizzava		8dc8:ae
+velocizzavamo		8dc8:a9
+velocizzavan		8dc8:ad
+velocizzavano		8dc8:ad
+velocizzavate		8dc8:ab
+velocizzavi		8dc8:ac
+velocizzavo		8dc8:aa
+velocizzazione		7109:44
+velocizzazioni		7109:45
+velocizzerai		8dc8:99
+velocizzeran		8dc8:9a
+velocizzeranno		8dc8:9a
+velocizzerebbe		8dc8:95
+velocizzerebber		8dc8:94
+velocizzerebbero		8dc8:94
+velocizzerei		8dc8:91
+velocizzeremmo		8dc8:90
+velocizzeremo		8dc8:96
+velocizzereste		8dc8:92
+velocizzeresti		8dc8:93
+velocizzerete		8dc8:98
+velocizzerà		8dc8:9b
+velocizzerò		8dc8:97
+velocizzi		8dc8:a7;8dc8:bc;8dc8:c0;8dc8:c2;8dc8:c4
+velocizziamo		8dc8:a3;8dc8:b9;8dc8:bf
+velocizziate		8dc8:c1
+velocizzin		8dc8:c3
+velocizzino		8dc8:a6;8dc8:c3
+velocizzo		8dc8:ba
+velocizzò		8dc8:a2
+velodromi		710a:26
+velodromo		710a:27
+velomotore		8d90:27
+velomotori		8d90:26
+velò		8bf7:a2
+vena	6057	710b:44
+venale		2884:9
+venali		2884:a
+venalissima		2884:7
+venalissime		2884:8
+venalissimi		2884:6
+venalissimo		2884:5
+venata		2885:2
+venate		2885:4
+venati		2885:3
+venatissima		2885:7
+venatissime		2885:8
+venatissimi		2885:6
+venatissimo		2885:5
+venato		2885:1
+venatori		2886:3
+venatoria		2886:2
+venatorie		2886:4
+venatorio		2886:1
+venda	18371	8bfa:a7;8bfa:c0;8bfa:c2;8bfa:c4
+vendan		8bfa:a6;8bfa:c3
+vendano	45904	8bfa:a6;8bfa:c3
+vende	4781	8bfa:be
+vendemmi		8bfb:a7;8bfb:bc;8bfb:c0;8bfb:c2;8bfb:c4
+vendemmia		710c:44;8bfb:a5;8bfb:be
+vendemmiai		8bfb:9e
+vendemmiammo		8bfb:9d
+vendemmiamo		8bfb:a3;8bfb:b9;8bfb:bf
+vendemmian		8bfb:bd
+vendemmiando		8bfb:9c
+vendemmiano		8bfb:bd
+vendemmiar		8bfb:a8
+vendemmiare		8bfb:a8
+vendemmiaron		8bfb:a1
+vendemmiarono		8bfb:a1
+vendemmiasse		8bfb:b4
+vendemmiasser		8bfb:b3
+vendemmiassero		8bfb:b3
+vendemmiassi		8bfb:b0;8bfb:b2
+vendemmiassimo		8bfb:af
+vendemmiaste		8bfb:9f;8bfb:b1
+vendemmiasti		8bfb:a0
+vendemmiata		8bfb:b6
+vendemmiate		8bfb:a4;8bfb:b5;8bfb:bb;8bfb:c1
+vendemmiati		8bfb:b7
+vendemmiato		8bfb:b8
+vendemmiava		8bfb:ae
+vendemmiavamo		8bfb:a9
+vendemmiavan		8bfb:ad
+vendemmiavano		8bfb:ad
+vendemmiavate		8bfb:ab
+vendemmiavi		8bfb:ac
+vendemmiavo		8bfb:aa
+vendemmie		710c:45
+vendemmierai		8bfb:99
+vendemmieran		8bfb:9a
+vendemmieranno		8bfb:9a
+vendemmierebbe		8bfb:95
+vendemmierebber		8bfb:94
+vendemmierebbero		8bfb:94
+vendemmierei		8bfb:91
+vendemmieremmo		8bfb:90
+vendemmieremo		8bfb:96
+vendemmiereste		8bfb:92
+vendemmieresti		8bfb:93
+vendemmierete		8bfb:98
+vendemmierà		8bfb:9b
+vendemmierò		8bfb:97
+vendemmin		8bfb:a6;8bfb:c3
+vendemmino		8bfb:a6;8bfb:c3
+vendemmio		8bfb:ba
+vendemmiò		8bfb:a2
+vendemmo		8bfa:9d
+vendendo	7239	8bfa:9c
+vender		8bfa:a8
+venderai	28595	8bfa:99
+venderan		8bfa:9a
+venderanno	32622	8bfa:9a
+vendere	1705	8bfa:a8
+venderebbe	35187	8bfa:95
+venderebber		8bfa:94
+venderebbero		8bfa:94
+venderei	34966	8bfa:91
+venderemmo		8bfa:90
+venderemo	18710	8bfa:96
+vendereste		8bfa:92
+venderesti		8bfa:93
+venderete		8bfa:98
+venderà	26651	8bfa:9b
+venderò	24678	8bfa:97
+vendesse	42388	8bfa:b4
+vendesser		8bfa:b3
+vendessero		8bfa:b3
+vendessi	41382	8bfa:b0;8bfa:b2
+vendessimo		8bfa:af
+vendeste		8bfa:9f;8bfa:b1
+vendesti		8bfa:a0
+vendete	20515	8bfa:a4;8bfa:bb
+vendetta	2114	710d:44
+vendette	24495	710d:45;8bfa:a2
+vendetter		8bfa:a1
+vendettero		8bfa:a1
+vendetti		8bfa:9e
+vendeva	12821	8bfa:ae
+vendevamo		8bfa:a9
+vendevan		8bfa:ad
+vendevano	29607	8bfa:ad
+vendevate		8bfa:ab
+vendevi	49970	8bfa:ac
+vendevo	31421	8bfa:aa
+vendi	8016	8bfa:a5;8bfa:bc
+vendiamo	9299	8bfa:a3;8bfa:b9;8bfa:bf
+vendiate		8bfa:c1
+vendibile		2887:9
+vendibili		2887:a
+vendibilissima		2887:7
+vendibilissime		2887:8
+vendibilissimi		2887:6
+vendibilissimo		2887:5
+vendica	38832	8bfc:a5;8bfc:be
+vendicai		8bfc:9e
+vendicammo		8bfc:9d
+vendican		8bfc:bd
+vendicando	36001	8bfc:9c
+vendicano		8bfc:bd
+vendicar		8bfc:a8
+vendicare	11759	8bfc:a8
+vendicaron		8bfc:a1
+vendicarono		8bfc:a1
+vendicasse		8bfc:b4
+vendicasser		8bfc:b3
+vendicassero		8bfc:b3
+vendicassi		8bfc:b0;8bfc:b2
+vendicassimo		8bfc:af
+vendicaste		8bfc:9f;8bfc:b1
+vendicasti		8bfc:a0
+vendicata	37050	8bfc:b6
+vendicate		8bfc:a4;8bfc:b5;8bfc:bb
+vendicati	47823	8bfc:b7
+vendicativa	30991	2889:2
+vendicative		2889:4
+vendicativi		2889:3
+vendicativissima		2889:7
+vendicativissime		2889:8
+vendicativissimi		2889:6
+vendicativissimo		2889:5
+vendicativo	24029	2889:1
+vendicato	21825	8bfc:b8
+vendicatore	22582	2888:1;710e:27
+vendicatori	12625	2888:3;710e:26
+vendicatrice		2888:2;710e:44
+vendicatrici		2888:4;710e:45
+vendicava		8bfc:ae
+vendicavamo		8bfc:a9
+vendicavan		8bfc:ad
+vendicavano		8bfc:ad
+vendicavate		8bfc:ab
+vendicavi		8bfc:ac
+vendicavo		8bfc:aa
+vendicherai		8bfc:99
+vendicheran		8bfc:9a
+vendicheranno		8bfc:9a
+vendicherebbe		8bfc:95
+vendicherebber		8bfc:94
+vendicherebbero		8bfc:94
+vendicherei		8bfc:91
+vendicheremmo		8bfc:90
+vendicheremo	45543	8bfc:96
+vendichereste		8bfc:92
+vendicheresti		8bfc:93
+vendicherete		8bfc:98
+vendicherà		8bfc:9b
+vendicherò	35982	8bfc:97
+vendichi		8bfc:a7;8bfc:bc;8bfc:c0;8bfc:c2;8bfc:c4
+vendichiamo		8bfc:a3;8bfc:b9;8bfc:bf
+vendichiate		8bfc:c1
+vendichin		8bfc:a6;8bfc:c3
+vendichino		8bfc:a6;8bfc:c3
+vendico		8bfc:ba
+vendicò		8bfc:a2
+vendita	2811	7110:44
+vendite	6097	7110:45
+venditore	6709	288a:1;710f:27
+venditori	14225	288a:3;710f:26
+venditrice	33194	288a:2;710f:44
+venditrici		288a:4;710f:45
+vendo	6908	8bfa:ba
+vendon		8bfa:bd
+vendono	7337	8bfa:bd
+venduta	6697	288b:2;8bfa:b6
+vendute	15546	288b:4;8bfa:b5
+venduti	10850	288b:3;8bfa:b7
+vendutissima		288b:7
+vendutissime		288b:8
+vendutissimi		288b:6
+vendutissimo		288b:5
+venduto	2021	288b:1;8bfa:b8
+vene	7058	710b:45
+venendo	2092	8bd7:9c
+venera	36611	8bfd:a5;8bfd:be
+venerabile	46777	288c:9
+venerabili		288c:a
+venerabilissima		288c:7
+venerabilissime		288c:8
+venerabilissimi		288c:6
+venerabilissimo		288c:5
+venerai		8bfd:9e
+venerammo		8bfd:9d
+veneran		8bfd:bd
+veneranda		288d:2
+venerande		288d:4
+venerandi		288d:3
+venerandissima		288d:7
+venerandissime		288d:8
+venerandissimi		288d:6
+venerandissimo		288d:5
+venerando		288d:1;8bfd:9c
+venerano	44736	8bfd:bd
+venerar		8bfd:a8
+venerare	38260	8bfd:a8
+veneraron		8bfd:a1
+venerarono		8bfd:a1
+venerasse		8bfd:b4
+venerasser		8bfd:b3
+venerassero		8bfd:b3
+venerassi		8bfd:b0;8bfd:b2
+venerassimo		8bfd:af
+veneraste		8bfd:9f;8bfd:b1
+venerasti		8bfd:a0
+venerata		7111:44;8bfd:b6
+venerate		7111:45;8bfd:a4;8bfd:b5;8bfd:bb
+venerati		7111:26;8bfd:b7
+venerato	37680	7111:27;8bfd:b8
+venerava		8bfd:ae
+veneravamo		8bfd:a9
+veneravan		8bfd:ad
+veneravano		8bfd:ad
+veneravate		8bfd:ab
+veneravi		8bfd:ac
+veneravo		8bfd:aa
+venerazione	49637	7112:44
+venerazioni		7112:45
+venerdì	3835	7113:49
+venerea	28679	288e:2
+veneree	28806	288e:4
+venerei		288e:3
+venereissima		288e:7
+venereissime		288e:8
+venereissimi		288e:6
+venereissimo		288e:5
+venereo		288e:1
+venererai		8bfd:99
+venereran		8bfd:9a
+venereranno		8bfd:9a
+venererebbe		8bfd:95
+venererebber		8bfd:94
+venererebbero		8bfd:94
+venererei		8bfd:91
+venereremmo		8bfd:90
+venereremo		8bfd:96
+venerereste		8bfd:92
+venereresti		8bfd:93
+venererete		8bfd:98
+venererà		8bfd:9b
+venererò		8bfd:97
+veneri		8bfd:a7;8bfd:bc;8bfd:c0;8bfd:c2;8bfd:c4
+veneriamo		8bfd:a3;8bfd:b9;8bfd:bf
+veneriate		8bfd:c1
+venerin		8bfd:c3
+venerino		8bfd:a6;8bfd:c3
+venero		8bfd:ba
+venerò		8bfd:a2
+veneta		288f:2;7114:44
+venete		288f:4;7114:45
+veneti		288f:3;7114:26
+venetissima		288f:7
+venetissime		288f:8
+venetissimi		288f:6
+venetissimo		288f:5
+veneto	35072	288f:1;7114:27
+veneto-romagnola		2890:2
+veneto-romagnole		2890:4
+veneto-romagnoli		2890:3
+veneto-romagnolo		2890:1
+veneziana		2891:2;7115:44
+veneziane		2891:4;7115:45
+veneziani		2891:3;7115:26
+veneziano		2891:1;7115:27
+venezuelana		2892:2;7116:44
+venezuelane		2892:4;7116:45
+venezuelani		2892:3;7116:26
+venezuelano		2892:1;7116:27
+venga	863	8bd7:a7;8bd7:c0;8bd7:c2;8bd7:c4
+vengan		8bd7:a6;8bd7:c3
+vengano	4932	8bd7:a6;8bd7:c3
+vengo	955	8bd7:ba
+vengon		8bd7:bd
+vengono	1086	8bd7:bd
+veniale		2893:9
+veniali		2893:a
+venialissima		2893:7
+venialissime		2893:8
+venialissimi		2893:6
+venialissimo		2893:5
+veniamo	3855	8bd7:a3;8bd7:b9;8bd7:bf
+veniate	21091	8bd7:c1
+veniente		2894:9
+venienti		2894:a
+venimmo	41357	8bd7:9d
+venir	7217	8bd7:a8
+venire	324	8bd7:a8
+venisse	3055	8bd7:b4
+venisser		8bd7:b3
+venissero	10521	8bd7:b3
+venissi	5063	8bd7:b0;8bd7:b2
+venissimo	31424	8bd7:af
+veniste	23367	8bd7:9f;8bd7:b1
+venisti	46422	8bd7:a0
+venite	835	8bd7:a4;8bd7:bb
+veniva	2610	8bd7:ae
+venivamo	17558	8bd7:a9
+venivan		8bd7:ad
+venivano	5503	8bd7:ad
+venivate	43320	8bd7:ab
+venivi	14068	8bd7:ac
+venivo	7883	8bd7:aa
+venne	2591	8bd7:a2
+venner		8bd7:a1
+vennero	8209	8bd7:a1
+venni	14720	8bd7:9e
+vent'	4002	7af8:4d
+vent'anni		7af8:4d+32ef:26
+ventagli		7118:26
+ventaglio	25922	7118:27
+ventennale		2896:9;711a:27
+ventennali		2896:a;711a:26
+ventennalissima		2896:7
+ventennalissime		2896:8
+ventennalissimi		2896:6
+ventennalissimo		2896:5
+ventenne	25788	2895:9;7119:27
+ventenni	38160	2895:a;7119:26
+ventennissima		2895:7
+ventennissime		2895:8
+ventennissimi		2895:6
+ventennissimo		2895:5
+ventesima		2897:11
+ventesime		2897:13
+ventesimi		2897:12
+ventesimo	19390	2897:10
+venti	2134	7117:26;7af8:4d
+venticelli		711b:26
+venticello		711b:27
+venticinque	9811	7afa:4d
+venticinquemila		7afb:4d
+venticinquennale		711d:27
+venticinquennali		711d:26
+venticinquenne		711c:27
+venticinquenni		711c:26
+venticinquesima		2898:11
+venticinquesime		2898:13
+venticinquesimi		2898:12
+venticinquesimo		2898:10
+ventidue	16548	7afc:4d
+ventiduemila		7afd:4d
+ventiduenne		711e:27
+ventiduenni		711e:26
+ventiduesima		2899:11
+ventiduesime		2899:13
+ventiduesimi		2899:12
+ventiduesimo		2899:10
+ventila		8bfe:a5;8bfe:be
+ventilai		8bfe:9e
+ventilammo		8bfe:9d
+ventilan		8bfe:bd
+ventilando		8bfe:9c
+ventilano		8bfe:bd
+ventilar		8bfe:a8
+ventilare		8bfe:a8
+ventilaron		8bfe:a1
+ventilarono		8bfe:a1
+ventilasse		8bfe:b4
+ventilasser		8bfe:b3
+ventilassero		8bfe:b3
+ventilassi		8bfe:b0;8bfe:b2
+ventilassimo		8bfe:af
+ventilaste		8bfe:9f;8bfe:b1
+ventilasti		8bfe:a0
+ventilata		289a:2;8bfe:b6
+ventilate		289a:4;8bfe:a4;8bfe:b5;8bfe:bb
+ventilati		289a:3;8bfe:b7
+ventilatissima		289a:7
+ventilatissime		289a:8
+ventilatissimi		289a:6
+ventilatissimo		289a:5
+ventilato		289a:1;8bfe:b8
+ventilatore	18708	711f:27
+ventilatori	46390	711f:26
+ventilava		8bfe:ae
+ventilavamo		8bfe:a9
+ventilavan		8bfe:ad
+ventilavano		8bfe:ad
+ventilavate		8bfe:ab
+ventilavi		8bfe:ac
+ventilavo		8bfe:aa
+ventilazione	14084	7120:44
+ventilazioni		7120:45
+ventilerai		8bfe:99
+ventileran		8bfe:9a
+ventileranno		8bfe:9a
+ventilerebbe		8bfe:95
+ventilerebber		8bfe:94
+ventilerebbero		8bfe:94
+ventilerei		8bfe:91
+ventileremmo		8bfe:90
+ventileremo		8bfe:96
+ventilereste		8bfe:92
+ventileresti		8bfe:93
+ventilerete		8bfe:98
+ventilerà		8bfe:9b
+ventilerò		8bfe:97
+ventili		8bfe:a7;8bfe:bc;8bfe:c0;8bfe:c2;8bfe:c4
+ventiliamo		8bfe:a3;8bfe:b9;8bfe:bf
+ventiliate		8bfe:c1
+ventilin		8bfe:c3
+ventilino		8bfe:a6;8bfe:c3
+ventilo		8bfe:ba
+ventilò		8bfe:a2
+ventimila	16534	7af9:4d
+ventina	14138	7121:44
+ventine		7121:45
+ventinove	31474	7afe:4d
+ventinovemila		7aff:4d
+ventinovesima		289b:11
+ventinovesime		289b:13
+ventinovesimi		289b:12
+ventinovesimo		289b:10
+ventiquattresima		289c:11
+ventiquattresime		289c:13
+ventiquattresimi		289c:12
+ventiquattresimo		289c:10
+ventiquattro	13020	7b00:4d
+ventiquattromila		7b01:4d
+ventiquattrore	35112	7122:46
+ventisei	23819	7b02:4d
+ventiseienne		7123:27
+ventiseienni		7123:26
+ventiseiesima		289d:11
+ventiseiesime		289d:13
+ventiseiesimi		289d:12
+ventiseiesimo		289d:10
+ventiseimila		7b03:4d
+ventisette	23979	7b04:4d
+ventisettemila		7b05:4d
+ventisettesima		289e:11
+ventisettesime		289e:13
+ventisettesimi		289e:12
+ventisettesimo		289e:10
+ventitreenne		7124:27
+ventitreenni		7124:26
+ventitreesima		289f:11
+ventitreesime		289f:13
+ventitreesimi		289f:12
+ventitreesimo		289f:10
+ventitremila		7b07:4d
+ventitré	39928	7b06:4d
+vento	1800	7117:27
+ventosa	45060	28a0:2;7125:44
+ventose		28a0:4;7125:45
+ventosi		28a0:3
+ventosissima		28a0:7
+ventosissime		28a0:8
+ventosissimi		28a0:6
+ventosissimo		28a0:5
+ventoso		28a0:1
+ventottesima		28a1:11
+ventottesime		28a1:13
+ventottesimi		28a1:12
+ventottesimo		28a1:10
+ventotto	26196	7b08:4d
+ventottomila		7b09:4d
+ventrale		28a2:9
+ventrali		28a2:a
+ventralissima		28a2:7
+ventralissime		28a2:8
+ventralissimi		28a2:6
+ventralissimo		28a2:5
+ventre	11484	7126:27
+ventri		7126:26
+ventricolare	21219	28a3:9
+ventricolari		28a3:a
+ventricolarissima		28a3:7
+ventricolarissime		28a3:8
+ventricolarissimi		28a3:6
+ventricolarissimo		28a3:5
+ventricoli		7127:26
+ventricolo	31727	7127:27
+ventriloqua		8f9f:44
+ventriloque		8f9f:45
+ventriloqui		8f9f:26
+ventriloquo	35402	8f9f:27
+ventun	40321	7b0a:50
+ventuna		7b0a:52
+ventunenne		7128:27
+ventunenni		7128:26
+ventunesima		28a4:11
+ventunesime		28a4:13
+ventunesimi		28a4:12
+ventunesimo	21097	28a4:10
+ventuno	22958	7b0b:51
+ventunomila		7b0c:4d
+ventura	22849	28a5:2;7129:44;712a:44
+venture	39367	28a5:4;7129:45;712a:45
+venturi		28a5:3;7129:26
+venturissima		28a5:7
+venturissime		28a5:8
+venturissimi		28a5:6
+venturissimo		28a5:5
+venturo		28a5:1;7129:27
+venusiana		28a6:2
+venusiane		28a6:4
+venusiani		28a6:3
+venusianissima		28a6:7
+venusianissime		28a6:8
+venusianissimi		28a6:6
+venusianissimo		28a6:5
+venusiano		28a6:1
+venuta	687	28a7:2;8bd7:b6;8d51:44
+venute	7100	28a7:4;8bd7:b5;8d51:45
+venuti	1308	28a7:3;8bd7:b7
+venutissima		28a7:7
+venutissime		28a7:8
+venutissimi		28a7:6
+venutissimo		28a7:5
+venuto	452	28a7:1;8bd7:b8
+vera	785	28a8:2;712c:44
+verace		28a9:9;2f6a:28
+veraci		28a9:a
+veracissima		28a9:7
+veracissime		28a9:8
+veracissimi		28a9:6
+veracissimo		28a9:5
+veracità		712d:46
+veramente	471	2f6b:28
+veranda	11753	712e:44
+verande		712e:45
+verbale	6656	28aa:9;7130:27
+verbali	15399	28aa:a;7130:26
+verbalissima		28aa:7
+verbalissime		28aa:8
+verbalissimi		28aa:6
+verbalissimo		28aa:5
+verbalizza		8bff:a5;8bff:be
+verbalizzai		8bff:9e
+verbalizzammo		8bff:9d
+verbalizzan		8bff:bd
+verbalizzando		8bff:9c
+verbalizzano		8bff:bd
+verbalizzar		8bff:a8
+verbalizzare		8bff:a8
+verbalizzaron		8bff:a1
+verbalizzarono		8bff:a1
+verbalizzasse		8bff:b4
+verbalizzasser		8bff:b3
+verbalizzassero		8bff:b3
+verbalizzassi		8bff:b0;8bff:b2
+verbalizzassimo		8bff:af
+verbalizzaste		8bff:9f;8bff:b1
+verbalizzasti		8bff:a0
+verbalizzata		8bff:b6
+verbalizzate		8bff:a4;8bff:b5;8bff:bb
+verbalizzati		8bff:b7
+verbalizzato		8bff:b8
+verbalizzava		8bff:ae
+verbalizzavamo		8bff:a9
+verbalizzavan		8bff:ad
+verbalizzavano		8bff:ad
+verbalizzavate		8bff:ab
+verbalizzavi		8bff:ac
+verbalizzavo		8bff:aa
+verbalizzazione		7131:44
+verbalizzazioni		7131:45
+verbalizzerai		8bff:99
+verbalizzeran		8bff:9a
+verbalizzeranno		8bff:9a
+verbalizzerebbe		8bff:95
+verbalizzerebber		8bff:94
+verbalizzerebbero		8bff:94
+verbalizzerei		8bff:91
+verbalizzeremmo		8bff:90
+verbalizzeremo		8bff:96
+verbalizzereste		8bff:92
+verbalizzeresti		8bff:93
+verbalizzerete		8bff:98
+verbalizzerà		8bff:9b
+verbalizzerò		8bff:97
+verbalizzi		8bff:a7;8bff:bc;8bff:c0;8bff:c2;8bff:c4
+verbalizziamo		8bff:a3;8bff:b9;8bff:bf
+verbalizziate		8bff:c1
+verbalizzin		8bff:c3
+verbalizzino		8bff:a6;8bff:c3
+verbalizzo		8bff:ba
+verbalizzò		8bff:a2
+verbalmente	37530	2f6c:28
+verbi	45597	712f:26
+verbo	17878	712f:27
+verbosa		28ab:2
+verbose		28ab:4
+verbosi		28ab:3
+verbosissima		28ab:7
+verbosissime		28ab:8
+verbosissimi		28ab:6
+verbosissimo		28ab:5
+verbosità		7132:46
+verboso		28ab:1
+vercellese		28ac:9;7133:16
+vercellesi		28ac:a;7133:15
+verde	1660	28ad:9;7134:16
+verdeazzurra		28ae:2
+verdeazzurre		28ae:4
+verdeazzurri		28ae:3
+verdeazzurrissima		28ae:7
+verdeazzurrissime		28ae:8
+verdeazzurrissimi		28ae:6
+verdeazzurrissimo		28ae:5
+verdeazzurro		28ae:1
+verdeggerai		8c00:99
+verdeggeran		8c00:9a
+verdeggeranno		8c00:9a
+verdeggerebbe		8c00:95
+verdeggerebber		8c00:94
+verdeggerebbero		8c00:94
+verdeggerei		8c00:91
+verdeggeremmo		8c00:90
+verdeggeremo		8c00:96
+verdeggereste		8c00:92
+verdeggeresti		8c00:93
+verdeggerete		8c00:98
+verdeggerà		8c00:9b
+verdeggerò		8c00:97
+verdeggi		8c00:a7;8c00:bc;8c00:c0;8c00:c2;8c00:c4
+verdeggia		8c00:a5;8c00:be
+verdeggiai		8c00:9e
+verdeggiammo		8c00:9d
+verdeggiamo		8c00:a3;8c00:b9;8c00:bf
+verdeggian		8c00:bd
+verdeggiando		8c00:9c
+verdeggiano		8c00:bd
+verdeggiante		28af:9
+verdeggianti		28af:a
+verdeggiantissima		28af:7
+verdeggiantissime		28af:8
+verdeggiantissimi		28af:6
+verdeggiantissimo		28af:5
+verdeggiar		8c00:a8
+verdeggiare		8c00:a8
+verdeggiaron		8c00:a1
+verdeggiarono		8c00:a1
+verdeggiasse		8c00:b4
+verdeggiasser		8c00:b3
+verdeggiassero		8c00:b3
+verdeggiassi		8c00:b0;8c00:b2
+verdeggiassimo		8c00:af
+verdeggiaste		8c00:9f;8c00:b1
+verdeggiasti		8c00:a0
+verdeggiata		8c00:b6
+verdeggiate		8c00:a4;8c00:b5;8c00:bb;8c00:c1
+verdeggiati		8c00:b7
+verdeggiato		8c00:b8
+verdeggiava		8c00:ae
+verdeggiavamo		8c00:a9
+verdeggiavan		8c00:ad
+verdeggiavano		8c00:ad
+verdeggiavate		8c00:ab
+verdeggiavi		8c00:ac
+verdeggiavo		8c00:aa
+verdeggin		8c00:a6;8c00:c3
+verdeggino		8c00:a6;8c00:c3
+verdeggio		8c00:ba
+verdeggiò		8c00:a2
+verdegrigi		28b0:3
+verdegrigia		28b0:2
+verdegrigie		28b0:4
+verdegrigio		28b0:1
+verdetti		7135:26
+verdetto	6159	7135:27
+verdi	5057	28ad:a;7134:15
+verdiana		28b1:2
+verdiane		28b1:4
+verdiani		28b1:3
+verdiano		28b1:1
+verdiglioniana		28b2:2
+verdiglioniane		28b2:4
+verdiglioniani		28b2:3
+verdiglionianissima		28b2:7
+verdiglionianissime		28b2:8
+verdiglionianissimi		28b2:6
+verdiglionianissimo		28b2:5
+verdiglioniano		28b2:1
+verdissima		28ad:7
+verdissime		28ad:8
+verdissimi		28ad:6
+verdissimo		28ad:5
+verdognola		28b3:2
+verdognole		28b3:4
+verdognoli		28b3:3
+verdognolissima		28b3:7
+verdognolissime		28b3:8
+verdognolissimi		28b3:6
+verdognolissimo		28b3:5
+verdognolo		28b3:1
+verdolina		28b4:2
+verdoline		28b4:4
+verdolini		28b4:3
+verdolinissima		28b4:7
+verdolinissime		28b4:8
+verdolinissimi		28b4:6
+verdolinissimo		28b4:5
+verdolino		28b4:1
+verdone		28b5:9;7136:27
+verdoni	15631	28b5:a;7136:26
+verdonissima		28b5:7
+verdonissime		28b5:8
+verdonissimi		28b5:6
+verdonissimo		28b5:5
+verdura	12355	7137:44
+verdure	8028	7137:45
+vere	3401	28a8:4;712c:45
+verga	34327	8c01:a5;8c01:be;8e33:44
+vergai		8c01:9e
+vergammo		8c01:9d
+vergan		8c01:bd
+vergando		8c01:9c
+vergano		8c01:bd
+vergar		8c01:a8
+vergare		8c01:a8
+vergaron		8c01:a1
+vergarono		8c01:a1
+vergasse		8c01:b4
+vergasser		8c01:b3
+vergassero		8c01:b3
+vergassi		8c01:b0;8c01:b2
+vergassimo		8c01:af
+vergaste		8c01:9f;8c01:b1
+vergasti		8c01:a0
+vergata		28b6:2;8c01:b6
+vergate		28b6:4;8c01:a4;8c01:b5;8c01:bb
+vergati		28b6:3;8c01:b7
+vergatissima		28b6:7
+vergatissime		28b6:8
+vergatissimi		28b6:6
+vergatissimo		28b6:5
+vergato		28b6:1;8c01:b8
+vergava		8c01:ae
+vergavamo		8c01:a9
+vergavan		8c01:ad
+vergavano		8c01:ad
+vergavate		8c01:ab
+vergavi		8c01:ac
+vergavo		8c01:aa
+verghe		8e33:45
+vergherai		8c01:99
+vergheran		8c01:9a
+vergheranno		8c01:9a
+vergherebbe		8c01:95
+vergherebber		8c01:94
+vergherebbero		8c01:94
+vergherei		8c01:91
+vergheremmo		8c01:90
+vergheremo		8c01:96
+verghereste		8c01:92
+vergheresti		8c01:93
+vergherete		8c01:98
+vergherà		8c01:9b
+vergherò		8c01:97
+verghi		8c01:a7;8c01:bc;8c01:c0;8c01:c2;8c01:c4
+verghiamo		8c01:a3;8c01:b9;8c01:bf
+verghiana		28b7:2
+verghiane		28b7:4
+verghiani		28b7:3
+verghianissima		28b7:7
+verghianissime		28b7:8
+verghianissimi		28b7:6
+verghianissimo		28b7:5
+verghiano		28b7:1
+verghiate		8c01:c1
+verghin		8c01:a6;8c01:c3
+verghino		8c01:a6;8c01:c3
+verginale		28b9:9
+verginali		28b9:a
+verginalissima		28b9:7
+verginalissime		28b9:8
+verginalissimi		28b9:6
+verginalissimo		28b9:5
+vergine	3685	28b8:9;7138:44
+vergini	13847	28b8:a;7138:45
+verginiana		28ba:2;7139:44
+verginiane		28ba:4;7139:45
+verginiani		28ba:3;7139:26
+verginiano		28ba:1;7139:27
+verginissima		28b8:7
+verginissime		28b8:8
+verginissimi		28b8:6
+verginissimo		28b8:5
+verginità	18530	713a:46
+vergo		8c01:ba
+vergogna	2625	713b:44;8c02:a5;8c02:be
+vergognai		8c02:9e
+vergognammo		8c02:9d
+vergognan		8c02:bd
+vergognando		8c02:9c
+vergognano	45293	8c02:bd
+vergognar		8c02:a8
+vergognare	16374	8c02:a8
+vergognaron		8c02:a1
+vergognarono		8c02:a1
+vergognasse		8c02:b4
+vergognasser		8c02:b3
+vergognassero		8c02:b3
+vergognassi		8c02:b0;8c02:b2
+vergognassimo		8c02:af
+vergognaste		8c02:9f;8c02:b1
+vergognasti		8c02:a0
+vergognata	48997	8c02:b6
+vergognate	39686	8c02:a4;8c02:b5;8c02:bb
+vergognati	17171	8c02:b7
+vergognato	44008	8c02:b8
+vergognava	29031	8c02:ae
+vergognavamo		8c02:a9
+vergognavan		8c02:ad
+vergognavano		8c02:ad
+vergognavate		8c02:ab
+vergognavi		8c02:ac
+vergognavo	21190	8c02:aa
+vergogne		713b:45
+vergognerai		8c02:99
+vergogneran		8c02:9a
+vergogneranno		8c02:9a
+vergognerebbe		8c02:95
+vergognerebber		8c02:94
+vergognerebbero		8c02:94
+vergognerei		8c02:91
+vergogneremmo		8c02:90
+vergogneremo		8c02:96
+vergognereste		8c02:92
+vergogneresti		8c02:93
+vergognerete		8c02:98
+vergognerà		8c02:9b
+vergognerò		8c02:97
+vergogni	9439	8c02:a7;8c02:bc;8c02:c0;8c02:c2;8c02:c4
+vergogniamo		8c02:a3;8c02:b9;8c02:bf
+vergogniate		8c02:c1
+vergognin		8c02:c3
+vergognino		8c02:a6;8c02:c3
+vergogno	6379	8c02:ba
+vergognosa	31264	28bb:2;713c:44
+vergognosamente		2f6d:28
+vergognose		28bb:4;713c:45
+vergognosi		28bb:3;713c:26
+vergognosissima		28bb:7
+vergognosissime		28bb:8
+vergognosissimi		28bb:6
+vergognosissimo		28bb:5
+vergognoso	15900	28bb:1;713c:27
+vergognò		8c02:a2
+vergò		8c01:a2
+veri	2289	28a8:3;712b:26
+veridica		28bc:2
+veridiche		28bc:4
+veridici		28bc:3
+veridicissima		28bc:7
+veridicissime		28bc:8
+veridicissimi		28bc:6
+veridicissimo		28bc:5
+veridicità		713d:46
+veridico		28bc:1
+verifica	9189	713e:44;8c03:a5;8c03:be
+verificabile		28bd:9
+verificabili		28bd:a
+verificabilissima		28bd:7
+verificabilissime		28bd:8
+verificabilissimi		28bd:6
+verificabilissimo		28bd:5
+verificai		8c03:9e
+verificammo		8c03:9d
+verifican		8c03:bd
+verificando	24763	8c03:9c
+verificano	35047	8c03:bd
+verificar		8c03:a8
+verificare	6358	8c03:a8
+verificaron		8c03:a1
+verificarono		8c03:a1
+verificasse		8c03:b4
+verificasser		8c03:b3
+verificassero		8c03:b3
+verificassi		8c03:b0;8c03:b2
+verificassimo		8c03:af
+verificaste		8c03:9f;8c03:b1
+verificasti		8c03:a0
+verificata	29496	28be:2;8c03:b6
+verificate	28774	28be:4;8c03:a4;8c03:b5;8c03:bb
+verificati	34815	28be:3;8c03:b7
+verificato	11182	28be:1;8c03:b8
+verificatore		713f:27
+verificatori		713f:26
+verificatrice		713f:44
+verificatrici		713f:45
+verificava		8c03:ae
+verificavamo		8c03:a9
+verificavan		8c03:ad
+verificavano		8c03:ad
+verificavate		8c03:ab
+verificavi		8c03:ac
+verificavo		8c03:aa
+verifiche	32404	713e:45
+verificherai		8c03:99
+verificheran		8c03:9a
+verificheranno		8c03:9a
+verificherebbe		8c03:95
+verificherebber		8c03:94
+verificherebbero		8c03:94
+verificherei		8c03:91
+verificheremmo		8c03:90
+verificheremo	49286	8c03:96
+verifichereste		8c03:92
+verificheresti		8c03:93
+verificherete		8c03:98
+verificherà		8c03:9b
+verificherò		8c03:97
+verifichi	33262	8c03:a7;8c03:bc;8c03:c0;8c03:c2;8c03:c4
+verifichiamo	37999	8c03:a3;8c03:b9;8c03:bf
+verifichiate		8c03:c1
+verifichin		8c03:a6;8c03:c3
+verifichino		8c03:a6;8c03:c3
+verifico	38919	8c03:ba
+verificò		8c03:a2
+verismi		7140:26
+verismo		7140:27
+verissima		28a8:7
+verissime		28a8:8
+verissimi		28a8:6
+verissimo	18419	28a8:5
+verista		28bf:1;28bf:2
+veriste		28bf:4
+veristi		28bf:3
+veristica		28c0:2
+veristiche		28c0:4
+veristici		28c0:3
+veristico		28c0:1
+veritiera		28c1:2
+veritiere		28c1:4
+veritieri		28c1:3
+veritierissima		28c1:7
+veritierissime		28c1:8
+veritierissimi		28c1:6
+veritierissimo		28c1:5
+veritiero		28c1:1
+verità	760	7141:46
+verme	5683	7142:27
+vermena		8e95:44
+vermene		8e95:45
+vermi	6898	7142:26
+vermigli		28c2:3
+vermiglia		28c2:2
+vermiglie		28c2:4
+vermiglio		28c2:1
+vernacola		28c3:2
+vernacolare		28c4:9
+vernacolari		28c4:a
+vernacole		28c3:4
+vernacoli		28c3:3;7143:26
+vernacolissima		28c3:7
+vernacolissime		28c3:8
+vernacolissimi		28c3:6
+vernacolissimo		28c3:5
+vernacolo		28c3:1;7143:27
+vernice	6079	7144:44
+vernicerai		8c04:99
+verniceran		8c04:9a
+verniceranno		8c04:9a
+vernicerebbe		8c04:95
+vernicerebber		8c04:94
+vernicerebbero		8c04:94
+vernicerei		8c04:91
+verniceremmo		8c04:90
+verniceremo		8c04:96
+vernicereste		8c04:92
+verniceresti		8c04:93
+vernicerete		8c04:98
+vernicerà		8c04:9b
+vernicerò		8c04:97
+vernici	36735	7144:45;8c04:a7;8c04:bc;8c04:c0;8c04:c2;8c04:c4
+vernicia		8c04:a5;8c04:be
+verniciai		8c04:9e
+verniciammo		8c04:9d
+verniciamo		8c04:a3;8c04:b9;8c04:bf
+vernician		8c04:bd
+verniciando		8c04:9c
+verniciano		8c04:bd
+verniciar		8c04:a8
+verniciare		8c04:a8
+verniciaron		8c04:a1
+verniciarono		8c04:a1
+verniciasse		8c04:b4
+verniciasser		8c04:b3
+verniciassero		8c04:b3
+verniciassi		8c04:b0;8c04:b2
+verniciassimo		8c04:af
+verniciaste		8c04:9f;8c04:b1
+verniciasti		8c04:a0
+verniciata		8c04:b6
+verniciate		8c04:a4;8c04:b5;8c04:bb;8c04:c1
+verniciati		8c04:b7
+verniciato		8c04:b8
+verniciava		8c04:ae
+verniciavamo		8c04:a9
+verniciavan		8c04:ad
+verniciavano		8c04:ad
+verniciavate		8c04:ab
+verniciavi		8c04:ac
+verniciavo		8c04:aa
+vernicin		8c04:a6;8c04:c3
+vernicino		8c04:a6;8c04:c3
+vernicio		8c04:ba
+verniciò		8c04:a2
+vero	110	28a8:1;712b:27
+veronelliana		28c5:2
+veronelliane		28c5:4
+veronelliani		28c5:3
+veronellianissima		28c5:7
+veronellianissime		28c5:8
+veronellianissimi		28c5:6
+veronellianissimo		28c5:5
+veronelliano		28c5:1
+veronese		28c6:9;7145:16
+veronesi		28c6:a;7145:15
+verosimiglianza		7146:44
+verosimiglianze		7146:45
+verosimile	35368	28c7:9
+verosimili		28c7:a
+verosimilissima		28c7:7
+verosimilissime		28c7:8
+verosimilissimi		28c7:6
+verosimilissimo		28c7:5
+verosimilmente		2f6e:28
+verrai	3176	8bd7:99
+verran		8bd7:9a
+verranno	2411	8bd7:9a
+verrebbe	6751	8bd7:95
+verrebber		8bd7:94
+verrebbero	18834	8bd7:94
+verrei	16158	8bd7:91
+verremmo	43749	8bd7:90
+verremo	7731	8bd7:96
+verreste		8bd7:92
+verresti	15106	8bd7:93
+verrete	8923	8bd7:98
+verricelli		7147:26
+verricello		7147:27
+verruca	49097	7148:44
+verruche	36291	7148:45
+verrà	1428	8bd7:9b
+verrò	3897	8bd7:97
+versa	14534	28c8:2;8c05:a5;8c05:be
+versai		8c05:9e
+versamenti	35597	714a:26
+versamento	21737	714a:27
+versammo		8c05:9d
+versan		8c05:bd
+versando	33583	8c05:9c
+versano		8c05:bd
+versante	34413	28c9:9;714b:27
+versanti		28c9:a;714b:26
+versantissima		28c9:7
+versantissime		28c9:8
+versantissimi		28c9:6
+versantissimo		28c9:5
+versar		8c05:a8
+versare	11926	8c05:a8
+versaron		8c05:a1
+versarono		8c05:a1
+versasse		8c05:b4
+versasser		8c05:b3
+versassero		8c05:b3
+versassi		8c05:b0;8c05:b2
+versassimo		8c05:af
+versaste		8c05:9f;8c05:b1
+versasti		8c05:a0
+versata	33849	28ca:2;8c05:b6
+versate	35280	28ca:4;8c05:a4;8c05:b5;8c05:bb
+versati	36365	28ca:3;8c05:b7
+versatile	39824	28cb:9
+versatili		28cb:a
+versatilissima		28cb:7
+versatilissime		28cb:8
+versatilissimi		28cb:6
+versatilissimo		28cb:5
+versatilità		714c:46
+versatissima		28ca:7
+versatissime		28ca:8
+versatissimi		28ca:6
+versatissimo		28ca:5
+versato	6893	28ca:1;8c05:b8
+versava		8c05:ae
+versavamo		8c05:a9
+versavan		8c05:ad
+versavano		8c05:ad
+versavate		8c05:ab
+versavi		8c05:ac
+versavo		8c05:aa
+verse		28c8:4
+verseggerai		8c06:99
+verseggeran		8c06:9a
+verseggeranno		8c06:9a
+verseggerebbe		8c06:95
+verseggerebber		8c06:94
+verseggerebbero		8c06:94
+verseggerei		8c06:91
+verseggeremmo		8c06:90
+verseggeremo		8c06:96
+verseggereste		8c06:92
+verseggeresti		8c06:93
+verseggerete		8c06:98
+verseggerà		8c06:9b
+verseggerò		8c06:97
+verseggi		8c06:a7;8c06:bc;8c06:c0;8c06:c2;8c06:c4
+verseggia		8c06:a5;8c06:be
+verseggiai		8c06:9e
+verseggiammo		8c06:9d
+verseggiamo		8c06:a3;8c06:b9;8c06:bf
+verseggian		8c06:bd
+verseggiando		8c06:9c
+verseggiano		8c06:bd
+verseggiar		8c06:a8
+verseggiare		8c06:a8
+verseggiaron		8c06:a1
+verseggiarono		8c06:a1
+verseggiasse		8c06:b4
+verseggiasser		8c06:b3
+verseggiassero		8c06:b3
+verseggiassi		8c06:b0;8c06:b2
+verseggiassimo		8c06:af
+verseggiaste		8c06:9f;8c06:b1
+verseggiasti		8c06:a0
+verseggiata		8c06:b6
+verseggiate		8c06:a4;8c06:b5;8c06:bb;8c06:c1
+verseggiati		8c06:b7
+verseggiato		8c06:b8
+verseggiava		8c06:ae
+verseggiavamo		8c06:a9
+verseggiavan		8c06:ad
+verseggiavano		8c06:ad
+verseggiavate		8c06:ab
+verseggiavi		8c06:ac
+verseggiavo		8c06:aa
+verseggin		8c06:a6;8c06:c3
+verseggino		8c06:a6;8c06:c3
+verseggio		8c06:ba
+verseggiò		8c06:a2
+verserai		8c05:99
+verseran		8c05:9a
+verseranno		8c05:9a
+verserebbe		8c05:95
+verserebber		8c05:94
+verserebbero		8c05:94
+verserei		8c05:91
+verseremmo		8c05:90
+verseremo		8c05:96
+versereste		8c05:92
+verseresti		8c05:93
+verserete		8c05:98
+verserà		8c05:9b
+verserò		8c05:97
+versetti		714d:26
+versetto	26510	714d:27
+versi	3909	28c8:3;7149:26;8c05:a7;8c05:bc;8c05:c0;8c05:c2;8c05:c4
+versiamo		8c05:a3;8c05:b9;8c05:bf
+versiate		8c05:c1
+versifica		8c07:a5;8c07:be
+versificai		8c07:9e
+versificammo		8c07:9d
+versifican		8c07:bd
+versificando		8c07:9c
+versificano		8c07:bd
+versificar		8c07:a8
+versificare		8c07:a8
+versificaron		8c07:a1
+versificarono		8c07:a1
+versificasse		8c07:b4
+versificasser		8c07:b3
+versificassero		8c07:b3
+versificassi		8c07:b0;8c07:b2
+versificassimo		8c07:af
+versificaste		8c07:9f;8c07:b1
+versificasti		8c07:a0
+versificata		8c07:b6
+versificate		8c07:a4;8c07:b5;8c07:bb
+versificati		8c07:b7
+versificato		8c07:b8
+versificava		8c07:ae
+versificavamo		8c07:a9
+versificavan		8c07:ad
+versificavano		8c07:ad
+versificavate		8c07:ab
+versificavi		8c07:ac
+versificavo		8c07:aa
+versificherai		8c07:99
+versificheran		8c07:9a
+versificheranno		8c07:9a
+versificherebbe		8c07:95
+versificherebber		8c07:94
+versificherebbero		8c07:94
+versificherei		8c07:91
+versificheremmo		8c07:90
+versificheremo		8c07:96
+versifichereste		8c07:92
+versificheresti		8c07:93
+versificherete		8c07:98
+versificherà		8c07:9b
+versificherò		8c07:97
+versifichi		8c07:a7;8c07:bc;8c07:c0;8c07:c2;8c07:c4
+versifichiamo		8c07:a3;8c07:b9;8c07:bf
+versifichiate		8c07:c1
+versifichin		8c07:a6;8c07:c3
+versifichino		8c07:a6;8c07:c3
+versifico		8c07:ba
+versificò		8c07:a2
+versin		8c05:c3
+versino		8c05:a6;8c05:c3
+versione	2291	714e:44
+versioni	14099	714e:45
+versissima		28c8:7
+versissime		28c8:8
+versissimi		28c8:6
+versissimo		28c8:5
+verso	528	28c8:1;2f6f:28;7149:27;7b72:54;8c05:ba
+versò		8c05:a2
+vertebra	23966	714f:44;8c08:a5;8c08:be
+vertebrai		8c08:9e
+vertebrale	20543	28cc:9
+vertebrali		28cc:a
+vertebralissima		28cc:7
+vertebralissime		28cc:8
+vertebralissimi		28cc:6
+vertebralissimo		28cc:5
+vertebrammo		8c08:9d
+vertebran		8c08:bd
+vertebrando		8c08:9c
+vertebrano		8c08:bd
+vertebrar		8c08:a8
+vertebrare		8c08:a8
+vertebraron		8c08:a1
+vertebrarono		8c08:a1
+vertebrasse		8c08:b4
+vertebrasser		8c08:b3
+vertebrassero		8c08:b3
+vertebrassi		8c08:b0;8c08:b2
+vertebrassimo		8c08:af
+vertebraste		8c08:9f;8c08:b1
+vertebrasti		8c08:a0
+vertebrata		28cd:2;8c08:b6
+vertebrate		28cd:4;8c08:a4;8c08:b5;8c08:bb
+vertebrati		28cd:3;7150:26;8c08:b7
+vertebrato		28cd:1;7150:27;8c08:b8
+vertebrava		8c08:ae
+vertebravamo		8c08:a9
+vertebravan		8c08:ad
+vertebravano		8c08:ad
+vertebravate		8c08:ab
+vertebravi		8c08:ac
+vertebravo		8c08:aa
+vertebre	25220	714f:45
+vertebrerai		8c08:99
+vertebreran		8c08:9a
+vertebreranno		8c08:9a
+vertebrerebbe		8c08:95
+vertebrerebber		8c08:94
+vertebrerebbero		8c08:94
+vertebrerei		8c08:91
+vertebreremmo		8c08:90
+vertebreremo		8c08:96
+vertebrereste		8c08:92
+vertebreresti		8c08:93
+vertebrerete		8c08:98
+vertebrerà		8c08:9b
+vertebrerò		8c08:97
+vertebri		8c08:a7;8c08:bc;8c08:c0;8c08:c2;8c08:c4
+vertebriamo		8c08:a3;8c08:b9;8c08:bf
+vertebriate		8c08:c1
+vertebrin		8c08:c3
+vertebrino		8c08:a6;8c08:c3
+vertebro		8c08:ba
+vertebrò		8c08:a2
+vertenza		7151:44
+vertenze		7151:45
+verticale	13957	28ce:9;7153:44
+verticali	43966	28ce:a;7153:45
+verticalissima		28ce:7
+verticalissime		28ce:8
+verticalissimi		28ce:6
+verticalissimo		28ce:5
+verticalità		7154:46
+verticalizzazione		7155:44
+verticalizzazioni		7155:45
+verticalmente		2f70:28
+vertice	21993	7152:27
+vertici	29211	7152:26
+vertigine		7156:44
+vertigini	11392	7156:45
+vertiginosa		28cf:2
+vertiginosamente		2f71:28
+vertiginose		28cf:4
+vertiginosi		28cf:3
+vertiginosissima		28cf:7
+vertiginosissime		28cf:8
+vertiginosissimi		28cf:6
+vertiginosissimo		28cf:5
+vertiginoso		28cf:1
+verve		7157:46
+vescica	12964	7158:44
+vesciche	24194	7158:45
+vescicolare		28d0:9
+vescicolari		28d0:a
+vescovadi		715a:26
+vescovado		715a:27
+vescovi	37635	7159:26
+vescovile		28d1:9
+vescovili		28d1:a
+vescovo	7507	7159:27
+vesicula		8de4:44
+vesicule		8de4:45
+vespa	20492	715b:44
+vespasiani		715c:26
+vespasiano		715c:27
+vespe	26619	715b:45
+vespertina		28d2:2
+vespertine		28d2:4
+vespertini		28d2:3
+vespertinissima		28d2:7
+vespertinissime		28d2:8
+vespertinissimi		28d2:6
+vespertinissimo		28d2:5
+vespertino		28d2:1
+vessa		8c09:a5;8c09:be
+vessai		8c09:9e
+vessammo		8c09:9d
+vessan		8c09:bd
+vessando		8c09:9c
+vessano		8c09:bd
+vessar		8c09:a8
+vessare		8c09:a8
+vessaron		8c09:a1
+vessarono		8c09:a1
+vessasse		8c09:b4
+vessasser		8c09:b3
+vessassero		8c09:b3
+vessassi		8c09:b0;8c09:b2
+vessassimo		8c09:af
+vessaste		8c09:9f;8c09:b1
+vessasti		8c09:a0
+vessata		8c09:b6
+vessate		8c09:a4;8c09:b5;8c09:bb
+vessati		8c09:b7
+vessato		8c09:b8
+vessatori		28d3:3
+vessatoria		28d3:2
+vessatorie		28d3:4
+vessatorio		28d3:1
+vessava		8c09:ae
+vessavamo		8c09:a9
+vessavan		8c09:ad
+vessavano		8c09:ad
+vessavate		8c09:ab
+vessavi		8c09:ac
+vessavo		8c09:aa
+vessazione		715d:44
+vessazioni		715d:45
+vesserai		8c09:99
+vesseran		8c09:9a
+vesseranno		8c09:9a
+vesserebbe		8c09:95
+vesserebber		8c09:94
+vesserebbero		8c09:94
+vesserei		8c09:91
+vesseremmo		8c09:90
+vesseremo		8c09:96
+vessereste		8c09:92
+vesseresti		8c09:93
+vesserete		8c09:98
+vesserà		8c09:9b
+vesserò		8c09:97
+vessi		8c09:a7;8c09:bc;8c09:c0;8c09:c2;8c09:c4
+vessiamo		8c09:a3;8c09:b9;8c09:bf
+vessiate		8c09:c1
+vessilli		715e:26
+vessilliferi		715f:26
+vessillifero		715f:27
+vessillo	47348	715e:27
+vessin		8c09:c3
+vessino		8c09:a6;8c09:c3
+vesso		8c09:ba
+vessò		8c09:a2
+vesta	24167	8c0a:a7;8c0a:c0;8c0a:c2;8c0a:c4
+vestaglia	12623	7161:44
+vestaglie		7161:45
+vestale		8f69:44
+vestali		8f69:45
+vestan		8c0a:a6;8c0a:c3
+vestano		8c0a:a6;8c0a:c3
+veste	7365	7160:44;8c0a:be
+vestendo	32390	8c0a:9c
+vesti	10429	7160:45;8c0a:a5;8c0a:bc
+vestiamo	39904	8c0a:a3;8c0a:b9;8c0a:bf
+vestiari		7162:26
+vestiario	35862	7162:27
+vestiate		8c0a:c1
+vestibolare		28d4:9
+vestibolari		28d4:a
+vestibolarissima		28d4:7
+vestibolarissime		28d4:8
+vestibolarissimi		28d4:6
+vestibolarissimo		28d4:5
+vestiboli		7163:26
+vestibolo		7163:27
+vestigi		7164:26
+vestigia		7165:46
+vestigio		7164:27
+vestii		8c0a:9e
+vestimmo		8c0a:9d
+vestir		8c0a:a8
+vestirai		8c0a:99
+vestiran		8c0a:9a
+vestiranno		8c0a:9a
+vestire	10894	8c0a:a8
+vestirebbe		8c0a:95
+vestirebber		8c0a:94
+vestirebbero		8c0a:94
+vestirei		8c0a:91
+vestiremmo		8c0a:90
+vestiremo		8c0a:96
+vestireste		8c0a:92
+vestiresti		8c0a:93
+vestirete		8c0a:98
+vestiron		8c0a:a1
+vestirono		8c0a:a1
+vestirà		8c0a:9b
+vestirò		8c0a:97
+vestisse		8c0a:b4
+vestisser		8c0a:b3
+vestissero		8c0a:b3
+vestissi		8c0a:b0;8c0a:b2
+vestissimo		8c0a:af
+vestiste		8c0a:9f;8c0a:b1
+vestisti		8c0a:a0
+vestita	4442	28d5:2;8c0a:b6
+vestite	20117	28d5:4;8c0a:a4;8c0a:b5;8c0a:bb
+vestiti	939	28d5:3;7166:26;7167:26;8c0a:b7
+vestitini	33442	7168:26
+vestitino	23980	7168:27
+vestitissima		28d5:7
+vestitissime		28d5:8
+vestitissimi		28d5:6
+vestitissimo		28d5:5
+vestito	1032	28d5:1;7166:27;8c0a:b8
+vestiva	33274	8c0a:ae
+vestivamo		8c0a:a9
+vestivan		8c0a:ad
+vestivano		8c0a:ad
+vestivate		8c0a:ab
+vestivi		8c0a:ac
+vestivo		8c0a:aa
+vestizione		7169:44
+vestizioni		7169:45
+vesto	16410	8c0a:ba
+veston		8c0a:bd
+vestono	21502	8c0a:bd
+vestì		8c0a:a2
+vesuviana		28d6:2
+vesuviane		28d6:4
+vesuviani		28d6:3
+vesuvianissima		28d6:7
+vesuvianissime		28d6:8
+vesuvianissimi		28d6:6
+vesuvianissimo		28d6:5
+vesuviano		28d6:1
+veterana		28d7:2;716b:44
+veterane		28d7:4;716b:45
+veterani	9809	28d7:3;716b:26
+veteranissima		28d7:7
+veteranissime		28d7:8
+veteranissimi		28d7:6
+veteranissimo		28d7:5
+veterano	12431	28d7:1;716b:27
+veterinari	36461	28d8:3;716c:26
+veterinaria	21226	28d8:2;716c:44
+veterinarie		28d8:4;716c:45
+veterinario	8665	28d8:1;716c:27
+veterocomunista-bertinottiana		28d9:2
+veterocomunista-bertinottiane		28d9:4
+veterocomunista-bertinottiani		28d9:3
+veterocomunista-bertinottianissima		28d9:7
+veterocomunista-bertinottianissime		28d9:8
+veterocomunista-bertinottianissimi		28d9:6
+veterocomunista-bertinottianissimo		28d9:5
+veterocomunista-bertinottiano		28d9:1
+veti		716a:26
+veto	23557	716a:27
+vetrari		28da:3
+vetraria		28da:2
+vetrarie		28da:4
+vetrario		28da:1
+vetrata	26567	28db:2;716e:44
+vetrate	47523	28db:4;716e:45
+vetrati		28db:3
+vetratissima		28db:7
+vetratissime		28db:8
+vetratissimi		28db:6
+vetratissimo		28db:5
+vetrato		28db:1
+vetri	9267	716d:26
+vetrifica		8c0b:a5;8c0b:be
+vetrificai		8c0b:9e
+vetrificammo		8c0b:9d
+vetrifican		8c0b:bd
+vetrificando		8c0b:9c
+vetrificano		8c0b:bd
+vetrificar		8c0b:a8
+vetrificare		8c0b:a8
+vetrificaron		8c0b:a1
+vetrificarono		8c0b:a1
+vetrificasse		8c0b:b4
+vetrificasser		8c0b:b3
+vetrificassero		8c0b:b3
+vetrificassi		8c0b:b0;8c0b:b2
+vetrificassimo		8c0b:af
+vetrificaste		8c0b:9f;8c0b:b1
+vetrificasti		8c0b:a0
+vetrificata		8c0b:b6
+vetrificate		8c0b:a4;8c0b:b5;8c0b:bb
+vetrificati		8c0b:b7
+vetrificato		8c0b:b8
+vetrificava		8c0b:ae
+vetrificavamo		8c0b:a9
+vetrificavan		8c0b:ad
+vetrificavano		8c0b:ad
+vetrificavate		8c0b:ab
+vetrificavi		8c0b:ac
+vetrificavo		8c0b:aa
+vetrificazione		716f:44
+vetrificazioni		716f:45
+vetrificherai		8c0b:99
+vetrificheran		8c0b:9a
+vetrificheranno		8c0b:9a
+vetrificherebbe		8c0b:95
+vetrificherebber		8c0b:94
+vetrificherebbero		8c0b:94
+vetrificherei		8c0b:91
+vetrificheremmo		8c0b:90
+vetrificheremo		8c0b:96
+vetrifichereste		8c0b:92
+vetrificheresti		8c0b:93
+vetrificherete		8c0b:98
+vetrificherà		8c0b:9b
+vetrificherò		8c0b:97
+vetrifichi		8c0b:a7;8c0b:bc;8c0b:c0;8c0b:c2;8c0b:c4
+vetrifichiamo		8c0b:a3;8c0b:b9;8c0b:bf
+vetrifichiate		8c0b:c1
+vetrifichin		8c0b:a6;8c0b:c3
+vetrifichino		8c0b:a6;8c0b:c3
+vetrifico		8c0b:ba
+vetrificò		8c0b:a2
+vetrina	11361	28dc:2;7171:44
+vetrine	24944	28dc:4;7171:45
+vetrini		28dc:3;7170:26
+vetrinissima		28dc:7
+vetrinissime		28dc:8
+vetrinissimi		28dc:6
+vetrinissimo		28dc:5
+vetrinista		7172:27;7172:44
+vetriniste		7172:45
+vetrinisti		7172:26
+vetrino		28dc:1;7170:27
+vetrioleggerai		8c0c:99
+vetrioleggeran		8c0c:9a
+vetrioleggeranno		8c0c:9a
+vetrioleggerebbe		8c0c:95
+vetrioleggerebber		8c0c:94
+vetrioleggerebbero		8c0c:94
+vetrioleggerei		8c0c:91
+vetrioleggeremmo		8c0c:90
+vetrioleggeremo		8c0c:96
+vetrioleggereste		8c0c:92
+vetrioleggeresti		8c0c:93
+vetrioleggerete		8c0c:98
+vetrioleggerà		8c0c:9b
+vetrioleggerò		8c0c:97
+vetrioleggi		8c0c:a7;8c0c:bc;8c0c:c0;8c0c:c2;8c0c:c4
+vetrioleggia		8c0c:a5;8c0c:be
+vetrioleggiai		8c0c:9e
+vetrioleggiammo		8c0c:9d
+vetrioleggiamo		8c0c:a3;8c0c:b9;8c0c:bf
+vetrioleggian		8c0c:bd
+vetrioleggiando		8c0c:9c
+vetrioleggiano		8c0c:bd
+vetrioleggiar		8c0c:a8
+vetrioleggiare		8c0c:a8
+vetrioleggiaron		8c0c:a1
+vetrioleggiarono		8c0c:a1
+vetrioleggiasse		8c0c:b4
+vetrioleggiasser		8c0c:b3
+vetrioleggiassero		8c0c:b3
+vetrioleggiassi		8c0c:b0;8c0c:b2
+vetrioleggiassimo		8c0c:af
+vetrioleggiaste		8c0c:9f;8c0c:b1
+vetrioleggiasti		8c0c:a0
+vetrioleggiata		8c0c:b6
+vetrioleggiate		8c0c:a4;8c0c:b5;8c0c:bb;8c0c:c1
+vetrioleggiati		8c0c:b7
+vetrioleggiato		8c0c:b8
+vetrioleggiava		8c0c:ae
+vetrioleggiavamo		8c0c:a9
+vetrioleggiavan		8c0c:ad
+vetrioleggiavano		8c0c:ad
+vetrioleggiavate		8c0c:ab
+vetrioleggiavi		8c0c:ac
+vetrioleggiavo		8c0c:aa
+vetrioleggin		8c0c:a6;8c0c:c3
+vetrioleggino		8c0c:a6;8c0c:c3
+vetrioleggio		8c0c:ba
+vetrioleggiò		8c0c:a2
+vetro	3326	716d:27
+vetroceramica		8d97:44
+vetroceramiche		8d97:45
+vetrosa		28dd:2
+vetrose		28dd:4
+vetrosi		28dd:3
+vetrosissima		28dd:7
+vetrosissime		28dd:8
+vetrosissimi		28dd:6
+vetrosissimo		28dd:5
+vetroso		28dd:1
+vetta	16804	7173:44
+vette	32486	7173:45
+vettore	29282	7174:27
+vettori	38875	7174:26
+vettoriale		28de:9
+vettoriali		28de:a
+vettorialissima		28de:7
+vettorialissime		28de:8
+vettorialissimi		28de:6
+vettorialissimo		28de:5
+vettovaglia		7175:44
+vettovaglie		7175:45
+vettura	15692	7176:44
+vetture	38346	7176:45
+vetturini		7177:26
+vetturino		7177:27
+vetusta		28df:2
+vetuste		28df:4
+vetusti		28df:3
+vetustissima		28df:7
+vetustissime		28df:8
+vetustissimi		28df:6
+vetustissimo		28df:5
+vetusto		28df:1
+vetustà		7178:46
+vezzeggiativi		717a:26
+vezzeggiativo		717a:27
+vezzi		7179:26
+vezzo		7179:27
+vezzosa		28e0:2
+vezzose		28e0:4
+vezzosi		28e0:3
+vezzosissima		28e0:7
+vezzosissime		28e0:8
+vezzosissimi		28e0:6
+vezzosissimo		28e0:5
+vezzoso		28e0:1
+vhf		717b:41
+vi	135	7b22:4d;7c5a:85;7c5a:66
+via	168	2f72:28;3008:43;717c:44
+viabile		28e1:9
+viabili		28e1:a
+viabilità		717d:46
+viadotti		717e:26
+viadotto		717e:27
+viaggerai		8c0e:99
+viaggeran		8c0e:9a
+viaggeranno		8c0e:9a
+viaggerebbe		8c0e:95
+viaggerebber		8c0e:94
+viaggerebbero		8c0e:94
+viaggerei		8c0e:91
+viaggeremmo		8c0e:90
+viaggeremo	34088	8c0e:96
+viaggereste		8c0e:92
+viaggeresti		8c0e:93
+viaggerete		8c0e:98
+viaggerà		8c0e:9b
+viaggerò		8c0e:97
+viaggetti		717f:26
+viaggetto	15212	717f:27
+viaggi	4143	7180:26;8c0e:a7;8c0e:bc;8c0e:c0;8c0e:c2;8c0e:c4
+viaggia	8332	8c0e:a5;8c0e:be
+viaggiai		8c0e:9e
+viaggiammo		8c0e:9d
+viaggiamo	22474	8c0e:a3;8c0e:b9;8c0e:bf
+viaggian		8c0e:bd
+viaggiando	14073	8c0e:9c
+viaggiano	14410	8c0e:bd
+viaggiar		8c0e:a8
+viaggiare	3811	8c0e:a8
+viaggiaron		8c0e:a1
+viaggiarono		8c0e:a1
+viaggiasse		8c0e:b4
+viaggiasser		8c0e:b3
+viaggiassero		8c0e:b3
+viaggiassi		8c0e:b0;8c0e:b2
+viaggiassimo		8c0e:af
+viaggiaste		8c0e:9f;8c0e:b1
+viaggiasti		8c0e:a0
+viaggiata		8c0e:b6
+viaggiate	40896	8c0e:a4;8c0e:b5;8c0e:bb;8c0e:c1
+viaggiati		8c0e:b7
+viaggiato	7163	8c0e:b8
+viaggiatore	11862	28e2:1;7181:27
+viaggiatori	13385	28e2:3;7181:26
+viaggiatrice		28e2:2;7181:44
+viaggiatrici		28e2:4;7181:45
+viaggiava	23006	8c0e:ae
+viaggiavamo		8c0e:a9
+viaggiavan		8c0e:ad
+viaggiavano	49053	8c0e:ad
+viaggiavate		8c0e:ab
+viaggiavi		8c0e:ac
+viaggiavo	45593	8c0e:aa
+viaggin		8c0e:a6;8c0e:c3
+viaggino		8c0e:a6;8c0e:c3
+viaggio	793	7180:27;8c0e:ba
+viaggiò		8c0e:a2
+viale	14441	7182:27
+vialetti		7183:26
+vialetto	9484	7183:27
+viali		7182:26
+vialone		7184:27
+vialoni		7184:26
+viandante	36505	7185:27
+viandanti		7185:26
+viareggina		28e3:2
+viareggine		28e3:4
+viareggini		28e3:3;7186:26
+viaregginissima		28e3:7
+viaregginissime		28e3:8
+viaregginissimi		28e3:6
+viaregginissimo		28e3:5
+viareggino		28e3:1;7186:27
+viari		28e4:3
+viaria		28e4:2
+viarie		28e4:4
+viario		28e4:1
+viavai		7187:49
+vibra	26485	8c0f:a5;8c0f:be
+vibrae		28e5:9
+vibrai		28e5:a;8c0f:9e
+vibraissima		28e5:7
+vibraissime		28e5:8
+vibraissimi		28e5:6
+vibraissimo		28e5:5
+vibrammo		8c0f:9d
+vibran		8c0f:bd
+vibrando	45178	8c0f:9c
+vibrano		8c0f:bd
+vibrante	34566	28e6:9
+vibranti		28e6:a
+vibrantissima		28e6:7
+vibrantissime		28e6:8
+vibrantissimi		28e6:6
+vibrantissimo		28e6:5
+vibrar		8c0f:a8
+vibrare	30950	8c0f:a8
+vibraron		8c0f:a1
+vibrarono		8c0f:a1
+vibrasse		8c0f:b4
+vibrasser		8c0f:b3
+vibrassero		8c0f:b3
+vibrassi		8c0f:b0;8c0f:b2
+vibrassimo		8c0f:af
+vibraste		8c0f:9f;8c0f:b1
+vibrasti		8c0f:a0
+vibrata		28e7:2;8c0f:b6
+vibrate		28e7:4;8c0f:a4;8c0f:b5;8c0f:bb
+vibrati		28e7:3;7188:26;8c0f:b7
+vibratile		28e8:9
+vibratili		28e8:a
+vibratilissima		28e8:7
+vibratilissime		28e8:8
+vibratilissimi		28e8:6
+vibratilissimo		28e8:5
+vibratissima		28e7:7
+vibratissime		28e7:8
+vibratissimi		28e7:6
+vibratissimo		28e7:5
+vibrato		28e7:1;7188:27;8c0f:b8
+vibratore	22191	7189:27
+vibratori	42365	7189:26
+vibrava		8c0f:ae
+vibravamo		8c0f:a9
+vibravan		8c0f:ad
+vibravano		8c0f:ad
+vibravate		8c0f:ab
+vibravi		8c0f:ac
+vibravo		8c0f:aa
+vibrazione	15655	718a:44
+vibrazioni	12003	718a:45
+vibrerai		8c0f:99
+vibreran		8c0f:9a
+vibreranno		8c0f:9a
+vibrerebbe		8c0f:95
+vibrerebber		8c0f:94
+vibrerebbero		8c0f:94
+vibrerei		8c0f:91
+vibreremmo		8c0f:90
+vibreremo		8c0f:96
+vibrereste		8c0f:92
+vibreresti		8c0f:93
+vibrerete		8c0f:98
+vibrerà		8c0f:9b
+vibrerò		8c0f:97
+vibri		8c0f:a7;8c0f:bc;8c0f:c0;8c0f:c2;8c0f:c4
+vibriamo		8c0f:a3;8c0f:b9;8c0f:bf
+vibriate		8c0f:c1
+vibrin		8c0f:c3
+vibrino		8c0f:a6;8c0f:c3
+vibrione		718b:27
+vibrioni		718b:26
+vibro		8c0f:ba
+vibrò		8c0f:a2
+vicari		28e9:3;718c:26
+vicaria		28e9:2
+vicariati		718d:26
+vicariato		718d:27
+vicarie		28e9:4
+vicario	27409	28e9:1;718c:27
+vice	2945	28ea:b;718e:49;7c18:5c
+vice-questore		718f:27
+vice-questori		718f:26
+viceammiragli		7190:26
+viceammiraglia		7190:44
+viceammiraglie		7190:45
+viceammiraglio		7190:27
+vicebrigadiere		7191:27
+vicebrigadieri		7191:26
+vicecampione		7192:27
+vicecampionessa		7192:44
+vicecampionesse		7192:45
+vicecampioni		7192:26
+vicecancelliere		7193:27
+vicecancellieri		7193:26
+vicecapi		7195:26
+vicecapigruppo		7194:26
+vicecapo		7195:27
+vicecapogruppo		7194:27;7194:44;7194:45
+vicecomandante		7196:16
+vicecomandanti		7196:15
+viceconsole		7197:27
+viceconsoli		7197:26
+vicedirettore	16047	7198:27
+vicedirettori		7198:26
+vicedirettrice		7198:44
+vicedirettrici		7198:45
+vicedirezione		7199:44
+vicedirezioni		7199:45
+viceministra		719a:44
+viceministre		719a:45
+viceministri		719a:26
+viceministro		719a:27
+vicenda	2661	719b:44
+vicende	35240	719b:45
+vicendevole		28eb:9
+vicendevoli		28eb:a
+vicendevolmente		2f73:28
+vicentina		28ec:2
+vicentine		28ec:4
+vicentini		28ec:3;719c:26
+vicentinissima		28ec:7
+vicentinissime		28ec:8
+vicentinissimi		28ec:6
+vicentinissimo		28ec:5
+vicentino		28ec:1;719c:27
+viceparroci		719d:26
+viceparroco		719d:27
+viceprefetti		719e:26
+viceprefetto		719e:27
+vicepremier		719f:49
+vicepresidenta		71a1:44
+vicepresidente	6366	71a0:27;71a1:45
+vicepresidentessa		71a0:44;71a2:44
+vicepresidentesse		71a0:45;71a2:45
+vicepresidenti		71a0:26
+vicepresidenziale		28ed:9
+vicepresidenziali		28ed:a
+vicepresidenzialissima		28ed:7
+vicepresidenzialissime		28ed:8
+vicepresidenzialissimi		28ed:6
+vicepresidenzialissimo		28ed:5
+vicepretore		71a3:27
+vicepretori		71a3:26
+viceprocuratore		71a4:27
+viceprocuratori		71a4:26
+viceprocuratrice		71a4:44
+viceprocuratrici		71a4:45
+vicequestore		71a5:27
+vicequestori		71a5:26
+viceregina		71a6:44
+viceregine		71a6:45
+viceré	45764	71a6:27;71a6:26
+vicesegretari		71a7:26
+vicesegretaria		71a7:44
+vicesegretarie		71a7:45
+vicesegretario		71a7:27
+vicesindaci		71a8:26
+vicesindaco	47012	71a8:27
+viceversa	17716	2f74:28
+vichinga		28ee:2;71a9:44
+vichinghe		28ee:4;71a9:45
+vichinghi	22882	28ee:3;71a9:26
+vichingo	25577	28ee:1;71a9:27
+vicina	2080	28ef:2;71aa:44
+vicinale		28f0:9
+vicinali		28f0:a
+vicinanza	21501	71ab:44
+vicinanze	8240	71ab:45
+vicinati		71ac:26
+vicinato	8663	71ac:27
+vicine	7724	28ef:4;71aa:45
+vicini	1460	28ef:3;71aa:26
+viciniana		28f1:2
+viciniane		28f1:4
+viciniani		28f1:3
+vicinianissima		28f1:7
+vicinianissime		28f1:8
+vicinianissimi		28f1:6
+vicinianissimo		28f1:5
+viciniano		28f1:1
+vicinissima		28ef:7
+vicinissime		28ef:8
+vicinissimi	41861	28ef:6
+vicinissimo	32612	28ef:5
+vicino	502	28ef:1;2f75:28;71aa:27
+vicissitudine		71ad:44
+vicissitudini		71ad:45
+vicoletti		71af:26
+vicoletto		71af:27
+vicoli	22266	71ae:26
+vicolo	4061	71ae:27
+vide	6279	8bd8:a2
+video	991	28f2:b;71b0:49;7c19:5c
+videoamatore		71b1:27
+videoamatori		71b1:26
+videoartista		71b2:27;71b2:44
+videoartiste		71b2:45
+videoartisti		71b2:26
+videoartistica		28f3:2
+videoartistiche		28f3:4
+videoartistici		28f3:3
+videoartistico		28f3:1
+videocamera	5110	71b3:44
+videocamere	11170	71b3:45
+videoclip		71b4:49
+videoconferenza	41392	71b5:44
+videoconferenze		71b5:45
+videoconsole		71b6:46
+videodischi		71b7:26
+videodisco		71b7:27
+videogiochi	10190	71b8:26
+videogioco	15940	71b8:27
+videoinstallazione		71b9:44
+videoinstallazioni		71b9:45
+videonastri		71ba:26
+videonastro		71ba:27
+videoregistratore	23864	71bb:27
+videoregistratori		71bb:26
+videoregistrazione		71bc:44
+videoregistrazioni		71bc:45
+videosorveglianza	34427	71bd:44
+videosorveglianze		71bd:45
+videoteca	44691	71be:44
+videoteche		71be:45
+videotelefoni		71bf:26
+videotelefono		71bf:27
+videoterminale		71c0:27
+videoterminali		71c0:26
+videotrasmessa		8c10:b6
+videotrasmesse		8c10:b5
+videotrasmessi		8c10:b7
+videotrasmesso		8c10:b8
+videotrasmetta		8c10:a7;8c10:c0;8c10:c2;8c10:c4
+videotrasmettan		8c10:a6;8c10:c3
+videotrasmettano		8c10:a6;8c10:c3
+videotrasmette		8c10:be
+videotrasmettemmo		8c10:9d
+videotrasmettendo		8c10:9c
+videotrasmetter		8c10:a8
+videotrasmetterai		8c10:99
+videotrasmetteran		8c10:9a
+videotrasmetteranno		8c10:9a
+videotrasmettere		8c10:a8
+videotrasmetterebbe		8c10:95
+videotrasmetterebber		8c10:94
+videotrasmetterebbero		8c10:94
+videotrasmetterei		8c10:91
+videotrasmetteremmo		8c10:90
+videotrasmetteremo		8c10:96
+videotrasmettereste		8c10:92
+videotrasmetteresti		8c10:93
+videotrasmetterete		8c10:98
+videotrasmetterà		8c10:9b
+videotrasmetterò		8c10:97
+videotrasmettesse		8c10:b4
+videotrasmettesser		8c10:b3
+videotrasmettessero		8c10:b3
+videotrasmettessi		8c10:b0;8c10:b2
+videotrasmettessimo		8c10:af
+videotrasmetteste		8c10:9f;8c10:b1
+videotrasmettesti		8c10:a0
+videotrasmettete		8c10:a4;8c10:bb
+videotrasmetteva		8c10:ae
+videotrasmettevamo		8c10:a9
+videotrasmettevan		8c10:ad
+videotrasmettevano		8c10:ad
+videotrasmettevate		8c10:ab
+videotrasmettevi		8c10:ac
+videotrasmettevo		8c10:aa
+videotrasmetti		8c10:a5;8c10:bc
+videotrasmettiamo		8c10:a3;8c10:b9;8c10:bf
+videotrasmettiate		8c10:c1
+videotrasmetto		8c10:ba
+videotrasmetton		8c10:bd
+videotrasmettono		8c10:bd
+videotrasmise		8c10:a2
+videotrasmiser		8c10:a1
+videotrasmisero		8c10:a1
+videotrasmisi		8c10:9e
+videotrasmissione		71c1:44
+videotrasmissioni		71c1:45
+vider		8bd8:a1
+videro	20725	8bd8:a1
+vidi	4832	8bd8:9e
+vidima		8c11:a5;8c11:be
+vidimai		8c11:9e
+vidimammo		8c11:9d
+vidiman		8c11:bd
+vidimando		8c11:9c
+vidimano		8c11:bd
+vidimar		8c11:a8
+vidimare		8c11:a8
+vidimaron		8c11:a1
+vidimarono		8c11:a1
+vidimasse		8c11:b4
+vidimasser		8c11:b3
+vidimassero		8c11:b3
+vidimassi		8c11:b0;8c11:b2
+vidimassimo		8c11:af
+vidimaste		8c11:9f;8c11:b1
+vidimasti		8c11:a0
+vidimata		8c11:b6
+vidimate		8c11:a4;8c11:b5;8c11:bb
+vidimati		8c11:b7
+vidimato		8c11:b8
+vidimava		8c11:ae
+vidimavamo		8c11:a9
+vidimavan		8c11:ad
+vidimavano		8c11:ad
+vidimavate		8c11:ab
+vidimavi		8c11:ac
+vidimavo		8c11:aa
+vidimerai		8c11:99
+vidimeran		8c11:9a
+vidimeranno		8c11:9a
+vidimerebbe		8c11:95
+vidimerebber		8c11:94
+vidimerebbero		8c11:94
+vidimerei		8c11:91
+vidimeremmo		8c11:90
+vidimeremo		8c11:96
+vidimereste		8c11:92
+vidimeresti		8c11:93
+vidimerete		8c11:98
+vidimerà		8c11:9b
+vidimerò		8c11:97
+vidimi		8c11:a7;8c11:bc;8c11:c0;8c11:c2;8c11:c4
+vidimiamo		8c11:a3;8c11:b9;8c11:bf
+vidimiate		8c11:c1
+vidimin		8c11:c3
+vidimino		8c11:a6;8c11:c3
+vidimo		8c11:ba
+vidimò		8c11:a2
+vie	6156	717c:45
+viene	451	8bd7:be
+vieni	247	8bd7:a5;8bd7:bc
+viennese		28f4:9;71c2:16
+viennesi		28f4:a;71c2:15
+vieppiù		2f76:28
+vieta	18602	8c12:a5;8c12:be
+vietai		8c12:9e
+vietammo		8c12:9d
+vietan		8c12:bd
+vietando		8c12:9c
+vietano		8c12:bd
+vietar		8c12:a8
+vietare	39066	8c12:a8
+vietaron		8c12:a1
+vietarono		8c12:a1
+vietasse		8c12:b4
+vietasser		8c12:b3
+vietassero		8c12:b3
+vietassi		8c12:b0;8c12:b2
+vietassimo		8c12:af
+vietaste		8c12:9f;8c12:b1
+vietasti		8c12:a0
+vietata	20977	28f5:2;8c12:b6
+vietate	34722	28f5:4;8c12:a4;8c12:b5;8c12:bb
+vietati	33440	28f5:3;8c12:b7
+vietatissima		28f5:7
+vietatissime		28f5:8
+vietatissimi		28f5:6
+vietatissimo		28f5:5
+vietato	5773	28f5:1;8c12:b8
+vietava		8c12:ae
+vietavamo		8c12:a9
+vietavan		8c12:ad
+vietavano		8c12:ad
+vietavate		8c12:ab
+vietavi		8c12:ac
+vietavo		8c12:aa
+vieterai		8c12:99
+vieteran		8c12:9a
+vieteranno		8c12:9a
+vieterebbe		8c12:95
+vieterebber		8c12:94
+vieterebbero		8c12:94
+vieterei		8c12:91
+vieteremmo		8c12:90
+vieteremo		8c12:96
+vietereste		8c12:92
+vieteresti		8c12:93
+vieterete		8c12:98
+vieterà		8c12:9b
+vieterò		8c12:97
+vieti		8c12:a7;8c12:bc;8c12:c0;8c12:c2;8c12:c4
+vietiamo		8c12:a3;8c12:b9;8c12:bf
+vietiate		8c12:c1
+vietin		8c12:c3
+vietino		8c12:a6;8c12:c3
+vietnamita	21102	28f6:1;28f6:2;71c3:27;71c3:44
+vietnamite		28f6:4;71c3:45
+vietnamiti	27856	28f6:3;71c3:26
+vieto		8c12:ba
+vietò		8c12:a2
+vige	41882	8c13:be
+vigente		28f7:9
+vigenti		28f7:a
+vigentissima		28f7:7
+vigentissime		28f7:8
+vigentissimi		28f7:6
+vigentissimo		28f7:5
+vigenza		71c4:44
+vigenze		71c4:45
+viger		8c13:a8
+vigeran		8c13:9a
+vigeranno		8c13:9a
+vigere		8c13:a8
+vigerà		8c13:9b
+vigesse		8c13:c4
+vigessero		8c13:c3
+vigevanese		28f8:9
+vigevanesi		28f8:a
+vigila		8c14:a5;8c14:be
+vigilai		8c14:9e
+vigilammo		8c14:9d
+vigilan		8c14:bd
+vigilando		8c14:9c
+vigilano		8c14:bd
+vigilante	15190	28fa:9;71c6:27
+vigilanti	31030	28fa:a;71c6:26
+vigilantissima		28fa:7
+vigilantissime		28fa:8
+vigilantissimi		28fa:6
+vigilantissimo		28fa:5
+vigilanza	14128	71c7:44
+vigilanze		71c7:45
+vigilar		8c14:a8
+vigilare	38384	8c14:a8
+vigilaron		8c14:a1
+vigilarono		8c14:a1
+vigilasse		8c14:b4
+vigilasser		8c14:b3
+vigilassero		8c14:b3
+vigilassi		8c14:b0;8c14:b2
+vigilassimo		8c14:af
+vigilaste		8c14:9f;8c14:b1
+vigilasti		8c14:a0
+vigilata	7229	28fb:2;71c8:44;8c14:b6
+vigilate		28fb:4;71c8:45;8c14:a4;8c14:b5;8c14:bb
+vigilati		28fb:3;71c8:26;8c14:b7
+vigilatissima		28fb:7
+vigilatissime		28fb:8
+vigilatissimi		28fb:6
+vigilatissimo		28fb:5
+vigilato		28fb:1;71c8:27;8c14:b8
+vigilava		8c14:ae
+vigilavamo		8c14:a9
+vigilavan		8c14:ad
+vigilavano		8c14:ad
+vigilavate		8c14:ab
+vigilavi		8c14:ac
+vigilavo		8c14:aa
+vigile	11371	28f9:9;71c5:27
+vigilerai		8c14:99
+vigileran		8c14:9a
+vigileranno		8c14:9a
+vigilerebbe		8c14:95
+vigilerebber		8c14:94
+vigilerebbero		8c14:94
+vigilerei		8c14:91
+vigileremmo		8c14:90
+vigileremo		8c14:96
+vigilereste		8c14:92
+vigileresti		8c14:93
+vigilerete		8c14:98
+vigilerà		8c14:9b
+vigilerò		8c14:97
+vigili	8666	28f9:a;71c5:26;8c14:a7;8c14:bc;8c14:c0;8c14:c2;8c14:c4
+vigilia	7499	71c9:44
+vigiliamo		8c14:a3;8c14:b9;8c14:bf
+vigiliate		8c14:c1
+vigilie		71c9:45
+vigilin		8c14:c3
+vigilino		8c14:a6;8c14:c3
+vigilissima		28f9:7
+vigilissime		28f9:8
+vigilissimi		28f9:6
+vigilissimo		28f9:5
+vigilo		8c14:ba
+vigilò		8c14:a2
+vigliacca	28946	28fc:2
+vigliaccamente		2f77:28
+vigliacche		28fc:4
+vigliacchi	16211	28fc:3
+vigliacco	7602	28fc:1
+vigna	34503	71ca:44
+vignaioli		71cb:26
+vignaiolo		71cb:27
+vigne		71ca:45
+vigneti	46618	71cc:26
+vigneto	25407	71cc:27
+vignetta		71cd:44
+vignette		71cd:45
+vignettista		71ce:27;71ce:44
+vignettiste		71ce:45
+vignettisti		71ce:26
+vigon		8c13:bd
+vigono		8c13:bd
+vigore	15982	71cf:27
+vigori		71cf:26
+vigorosa		28fd:2
+vigorosamente		2f78:28
+vigorose		28fd:4
+vigorosi		28fd:3
+vigorosissima		28fd:7
+vigorosissime		28fd:8
+vigorosissimi		28fd:6
+vigorosissimo		28fd:5
+vigoroso	34190	28fd:1
+viguta		8c13:b6
+vigute		8c13:b5
+viguti		8c13:b7
+viguto		8c13:b8
+vih		71d0:47
+vii	40824	7b23:4d
+viii	35626	7b24:4d
+viking	41992	71d2:49
+vikinga		28fe:2;71d1:44
+vikinghe		28fe:4;71d1:45
+vikinghi		28fe:3;71d1:26
+vikingo		28fe:1;71d1:27
+vile	12793	28ff:9
+vili	31110	28ff:a
+vilipendi		71d3:26
+vilipendio		71d3:27
+vilissima		28ff:7
+vilissime		28ff:8
+vilissimi		28ff:6
+vilissimo		28ff:5
+villa	4067	71d4:44
+villaggi	11978	71d5:26
+villaggio	1885	71d5:27
+villana		2900:2;71d6:44
+villane		2900:4;71d6:45
+villani		2900:3;71d6:26
+villanissima		2900:7
+villanissime		2900:8
+villanissimi		2900:6
+villanissimo		2900:5
+villano	26052	2900:1;71d6:27
+ville	24323	71d4:45
+villeggerai		8c15:99
+villeggeran		8c15:9a
+villeggeranno		8c15:9a
+villeggerebbe		8c15:95
+villeggerebber		8c15:94
+villeggerebbero		8c15:94
+villeggerei		8c15:91
+villeggeremmo		8c15:90
+villeggeremo		8c15:96
+villeggereste		8c15:92
+villeggeresti		8c15:93
+villeggerete		8c15:98
+villeggerà		8c15:9b
+villeggerò		8c15:97
+villeggi		8c15:a7;8c15:bc;8c15:c0;8c15:c2;8c15:c4
+villeggia		8c15:a5;8c15:be
+villeggiai		8c15:9e
+villeggiammo		8c15:9d
+villeggiamo		8c15:a3;8c15:b9;8c15:bf
+villeggian		8c15:bd
+villeggiando		8c15:9c
+villeggiano		8c15:bd
+villeggiante		71d7:16
+villeggianti		71d7:15
+villeggiar		8c15:a8
+villeggiare		8c15:a8
+villeggiaron		8c15:a1
+villeggiarono		8c15:a1
+villeggiasse		8c15:b4
+villeggiasser		8c15:b3
+villeggiassero		8c15:b3
+villeggiassi		8c15:b0;8c15:b2
+villeggiassimo		8c15:af
+villeggiaste		8c15:9f;8c15:b1
+villeggiasti		8c15:a0
+villeggiata		8c15:b6
+villeggiate		8c15:a4;8c15:b5;8c15:bb;8c15:c1
+villeggiati		8c15:b7
+villeggiato		8c15:b8
+villeggiatura	40680	71d8:44
+villeggiature		71d8:45
+villeggiava		8c15:ae
+villeggiavamo		8c15:a9
+villeggiavan		8c15:ad
+villeggiavano		8c15:ad
+villeggiavate		8c15:ab
+villeggiavi		8c15:ac
+villeggiavo		8c15:aa
+villeggin		8c15:a6;8c15:c3
+villeggino		8c15:a6;8c15:c3
+villeggio		8c15:ba
+villeggiò		8c15:a2
+villetta	33732	71d9:44
+villette	33584	71d9:45
+villica		2901:2
+villiche		2901:4
+villici		2901:3
+villicissima		2901:7
+villicissime		2901:8
+villicissimi		2901:6
+villicissimo		2901:5
+villico		2901:1
+villini		71da:26
+villino	44504	71da:27
+villone		71db:27
+villoni		71db:26
+villosa		2902:2
+villose		2902:4
+villosi		2902:3
+villosissima		2902:7
+villosissime		2902:8
+villosissimi		2902:6
+villosissimo		2902:5
+villoso		2902:1
+viltà		71dc:46
+viluppi		71dd:26
+viluppo		71dd:27
+vimine		8e9f:27
+vimini	42265	8e9f:26
+vinca	11252	8c16:a7;8c16:c0;8c16:c2;8c16:c4
+vincan		8c16:a6;8c16:c3
+vincano	42640	8c16:a6;8c16:c3
+vince	1936	8c16:be
+vincemmo		8c16:9d
+vincendo	10811	8c16:9c
+vincente	7991	2903:9;71df:16
+vincenti	19472	2903:a;71df:15
+vincentissima		2903:7
+vincentissime		2903:8
+vincentissimi		2903:6
+vincentissimo		2903:5
+vincer		8c16:a8
+vincerai	13834	8c16:99
+vinceran		8c16:9a
+vinceranno	25702	8c16:9a
+vincere	1371	8c16:a8
+vincerebbe	34294	8c16:95
+vincerebber		8c16:94
+vincerebbero		8c16:94
+vincerei	49085	8c16:91
+vinceremmo		8c16:90
+vinceremo	9659	8c16:96
+vincereste		8c16:92
+vinceresti		8c16:93
+vincerete	32945	8c16:98
+vincerà	12887	8c16:9b
+vincerò	19004	8c16:97
+vincesse	32246	8c16:b4
+vincesser		8c16:b3
+vincessero		8c16:b3
+vincessi	37437	8c16:b0;8c16:b2
+vincessimo		8c16:af
+vinceste		8c16:9f;8c16:b1
+vincesti		8c16:a0
+vincete	32493	8c16:a4;8c16:bb
+vinceva	40163	8c16:ae
+vincevamo		8c16:a9
+vincevan		8c16:ad
+vincevano		8c16:ad
+vincevate		8c16:ab
+vincevi		8c16:ac
+vincevo		8c16:aa
+vinchi		8ea0:26
+vinci	6116	8c16:a5;8c16:bc
+vinciamo	10946	8c16:a3;8c16:b9;8c16:bf
+vinciate		8c16:c1
+vincitore	4401	2904:1;71e0:27
+vincitori	10454	2904:3;71e0:26
+vincitrice	14948	2904:2;71e0:44
+vincitrici		2904:4;71e0:45
+vinco	8536	8c16:ba;8ea0:27
+vincola		8c17:a5;8c17:be
+vincolai		8c17:9e
+vincolammo		8c17:9d
+vincolan		8c17:bd
+vincolando		8c17:9c
+vincolano		8c17:bd
+vincolante	26987	2905:9
+vincolanti		2905:a
+vincolantissima		2905:7
+vincolantissime		2905:8
+vincolantissimi		2905:6
+vincolantissimo		2905:5
+vincolar		8c17:a8
+vincolare		2906:9;8c17:a8
+vincolari		2906:a
+vincolarissima		2906:7
+vincolarissime		2906:8
+vincolarissimi		2906:6
+vincolarissimo		2906:5
+vincolaron		8c17:a1
+vincolarono		8c17:a1
+vincolasse		8c17:b4
+vincolasser		8c17:b3
+vincolassero		8c17:b3
+vincolassi		8c17:b0;8c17:b2
+vincolassimo		8c17:af
+vincolaste		8c17:9f;8c17:b1
+vincolasti		8c17:a0
+vincolata		2907:2;8c17:b6
+vincolate		2907:4;8c17:a4;8c17:b5;8c17:bb
+vincolati	47234	2907:3;8c17:b7
+vincolatissima		2907:7
+vincolatissime		2907:8
+vincolatissimi		2907:6
+vincolatissimo		2907:5
+vincolato	36044	2907:1;8c17:b8
+vincolava		8c17:ae
+vincolavamo		8c17:a9
+vincolavan		8c17:ad
+vincolavano		8c17:ad
+vincolavate		8c17:ab
+vincolavi		8c17:ac
+vincolavo		8c17:aa
+vincolerai		8c17:99
+vincoleran		8c17:9a
+vincoleranno		8c17:9a
+vincolerebbe		8c17:95
+vincolerebber		8c17:94
+vincolerebbero		8c17:94
+vincolerei		8c17:91
+vincoleremmo		8c17:90
+vincoleremo		8c17:96
+vincolereste		8c17:92
+vincoleresti		8c17:93
+vincolerete		8c17:98
+vincolerà		8c17:9b
+vincolerò		8c17:97
+vincoli	30335	71e1:26;8c17:a7;8c17:bc;8c17:c0;8c17:c2;8c17:c4
+vincoliamo		8c17:a3;8c17:b9;8c17:bf
+vincoliate		8c17:c1
+vincolin		8c17:c3
+vincolino		8c17:a6;8c17:c3
+vincolistica		2908:2
+vincolistiche		2908:4
+vincolistici		2908:3
+vincolistico		2908:1
+vincolo	18123	71e1:27;8c17:ba
+vincolò		8c17:a2
+vincon		8c16:bd
+vincono	10158	8c16:bd
+vini	12188	71de:26
+vinicola	49989	2909:2
+vinicole		2909:4
+vinicoli		2909:3
+vinicolissima		2909:7
+vinicolissime		2909:8
+vinicolissimi		2909:6
+vinicolissimo		2909:5
+vinicolo		2909:1
+vinifica		8c18:a5;8c18:be
+vinificai		8c18:9e
+vinificammo		8c18:9d
+vinifican		8c18:bd
+vinificando		8c18:9c
+vinificano		8c18:bd
+vinificar		8c18:a8
+vinificare		8c18:a8
+vinificaron		8c18:a1
+vinificarono		8c18:a1
+vinificasse		8c18:b4
+vinificasser		8c18:b3
+vinificassero		8c18:b3
+vinificassi		8c18:b0;8c18:b2
+vinificassimo		8c18:af
+vinificaste		8c18:9f;8c18:b1
+vinificasti		8c18:a0
+vinificata		8c18:b6
+vinificate		8c18:a4;8c18:b5;8c18:bb
+vinificati		8c18:b7
+vinificato		8c18:b8
+vinificatore		71e2:27
+vinificatori		71e2:26
+vinificatrice		71e2:44
+vinificatrici		71e2:45
+vinificava		8c18:ae
+vinificavamo		8c18:a9
+vinificavan		8c18:ad
+vinificavano		8c18:ad
+vinificavate		8c18:ab
+vinificavi		8c18:ac
+vinificavo		8c18:aa
+vinificazione		71e3:44
+vinificazioni		71e3:45
+vinificherai		8c18:99
+vinificheran		8c18:9a
+vinificheranno		8c18:9a
+vinificherebbe		8c18:95
+vinificherebber		8c18:94
+vinificherebbero		8c18:94
+vinificherei		8c18:91
+vinificheremmo		8c18:90
+vinificheremo		8c18:96
+vinifichereste		8c18:92
+vinificheresti		8c18:93
+vinificherete		8c18:98
+vinificherà		8c18:9b
+vinificherò		8c18:97
+vinifichi		8c18:a7;8c18:bc;8c18:c0;8c18:c2;8c18:c4
+vinifichiamo		8c18:a3;8c18:b9;8c18:bf
+vinifichiate		8c18:c1
+vinifichin		8c18:a6;8c18:c3
+vinifichino		8c18:a6;8c18:c3
+vinifico		8c18:ba
+vinificò		8c18:a2
+vinile	29645	71e4:27
+vinili		71e4:26
+vino	1294	71de:27
+vinse	17230	8c16:a2
+vinser		8c16:a1
+vinsero		8c16:a1
+vinsi	42698	8c16:9e
+vinta	10010	290a:2;8c16:b6
+vinte	37523	290a:4;8c16:b5
+vinti	21422	290a:3;8c16:b7
+vintissima		290a:7
+vintissime		290a:8
+vintissimi		290a:6
+vintissimo		290a:5
+vinto	1063	290a:1;8c16:b8
+viola	5342	290b:b;71e5:44;71e5:49;8c19:a5;8c19:be
+violacea		290c:2
+violacee		290c:4
+violacei		290c:3
+violaceissima		290c:7
+violaceissime		290c:8
+violaceissimi		290c:6
+violaceissimo		290c:5
+violaceo		290c:1
+violai		8c19:9e
+violammo		8c19:9d
+violan		8c19:bd
+violando	16932	8c19:9c
+violano		8c19:bd
+violar		8c19:a8
+violare	12513	8c19:a8
+violaron		8c19:a1
+violarono		8c19:a1
+violasse		8c19:b4
+violasser		8c19:b3
+violassero		8c19:b3
+violassi		8c19:b0;8c19:b2
+violassimo		8c19:af
+violaste		8c19:9f;8c19:b1
+violasti		8c19:a0
+violata	27630	8c19:b6
+violate	49921	8c19:a4;8c19:b5;8c19:bb
+violati	48604	8c19:b7
+violato	7279	8c19:b8
+violatore		71e6:27
+violatori		71e6:26
+violatrice		71e6:44
+violatrici		71e6:45
+violava		8c19:ae
+violavamo		8c19:a9
+violavan		8c19:ad
+violavano		8c19:ad
+violavate		8c19:ab
+violavi		8c19:ac
+violavo		8c19:aa
+violazione	4731	71e7:44
+violazioni	19126	71e7:45
+viole	43576	71e5:45
+violenta	7374	290d:2;8c1a:a5;8c1a:be
+violentai		8c1a:9e
+violentammo		8c1a:9d
+violentan		8c1a:bd
+violentando		8c1a:9c
+violentano		8c1a:bd
+violentar		8c1a:a8
+violentare	26737	8c1a:a8
+violentaron		8c1a:a1
+violentarono		8c1a:a1
+violentasse		8c1a:b4
+violentasser		8c1a:b3
+violentassero		8c1a:b3
+violentassi		8c1a:b0;8c1a:b2
+violentassimo		8c1a:af
+violentaste		8c1a:9f;8c1a:b1
+violentasti		8c1a:a0
+violentata	9029	8c1a:b6
+violentate	42499	8c1a:a4;8c1a:b5;8c1a:bb
+violentati		8c1a:b7
+violentato	13798	8c1a:b8
+violentatore		71e8:27
+violentatori		71e8:26
+violentatrice		71e8:44
+violentatrici		71e8:45
+violentava		8c1a:ae
+violentavamo		8c1a:a9
+violentavan		8c1a:ad
+violentavano		8c1a:ad
+violentavate		8c1a:ab
+violentavi		8c1a:ac
+violentavo		8c1a:aa
+violente	16089	290d:4;290e:9
+violentemente	20784	2f79:28
+violenterai		8c1a:99
+violenteran		8c1a:9a
+violenteranno		8c1a:9a
+violenterebbe		8c1a:95
+violenterebber		8c1a:94
+violenterebbero		8c1a:94
+violenterei		8c1a:91
+violenteremmo		8c1a:90
+violenteremo		8c1a:96
+violentereste		8c1a:92
+violenteresti		8c1a:93
+violenterete		8c1a:98
+violenterà		8c1a:9b
+violenterò		8c1a:97
+violenti	7897	290d:3;290e:a;8c1a:a7;8c1a:bc;8c1a:c0;8c1a:c2;8c1a:c4
+violentiamo		8c1a:a3;8c1a:b9;8c1a:bf
+violentiate		8c1a:c1
+violentin		8c1a:c3
+violentino		8c1a:a6;8c1a:c3
+violentissima		290d:7
+violentissime		290d:8
+violentissimi		290d:6
+violentissimo		290d:5
+violento	4215	290d:1;8c1a:ba
+violentò		8c1a:a2
+violenza	2184	71e9:44
+violenze	17534	71e9:45
+violerai		8c19:99
+violeran		8c19:9a
+violeranno		8c19:9a
+violerebbe		8c19:95
+violerebber		8c19:94
+violerebbero		8c19:94
+violerei		8c19:91
+violeremmo		8c19:90
+violeremo		8c19:96
+violereste		8c19:92
+violeresti		8c19:93
+violerete		8c19:98
+violerà		8c19:9b
+violerò		8c19:97
+violetta	38619	290f:2;71ea:44
+violette	25785	290f:4;71ea:45
+violetti		290f:3
+violettissima		290f:7
+violettissime		290f:8
+violettissimi		290f:6
+violettissimo		290f:5
+violetto		290f:1
+violi	45181	8c19:a7;8c19:bc;8c19:c0;8c19:c2;8c19:c4
+violiamo		8c19:a3;8c19:b9;8c19:bf
+violiate		8c19:c1
+violin		8c19:c3
+violini	34750	71eb:26
+violinista	23142	71ec:27;71ec:44
+violiniste		71ec:45
+violinisti		71ec:26
+violinistica		2910:2
+violinistiche		2910:4
+violinistici		2910:3
+violinistico		2910:1
+violino	8493	71eb:27;8c19:a6;8c19:c3
+violista		71ed:27;71ed:44
+violiste		71ed:45
+violisti		71ed:26
+violo		8c19:ba
+violoncelli		71ee:26
+violoncellista		71ef:27;71ef:44
+violoncelliste		71ef:45
+violoncellisti		71ef:26
+violoncello	18662	71ee:27
+violò		8c19:a2
+viottoli		71f0:26
+viottolo		71f0:27
+vipera	17646	71f1:44
+vipere	33353	71f1:45
+viperina		2911:2
+viperine		2911:4
+viperini		2911:3
+viperinissima		2911:7
+viperinissime		2911:8
+viperinissimi		2911:6
+viperinissimo		2911:5
+viperino		2911:1
+vira	33958	8c1b:a5;8c1b:be
+virago		71f2:46
+virai		8c1b:9e
+virale	13730	2912:9
+virali	43337	2912:a
+viralissima		2912:7
+viralissime		2912:8
+viralissimi		2912:6
+viralissimo		2912:5
+virammo		8c1b:9d
+viran		8c1b:bd
+virando		8c1b:9c
+virano		8c1b:bd
+virar		8c1b:a8
+virare	28182	8c1b:a8
+viraron		8c1b:a1
+virarono		8c1b:a1
+virasse		8c1b:b4
+virasser		8c1b:b3
+virassero		8c1b:b3
+virassi		8c1b:b0;8c1b:b2
+virassimo		8c1b:af
+viraste		8c1b:9f;8c1b:b1
+virasti		8c1b:a0
+virata	41877	8c1b:b6
+virate	48801	8c1b:a4;8c1b:b5;8c1b:bb
+virati		8c1b:b7
+virato		8c1b:b8
+virava		8c1b:ae
+viravamo		8c1b:a9
+viravan		8c1b:ad
+viravano		8c1b:ad
+viravate		8c1b:ab
+viravi		8c1b:ac
+viravo		8c1b:aa
+virerai		8c1b:99
+vireran		8c1b:9a
+vireranno		8c1b:9a
+virerebbe		8c1b:95
+virerebber		8c1b:94
+virerebbero		8c1b:94
+virerei		8c1b:91
+vireremmo		8c1b:90
+vireremo		8c1b:96
+virereste		8c1b:92
+vireresti		8c1b:93
+virerete		8c1b:98
+virerà		8c1b:9b
+virerò		8c1b:97
+virginale		2913:9
+virginali		2913:a
+virginalissima		2913:7
+virginalissime		2913:8
+virginalissimi		2913:6
+virginalissimo		2913:5
+virgola	15686	71f3:44
+virgole		71f3:45
+virgoletta		71f4:44
+virgolettati		71f5:26
+virgolettato		71f5:27
+virgolette	22707	71f4:45;71f6:45
+virgulti		71f7:26
+virgulto		71f7:27
+viri		8c1b:a7;8c1b:bc;8c1b:c0;8c1b:c2;8c1b:c4
+viriamo		8c1b:a3;8c1b:b9;8c1b:bf
+viriate		8c1b:c1
+virile	14337	2914:9
+virili	42990	2914:a
+virilissima		2914:7
+virilissime		2914:8
+virilissimi		2914:6
+virilissimo		2914:5
+virilità	29360	71f8:46
+virilizza		8c1c:a5;8c1c:be
+virilizzai		8c1c:9e
+virilizzammo		8c1c:9d
+virilizzan		8c1c:bd
+virilizzando		8c1c:9c
+virilizzano		8c1c:bd
+virilizzar		8c1c:a8
+virilizzare		8c1c:a8
+virilizzaron		8c1c:a1
+virilizzarono		8c1c:a1
+virilizzasse		8c1c:b4
+virilizzasser		8c1c:b3
+virilizzassero		8c1c:b3
+virilizzassi		8c1c:b0;8c1c:b2
+virilizzassimo		8c1c:af
+virilizzaste		8c1c:9f;8c1c:b1
+virilizzasti		8c1c:a0
+virilizzata		8c1c:b6
+virilizzate		8c1c:a4;8c1c:b5;8c1c:bb
+virilizzati		8c1c:b7
+virilizzato		8c1c:b8
+virilizzava		8c1c:ae
+virilizzavamo		8c1c:a9
+virilizzavan		8c1c:ad
+virilizzavano		8c1c:ad
+virilizzavate		8c1c:ab
+virilizzavi		8c1c:ac
+virilizzavo		8c1c:aa
+virilizzerai		8c1c:99
+virilizzeran		8c1c:9a
+virilizzeranno		8c1c:9a
+virilizzerebbe		8c1c:95
+virilizzerebber		8c1c:94
+virilizzerebbero		8c1c:94
+virilizzerei		8c1c:91
+virilizzeremmo		8c1c:90
+virilizzeremo		8c1c:96
+virilizzereste		8c1c:92
+virilizzeresti		8c1c:93
+virilizzerete		8c1c:98
+virilizzerà		8c1c:9b
+virilizzerò		8c1c:97
+virilizzi		8c1c:a7;8c1c:bc;8c1c:c0;8c1c:c2;8c1c:c4
+virilizziamo		8c1c:a3;8c1c:b9;8c1c:bf
+virilizziate		8c1c:c1
+virilizzin		8c1c:c3
+virilizzino		8c1c:a6;8c1c:c3
+virilizzo		8c1c:ba
+virilizzò		8c1c:a2
+virin		8c1b:c3
+virino		8c1b:a6;8c1b:c3
+viro		8c1b:ba
+virologa		71f9:44
+virologhe		71f9:45
+virologhi		71f9:26
+virologi		71f9:26
+virologia		71fa:44
+virologica		2915:2
+virologiche		2915:4
+virologici		2915:3
+virologico		2915:1
+virologie		71fa:45
+virologo		71f9:27
+virtuale	12680	2916:9
+virtuali	35407	2916:a
+virtualissima		2916:7
+virtualissime		2916:8
+virtualissimi		2916:6
+virtualissimo		2916:5
+virtualità		71fb:46
+virtualmente	25394	2f7a:28
+virtuosa	31215	2917:2;71fc:44
+virtuose		2917:4;71fc:45
+virtuosi		2917:3;71fc:26
+virtuosismi		71fd:26
+virtuosismo		71fd:27
+virtuosissima		2917:7
+virtuosissime		2917:8
+virtuosissimi		2917:6
+virtuosissimo		2917:5
+virtuoso	25200	2917:1;71fc:27
+virtù	10728	71fe:46
+virulenta		2918:2
+virulente		2918:4;2919:9
+virulenti		2918:3;2919:a
+virulentissima		2918:7
+virulentissime		2918:8
+virulentissimi		2918:6
+virulentissimo		2918:5
+virulento		2918:1
+virulenza		8e67:46
+virus	2471	71ff:49
+virò		8c1b:a2
+viscerale	45514	291a:9
+viscerali		291a:a
+visceralissima		291a:7
+visceralissime		291a:8
+visceralissimi		291a:6
+visceralissimo		291a:5
+viscere	15658	7201:27
+visceri		7201:26
+vischi		7202:26
+vischio	27308	7202:27
+vischiosa		291b:2
+vischiose		291b:4
+vischiosi		291b:3
+vischiosissima		291b:7
+vischiosissime		291b:8
+vischiosissimi		291b:6
+vischiosissimo		291b:5
+vischiosità		7203:46
+vischioso		291b:1
+viscida	30922	291c:2
+viscide		291c:4
+viscidi	36212	291c:3
+viscidissima		291c:7
+viscidissime		291c:8
+viscidissimi		291c:6
+viscidissimo		291c:5
+viscido	10682	291c:1
+visconte	37023	7204:27
+viscontea		291d:2;7205:44
+viscontee		291d:4;7205:45
+viscontei		291d:3
+visconteissima		291d:7
+visconteissime		291d:8
+visconteissimi		291d:6
+visconteissimo		291d:5
+visconteo		291d:1
+viscontessa		7204:44
+viscontesse		7204:45
+visconti		7204:26
+viscontiana		291e:2
+viscontiane		291e:4
+viscontiani		291e:3
+viscontianissima		291e:7
+viscontianissime		291e:8
+viscontianissimi		291e:6
+viscontianissimo		291e:5
+viscontiano		291e:1
+viscosa		291f:2
+viscose		291f:4
+viscosi		291f:3
+viscosissima		291f:7
+viscosissime		291f:8
+viscosissimi		291f:6
+viscosissimo		291f:5
+viscosità		7206:46
+viscoso		291f:1
+visentiniana		2920:2
+visentiniane		2920:4
+visentiniani		2920:3
+visentinianissima		2920:7
+visentinianissime		2920:8
+visentinianissimi		2920:6
+visentinianissimo		2920:5
+visentiniano		2920:1
+visetti		7207:26
+visetto		7207:27
+visi	24269	7200:26
+visibile	11176	2921:9
+visibili	17935	2921:a
+visibilissima		2921:7
+visibilissime		2921:8
+visibilissimi		2921:6
+visibilissimo		2921:5
+visibilità	26865	7208:46
+visibilmente		2f7b:28
+visigota		2922:2;7209:44
+visigote		2922:4;7209:45
+visigoti		2922:3;7209:26
+visigotica		2923:2
+visigotiche		2923:4
+visigotici		2923:3
+visigoticissima		2923:7
+visigoticissime		2923:8
+visigoticissimi		2923:6
+visigoticissimo		2923:5
+visigotico		2923:1
+visigoto		2922:1;7209:27
+visini		720a:26
+visino	31140	720a:27
+visiona		8c1d:a5;8c1d:be
+visionai		8c1d:9e
+visionammo		8c1d:9d
+visionan		8c1d:bd
+visionando		8c1d:9c
+visionano		8c1d:bd
+visionar		8c1d:a8
+visionare	35762	8c1d:a8
+visionari	49731	2924:3;720c:26
+visionaria		2924:2
+visionarie		2924:4
+visionario	25758	2924:1;720c:27
+visionaron		8c1d:a1
+visionarono		8c1d:a1
+visionasse		8c1d:b4
+visionasser		8c1d:b3
+visionassero		8c1d:b3
+visionassi		8c1d:b0;8c1d:b2
+visionassimo		8c1d:af
+visionaste		8c1d:9f;8c1d:b1
+visionasti		8c1d:a0
+visionata		8c1d:b6
+visionate		8c1d:a4;8c1d:b5;8c1d:bb
+visionati		8c1d:b7
+visionato	49312	8c1d:b8
+visionava		8c1d:ae
+visionavamo		8c1d:a9
+visionavan		8c1d:ad
+visionavano		8c1d:ad
+visionavate		8c1d:ab
+visionavi		8c1d:ac
+visionavo		8c1d:aa
+visione	2952	720b:44
+visionerai		8c1d:99
+visioneran		8c1d:9a
+visioneranno		8c1d:9a
+visionerebbe		8c1d:95
+visionerebber		8c1d:94
+visionerebbero		8c1d:94
+visionerei		8c1d:91
+visioneremmo		8c1d:90
+visioneremo		8c1d:96
+visionereste		8c1d:92
+visioneresti		8c1d:93
+visionerete		8c1d:98
+visionerà		8c1d:9b
+visionerò		8c1d:97
+visioni	7161	720b:45;8c1d:a7;8c1d:bc;8c1d:c0;8c1d:c2;8c1d:c4
+visioniamo		8c1d:a3;8c1d:b9;8c1d:bf
+visioniate		8c1d:c1
+visionin		8c1d:c3
+visionino		8c1d:a6;8c1d:c3
+visiono		8c1d:ba
+visionò		8c1d:a2
+visir	47014	720d:49
+visita	1208	720e:44;8c1e:a5;8c1e:be
+visita-lampo		720f:46
+visitabile		2925:9
+visitabili		2925:a
+visitabilissima		2925:7
+visitabilissime		2925:8
+visitabilissimi		2925:6
+visitabilissimo		2925:5
+visitai		8c1e:9e
+visitammo		8c1e:9d
+visitan		8c1e:bd
+visitando	27389	8c1e:9c
+visitano	49787	8c1e:bd
+visitar		8c1e:a8
+visitare	4706	8c1e:a8
+visitaron		8c1e:a1
+visitarono		8c1e:a1
+visitasse		8c1e:b4
+visitasser		8c1e:b3
+visitassero		8c1e:b3
+visitassi		8c1e:b0;8c1e:b2
+visitassimo		8c1e:af
+visitaste		8c1e:9f;8c1e:b1
+visitasti		8c1e:a0
+visitata	28021	8c1e:b6
+visitate	38863	8c1e:a4;8c1e:b5;8c1e:bb
+visitati		8c1e:b7
+visitato	9611	8c1e:b8
+visitatore	14562	7210:27
+visitatori	7896	7210:26
+visitatrice		7210:44
+visitatrici		7210:45
+visitava		8c1e:ae
+visitavamo		8c1e:a9
+visitavan		8c1e:ad
+visitavano		8c1e:ad
+visitavate		8c1e:ab
+visitavi		8c1e:ac
+visitavo		8c1e:aa
+visitazione		7211:44
+visitazioni		7211:45
+visite	3548	720e:45
+visiterai		8c1e:99
+visiteran		8c1e:9a
+visiteranno		8c1e:9a
+visiterebbe		8c1e:95
+visiterebber		8c1e:94
+visiterebbero		8c1e:94
+visiterei		8c1e:91
+visiteremmo		8c1e:90
+visiteremo		8c1e:96
+visitereste		8c1e:92
+visiteresti		8c1e:93
+visiterete		8c1e:98
+visiterà		8c1e:9b
+visiterò		8c1e:97
+visiti	36410	8c1e:a7;8c1e:bc;8c1e:c0;8c1e:c2;8c1e:c4
+visitiamo		8c1e:a3;8c1e:b9;8c1e:bf
+visitiate		8c1e:c1
+visitin		8c1e:c3
+visitino		8c1e:a6;8c1e:c3
+visito	36143	8c1e:ba
+visitò		8c1e:a2
+visiva	20615	2926:2
+visivamente		2f7c:28
+visive	47680	2926:4
+visivi	30854	2926:3
+visivissima		2926:7
+visivissime		2926:8
+visivissimi		2926:6
+visivissimo		2926:5
+visivo	9502	2926:1
+viso	2028	7200:27
+visone	27751	7212:27
+visoni		7212:26
+visore	25159	7213:27
+visori		7213:26
+vispa		2927:2
+vispe		2927:4
+vispi		2927:3
+vispissima		2927:7
+vispissime		2927:8
+vispissimi		2927:6
+vispissimo		2927:5
+vispo		2927:1
+visse	21751	8c0d:a2
+visser		8c0d:a1
+vissero	21249	8c0d:a1
+vissi		8c0d:9e
+vissuta	14261	2928:2;8c0d:b6
+vissute	41742	2928:4;8c0d:b5
+vissuti	30479	2928:3;7214:26;8c0d:b7
+vissutissima		2928:7
+vissutissime		2928:8
+vissutissimi		2928:6
+vissutissimo		2928:5
+vissuto	1961	2928:1;7214:27;8c0d:b8
+vista	542	2929:2;7215:44;8bd8:b6;8c1f:a5;8c1f:be
+vistai		8c1f:9e
+vistammo		8c1f:9d
+vistan		8c1f:bd
+vistando		8c1f:9c
+vistano		8c1f:bd
+vistar		8c1f:a8
+vistare		8c1f:a8
+vistaron		8c1f:a1
+vistarono		8c1f:a1
+vistasse		8c1f:b4
+vistasser		8c1f:b3
+vistassero		8c1f:b3
+vistassi		8c1f:b0;8c1f:b2
+vistassimo		8c1f:af
+vistaste		8c1f:9f;8c1f:b1
+vistasti		8c1f:a0
+vistata		8c1f:b6
+vistate		8c1f:a4;8c1f:b5;8c1f:bb
+vistati		8c1f:b7
+vistato		8c1f:b8
+vistava		8c1f:ae
+vistavamo		8c1f:a9
+vistavan		8c1f:ad
+vistavano		8c1f:ad
+vistavate		8c1f:ab
+vistavi		8c1f:ac
+vistavo		8c1f:aa
+viste	4335	2929:4;7215:45;8bd8:b5
+visterai		8c1f:99
+visteran		8c1f:9a
+visteranno		8c1f:9a
+visterebbe		8c1f:95
+visterebber		8c1f:94
+visterebbero		8c1f:94
+visterei		8c1f:91
+visteremmo		8c1f:90
+visteremo		8c1f:96
+vistereste		8c1f:92
+visteresti		8c1f:93
+visterete		8c1f:98
+visterà		8c1f:9b
+visterò		8c1f:97
+visti	1638	2929:3;7216:26;8bd8:b7;8c1f:a7;8c1f:bc;8c1f:c0;8c1f:c2;8c1f:c4
+vistiamo		8c1f:a3;8c1f:b9;8c1f:bf
+vistiate		8c1f:c1
+vistin		8c1f:c3
+vistino		8c1f:a6;8c1f:c3
+visto	148	2929:1;7216:27;8bd8:b8;8c1f:ba
+vistosa	44954	292a:2
+vistose		292a:4
+vistosi		292a:3
+vistosissima		292a:7
+vistosissime		292a:8
+vistosissimi		292a:6
+vistosissimo		292a:5
+vistoso	37503	292a:1
+vistò		8c1f:a2
+visuale	7050	292b:9;7217:44
+visuali		292b:a;7217:45
+visualissima		292b:7
+visualissime		292b:8
+visualissimi		292b:6
+visualissimo		292b:5
+visualizza	45135	8c20:a5;8c20:be
+visualizzai		8c20:9e
+visualizzammo		8c20:9d
+visualizzan		8c20:bd
+visualizzando		8c20:9c
+visualizzano		8c20:bd
+visualizzar		8c20:a8
+visualizzare	29786	8c20:a8
+visualizzaron		8c20:a1
+visualizzarono		8c20:a1
+visualizzasse		8c20:b4
+visualizzasser		8c20:b3
+visualizzassero		8c20:b3
+visualizzassi		8c20:b0;8c20:b2
+visualizzassimo		8c20:af
+visualizzaste		8c20:9f;8c20:b1
+visualizzasti		8c20:a0
+visualizzata		8c20:b6
+visualizzate		8c20:a4;8c20:b5;8c20:bb
+visualizzati		8c20:b7
+visualizzato		8c20:b8
+visualizzava		8c20:ae
+visualizzavamo		8c20:a9
+visualizzavan		8c20:ad
+visualizzavano		8c20:ad
+visualizzavate		8c20:ab
+visualizzavi		8c20:ac
+visualizzavo		8c20:aa
+visualizzazione	44217	7218:44
+visualizzazioni	22779	7218:45
+visualizzerai		8c20:99
+visualizzeran		8c20:9a
+visualizzeranno		8c20:9a
+visualizzerebbe		8c20:95
+visualizzerebber		8c20:94
+visualizzerebbero		8c20:94
+visualizzerei		8c20:91
+visualizzeremmo		8c20:90
+visualizzeremo		8c20:96
+visualizzereste		8c20:92
+visualizzeresti		8c20:93
+visualizzerete		8c20:98
+visualizzerà		8c20:9b
+visualizzerò		8c20:97
+visualizzi		8c20:a7;8c20:bc;8c20:c0;8c20:c2;8c20:c4
+visualizziamo		8c20:a3;8c20:b9;8c20:bf
+visualizziate		8c20:c1
+visualizzin		8c20:c3
+visualizzino		8c20:a6;8c20:c3
+visualizzo		8c20:ba
+visualizzò		8c20:a2
+vita	137	7219:44
+vitale	5947	292c:9
+vitali	7396	292c:a
+vitalidatà		721b:46
+vitalismi		721c:26
+vitalismo		721c:27
+vitalissima		292c:7
+vitalissime		292c:8
+vitalissimi		292c:6
+vitalissimo		292c:5
+vitalità	36770	721d:46
+vitalizi		292d:3;8ed3:26
+vitalizia		292d:2
+vitalizie		292d:4
+vitalizio		292d:1;8ed3:27
+vitalizza		8c21:a5;8c21:be
+vitalizzai		8c21:9e
+vitalizzammo		8c21:9d
+vitalizzan		8c21:bd
+vitalizzando		8c21:9c
+vitalizzano		8c21:bd
+vitalizzar		8c21:a8
+vitalizzare		8c21:a8
+vitalizzaron		8c21:a1
+vitalizzarono		8c21:a1
+vitalizzasse		8c21:b4
+vitalizzasser		8c21:b3
+vitalizzassero		8c21:b3
+vitalizzassi		8c21:b0;8c21:b2
+vitalizzassimo		8c21:af
+vitalizzaste		8c21:9f;8c21:b1
+vitalizzasti		8c21:a0
+vitalizzata		8c21:b6
+vitalizzate		8c21:a4;8c21:b5;8c21:bb
+vitalizzati		8c21:b7
+vitalizzato		8c21:b8
+vitalizzava		8c21:ae
+vitalizzavamo		8c21:a9
+vitalizzavan		8c21:ad
+vitalizzavano		8c21:ad
+vitalizzavate		8c21:ab
+vitalizzavi		8c21:ac
+vitalizzavo		8c21:aa
+vitalizzerai		8c21:99
+vitalizzeran		8c21:9a
+vitalizzeranno		8c21:9a
+vitalizzerebbe		8c21:95
+vitalizzerebber		8c21:94
+vitalizzerebbero		8c21:94
+vitalizzerei		8c21:91
+vitalizzeremmo		8c21:90
+vitalizzeremo		8c21:96
+vitalizzereste		8c21:92
+vitalizzeresti		8c21:93
+vitalizzerete		8c21:98
+vitalizzerà		8c21:9b
+vitalizzerò		8c21:97
+vitalizzi		8c21:a7;8c21:bc;8c21:c0;8c21:c2;8c21:c4
+vitalizziamo		8c21:a3;8c21:b9;8c21:bf
+vitalizziate		8c21:c1
+vitalizzin		8c21:c3
+vitalizzino		8c21:a6;8c21:c3
+vitalizzo		8c21:ba
+vitalizzò		8c21:a2
+vitamina	17275	721e:44
+vitamine	11545	721e:45
+vitaminica		292e:2
+vitaminiche		292e:4
+vitaminici		292e:3
+vitaminicissima		292e:7
+vitaminicissime		292e:8
+vitaminicissimi		292e:6
+vitaminicissimo		292e:5
+vitaminico		292e:1
+vite	1384	7219:45;721a:44
+vitelli	36361	721f:26
+vitellina		292f:2
+vitelline		292f:4
+vitellini		292f:3;7220:26
+vitellinissima		292f:7
+vitellinissime		292f:8
+vitellinissimi		292f:6
+vitellinissimo		292f:5
+vitellino		292f:1;7220:27
+vitello	12442	721f:27
+vitellone		7221:27
+vitelloni		7221:26
+viterbese		7222:27
+viterbesi		7222:26
+viti	21088	721a:45
+viticola		2930:2
+viticole		2930:4
+viticoli		2930:3
+viticolissima		2930:7
+viticolissime		2930:8
+viticolissimi		2930:6
+viticolissimo		2930:5
+viticolo		2930:1
+viticoltore		7223:27
+viticoltori		7223:26
+viticoltrice		7223:44
+viticoltrici		7223:45
+vitigni		7224:26
+vitigno		7224:27
+vitivinicola		2931:2
+vitivinicole		2931:4
+vitivinicoli		2931:3
+vitivinicolissima		2931:7
+vitivinicolissime		2931:8
+vitivinicolissimi		2931:6
+vitivinicolissimo		2931:5
+vitivinicolo		2931:1
+vitrea		2932:2
+vitree		2932:4
+vitrei		2932:3
+vitreissima		2932:7
+vitreissime		2932:8
+vitreissimi		2932:6
+vitreissimo		2932:5
+vitreo		2932:1
+vitti		7225:26
+vittima	875	7226:44
+vittime	1420	7226:45
+vittimismi		7227:26
+vittimismo		7227:27
+vittimista		7228:27;7228:44
+vittimiste		7228:45
+vittimisti		7228:26
+vittimistica		2933:2
+vittimistiche		2933:4
+vittimistici		2933:3
+vittimistico		2933:1
+vittimizza		8c22:a5;8c22:be
+vittimizzai		8c22:9e
+vittimizzammo		8c22:9d
+vittimizzan		8c22:bd
+vittimizzando		8c22:9c
+vittimizzano		8c22:bd
+vittimizzar		8c22:a8
+vittimizzare		8c22:a8
+vittimizzaron		8c22:a1
+vittimizzarono		8c22:a1
+vittimizzasse		8c22:b4
+vittimizzasser		8c22:b3
+vittimizzassero		8c22:b3
+vittimizzassi		8c22:b0;8c22:b2
+vittimizzassimo		8c22:af
+vittimizzaste		8c22:9f;8c22:b1
+vittimizzasti		8c22:a0
+vittimizzata		8c22:b6
+vittimizzate		8c22:a4;8c22:b5;8c22:bb
+vittimizzati		8c22:b7
+vittimizzato		8c22:b8
+vittimizzava		8c22:ae
+vittimizzavamo		8c22:a9
+vittimizzavan		8c22:ad
+vittimizzavano		8c22:ad
+vittimizzavate		8c22:ab
+vittimizzavi		8c22:ac
+vittimizzavo		8c22:aa
+vittimizzazione		7229:44
+vittimizzazioni		7229:45
+vittimizzerai		8c22:99
+vittimizzeran		8c22:9a
+vittimizzeranno		8c22:9a
+vittimizzerebbe		8c22:95
+vittimizzerebber		8c22:94
+vittimizzerebbero		8c22:94
+vittimizzerei		8c22:91
+vittimizzeremmo		8c22:90
+vittimizzeremo		8c22:96
+vittimizzereste		8c22:92
+vittimizzeresti		8c22:93
+vittimizzerete		8c22:98
+vittimizzerà		8c22:9b
+vittimizzerò		8c22:97
+vittimizzi		8c22:a7;8c22:bc;8c22:c0;8c22:c2;8c22:c4
+vittimizziamo		8c22:a3;8c22:b9;8c22:bf
+vittimizziate		8c22:c1
+vittimizzin		8c22:c3
+vittimizzino		8c22:a6;8c22:c3
+vittimizzo		8c22:ba
+vittimizzò		8c22:a2
+vitto	19812	7225:27
+vittoria	2069	722a:44
+vittoriana	32527	2934:2
+vittoriane		2934:4
+vittoriani		2934:3
+vittorianissima		2934:7
+vittorianissime		2934:8
+vittorianissimi		2934:6
+vittorianissimo		2934:5
+vittoriano	48299	2934:1
+vittorie	12869	722a:45
+vittoriosa		2935:2
+vittoriosamente		2f7d:28
+vittoriose		2935:4
+vittoriosi	48072	2935:3;722b:26
+vittoriosissima		2935:7
+vittoriosissime		2935:8
+vittoriosissimi		2935:6
+vittoriosissimo		2935:5
+vittorioso	32278	2935:1;722b:27
+vitulanese		2936:9
+vitulanesi		2936:a
+vitupera		8c23:a5;8c23:be
+vituperai		8c23:9e
+vituperammo		8c23:9d
+vituperan		8c23:bd
+vituperando		8c23:9c
+vituperano		8c23:bd
+vituperar		8c23:a8
+vituperare		8c23:a8
+vituperaron		8c23:a1
+vituperarono		8c23:a1
+vituperasse		8c23:b4
+vituperasser		8c23:b3
+vituperassero		8c23:b3
+vituperassi		8c23:b0;8c23:b2
+vituperassimo		8c23:af
+vituperaste		8c23:9f;8c23:b1
+vituperasti		8c23:a0
+vituperata		8c23:b6
+vituperate		8c23:a4;8c23:b5;8c23:bb
+vituperati		722c:26;8c23:b7
+vituperato		722c:27;8c23:b8
+vituperava		8c23:ae
+vituperavamo		8c23:a9
+vituperavan		8c23:ad
+vituperavano		8c23:ad
+vituperavate		8c23:ab
+vituperavi		8c23:ac
+vituperavo		8c23:aa
+vitupererai		8c23:99
+vitupereran		8c23:9a
+vitupereranno		8c23:9a
+vitupererebbe		8c23:95
+vitupererebber		8c23:94
+vitupererebbero		8c23:94
+vitupererei		8c23:91
+vitupereremmo		8c23:90
+vitupereremo		8c23:96
+vituperereste		8c23:92
+vitupereresti		8c23:93
+vitupererete		8c23:98
+vitupererà		8c23:9b
+vitupererò		8c23:97
+vituperi		722d:26;8c23:a7;8c23:bc;8c23:c0;8c23:c2;8c23:c4
+vituperiamo		8c23:a3;8c23:b9;8c23:bf
+vituperiate		8c23:c1
+vituperin		8c23:c3
+vituperino		8c23:a6;8c23:c3
+vituperio		722d:27
+vitupero		8c23:ba
+vituperosa		2937:2
+vituperose		2937:4
+vituperosi		2937:3
+vituperosissima		2937:7
+vituperosissime		2937:8
+vituperosissimi		2937:6
+vituperosissimo		2937:5
+vituperoso		2937:1
+vituperò		8c23:a2
+viuzza		8e50:44
+viuzze		8e50:45
+viva	1205	2938:2;8c0d:a7;8c0d:c0;8c0d:c2;8c0d:c4
+vivace	10717	2939:9
+vivaci	27421	2939:a
+vivacissima		2939:7
+vivacissime		2939:8
+vivacissimi		2939:6
+vivacissimo		2939:5
+vivacità		722e:46
+vivai		722f:26
+vivaio	37223	722f:27
+vivaista		7230:27;7230:44
+vivaiste		7230:45
+vivaisti		7230:26
+vivaldiana		293a:2
+vivaldiane		293a:4
+vivaldiani		293a:3
+vivaldianissima		293a:7
+vivaldianissime		293a:8
+vivaldianissimi		293a:6
+vivaldianissimo		293a:5
+vivaldiano		293a:1
+vivamente	17941	2f7e:28
+vivan		8c0d:c3
+vivandiere		7231:27
+vivandieri		7231:26
+vivano	26896	8c0d:a6;8c0d:c3
+vivaro-alpina		293b:2
+vivaro-alpine		293b:4
+vivaro-alpini		293b:3
+vivaro-alpino		293b:1
+vive	1083	2938:4;8c0d:be
+vivemmo		8c0d:9d
+vivendo	5702	8c0d:9c
+vivente	5902	293c:9;7232:16
+viventi	9911	293c:a;7232:15
+viventissima		293c:7
+viventissime		293c:8
+viventissimi		293c:6
+viventissimo		293c:5
+viver		8c0d:a8
+vivere	541	8c0d:a8
+viveri	22847	7233:26
+vivero		7233:27
+vivesse	15679	8c0d:b4
+vivesser		8c0d:b3
+vivessero	42614	8c0d:b3
+vivessi	19633	8c0d:b0;8c0d:b2
+vivessimo	31138	8c0d:af
+viveste		8c0d:9f;8c0d:b1
+vivesti		8c0d:a0
+vivete	9996	8c0d:a4;8c0d:bb
+viveva	3744	8c0d:ae
+vivevamo	13241	8c0d:a9
+vivevan		8c0d:ad
+vivevano	10083	8c0d:ad
+vivevate	42064	8c0d:ab
+vivevi	19046	8c0d:ac
+vivevo	8811	8c0d:aa
+vivi	1355	2938:3;8c0d:a5;8c0d:bc
+viviamo	3353	8c0d:a3;8c0d:b9;8c0d:bf
+vivianesca		293d:2
+vivianesche		293d:4
+vivianeschi		293d:3
+vivianeschissima		293d:7
+vivianeschissime		293d:8
+vivianeschissimi		293d:6
+vivianeschissimo		293d:5
+vivianesco		293d:1
+viviate	49430	8c0d:c1
+vivibile		293e:9
+vivibili		293e:a
+vivibilissima		293e:7
+vivibilissime		293e:8
+vivibilissimi		293e:6
+vivibilissimo		293e:5
+vivibilità		7234:46
+vivida	42642	293f:2
+vivide		293f:4
+vividezza		7235:44
+vividezze		7235:45
+vividi	47606	293f:3
+vividissima		293f:7
+vividissime		293f:8
+vividissimi		293f:6
+vividissimo		293f:5
+vivido	40302	293f:1
+vivifica		8c24:a5;8c24:be
+vivificai		8c24:9e
+vivificammo		8c24:9d
+vivifican		8c24:bd
+vivificando		8c24:9c
+vivificano		8c24:bd
+vivificar		8c24:a8
+vivificare		8c24:a8
+vivificaron		8c24:a1
+vivificarono		8c24:a1
+vivificasse		8c24:b4
+vivificasser		8c24:b3
+vivificassero		8c24:b3
+vivificassi		8c24:b0;8c24:b2
+vivificassimo		8c24:af
+vivificaste		8c24:9f;8c24:b1
+vivificasti		8c24:a0
+vivificata		8c24:b6
+vivificate		8c24:a4;8c24:b5;8c24:bb
+vivificati		8c24:b7
+vivificato		8c24:b8
+vivificava		8c24:ae
+vivificavamo		8c24:a9
+vivificavan		8c24:ad
+vivificavano		8c24:ad
+vivificavate		8c24:ab
+vivificavi		8c24:ac
+vivificavo		8c24:aa
+vivificherai		8c24:99
+vivificheran		8c24:9a
+vivificheranno		8c24:9a
+vivificherebbe		8c24:95
+vivificherebber		8c24:94
+vivificherebbero		8c24:94
+vivificherei		8c24:91
+vivificheremmo		8c24:90
+vivificheremo		8c24:96
+vivifichereste		8c24:92
+vivificheresti		8c24:93
+vivificherete		8c24:98
+vivificherà		8c24:9b
+vivificherò		8c24:97
+vivifichi		8c24:a7;8c24:bc;8c24:c0;8c24:c2;8c24:c4
+vivifichiamo		8c24:a3;8c24:b9;8c24:bf
+vivifichiate		8c24:c1
+vivifichin		8c24:a6;8c24:c3
+vivifichino		8c24:a6;8c24:c3
+vivifico		8c24:ba
+vivificò		8c24:a2
+vivipara		2940:2
+vivipare		2940:4
+vivipari		2940:3
+viviparo		2940:1
+vivisezione		7236:44
+vivisezioni		7236:45
+vivissima		2938:7
+vivissime		2938:8
+vivissimi		2938:6
+vivissimo		2938:5
+vivo	637	2938:1;8c0d:ba
+vivon		8c0d:bd
+vivono	2964	8c0d:bd
+vivrai	10403	8c0d:99
+vivran		8c0d:9a
+vivranno	21178	8c0d:9a
+vivrebbe	38365	8c0d:95
+vivrebber		8c0d:94
+vivrebbero		8c0d:94
+vivrei	29541	8c0d:91
+vivremmo	49508	8c0d:90
+vivremo	11035	8c0d:96
+vivreste		8c0d:92
+vivresti		8c0d:93
+vivrete	24090	8c0d:98
+vivrà	11942	8c0d:9b
+vivrò	13326	8c0d:97
+vizi	17700	7237:26
+vizia		8c25:a5;8c25:be
+viziai		8c25:9e
+viziammo		8c25:9d
+vizian		8c25:bd
+viziando		8c25:9c
+viziano		8c25:bd
+viziar		8c25:a8
+viziare	44156	8c25:a8
+viziaron		8c25:a1
+viziarono		8c25:a1
+viziasse		8c25:b4
+viziasser		8c25:b3
+viziassero		8c25:b3
+viziassi		8c25:b0;8c25:b2
+viziassimo		8c25:af
+viziaste		8c25:9f;8c25:b1
+viziasti		8c25:a0
+viziata	14743	2941:2;8c25:b6
+viziate		2941:4;8c25:a4;8c25:b5;8c25:bb
+viziati	28331	2941:3;8c25:b7
+viziatissima		2941:7
+viziatissime		2941:8
+viziatissimi		2941:6
+viziatissimo		2941:5
+viziato	17024	2941:1;8c25:b8
+viziava		8c25:ae
+viziavamo		8c25:a9
+viziavan		8c25:ad
+viziavano		8c25:ad
+viziavate		8c25:ab
+viziavi		8c25:ac
+viziavo		8c25:aa
+vizierai		8c25:99
+vizieran		8c25:9a
+vizieranno		8c25:9a
+vizierebbe		8c25:95
+vizierebber		8c25:94
+vizierebbero		8c25:94
+vizierei		8c25:91
+vizieremmo		8c25:90
+vizieremo		8c25:96
+viziereste		8c25:92
+vizieresti		8c25:93
+vizierete		8c25:98
+vizierà		8c25:9b
+vizierò		8c25:97
+vizietti		7238:26
+vizietto		7238:27
+vizii		8c25:a7;8c25:bc;8c25:c0;8c25:c2;8c25:c4
+viziiamo		8c25:a3;8c25:b9;8c25:bf
+viziiate		8c25:c1
+viziin		8c25:c3
+viziino		8c25:a6;8c25:c3
+vizio	9952	7237:27;8c25:ba
+viziosa		2942:2;7239:44
+viziose		2942:4;7239:45
+viziosi		2942:3;7239:26
+viziosissima		2942:7
+viziosissime		2942:8
+viziosissimi		2942:6
+viziosissimo		2942:5
+vizioso	21470	2942:1;7239:27
+viziò		8c25:a2
+vizza		2943:2
+vizze		2943:4
+vizzi		2943:3
+vizzissima		2943:7
+vizzissime		2943:8
+vizzissimi		2943:6
+vizzissimo		2943:5
+vizzo		2943:1
+vocabolari		723c:26
+vocabolario	19134	723c:27
+vocaboli		723b:26
+vocabolo		723b:27
+vocale	10130	2944:9;723d:44
+vocali	14457	2944:a;723d:45
+vocalica		2945:2
+vocaliche		2945:4
+vocalici		2945:3
+vocalicissima		2945:7
+vocalicissime		2945:8
+vocalicissimi		2945:6
+vocalicissimo		2945:5
+vocalico		2945:1
+vocalissima		2944:7
+vocalissime		2944:8
+vocalissimi		2944:6
+vocalissimo		2944:5
+vocalist		723e:46
+vocalista		723f:27;723f:44
+vocaliste		723f:45
+vocalisti		723f:26
+vocalità		7240:46
+vocalizza		8c26:a5;8c26:be
+vocalizzai		8c26:9e
+vocalizzammo		8c26:9d
+vocalizzan		8c26:bd
+vocalizzando		8c26:9c
+vocalizzano		8c26:bd
+vocalizzar		8c26:a8
+vocalizzare		8c26:a8
+vocalizzaron		8c26:a1
+vocalizzarono		8c26:a1
+vocalizzasse		8c26:b4
+vocalizzasser		8c26:b3
+vocalizzassero		8c26:b3
+vocalizzassi		8c26:b0;8c26:b2
+vocalizzassimo		8c26:af
+vocalizzaste		8c26:9f;8c26:b1
+vocalizzasti		8c26:a0
+vocalizzata		8c26:b6
+vocalizzate		8c26:a4;8c26:b5;8c26:bb
+vocalizzati		8c26:b7
+vocalizzato		8c26:b8
+vocalizzava		8c26:ae
+vocalizzavamo		8c26:a9
+vocalizzavan		8c26:ad
+vocalizzavano		8c26:ad
+vocalizzavate		8c26:ab
+vocalizzavi		8c26:ac
+vocalizzavo		8c26:aa
+vocalizzerai		8c26:99
+vocalizzeran		8c26:9a
+vocalizzeranno		8c26:9a
+vocalizzerebbe		8c26:95
+vocalizzerebber		8c26:94
+vocalizzerebbero		8c26:94
+vocalizzerei		8c26:91
+vocalizzeremmo		8c26:90
+vocalizzeremo		8c26:96
+vocalizzereste		8c26:92
+vocalizzeresti		8c26:93
+vocalizzerete		8c26:98
+vocalizzerà		8c26:9b
+vocalizzerò		8c26:97
+vocalizzi		7241:26;8c26:a7;8c26:bc;8c26:c0;8c26:c2;8c26:c4
+vocalizziamo		8c26:a3;8c26:b9;8c26:bf
+vocalizziate		8c26:c1
+vocalizzin		8c26:c3
+vocalizzino		8c26:a6;8c26:c3
+vocalizzo		7241:27;8c26:ba
+vocalizzò		8c26:a2
+vocativa		2946:2
+vocative		2946:4
+vocativi		2946:3;7242:26
+vocativissima		2946:7
+vocativissime		2946:8
+vocativissimi		2946:6
+vocativissimo		2946:5
+vocativo		2946:1;7242:27
+vocazionale		2947:9
+vocazionali		2947:a
+vocazionalmente		2f7f:28
+vocazione	12933	7243:44
+vocazioni		7243:45
+voce	722	723a:44
+voci	1956	723a:45
+vociante		7245:27
+vocianti		7245:26
+vocifera	44014	8c27:a5;8c27:be
+vociferai		8c27:9e
+vociferammo		8c27:9d
+vociferan		8c27:bd
+vociferando		8c27:9c
+vociferano		8c27:bd
+vociferar		8c27:a8
+vociferare		8c27:a8
+vociferaron		8c27:a1
+vociferarono		8c27:a1
+vociferasse		8c27:b4
+vociferasser		8c27:b3
+vociferassero		8c27:b3
+vociferassi		8c27:b0;8c27:b2
+vociferassimo		8c27:af
+vociferaste		8c27:9f;8c27:b1
+vociferasti		8c27:a0
+vociferata		8c27:b6
+vociferate		8c27:a4;8c27:b5;8c27:bb
+vociferati		8c27:b7
+vociferato		8c27:b8
+vociferava		8c27:ae
+vociferavamo		8c27:a9
+vociferavan		8c27:ad
+vociferavano		8c27:ad
+vociferavate		8c27:ab
+vociferavi		8c27:ac
+vociferavo		8c27:aa
+vociferazione		7246:44
+vociferazioni		7246:45
+vocifererai		8c27:99
+vocifereran		8c27:9a
+vocifereranno		8c27:9a
+vocifererebbe		8c27:95
+vocifererebber		8c27:94
+vocifererebbero		8c27:94
+vocifererei		8c27:91
+vocifereremmo		8c27:90
+vocifereremo		8c27:96
+vociferereste		8c27:92
+vocifereresti		8c27:93
+vocifererete		8c27:98
+vocifererà		8c27:9b
+vocifererò		8c27:97
+vociferi		8c27:a7;8c27:bc;8c27:c0;8c27:c2;8c27:c4
+vociferiamo		8c27:a3;8c27:b9;8c27:bf
+vociferiate		8c27:c1
+vociferin		8c27:c3
+vociferino		8c27:a6;8c27:c3
+vocifero		8c27:ba
+vociferò		8c27:a2
+vocii		7244:26
+vocio		7244:27
+vocione		7247:27
+vocioni		7247:26
+vodka	4486	7248:46
+vodu		2948:b;7249:49
+vodù		2949:b;724a:49
+voga	24860	724b:44;8c28:a5;8c28:be
+vogai		8c28:9e
+vogammo		8c28:9d
+vogan		8c28:bd
+vogando		8c28:9c
+vogano		8c28:bd
+vogar		8c28:a8
+vogare		8c28:a8
+vogaron		8c28:a1
+vogarono		8c28:a1
+vogasse		8c28:b4
+vogasser		8c28:b3
+vogassero		8c28:b3
+vogassi		8c28:b0;8c28:b2
+vogassimo		8c28:af
+vogaste		8c28:9f;8c28:b1
+vogasti		8c28:a0
+vogata		8c28:b6
+vogate		8c28:a4;8c28:b5;8c28:bb
+vogati		8c28:b7
+vogato		8c28:b8
+vogatore		724c:27
+vogatori		724c:26
+vogatrice		724c:44
+vogatrici		724c:45
+vogava		8c28:ae
+vogavamo		8c28:a9
+vogavan		8c28:ad
+vogavano		8c28:ad
+vogavate		8c28:ab
+vogavi		8c28:ac
+vogavo		8c28:aa
+voghe		724b:45
+vogherai		8c28:99
+vogheran		8c28:9a
+vogheranno		8c28:9a
+vogherebbe		8c28:95
+vogherebber		8c28:94
+vogherebbero		8c28:94
+vogherei		8c28:91
+vogheremmo		8c28:90
+vogheremo		8c28:96
+vogherese		294a:9
+vogheresi		294a:a
+voghereste		8c28:92
+vogheresti		8c28:93
+vogherete		8c28:98
+vogherà		8c28:9b
+vogherò		8c28:97
+voghi		8c28:a7;8c28:bc;8c28:c0;8c28:c2;8c28:c4
+voghiamo		8c28:a3;8c28:b9;8c28:bf
+voghiate		8c28:c1
+voghin		8c28:a6;8c28:c3
+voghino		8c28:a6;8c28:c3
+voglia	626	724d:44;8bd9:a7;8bd9:c0;8bd9:c2;8bd9:c4;8bd9:f9;8bd9:f3;8bd9:f5;8bd9:f7
+vogliamo	630	8bd9:a3;8bd9:b9;8bd9:bf;8bd9:d9;8bd9:ed;8bd9:f2
+voglian		8bd9:a6;8bd9:c3;8bd9:f8;8bd9:f6
+vogliano	6745	8bd9:a6;8bd9:c3;8bd9:f8;8bd9:f6
+vogliate	6920	8bd9:c1;8bd9:f4
+voglie	27662	724d:45
+voglio	79	8bd9:ba;8bd9:ee
+voglion		8bd9:bd;8bd9:f1
+vogliono	611	8bd9:bd;8bd9:f1
+vogliosa		294b:2
+vogliose		294b:4
+vogliosi		294b:3
+vogliosissima		294b:7
+vogliosissime		294b:8
+vogliosissimi		294b:6
+vogliosissimo		294b:5
+voglioso		294b:1
+vogo		8c28:ba
+vogò		8c28:a2
+voi	152	7c5b:86
+voice-over		8daa:49
+voivoda		724e:27
+voivodati		724f:26
+voivodato		724f:27
+voivodi		724e:26
+vola	5053	8c29:a5;8c29:be
+volai		8c29:9e
+volammo		8c29:9d
+volan		8c29:bd
+volando	10050	8c29:9c
+volani		7251:26
+volano	10224	7251:27;8c29:bd
+volante	3925	294c:9;7252:27
+volanti	12568	294c:a;7252:26
+volantini	10187	7253:26
+volantino	13648	7253:27
+volantissima		294c:7
+volantissime		294c:8
+volantissimi		294c:6
+volantissimo		294c:5
+volar	45667	8c29:a8
+volare	2354	8c29:a8
+volaron		8c29:a1
+volarono		8c29:a1
+volasse		8c29:b4
+volasser		8c29:b3
+volassero		8c29:b3
+volassi		8c29:b0;8c29:b2
+volassimo		8c29:af
+volaste		8c29:9f;8c29:b1
+volasti		8c29:a0
+volata	19175	8c29:b6
+volate	24236	8c29:a4;8c29:b5;8c29:bb
+volati	30519	8c29:b7
+volatile	31784	294d:9;7254:27
+volatili	39223	294d:a;7254:26
+volatilissima		294d:7
+volatilissime		294d:8
+volatilissimi		294d:6
+volatilissimo		294d:5
+volatilità		7255:46
+volatilizza		8c2a:a5;8c2a:be
+volatilizzai		8c2a:9e
+volatilizzammo		8c2a:9d
+volatilizzan		8c2a:bd
+volatilizzando		8c2a:9c
+volatilizzano		8c2a:bd
+volatilizzar		8c2a:a8
+volatilizzare		8c2a:a8
+volatilizzaron		8c2a:a1
+volatilizzarono		8c2a:a1
+volatilizzasse		8c2a:b4
+volatilizzasser		8c2a:b3
+volatilizzassero		8c2a:b3
+volatilizzassi		8c2a:b0;8c2a:b2
+volatilizzassimo		8c2a:af
+volatilizzaste		8c2a:9f;8c2a:b1
+volatilizzasti		8c2a:a0
+volatilizzata		8c2a:b6
+volatilizzate		8c2a:a4;8c2a:b5;8c2a:bb
+volatilizzati		8c2a:b7
+volatilizzato		8c2a:b8
+volatilizzava		8c2a:ae
+volatilizzavamo		8c2a:a9
+volatilizzavan		8c2a:ad
+volatilizzavano		8c2a:ad
+volatilizzavate		8c2a:ab
+volatilizzavi		8c2a:ac
+volatilizzavo		8c2a:aa
+volatilizzerai		8c2a:99
+volatilizzeran		8c2a:9a
+volatilizzeranno		8c2a:9a
+volatilizzerebbe		8c2a:95
+volatilizzerebber		8c2a:94
+volatilizzerebbero		8c2a:94
+volatilizzerei		8c2a:91
+volatilizzeremmo		8c2a:90
+volatilizzeremo		8c2a:96
+volatilizzereste		8c2a:92
+volatilizzeresti		8c2a:93
+volatilizzerete		8c2a:98
+volatilizzerà		8c2a:9b
+volatilizzerò		8c2a:97
+volatilizzi		8c2a:a7;8c2a:bc;8c2a:c0;8c2a:c2;8c2a:c4
+volatilizziamo		8c2a:a3;8c2a:b9;8c2a:bf
+volatilizziate		8c2a:c1
+volatilizzin		8c2a:c3
+volatilizzino		8c2a:a6;8c2a:c3
+volatilizzo		8c2a:ba
+volatilizzò		8c2a:a2
+volato	8386	8c29:b8
+volava	26072	8c29:ae
+volavamo		8c29:a9
+volavan		8c29:ad
+volavano	32604	8c29:ad
+volavate		8c29:ab
+volavi		8c29:ac
+volavo		8c29:aa
+volemmo		8bd9:9d;8bd9:d3
+volendo	15725	8bd9:9c;8bd9:d2
+volente		294e:9
+volenterosa		294f:2
+volenterose		294f:4
+volenterosi		294f:3
+volenterosissima		294f:7
+volenterosissime		294f:8
+volenterosissimi		294f:6
+volenterosissimo		294f:5
+volenteroso		294f:1
+volenti		294e:a
+volentieri	3757	2f80:28
+volentissima		294e:7
+volentissime		294e:8
+volentissimi		294e:6
+volentissimo		294e:5
+volentorosa		2950:2
+volentorose		2950:4
+volentorosi		2950:3
+volentorosissima		2950:7
+volentorosissime		2950:8
+volentorosissimi		2950:6
+volentorosissimo		2950:5
+volentoroso		2950:1
+voler	1918	8bd9:a8;8bd9:dc
+volerai	42786	8c29:99
+voleran		8c29:9a
+voleranno	37567	8c29:9a
+volere	2664	7256:27;8bd9:a8;8bd9:dc
+volerebbe		8c29:95
+volerebber		8c29:94
+volerebbero		8c29:94
+volerei		8c29:91
+voleremmo		8c29:90
+voleremo	30308	8c29:96
+volereste		8c29:92
+voleresti		8c29:93
+volerete		8c29:98
+voleri		7256:26
+volerà	32560	8c29:9b
+volerò	38717	8c29:97
+volesse	2389	8bd9:b4;8bd9:e8
+volesser		8bd9:b3;8bd9:e7
+volessero	10979	8bd9:b3;8bd9:e7
+volessi	1903	8bd9:b0;8bd9:b2;8bd9:e4;8bd9:e6
+volessimo	17448	8bd9:af;8bd9:e3
+voleste	15851	8bd9:9f;8bd9:b1;8bd9:d5;8bd9:e5
+volesti		8bd9:a0;8bd9:d6
+volete	574	8bd9:a4;8bd9:bb;8bd9:da;8bd9:ef
+voleva	498	8bd9:ae;8bd9:e2
+volevamo	2379	8bd9:a9;8bd9:dd
+volevan		8bd9:ad;8bd9:e1
+volevano	2164	8bd9:ad;8bd9:e1
+volevate	6259	8bd9:ab;8bd9:df
+volevi	900	8bd9:ac;8bd9:e0
+volevo	280	8bd9:aa;8bd9:de
+volga	35799	8c2b:a5;8c2b:be
+volgai		8c2b:9e
+volgammo		8c2b:9d
+volgan		8c2b:bd
+volgando		8c2b:9c
+volgano		8c2b:bd
+volgar		8c2b:a8
+volgare	7341	2951:9;7258:27;8c2b:a8
+volgari	20128	2951:a;7258:26
+volgarismi		7259:26
+volgarismo		7259:27
+volgarissima		2951:7
+volgarissime		2951:8
+volgarissimi		2951:6
+volgarissimo		2951:5
+volgarità	34303	725a:46
+volgarizzazione		725b:44
+volgarizzazioni		725b:45
+volgarmente		2f81:28
+volgaron		8c2b:a1
+volgarono		8c2b:a1
+volgasse		8c2b:b4
+volgasser		8c2b:b3
+volgassero		8c2b:b3
+volgassi		8c2b:b0;8c2b:b2
+volgassimo		8c2b:af
+volgaste		8c2b:9f;8c2b:b1
+volgasti		8c2b:a0
+volgata		8c2b:b6
+volgate		8c2b:a4;8c2b:b5;8c2b:bb
+volgati		8c2b:b7
+volgato		8c2b:b8
+volgava		8c2b:ae
+volgavamo		8c2b:a9
+volgavan		8c2b:ad
+volgavano		8c2b:ad
+volgavate		8c2b:ab
+volgavi		8c2b:ac
+volgavo		8c2b:aa
+volgherai		8c2b:99
+volgheran		8c2b:9a
+volgheranno		8c2b:9a
+volgherebbe		8c2b:95
+volgherebber		8c2b:94
+volgherebbero		8c2b:94
+volgherei		8c2b:91
+volgheremmo		8c2b:90
+volgheremo		8c2b:96
+volghereste		8c2b:92
+volgheresti		8c2b:93
+volgherete		8c2b:98
+volgherà		8c2b:9b
+volgherò		8c2b:97
+volghi		7257:26;8c2b:a7;8c2b:bc;8c2b:c0;8c2b:c2;8c2b:c4
+volghiamo		8c2b:a3;8c2b:b9;8c2b:bf
+volghiate		8c2b:c1
+volghin		8c2b:a6;8c2b:c3
+volghino		8c2b:a6;8c2b:c3
+volgo		7257:27;8c2b:ba
+volgò		8c2b:a2
+voli	7910	7250:26;8c29:a7;8c29:bc;8c29:c0;8c29:c2;8c29:c4
+voliamo	23141	8c29:a3;8c29:b9;8c29:bf
+voliate		8c29:c1
+volin		8c29:c3
+volino		8c29:a6;8c29:c3
+volitiva		2952:2
+volitive		2952:4
+volitivi		2952:3
+volitivissima		2952:7
+volitivissime		2952:8
+volitivissimi		2952:6
+volitivissimo		2952:5
+volitivo		2952:1
+volle	11767	8bd9:a2;8bd9:d8
+voller		8bd9:a1;8bd9:d7
+vollero	23309	8bd9:a1;8bd9:d7
+volli	44633	8bd9:9e;8bd9:d4
+volo	1244	7250:27;8c29:ba
+volontari	7649	2953:3;725c:26
+volontaria	11480	2953:2;725c:44
+volontariamente	10786	2f82:28
+volontariati		725d:26
+volontariato	11343	725d:27
+volontarie	39134	2953:4;725c:45
+volontarietà		725e:46
+volontario	6341	2953:1;725c:27
+volontarismi		725f:26
+volontarismo		725f:27
+volontaristica		2954:2
+volontaristiche		2954:4
+volontaristici		2954:3
+volontaristico		2954:1
+volonterosa		2955:2
+volonterose		2955:4
+volonterosi		2955:3
+volonterosissima		2955:7
+volonterosissime		2955:8
+volonterosissimi		2955:6
+volonterosissimo		2955:5
+volonteroso		2955:1
+volontà	3637	7260:46
+volpacchiotti		7262:26
+volpacchiotto		7262:27
+volpe	7190	7261:44
+volpi	23205	7261:45
+volpina		2956:2
+volpine		2956:4
+volpini		2956:3
+volpinissima		2956:7
+volpinissime		2956:8
+volpinissimi		2956:6
+volpinissimo		2956:5
+volpino		2956:1
+volpone	49595	7263:27
+volponi		7263:26
+volponiana		2957:2
+volponiane		2957:4
+volponiani		2957:3
+volponianissima		2957:7
+volponianissime		2957:8
+volponianissimi		2957:6
+volponianissimo		2957:5
+volponiano		2957:1
+volsca		8e75:44;8e76:2
+volsche		8e75:45;8e76:4
+volschi		8e75:26;8e76:3
+volsco		8e75:27;8e76:1
+volt	20512	7266:49
+volta	155	2958:2;7264:44;8c2c:a5;8c2c:be
+voltaggi		7267:26
+voltaggio	30148	7267:27
+voltai		8c2c:9e
+voltairiana		2959:2
+voltairiane		2959:4
+voltairiani		2959:3
+voltairianissima		2959:7
+voltairianissime		2959:8
+voltairianissimi		2959:6
+voltairianissimo		2959:5
+voltairiano		2959:1
+voltammo		8c2c:9d
+voltan		8c2c:bd
+voltando	33117	8c2c:9c
+voltano	47910	8c2c:bd
+voltar		8c2c:a8
+voltare	7980	8c2c:a8
+voltaron		8c2c:a1
+voltarono		8c2c:a1
+voltasse		8c2c:b4
+voltasser		8c2c:b3
+voltassero		8c2c:b3
+voltassi		8c2c:b0;8c2c:b2
+voltassimo		8c2c:af
+voltaste		8c2c:9f;8c2c:b1
+voltasti		8c2c:a0
+voltata	38953	8c2c:b6
+voltate		8c2c:a4;8c2c:b5;8c2c:bb
+voltati	11203	8c2c:b7
+voltato	8972	8c2c:b8
+voltava		8c2c:ae
+voltavamo		8c2c:a9
+voltavan		8c2c:ad
+voltavano		8c2c:ad
+voltavate		8c2c:ab
+voltavi		8c2c:ac
+voltavo		8c2c:aa
+volte	290	2958:4;7264:45
+volteggerai		8c2d:99
+volteggeran		8c2d:9a
+volteggeranno		8c2d:9a
+volteggerebbe		8c2d:95
+volteggerebber		8c2d:94
+volteggerebbero		8c2d:94
+volteggerei		8c2d:91
+volteggeremmo		8c2d:90
+volteggeremo		8c2d:96
+volteggereste		8c2d:92
+volteggeresti		8c2d:93
+volteggerete		8c2d:98
+volteggerà		8c2d:9b
+volteggerò		8c2d:97
+volteggi		8c2d:a7;8c2d:bc;8c2d:c0;8c2d:c2;8c2d:c4
+volteggia		8c2d:a5;8c2d:be
+volteggiai		8c2d:9e
+volteggiammo		8c2d:9d
+volteggiamo		8c2d:a3;8c2d:b9;8c2d:bf
+volteggian		8c2d:bd
+volteggiando		8c2d:9c
+volteggiano		8c2d:bd
+volteggiar		8c2d:a8
+volteggiare	46219	8c2d:a8
+volteggiaron		8c2d:a1
+volteggiarono		8c2d:a1
+volteggiasse		8c2d:b4
+volteggiasser		8c2d:b3
+volteggiassero		8c2d:b3
+volteggiassi		8c2d:b0;8c2d:b2
+volteggiassimo		8c2d:af
+volteggiaste		8c2d:9f;8c2d:b1
+volteggiasti		8c2d:a0
+volteggiata		8c2d:b6
+volteggiate		8c2d:a4;8c2d:b5;8c2d:bb;8c2d:c1
+volteggiati		8c2d:b7
+volteggiato		8c2d:b8
+volteggiava		8c2d:ae
+volteggiavamo		8c2d:a9
+volteggiavan		8c2d:ad
+volteggiavano		8c2d:ad
+volteggiavate		8c2d:ab
+volteggiavi		8c2d:ac
+volteggiavo		8c2d:aa
+volteggin		8c2d:a6;8c2d:c3
+volteggino		8c2d:a6;8c2d:c3
+volteggio		8c2d:ba
+volteggiò		8c2d:a2
+volterai		8c2c:99
+volteran		8c2c:9a
+volteranno		8c2c:9a
+volterebbe		8c2c:95
+volterebber		8c2c:94
+volterebbero		8c2c:94
+volterei		8c2c:91
+volteremmo		8c2c:90
+volteremo		8c2c:96
+voltereste		8c2c:92
+volteresti		8c2c:93
+volterete		8c2c:98
+volterà		8c2c:9b
+volterò		8c2c:97
+volti	7055	2958:3;7265:26;8c2c:a7;8c2c:bc;8c2c:c0;8c2c:c2;8c2c:c4
+voltiamo	43328	8c2c:a3;8c2c:b9;8c2c:bf
+voltiate		8c2c:c1
+voltin		8c2c:c3
+voltino		8c2c:a6;8c2c:c3
+voltissima		2958:7
+voltissime		2958:8
+voltissimi		2958:6
+voltissimo		2958:5
+voltmetri		7268:26
+voltmetro		7268:27
+volto	2541	2958:1;7265:27;8c2c:ba
+voltura		7269:44
+volture		7269:45
+voltò		8c2c:a2
+volubile	27701	295a:9
+volubili		295a:a
+volubilissima		295a:7
+volubilissime		295a:8
+volubilissimi		295a:6
+volubilissimo		295a:5
+volubilità		726a:46
+volume	5313	726b:27
+volumetria		726c:44
+volumetrica		295b:2
+volumetriche		295b:4
+volumetrici		295b:3
+volumetricissima		295b:7
+volumetricissime		295b:8
+volumetricissimi		295b:6
+volumetricissimo		295b:5
+volumetrico		295b:1
+volumetrie		726c:45
+volumetti		726d:26
+volumetto		726d:27
+volumi	27254	726b:26
+voluminosa		295c:2
+voluminose		295c:4
+voluminosi		295c:3
+voluminosissima		295c:7
+voluminosissime		295c:8
+voluminosissimi		295c:6
+voluminosissimo		295c:5
+voluminoso		295c:1
+volumone		726e:27
+volumoni		726e:26
+voluta	7545	295d:2;8bd9:b6;8bd9:ea
+volutamente	25567	2f83:28
+volute	16562	295d:4;8bd9:b5;8bd9:e9
+voluti	7143	295d:3;8bd9:b7;8bd9:eb
+volutissima		295d:7
+volutissime		295d:8
+volutissimi		295d:6
+volutissimo		295d:5
+voluto	689	295d:1;8bd9:b8;8bd9:ec
+voluttuari		295e:3
+voluttuaria		295e:2
+voluttuarie		295e:4
+voluttuario		295e:1
+voluttuosa		295f:2
+voluttuose		295f:4
+voluttuosi		295f:3
+voluttuosissima		295f:7
+voluttuosissime		295f:8
+voluttuosissimi		295f:6
+voluttuosissimo		295f:5
+voluttuoso		295f:1
+voluttà		726f:46
+volva		7270:44
+volve		7270:45
+volè		7271:46
+volé		7272:46
+volò	40262	8c29:a2
+vomita	17717	8c2e:a5;8c2e:be
+vomitai		8c2e:9e
+vomitammo		8c2e:9d
+vomitan		8c2e:bd
+vomitando	26067	8c2e:9c
+vomitano	48781	8c2e:bd
+vomitar		8c2e:a8
+vomitare	4461	8c2e:a8
+vomitaron		8c2e:a1
+vomitarono		8c2e:a1
+vomitasse		8c2e:b4
+vomitasser		8c2e:b3
+vomitassero		8c2e:b3
+vomitassi		8c2e:b0;8c2e:b2
+vomitassimo		8c2e:af
+vomitaste		8c2e:9f;8c2e:b1
+vomitasti		8c2e:a0
+vomitata		8c2e:b6
+vomitate		8c2e:a4;8c2e:b5;8c2e:bb
+vomitati		8c2e:b7
+vomitato	7626	8c2e:b8
+vomitava	49518	8c2e:ae
+vomitavamo		8c2e:a9
+vomitavan		8c2e:ad
+vomitavano		8c2e:ad
+vomitavate		8c2e:ab
+vomitavi		8c2e:ac
+vomitavo		8c2e:aa
+vomiterai		8c2e:99
+vomiteran		8c2e:9a
+vomiteranno		8c2e:9a
+vomiterebbe		8c2e:95
+vomiterebber		8c2e:94
+vomiterebbero		8c2e:94
+vomiterei		8c2e:91
+vomiteremmo		8c2e:90
+vomiteremo		8c2e:96
+vomitereste		8c2e:92
+vomiteresti		8c2e:93
+vomiterete		8c2e:98
+vomiterà		8c2e:9b
+vomiterò		8c2e:97
+vomitevole		2960:9
+vomitevoli		2960:a
+vomitevolissima		2960:7
+vomitevolissime		2960:8
+vomitevolissimi		2960:6
+vomitevolissimo		2960:5
+vomiti	28089	7273:26;8c2e:a7;8c2e:bc;8c2e:c0;8c2e:c2;8c2e:c4
+vomitiamo		8c2e:a3;8c2e:b9;8c2e:bf
+vomitiate		8c2e:c1
+vomitin		8c2e:c3
+vomitino		8c2e:a6;8c2e:c3
+vomito	5764	7273:27;8c2e:ba
+vomitò		8c2e:a2
+vorace		2961:9;7274:27
+voraci		2961:a;7274:26
+voracissima		2961:7
+voracissime		2961:8
+voracissimi		2961:6
+voracissimo		2961:5
+voracità		7275:46
+voragine	35375	7276:44
+voragini		7276:45
+voraginosa		2962:2
+voraginose		2962:4
+voraginosi		2962:3
+voraginosissima		2962:7
+voraginosissime		2962:8
+voraginosissimi		2962:6
+voraginosissimo		2962:5
+voraginoso		2962:1
+vorrai	2614	8bd9:99;8bd9:cf
+vorran		8bd9:9a;8bd9:d0
+vorranno	3711	8bd9:9a;8bd9:d0
+vorrebbe	1271	8bd9:95;8bd9:cb
+vorrebber		8bd9:94;8bd9:ca
+vorrebbero	5829	8bd9:94;8bd9:ca
+vorrei	311	8bd9:91;8bd9:c7
+vorremmo	2879	8bd9:90;8bd9:c6
+vorremo	16411	8bd9:96;8bd9:cc
+vorreste	7590	8bd9:92;8bd9:c8
+vorresti	1370	8bd9:93;8bd9:c9
+vorrete	9486	8bd9:98;8bd9:ce
+vorrà	2142	8bd9:9b;8bd9:d1
+vorrò	18498	8bd9:97;8bd9:cd
+vortica		8c2f:a5;8c2f:be
+vorticai		8c2f:9e
+vorticammo		8c2f:9d
+vortican		8c2f:bd
+vorticando		8c2f:9c
+vorticano		8c2f:bd
+vorticar		8c2f:a8
+vorticare		8c2f:a8
+vorticaron		8c2f:a1
+vorticarono		8c2f:a1
+vorticasse		8c2f:b4
+vorticasser		8c2f:b3
+vorticassero		8c2f:b3
+vorticassi		8c2f:b0;8c2f:b2
+vorticassimo		8c2f:af
+vorticaste		8c2f:9f;8c2f:b1
+vorticasti		8c2f:a0
+vorticata		8c2f:b6
+vorticate		8c2f:a4;8c2f:b5;8c2f:bb
+vorticati		8c2f:b7
+vorticato		8c2f:b8
+vorticava		8c2f:ae
+vorticavamo		8c2f:a9
+vorticavan		8c2f:ad
+vorticavano		8c2f:ad
+vorticavate		8c2f:ab
+vorticavi		8c2f:ac
+vorticavo		8c2f:aa
+vortice	13722	7277:27
+vorticherai		8c2f:99
+vorticheran		8c2f:9a
+vorticheranno		8c2f:9a
+vorticherebbe		8c2f:95
+vorticherebber		8c2f:94
+vorticherebbero		8c2f:94
+vorticherei		8c2f:91
+vorticheremmo		8c2f:90
+vorticheremo		8c2f:96
+vortichereste		8c2f:92
+vorticheresti		8c2f:93
+vorticherete		8c2f:98
+vorticherà		8c2f:9b
+vorticherò		8c2f:97
+vortichi		8c2f:a7;8c2f:bc;8c2f:c0;8c2f:c2;8c2f:c4
+vortichiamo		8c2f:a3;8c2f:b9;8c2f:bf
+vortichiate		8c2f:c1
+vortichin		8c2f:a6;8c2f:c3
+vortichino		8c2f:a6;8c2f:c3
+vortici		7277:26
+vortico		8c2f:ba
+vorticosa		2963:2
+vorticose		2963:4
+vorticosi		2963:3
+vorticosissima		2963:7
+vorticosissime		2963:8
+vorticosissimi		2963:6
+vorticosissimo		2963:5
+vorticoso		2963:1
+vorticò		8c2f:a2
+vostra	413	2964:1b;2fee:3d;7c5c:77
+vostre	1136	2964:1a;2fee:3c;7c5c:76
+vostri	809	2964:18;2fee:3a;7c5c:74
+vostro	369	2964:19;2fee:3b;7c5c:75
+vota	13005	8c30:a5;8c30:be
+votai		8c30:9e
+votammo		8c30:9d
+votan	44094	8c30:bd
+votando		8c30:9c
+votano	32006	8c30:bd
+votante		2965:9;7279:27;7279:16
+votanti	40082	2965:a;7279:26;7279:15
+votantissima		2965:7
+votantissime		2965:8
+votantissimi		2965:6
+votantissimo		2965:5
+votar		8c30:a8
+votare	6115	8c30:a8
+votaron		8c30:a1
+votarono		8c30:a1
+votasse		8c30:b4
+votasser		8c30:b3
+votassero		8c30:b3
+votassi		8c30:b0;8c30:b2
+votassimo		8c30:af
+votaste		8c30:9f;8c30:b1
+votasti		8c30:a0
+votata	37862	2966:2;8c30:b6
+votate	17221	2966:4;8c30:a4;8c30:b5;8c30:bb
+votati		2966:3;8c30:b7
+votatissima		2966:7
+votatissime		2966:8
+votatissimi		2966:6
+votatissimo		2966:5
+votato	6834	2966:1;8c30:b8
+votava		8c30:ae
+votavamo		8c30:a9
+votavan		8c30:ad
+votavano		8c30:ad
+votavate		8c30:ab
+votavi		8c30:ac
+votavo		8c30:aa
+votazione	13138	727a:44
+votazioni	32778	727a:45
+voterai		8c30:99
+voteran		8c30:9a
+voteranno	37516	8c30:9a
+voterebbe		8c30:95
+voterebber		8c30:94
+voterebbero		8c30:94
+voterei		8c30:91
+voteremmo		8c30:90
+voteremo	48742	8c30:96
+votereste		8c30:92
+voteresti		8c30:93
+voterete		8c30:98
+voterà	45392	8c30:9b
+voterò		8c30:97
+voti	2655	7278:26;8c30:a7;8c30:bc;8c30:c0;8c30:c2;8c30:c4
+votiaca		2967:2;727b:44
+votiache		2967:4;727b:45
+votiaci		2967:3;727b:26
+votiacissima		2967:7
+votiacissime		2967:8
+votiacissimi		2967:6
+votiacissimo		2967:5
+votiaco		2967:1;727b:27
+votiamo	23475	8c30:a3;8c30:b9;8c30:bf
+votiate		8c30:c1
+votin		8c30:c3
+votino		8c30:a6;8c30:c3
+votiva		2968:2
+votive		2968:4
+votivi		2968:3
+votivissima		2968:7
+votivissime		2968:8
+votivissimi		2968:6
+votivissimo		2968:5
+votivo		2968:1
+voto	2816	7278:27;8c30:ba
+votò		8c30:a2
+vox		727c:46
+voyeristica		2969:2
+voyeristiche		2969:4
+voyeristici		2969:3
+voyeristico		2969:1
+voyeurismi		727d:26
+voyeurismo		727d:27
+vpo		727e:41
+vudu	40685	296a:b;727f:49
+vudù	39411	296b:b;7280:49
+vulcani	25140	7281:26
+vulcanica	34164	296c:2
+vulcaniche		296c:4
+vulcanici		296c:3
+vulcanicissima		296c:7
+vulcanicissime		296c:8
+vulcanicissimi		296c:6
+vulcanicissimo		296c:5
+vulcanico		296c:1
+vulcanizza		8c31:a5;8c31:be
+vulcanizzai		8c31:9e
+vulcanizzammo		8c31:9d
+vulcanizzan		8c31:bd
+vulcanizzando		8c31:9c
+vulcanizzano		8c31:bd
+vulcanizzar		8c31:a8
+vulcanizzare		8c31:a8
+vulcanizzaron		8c31:a1
+vulcanizzarono		8c31:a1
+vulcanizzasse		8c31:b4
+vulcanizzasser		8c31:b3
+vulcanizzassero		8c31:b3
+vulcanizzassi		8c31:b0;8c31:b2
+vulcanizzassimo		8c31:af
+vulcanizzaste		8c31:9f;8c31:b1
+vulcanizzasti		8c31:a0
+vulcanizzata		8c31:b6
+vulcanizzate		8c31:a4;8c31:b5;8c31:bb
+vulcanizzati		8c31:b7
+vulcanizzato		8c31:b8
+vulcanizzava		8c31:ae
+vulcanizzavamo		8c31:a9
+vulcanizzavan		8c31:ad
+vulcanizzavano		8c31:ad
+vulcanizzavate		8c31:ab
+vulcanizzavi		8c31:ac
+vulcanizzavo		8c31:aa
+vulcanizzerai		8c31:99
+vulcanizzeran		8c31:9a
+vulcanizzeranno		8c31:9a
+vulcanizzerebbe		8c31:95
+vulcanizzerebber		8c31:94
+vulcanizzerebbero		8c31:94
+vulcanizzerei		8c31:91
+vulcanizzeremmo		8c31:90
+vulcanizzeremo		8c31:96
+vulcanizzereste		8c31:92
+vulcanizzeresti		8c31:93
+vulcanizzerete		8c31:98
+vulcanizzerà		8c31:9b
+vulcanizzerò		8c31:97
+vulcanizzi		8c31:a7;8c31:bc;8c31:c0;8c31:c2;8c31:c4
+vulcanizziamo		8c31:a3;8c31:b9;8c31:bf
+vulcanizziate		8c31:c1
+vulcanizzin		8c31:c3
+vulcanizzino		8c31:a6;8c31:c3
+vulcanizzo		8c31:ba
+vulcanizzò		8c31:a2
+vulcano	9230	7281:27
+vulcanologa		7282:44
+vulcanologhe		7282:45
+vulcanologhi		7282:26
+vulcanologi		7282:26
+vulcanologia		7283:44
+vulcanologica		296d:2
+vulcanologiche		296d:4
+vulcanologici		296d:3
+vulcanologico		296d:1
+vulcanologie		7283:45
+vulcanologo		7282:27
+vulgarità		7284:46
+vulnera		7285:26;8c32:a5;8c32:be
+vulnerabile	6584	296e:9
+vulnerabili	12243	296e:a
+vulnerabilissima		296e:7
+vulnerabilissime		296e:8
+vulnerabilissimi		296e:6
+vulnerabilissimo		296e:5
+vulnerabilità	38761	7286:46
+vulnerai		8c32:9e
+vulnerammo		8c32:9d
+vulneran		8c32:bd
+vulnerando		8c32:9c
+vulnerano		8c32:bd
+vulnerar		8c32:a8
+vulnerare		8c32:a8
+vulneraron		8c32:a1
+vulnerarono		8c32:a1
+vulnerasse		8c32:b4
+vulnerasser		8c32:b3
+vulnerassero		8c32:b3
+vulnerassi		8c32:b0;8c32:b2
+vulnerassimo		8c32:af
+vulneraste		8c32:9f;8c32:b1
+vulnerasti		8c32:a0
+vulnerata		8c32:b6
+vulnerate		8c32:a4;8c32:b5;8c32:bb
+vulnerati		8c32:b7
+vulnerato		8c32:b8
+vulnerava		8c32:ae
+vulneravamo		8c32:a9
+vulneravan		8c32:ad
+vulneravano		8c32:ad
+vulneravate		8c32:ab
+vulneravi		8c32:ac
+vulneravo		8c32:aa
+vulnererai		8c32:99
+vulnereran		8c32:9a
+vulnereranno		8c32:9a
+vulnererebbe		8c32:95
+vulnererebber		8c32:94
+vulnererebbero		8c32:94
+vulnererei		8c32:91
+vulnereremmo		8c32:90
+vulnereremo		8c32:96
+vulnerereste		8c32:92
+vulnereresti		8c32:93
+vulnererete		8c32:98
+vulnererà		8c32:9b
+vulnererò		8c32:97
+vulneri		8c32:a7;8c32:bc;8c32:c0;8c32:c2;8c32:c4
+vulneriamo		8c32:a3;8c32:b9;8c32:bf
+vulneriate		8c32:c1
+vulnerin		8c32:c3
+vulnerino		8c32:a6;8c32:c3
+vulnero		8c32:ba
+vulnerò		8c32:a2
+vulnus		7285:27
+vulva	42321	7287:44
+vulve		7287:45
+vuoi	111	8bd9:a5;8bd9:bc;8bd9:db;8bd9:f0
+vuol	724	8bd9:be;8bd9:c5
+vuole	176	8bd9:be;8bd9:c5
+vuota	3553	296f:2;8c33:a5;8c33:be
+vuotai		8c33:9e
+vuotammo		8c33:9d
+vuotan		8c33:bd
+vuotando		8c33:9c
+vuotano		8c33:bd
+vuotar		8c33:a8
+vuotare	31801	8c33:a8
+vuotaron		8c33:a1
+vuotarono		8c33:a1
+vuotasse		8c33:b4
+vuotasser		8c33:b3
+vuotassero		8c33:b3
+vuotassi		8c33:b0;8c33:b2
+vuotassimo		8c33:af
+vuotaste		8c33:9f;8c33:b1
+vuotasti		8c33:a0
+vuotata		8c33:b6
+vuotate		8c33:a4;8c33:b5;8c33:bb
+vuotati		8c33:b7
+vuotato	39048	8c33:b8
+vuotava		8c33:ae
+vuotavamo		8c33:a9
+vuotavan		8c33:ad
+vuotavano		8c33:ad
+vuotavate		8c33:ab
+vuotavi		8c33:ac
+vuotavo		8c33:aa
+vuote	6595	296f:4
+vuoterai		8c33:99
+vuoteran		8c33:9a
+vuoteranno		8c33:9a
+vuoterebbe		8c33:95
+vuoterebber		8c33:94
+vuoterebbero		8c33:94
+vuoterei		8c33:91
+vuoteremmo		8c33:90
+vuoteremo		8c33:96
+vuotereste		8c33:92
+vuoteresti		8c33:93
+vuoterete		8c33:98
+vuoterà		8c33:9b
+vuoterò		8c33:97
+vuoti	8298	296f:3;7288:26;8c33:a7;8c33:bc;8c33:c0;8c33:c2;8c33:c4
+vuotiamo		8c33:a3;8c33:b9;8c33:bf
+vuotiate		8c33:c1
+vuotin		8c33:c3
+vuotino		8c33:a6;8c33:c3
+vuotissima		296f:7
+vuotissime		296f:8
+vuotissimi		296f:6
+vuotissimo		296f:5
+vuoto	1994	296f:1;7288:27;8c33:ba
+vuotò		8c33:a2
+vuvuzela		7289:44
+vuvuzele		7289:45

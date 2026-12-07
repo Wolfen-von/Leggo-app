@@ -1,0 +1,749 @@
+zaccagniniana		2987:2
+zaccagniniane		2987:4
+zaccagniniani		2987:3
+zaccagninianissima		2987:7
+zaccagninianissime		2987:8
+zaccagninianissimi		2987:6
+zaccagninianissimo		2987:5
+zaccagniniano		2987:1
+zadanoviana		2988:2
+zadanoviane		2988:4
+zadanoviani		2988:3
+zadanovianissima		2988:7
+zadanovianissime		2988:8
+zadanovianissimi		2988:6
+zadanovianissimo		2988:5
+zadanoviano		2988:1
+zafferani		72b7:26
+zafferano	39740	72b7:27
+zaffiri	44979	72b8:26
+zaffiro	30897	72b8:27
+zainetti		72ba:26
+zainetto	28873	72ba:27
+zaini	24422	72b9:26
+zaino	5394	72b9:27
+zairese		2989:9;72bb:16
+zairesi		2989:a;72bb:15
+zambiana		298a:2;72bc:44
+zambiane		298a:4;72bc:45
+zambiani		298a:3;72bc:26
+zambianissima		298a:7
+zambianissime		298a:8
+zambianissimi		298a:6
+zambianissimo		298a:5
+zambiano		298a:1;72bc:27
+zampa	10711	72bd:44
+zampe	6642	72bd:45;72be:27
+zampi		72be:26
+zampillante		298b:9
+zampillanti		298b:a
+zampillantissima		298b:7
+zampillantissime		298b:8
+zampillantissimi		298b:6
+zampillantissimo		298b:5
+zampilli		72bf:26
+zampillo		72bf:27
+zampini		72c0:26
+zampino	30027	72c0:27
+zanardelliana		298c:2
+zanardelliane		298c:4
+zanardelliani		298c:3
+zanardellianissima		298c:7
+zanardellianissime		298c:8
+zanardellianissimi		298c:6
+zanardellianissimo		298c:5
+zanardelliano		298c:1
+zangheriana		298d:2
+zangheriane		298d:4
+zangheriani		298d:3
+zangherianissima		298d:7
+zangherianissime		298d:8
+zangherianissimi		298d:6
+zangherianissimo		298d:5
+zangheriano		298d:1
+zanna	27781	72c1:44
+zanne	18135	72c1:45
+zanzara	23491	72c2:44
+zanzare	17193	72c2:45
+zanzariera	48780	72c3:44
+zanzariere		72c3:45
+zapatista		72c4:27;72c4:44
+zapatiste		72c4:45
+zapatisti		72c4:26
+zappa	31649	8c34:a5;8c34:be
+zappai		8c34:9e
+zappammo		8c34:9d
+zappan		8c34:bd
+zappando		8c34:9c
+zappano		8c34:bd
+zappar		8c34:a8
+zappare		8c34:a8
+zapparon		8c34:a1
+zapparono		8c34:a1
+zappasse		8c34:b4
+zappasser		8c34:b3
+zappassero		8c34:b3
+zappassi		8c34:b0;8c34:b2
+zappassimo		8c34:af
+zappaste		8c34:9f;8c34:b1
+zappasti		8c34:a0
+zappata		8c34:b6
+zappate		8c34:a4;8c34:b5;8c34:bb
+zappati		8c34:b7
+zappato		8c34:b8
+zappava		8c34:ae
+zappavamo		8c34:a9
+zappavan		8c34:ad
+zappavano		8c34:ad
+zappavate		8c34:ab
+zappavi		8c34:ac
+zappavo		8c34:aa
+zapperai		8c34:99
+zapperan		8c34:9a
+zapperanno		8c34:9a
+zapperebbe		8c34:95
+zapperebber		8c34:94
+zapperebbero		8c34:94
+zapperei		8c34:91
+zapperemmo		8c34:90
+zapperemo		8c34:96
+zappereste		8c34:92
+zapperesti		8c34:93
+zapperete		8c34:98
+zapperà		8c34:9b
+zapperò		8c34:97
+zappi		8c34:a7;8c34:bc;8c34:c0;8c34:c2;8c34:c4
+zappiamo		8c34:a3;8c34:b9;8c34:bf
+zappiate		8c34:c1
+zappin		8c34:c3
+zappino		8c34:a6;8c34:c3
+zappo		8c34:ba
+zappò		8c34:a2
+zar	14033	72c5:27;72c5:26
+zarina	37616	72c5:44
+zarine		72c5:45
+zarismi		72c6:26
+zarismo		72c6:27
+zarista		298e:1;298e:2;8c64:27;8c64:44
+zariste		298e:4;8c64:45
+zaristi		298e:3;8c64:26
+zarzuela		72c7:46
+zatterone		72c8:27
+zatteroni		72c8:26
+zavattiniana		298f:2
+zavattiniane		298f:4
+zavattiniani		298f:3
+zavattinianissima		298f:7
+zavattinianissime		298f:8
+zavattinianissimi		298f:6
+zavattinianissimo		298f:5
+zavattiniano		298f:1
+zavorra	35521	72c9:44
+zavorre		72c9:45
+zebra	17635	72ca:44
+zebrata		2990:2
+zebrate		2990:4
+zebrati		2990:3
+zebratissima		2990:7
+zebratissime		2990:8
+zebratissimi		2990:6
+zebratissimo		2990:5
+zebrato		2990:1
+zebre	33853	72ca:45
+zebù		72cb:49
+zecca	8568	72cc:44
+zecche	36343	72cc:45
+zeffirelliana		2991:2
+zeffirelliane		2991:4
+zeffirelliani		2991:3
+zeffirellianissima		2991:7
+zeffirellianissime		2991:8
+zeffirellianissimi		2991:6
+zeffirellianissimo		2991:5
+zeffirelliano		2991:1
+zelante	29903	2992:9
+zelanti		2992:a
+zelantissima		2992:7
+zelantissime		2992:8
+zelantissimi		2992:6
+zelantissimo		2992:5
+zeli		72cd:26
+zelo	31909	72cd:27
+zen	14393	2993:b
+zeppa	34808	2994:2
+zeppe		2994:4
+zeppi		2994:3
+zeppissima		2994:7
+zeppissime		2994:8
+zeppissimi		2994:6
+zeppissimo		2994:5
+zeppo	23796	2994:1
+zera		2995:2
+zere		2995:4
+zeri	20022	2995:3;72ce:26
+zerissima		2995:7
+zerissime		2995:8
+zerissimi		2995:6
+zerissimo		2995:5
+zero	2124	2995:1;72ce:27;7b44:4d
+zeta	17347	72cf:44
+zete		72cf:45
+zia	1364	72d0:44
+zibellini		72d1:26
+zibellino		72d1:27
+zichiana		2996:2
+zichiane		2996:4
+zichiani		2996:3
+zichianissima		2996:7
+zichianissime		2996:8
+zichianissimi		2996:6
+zichianissimo		2996:5
+zichiano		2996:1
+zie	18860	72d0:45
+ziga		8c35:a5;8c35:be
+zigai		8c35:9e
+zigammo		8c35:9d
+zigan		8c35:bd
+zigana		2997:2
+zigando		8c35:9c
+zigane		2997:4
+zigani		2997:3
+ziganissima		2997:7
+ziganissime		2997:8
+ziganissimi		2997:6
+ziganissimo		2997:5
+zigano		2997:1;8c35:bd
+zigar		8c35:a8
+zigare		8c35:a8
+zigaron		8c35:a1
+zigarono		8c35:a1
+zigasse		8c35:b4
+zigasser		8c35:b3
+zigassero		8c35:b3
+zigassi		8c35:b0;8c35:b2
+zigassimo		8c35:af
+zigaste		8c35:9f;8c35:b1
+zigasti		8c35:a0
+zigata		8c35:b6
+zigate		8c35:a4;8c35:b5;8c35:bb
+zigati		8c35:b7
+zigato		8c35:b8
+zigava		8c35:ae
+zigavamo		8c35:a9
+zigavan		8c35:ad
+zigavano		8c35:ad
+zigavate		8c35:ab
+zigavi		8c35:ac
+zigavo		8c35:aa
+zigherai		8c35:99
+zigheran		8c35:9a
+zigheranno		8c35:9a
+zigherebbe		8c35:95
+zigherebber		8c35:94
+zigherebbero		8c35:94
+zigherei		8c35:91
+zigheremmo		8c35:90
+zigheremo		8c35:96
+zighereste		8c35:92
+zigheresti		8c35:93
+zigherete		8c35:98
+zigherà		8c35:9b
+zigherò		8c35:97
+zighi		8c35:a7;8c35:bc;8c35:c0;8c35:c2;8c35:c4
+zighiamo		8c35:a3;8c35:b9;8c35:bf
+zighiate		8c35:c1
+zighin		8c35:a6;8c35:c3
+zighino		8c35:a6;8c35:c3
+zigo		8c35:ba
+zigomatica		2998:2
+zigomatiche		2998:4
+zigomatici		2998:3
+zigomaticissima		2998:7
+zigomaticissime		2998:8
+zigomaticissimi		2998:6
+zigomaticissimo		2998:5
+zigomatico		2998:1
+zigomi	27918	72d2:26
+zigomo		72d2:27
+zigrina		8c36:a5;8c36:be
+zigrinai		8c36:9e
+zigrinammo		8c36:9d
+zigrinan		8c36:bd
+zigrinando		8c36:9c
+zigrinano		8c36:bd
+zigrinar		8c36:a8
+zigrinare		8c36:a8
+zigrinaron		8c36:a1
+zigrinarono		8c36:a1
+zigrinasse		8c36:b4
+zigrinasser		8c36:b3
+zigrinassero		8c36:b3
+zigrinassi		8c36:b0;8c36:b2
+zigrinassimo		8c36:af
+zigrinaste		8c36:9f;8c36:b1
+zigrinasti		8c36:a0
+zigrinata		8c36:b6
+zigrinate		8c36:a4;8c36:b5;8c36:bb
+zigrinati		8c36:b7
+zigrinato		8c36:b8
+zigrinava		8c36:ae
+zigrinavamo		8c36:a9
+zigrinavan		8c36:ad
+zigrinavano		8c36:ad
+zigrinavate		8c36:ab
+zigrinavi		8c36:ac
+zigrinavo		8c36:aa
+zigrinerai		8c36:99
+zigrineran		8c36:9a
+zigrineranno		8c36:9a
+zigrinerebbe		8c36:95
+zigrinerebber		8c36:94
+zigrinerebbero		8c36:94
+zigrinerei		8c36:91
+zigrineremmo		8c36:90
+zigrineremo		8c36:96
+zigrinereste		8c36:92
+zigrineresti		8c36:93
+zigrinerete		8c36:98
+zigrinerà		8c36:9b
+zigrinerò		8c36:97
+zigrini		8c36:a7;8c36:bc;8c36:c0;8c36:c2;8c36:c4
+zigriniamo		8c36:a3;8c36:b9;8c36:bf
+zigriniate		8c36:c1
+zigrinin		8c36:c3
+zigrinino		8c36:a6;8c36:c3
+zigrino		8c36:ba
+zigrinò		8c36:a2
+zigzaga		8c37:a5;8c37:be
+zigzagai		8c37:9e
+zigzagammo		8c37:9d
+zigzagan		8c37:bd
+zigzagando		8c37:9c
+zigzagano		8c37:bd
+zigzagar		8c37:a8
+zigzagare		8c37:a8
+zigzagaron		8c37:a1
+zigzagarono		8c37:a1
+zigzagasse		8c37:b4
+zigzagasser		8c37:b3
+zigzagassero		8c37:b3
+zigzagassi		8c37:b0;8c37:b2
+zigzagassimo		8c37:af
+zigzagaste		8c37:9f;8c37:b1
+zigzagasti		8c37:a0
+zigzagata		8c37:b6
+zigzagate		8c37:a4;8c37:b5;8c37:bb
+zigzagati		8c37:b7
+zigzagato		8c37:b8
+zigzagava		8c37:ae
+zigzagavamo		8c37:a9
+zigzagavan		8c37:ad
+zigzagavano		8c37:ad
+zigzagavate		8c37:ab
+zigzagavi		8c37:ac
+zigzagavo		8c37:aa
+zigzagherai		8c37:99
+zigzagheran		8c37:9a
+zigzagheranno		8c37:9a
+zigzagherebbe		8c37:95
+zigzagherebber		8c37:94
+zigzagherebbero		8c37:94
+zigzagherei		8c37:91
+zigzagheremmo		8c37:90
+zigzagheremo		8c37:96
+zigzaghereste		8c37:92
+zigzagheresti		8c37:93
+zigzagherete		8c37:98
+zigzagherà		8c37:9b
+zigzagherò		8c37:97
+zigzaghi		8c37:a7;8c37:bc;8c37:c0;8c37:c2;8c37:c4
+zigzaghiamo		8c37:a3;8c37:b9;8c37:bf
+zigzaghiate		8c37:c1
+zigzaghin		8c37:a6;8c37:c3
+zigzaghino		8c37:a6;8c37:c3
+zigzago		8c37:ba
+zigzagò		8c37:a2
+zigò		8c35:a2
+zii	14107	72d0:26
+zimbabwese		2999:9;72d3:16
+zimbabwesi		2999:a;72d3:15
+zimbelli		72d4:26
+zimbello	21332	72d4:27
+zinca		8c38:a5;8c38:be
+zincai		8c38:9e
+zincammo		8c38:9d
+zincan		8c38:bd
+zincando		8c38:9c
+zincano		8c38:bd
+zincar		8c38:a8
+zincare		8c38:a8
+zincaron		8c38:a1
+zincarono		8c38:a1
+zincasse		8c38:b4
+zincasser		8c38:b3
+zincassero		8c38:b3
+zincassi		8c38:b0;8c38:b2
+zincassimo		8c38:af
+zincaste		8c38:9f;8c38:b1
+zincasti		8c38:a0
+zincata		8c38:b6
+zincate		8c38:a4;8c38:b5;8c38:bb
+zincati		8c38:b7
+zincato		8c38:b8
+zincava		8c38:ae
+zincavamo		8c38:a9
+zincavan		8c38:ad
+zincavano		8c38:ad
+zincavate		8c38:ab
+zincavi		8c38:ac
+zincavo		8c38:aa
+zincherai		8c38:99
+zincheran		8c38:9a
+zincheranno		8c38:9a
+zincherebbe		8c38:95
+zincherebber		8c38:94
+zincherebbero		8c38:94
+zincherei		8c38:91
+zincheremmo		8c38:90
+zincheremo		8c38:96
+zinchereste		8c38:92
+zincheresti		8c38:93
+zincherete		8c38:98
+zincherà		8c38:9b
+zincherò		8c38:97
+zinchi		72d5:26;8c38:a7;8c38:bc;8c38:c0;8c38:c2;8c38:c4
+zinchiamo		8c38:a3;8c38:b9;8c38:bf
+zinchiate		8c38:c1
+zinchin		8c38:a6;8c38:c3
+zinchino		8c38:a6;8c38:c3
+zinco	35726	72d5:27;8c38:ba
+zincò		8c38:a2
+zingara	23853	299a:2;72d6:44
+zingare		299a:4;72d6:45
+zingarelli		72d7:26
+zingarello		72d7:27
+zingaresca		299b:2
+zingaresche		299b:4
+zingareschi		299b:3
+zingareschissima		299b:7
+zingareschissime		299b:8
+zingareschissimi		299b:6
+zingareschissimo		299b:5
+zingaresco		299b:1
+zingari	14880	299a:3;72d6:26
+zingarissima		299a:7
+zingarissime		299a:8
+zingarissimi		299a:6
+zingarissimo		299a:5
+zingaro	19317	299a:1;72d6:27
+zio	881	72d0:27
+zip	16737	72d8:46
+zirconi		72d9:26
+zirconio		72d9:27
+zitella	20225	72da:44
+zitelle	47125	72da:45
+zitta	1829	299c:2
+zitte	20081	299c:4
+zittendo		8c39:9c
+zitti	4617	299c:3
+zittiamo		8c39:a3;8c39:b9;8c39:bf
+zittiate		8c39:c1
+zittii		8c39:9e
+zittimmo		8c39:9d
+zittir		8c39:a8
+zittirai		8c39:99
+zittiran		8c39:9a
+zittiranno		8c39:9a
+zittire	35936	8c39:a8
+zittirebbe		8c39:95
+zittirebber		8c39:94
+zittirebbero		8c39:94
+zittirei		8c39:91
+zittiremmo		8c39:90
+zittiremo		8c39:96
+zittireste		8c39:92
+zittiresti		8c39:93
+zittirete		8c39:98
+zittiron		8c39:a1
+zittirono		8c39:a1
+zittirà		8c39:9b
+zittirò		8c39:97
+zittisca		8c39:a7;8c39:c0;8c39:c2;8c39:c4
+zittiscan		8c39:a6;8c39:c3
+zittiscano		8c39:a6;8c39:c3
+zittisce		8c39:be
+zittisci		8c39:a5;8c39:bc
+zittisco		8c39:ba
+zittiscon		8c39:bd
+zittiscono		8c39:bd
+zittisse		8c39:b4
+zittisser		8c39:b3
+zittissero		8c39:b3
+zittissi		8c39:b0;8c39:b2
+zittissima		299c:7
+zittissime		299c:8
+zittissimi		299c:6
+zittissimo		299c:5;8c39:af
+zittiste		8c39:9f;8c39:b1
+zittisti		8c39:a0
+zittita		8c39:b6
+zittite		8c39:a4;8c39:b5;8c39:bb
+zittiti		8c39:b7
+zittito	37790	8c39:b8
+zittiva		8c39:ae
+zittivamo		8c39:a9
+zittivan		8c39:ad
+zittivano		8c39:ad
+zittivate		8c39:ab
+zittivi		8c39:ac
+zittivo		8c39:aa
+zitto	907	299c:1
+zittì		8c39:a2
+zoccoli	17664	72db:26
+zoccolo	32101	72db:27
+zodiacale		299d:9
+zodiacali		299d:a
+zodiacalissima		299d:7
+zodiacalissime		299d:8
+zodiacalissimi		299d:6
+zodiacalissimo		299d:5
+zodiaci		72dc:26
+zodiaco	47192	72dc:27
+zolfi		72dd:26
+zolfo	17207	72dd:27
+zombi	13525	72de:49
+zombie	3280	72df:48
+zona	1042	72e0:44
+zonale		299e:9
+zonali		299e:a
+zonalissima		299e:7
+zonalissime		299e:8
+zonalissimi		299e:6
+zonalissimo		299e:5
+zone	5326	72e0:45
+zonista		72e1:27;72e1:44
+zoniste		72e1:45
+zonisti		72e1:26
+zoo	5287	72e2:49
+zoologa		72e3:44
+zoologhe		72e3:45
+zoologhi		72e3:26
+zoologi		72e3:26
+zoologia		72e4:44
+zoologica		299f:2
+zoologiche		299f:4
+zoologici		299f:3
+zoologico		299f:1
+zoologie		72e4:45
+zoologo		72e3:27
+zoom	14058	72e5:49
+zoomorfa		29a0:2
+zoomorfe		29a0:4
+zoomorfi		29a0:3
+zoomorfica		29a1:2
+zoomorfiche		29a1:4
+zoomorfici		29a1:3
+zoomorficissima		29a1:7
+zoomorficissime		29a1:8
+zoomorficissimi		29a1:6
+zoomorficissimo		29a1:5
+zoomorfico		29a1:1
+zoomorfissima		29a0:7
+zoomorfissime		29a0:8
+zoomorfissimi		29a0:6
+zoomorfissimo		29a0:5
+zoomorfo		29a0:1
+zooplancton		72e6:49
+zootecnia		72e7:44
+zootecnica		29a2:2
+zootecniche		29a2:4
+zootecnici		29a2:3
+zootecnicissima		29a2:7
+zootecnicissime		29a2:8
+zootecnicissimi		29a2:6
+zootecnicissimo		29a2:5
+zootecnico		29a2:1
+zootecnie		72e7:45
+zoppa	37084	29a3:2
+zoppe		29a3:4
+zoppi		29a3:3
+zoppica	37555	8c3a:a5;8c3a:be
+zoppicai		8c3a:9e
+zoppicammo		8c3a:9d
+zoppican		8c3a:bd
+zoppicando	41900	8c3a:9c
+zoppicano		8c3a:bd
+zoppicante		29a4:9;72e8:27
+zoppicanti		29a4:a;72e8:26
+zoppicantissima		29a4:7
+zoppicantissime		29a4:8
+zoppicantissimi		29a4:6
+zoppicantissimo		29a4:5
+zoppicar		8c3a:a8
+zoppicare	41238	8c3a:a8
+zoppicaron		8c3a:a1
+zoppicarono		8c3a:a1
+zoppicasse		8c3a:b4
+zoppicasser		8c3a:b3
+zoppicassero		8c3a:b3
+zoppicassi		8c3a:b0;8c3a:b2
+zoppicassimo		8c3a:af
+zoppicaste		8c3a:9f;8c3a:b1
+zoppicasti		8c3a:a0
+zoppicata		8c3a:b6
+zoppicate		8c3a:a4;8c3a:b5;8c3a:bb
+zoppicati		8c3a:b7
+zoppicato		8c3a:b8
+zoppicava		8c3a:ae
+zoppicavamo		8c3a:a9
+zoppicavan		8c3a:ad
+zoppicavano		8c3a:ad
+zoppicavate		8c3a:ab
+zoppicavi		8c3a:ac
+zoppicavo		8c3a:aa
+zoppicherai		8c3a:99
+zoppicheran		8c3a:9a
+zoppicheranno		8c3a:9a
+zoppicherebbe		8c3a:95
+zoppicherebber		8c3a:94
+zoppicherebbero		8c3a:94
+zoppicherei		8c3a:91
+zoppicheremmo		8c3a:90
+zoppicheremo		8c3a:96
+zoppichereste		8c3a:92
+zoppicheresti		8c3a:93
+zoppicherete		8c3a:98
+zoppicherà		8c3a:9b
+zoppicherò		8c3a:97
+zoppichi		8c3a:a7;8c3a:bc;8c3a:c0;8c3a:c2;8c3a:c4
+zoppichiamo		8c3a:a3;8c3a:b9;8c3a:bf
+zoppichiate		8c3a:c1
+zoppichin		8c3a:a6;8c3a:c3
+zoppichino		8c3a:a6;8c3a:c3
+zoppico		8c3a:ba
+zoppicò		8c3a:a2
+zoppissima		29a3:7
+zoppissime		29a3:8
+zoppissimi		29a3:6
+zoppissimo		29a3:5
+zoppo	17203	29a3:1
+zoroastriana		8dd2:44;8dd9:2
+zoroastriane		8dd2:45;8dd9:4
+zoroastriani		8dd2:26;8dd9:3
+zoroastriano		8dd2:27;8dd9:1
+zoroastrismi		8dd1:26
+zoroastrismo		8dd1:27
+zuava		29a5:2
+zuave		29a5:4
+zuavi		29a5:3
+zuavissima		29a5:7
+zuavissime		29a5:8
+zuavissimi		29a5:6
+zuavissimo		29a5:5
+zuavo		29a5:1
+zucca	7837	72e9:44
+zucche	20104	72e9:45
+zucchera		8c3b:a5;8c3b:be
+zuccherai		8c3b:9e
+zuccherammo		8c3b:9d
+zuccheran		8c3b:bd
+zuccherando		8c3b:9c
+zuccherano		8c3b:bd
+zuccherar		8c3b:a8
+zuccherare		8c3b:a8
+zuccheraron		8c3b:a1
+zuccherarono		8c3b:a1
+zuccherasse		8c3b:b4
+zuccherasser		8c3b:b3
+zuccherassero		8c3b:b3
+zuccherassi		8c3b:b0;8c3b:b2
+zuccherassimo		8c3b:af
+zuccheraste		8c3b:9f;8c3b:b1
+zuccherasti		8c3b:a0
+zuccherata		29a6:2;8c3b:b6
+zuccherate		29a6:4;8c3b:a4;8c3b:b5;8c3b:bb
+zuccherati		29a6:3;8c3b:b7
+zuccheratissima		29a6:7
+zuccheratissime		29a6:8
+zuccheratissimi		29a6:6
+zuccheratissimo		29a6:5
+zuccherato	43203	29a6:1;8c3b:b8
+zuccherava		8c3b:ae
+zuccheravamo		8c3b:a9
+zuccheravan		8c3b:ad
+zuccheravano		8c3b:ad
+zuccheravate		8c3b:ab
+zuccheravi		8c3b:ac
+zuccheravo		8c3b:aa
+zucchererai		8c3b:99
+zucchereran		8c3b:9a
+zucchereranno		8c3b:9a
+zucchererebbe		8c3b:95
+zucchererebber		8c3b:94
+zucchererebbero		8c3b:94
+zucchererei		8c3b:91
+zucchereremmo		8c3b:90
+zucchereremo		8c3b:96
+zuccherereste		8c3b:92
+zucchereresti		8c3b:93
+zucchererete		8c3b:98
+zucchererà		8c3b:9b
+zucchererò		8c3b:97
+zuccheri	15392	72ea:26;8c3b:a7;8c3b:bc;8c3b:c0;8c3b:c2;8c3b:c4
+zuccheriamo		8c3b:a3;8c3b:b9;8c3b:bf
+zuccheriate		8c3b:c1
+zuccheriera		29a7:2;72eb:44
+zuccheriere		29a7:4;72eb:27;72eb:45
+zuccherieri		29a7:3;72eb:26
+zuccherierissima		29a7:7
+zuccherierissime		29a7:8
+zuccherierissimi		29a7:6
+zuccherierissimo		29a7:5
+zuccheriero		29a7:1
+zuccherin		8c3b:c3
+zuccherina		29a8:2
+zuccherine		29a8:4
+zuccherini	43434	29a8:3
+zuccherinissima		29a8:7
+zuccherinissime		29a8:8
+zuccherinissimi		29a8:6
+zuccherinissimo		29a8:5
+zuccherino	13960	29a8:1;8c3b:a6;8c3b:c3
+zucchero	2994	72ea:27;8c3b:ba
+zuccherosa		29a9:2
+zuccherose		29a9:4
+zuccherosi		29a9:3
+zuccherosissima		29a9:7
+zuccherosissime		29a9:8
+zuccherosissimi		29a9:6
+zuccherosissimo		29a9:5
+zuccheroso		29a9:1
+zuccherò		8c3b:a2
+zuccone	30569	29aa:9
+zucconi		29aa:a
+zucconissima		29aa:7
+zucconissime		29aa:8
+zucconissimi		29aa:6
+zucconissimo		29aa:5
+zuffa	30658	72ec:44
+zuffe		72ec:45
+zulu	22628	29ab:b;72ed:48
+zulù		29ab:b;72ed:48
+zuppa	3631	29ac:2;72ee:44
+zuppe	30966	29ac:4;72ee:45
+zuppi		29ac:3
+zuppissima		29ac:7
+zuppissime		29ac:8
+zuppissimi		29ac:6
+zuppissimo		29ac:5
+zuppo		29ac:1
+zurighese		29ad:9
+zurighesi		29ad:a
+zurliniana		29ae:2
+zurliniane		29ae:4
+zurliniani		29ae:3
+zurlinianissima		29ae:7
+zurlinianissime		29ae:8
+zurlinianissimi		29ae:6
+zurlinianissimo		29ae:5
+zurliniano		29ae:1

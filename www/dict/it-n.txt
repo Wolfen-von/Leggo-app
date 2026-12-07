@@ -1,0 +1,3648 @@
+n'	762	7c39:66
+n.	17104	5724:4b
+nababbi		5726:26
+nababbo		5726:27
+nabatea		1979:2;5727:44
+nabatee		1979:4;5727:45
+nabatei		1979:3;5727:26
+nabateo		1979:1;5727:27
+nacque	13801	8570:a2
+nacquero	44033	8570:a1
+nacqui	48948	8570:9e
+nafta	49473	5728:44
+nafte		5728:45
+nailon		58b8:49
+namibiana		197a:2;5729:44
+namibiane		197a:4;5729:45
+namibiani		197a:3;5729:26
+namibiano		197a:1;5729:27
+nana	14686	197b:2;572a:44
+nane		197b:4;572a:45
+nanetti		572b:26
+nanetto	30875	572b:27
+nani	10651	197b:3;572a:26
+nanissima		197b:7
+nanissime		197b:8
+nanissimi		197b:6
+nanissimo		197b:5
+nano	8728	197b:1;572a:27;7be2:5c
+nanometri		572c:26
+nanometro		572c:27
+nanotecnologia		572d:44
+nanotecnologie		572d:45
+napalm	33203	572f:49
+napi		572e:26
+napo		572e:27
+napoleonica		197c:2
+napoleoniche		197c:4
+napoleonici		197c:3
+napoleonicissima		197c:7
+napoleonicissime		197c:8
+napoleonicissimi		197c:6
+napoleonicissimo		197c:5
+napoleonico		197c:1
+napoletana	49749	197d:2;5730:44
+napoletane		197d:4;5730:45
+napoletani		197d:3;5730:26
+napoletanità		5731:46
+napoletano	21250	197d:1;5730:27
+napolitana		197e:2;5732:44
+napolitane		197e:4;5732:45
+napolitani		197e:3;5732:26
+napolitano		197e:1;5732:27
+nappa		5733:44
+nappe		5733:45
+narcisi		5734:26
+narcisismi		5735:26
+narcisismo	33793	5735:27
+narcisista	18272	197f:1;197f:2;5736:27;5736:44
+narcisiste		197f:4;5736:45
+narcisisti		197f:3;5736:26
+narcisistica		1980:2
+narcisistiche		1980:4
+narcisistici		1980:3
+narcisistico		1980:1
+narciso	44104	5734:27
+narcotica		1981:2
+narcotiche		1981:4
+narcotici	8563	1981:3
+narcoticissima		1981:7
+narcoticissime		1981:8
+narcoticissimi		1981:6
+narcoticissimo		1981:5
+narcotico	42121	1981:1
+narcotizza		8571:a5;8571:be
+narcotizzai		8571:9e
+narcotizzammo		8571:9d
+narcotizzan		8571:bd
+narcotizzando		8571:9c
+narcotizzano		8571:bd
+narcotizzar		8571:a8
+narcotizzare		8571:a8
+narcotizzaron		8571:a1
+narcotizzarono		8571:a1
+narcotizzasse		8571:b4
+narcotizzasser		8571:b3
+narcotizzassero		8571:b3
+narcotizzassi		8571:b0;8571:b2
+narcotizzassimo		8571:af
+narcotizzaste		8571:9f;8571:b1
+narcotizzasti		8571:a0
+narcotizzata		8571:b6
+narcotizzate		8571:a4;8571:b5;8571:bb
+narcotizzati		8571:b7
+narcotizzato		8571:b8
+narcotizzava		8571:ae
+narcotizzavamo		8571:a9
+narcotizzavan		8571:ad
+narcotizzavano		8571:ad
+narcotizzavate		8571:ab
+narcotizzavi		8571:ac
+narcotizzavo		8571:aa
+narcotizzerai		8571:99
+narcotizzeran		8571:9a
+narcotizzeranno		8571:9a
+narcotizzerebbe		8571:95
+narcotizzerebber		8571:94
+narcotizzerebbero		8571:94
+narcotizzerei		8571:91
+narcotizzeremmo		8571:90
+narcotizzeremo		8571:96
+narcotizzereste		8571:92
+narcotizzeresti		8571:93
+narcotizzerete		8571:98
+narcotizzerà		8571:9b
+narcotizzerò		8571:97
+narcotizzi		8571:a7;8571:bc;8571:c0;8571:c2;8571:c4
+narcotizziamo		8571:a3;8571:b9;8571:bf
+narcotizziate		8571:c1
+narcotizzin		8571:c3
+narcotizzino		8571:a6;8571:c3
+narcotizzo		8571:ba
+narcotizzò		8571:a2
+narcotrafficante	44463	5738:16
+narcotrafficanti	38918	5738:15
+narcotraffici		5737:26
+narcotraffico		5737:27
+narice		5739:44
+narici	23542	5739:45
+narra	27794	8572:a5;8572:be
+narrai		8572:9e
+narrammo		8572:9d
+narran		8572:bd
+narrando		8572:9c
+narrano		8572:bd
+narrar		8572:a8
+narrare		8572:a8
+narraron		8572:a1
+narrarono		8572:a1
+narrasse		8572:b4
+narrasser		8572:b3
+narrassero		8572:b3
+narrassi		8572:b0;8572:b2
+narrassimo		8572:af
+narraste		8572:9f;8572:b1
+narrasti		8572:a0
+narrata		8572:b6
+narrate		8572:a4;8572:b5;8572:bb
+narrati		8572:b7
+narrativa	26041	1982:2;573b:44
+narrative		1982:4;573b:45
+narrativi		1982:3
+narrativissima		1982:7
+narrativissime		1982:8
+narrativissimi		1982:6
+narrativissimo		1982:5
+narrativo		1982:1
+narrato		8572:b8
+narratore	19270	573a:27
+narratori		573a:26
+narratrice		573a:44
+narratrici		573a:45
+narrava		8572:ae
+narravamo		8572:a9
+narravan		8572:ad
+narravano		8572:ad
+narravate		8572:ab
+narravi		8572:ac
+narravo		8572:aa
+narrazione	37005	573c:44
+narrazioni		573c:45
+narrerai		8572:99
+narreran		8572:9a
+narreranno		8572:9a
+narrerebbe		8572:95
+narrerebber		8572:94
+narrerebbero		8572:94
+narrerei		8572:91
+narreremmo		8572:90
+narreremo		8572:96
+narrereste		8572:92
+narreresti		8572:93
+narrerete		8572:98
+narrerà		8572:9b
+narrerò		8572:97
+narri		8572:a7;8572:bc;8572:c0;8572:c2;8572:c4
+narriamo		8572:a3;8572:b9;8572:bf
+narriate		8572:c1
+narrin		8572:c3
+narrino		8572:a6;8572:c3
+narro		8572:ba
+narrò		8572:a2
+naruana		1983:2;573d:44
+naruane		1983:4;573d:45
+naruani		1983:3;573d:26
+naruano		1983:1;573d:27
+narvali		573e:26
+narvalo		573e:27
+nasa	9469	5740:41
+nasale	21343	1984:9
+nasali	40130	1984:a
+nasalissima		1984:7
+nasalissime		1984:8
+nasalissimi		1984:6
+nasalissimo		1984:5
+nasalizza		8573:a5;8573:be
+nasalizzai		8573:9e
+nasalizzammo		8573:9d
+nasalizzan		8573:bd
+nasalizzando		8573:9c
+nasalizzano		8573:bd
+nasalizzar		8573:a8
+nasalizzare		8573:a8
+nasalizzaron		8573:a1
+nasalizzarono		8573:a1
+nasalizzasse		8573:b4
+nasalizzasser		8573:b3
+nasalizzassero		8573:b3
+nasalizzassi		8573:b0;8573:b2
+nasalizzassimo		8573:af
+nasalizzaste		8573:9f;8573:b1
+nasalizzasti		8573:a0
+nasalizzata		8573:b6
+nasalizzate		8573:a4;8573:b5;8573:bb
+nasalizzati		8573:b7
+nasalizzato		8573:b8
+nasalizzava		8573:ae
+nasalizzavamo		8573:a9
+nasalizzavan		8573:ad
+nasalizzavano		8573:ad
+nasalizzavate		8573:ab
+nasalizzavi		8573:ac
+nasalizzavo		8573:aa
+nasalizzerai		8573:99
+nasalizzeran		8573:9a
+nasalizzeranno		8573:9a
+nasalizzerebbe		8573:95
+nasalizzerebber		8573:94
+nasalizzerebbero		8573:94
+nasalizzerei		8573:91
+nasalizzeremmo		8573:90
+nasalizzeremo		8573:96
+nasalizzereste		8573:92
+nasalizzeresti		8573:93
+nasalizzerete		8573:98
+nasalizzerà		8573:9b
+nasalizzerò		8573:97
+nasalizzi		8573:a7;8573:bc;8573:c0;8573:c2;8573:c4
+nasalizziamo		8573:a3;8573:b9;8573:bf
+nasalizziate		8573:c1
+nasalizzin		8573:c3
+nasalizzino		8573:a6;8573:c3
+nasalizzo		8573:ba
+nasalizzò		8573:a2
+nasca	25223	8570:a7;8570:c0;8570:c2
+nascano		8570:a6;8570:c3
+nasce	8480	8570:be
+nascemmo		8570:9d
+nascen		8570:bd
+nascendo	30354	8570:9c
+nascente	24540	1985:9
+nascenti		1985:a
+nascentissima		1985:7
+nascentissime		1985:8
+nascentissimi		1985:6
+nascentissimo		1985:5
+nascer		8570:a8
+nascerai		8570:99
+nasceran		8570:9a
+nasceranno		8570:9a
+nascere	5207	8570:a8
+nascerebbe		8570:95
+nascerebber		8570:94
+nascerebbero		8570:94
+nascerei		8570:91
+nasceremmo		8570:90
+nasceremo		8570:96
+nascereste		8570:92
+nasceresti		8570:93
+nascerete		8570:98
+nascerà	22629	8570:9b
+nascerò		8570:97
+nascesse	25115	8570:b4
+nascesser		8570:b3
+nascessero		8570:b3
+nascessi	18651	8570:b0;8570:b2
+nascessimo		8570:af
+nasceste		8570:9f;8570:b1
+nascesti		8570:a0
+nascete		8570:a4;8570:bb
+nasceva		8570:ae
+nascevamo		8570:a9
+nascevan		8570:ad
+nascevano		8570:ad
+nascevate		8570:ab
+nascevi		8570:ac
+nascevo		8570:aa
+nasci	46216	8570:a5;8570:bc;8570:c4
+nasciamo	43763	8570:a3;8570:b9;8570:bf
+nasciate		8570:c1
+nascita	3072	5741:44
+nascite	25877	5741:45
+nascitura		1986:2
+nasciture		1986:4
+nascituri		1986:3
+nasciturissima		1986:7
+nasciturissime		1986:8
+nasciturissimi		1986:6
+nasciturissimo		1986:5
+nascituro	36682	1986:1
+nasco		8570:ba
+nascon		8570:c3
+nasconda	14861	8574:a7;8574:c0;8574:c2;8574:c4
+nascondan		8574:a6;8574:c3
+nascondano		8574:a6;8574:c3
+nasconde	4009	8574:be
+nascondemmo		8574:9d
+nascondendo	3752	8574:9c
+nasconder		8574:a8
+nasconderai		8574:99
+nasconderan		8574:9a
+nasconderanno		8574:9a
+nascondere	2341	8574:a8
+nasconderebbe	46995	8574:95
+nasconderebber		8574:94
+nasconderebbero		8574:94
+nasconderei	46190	8574:91
+nasconderemmo		8574:90
+nasconderemo	34694	8574:96
+nascondereste		8574:92
+nasconderesti		8574:93
+nasconderete		8574:98
+nasconderà		8574:9b
+nasconderò	36257	8574:97
+nascondesse	36252	8574:b4
+nascondesser		8574:b3
+nascondessero		8574:b3
+nascondessi		8574:b0;8574:b2
+nascondessimo		8574:af
+nascondeste		8574:9f;8574:b1
+nascondesti		8574:a0
+nascondete	19486	8574:a4;8574:bb
+nascondeva	12703	8574:ae
+nascondevamo		8574:a9
+nascondevan		8574:ad
+nascondevano	34213	8574:ad
+nascondevate		8574:ab
+nascondevi	29425	8574:ac
+nascondevo	25219	8574:aa
+nascondi	5759	8574:a5;8574:bc
+nascondiamo	16689	8574:a3;8574:b9;8574:bf
+nascondiate		8574:c1
+nascondigli	27363	5742:26
+nascondiglio	7278	5742:27
+nascondimenti		5743:26
+nascondimento		5743:27
+nascondini		5744:26
+nascondino	15135	5744:27
+nascondo	11002	8574:ba
+nascondon		8574:bd
+nascondono	9386	8574:bd
+nascono	13328	8570:bd
+nascose	32629	8574:a2
+nascoser		8574:a1
+nascosero		8574:a1
+nascosi	45504	8574:9e
+nascosta	3716	1987:2;8574:b6
+nascoste	8152	1987:4;8574:b5
+nascosti	5219	1987:3;8574:b7
+nascostissima		1987:7
+nascostissime		1987:8
+nascostissimi		1987:6
+nascostissimo		1987:5
+nascosto	1376	1987:1;8574:b8
+nasi	25657	573f:26
+nasini		5745:26
+nasino	36636	5745:27
+naso	1558	573f:27
+nasone	38351	5746:27
+nasoni		5746:26
+nastri	8813	5747:26
+nastrini		5748:26
+nastrino		5748:27
+nastro	3337	5747:27
+nata	2954	1988:2;5749:44;8570:b6
+natale	806	1989:9;574a:27
+natali	28172	1989:a;574a:26
+natalissima		1989:7
+natalissime		1989:8
+natalissimi		1989:6
+natalissimo		1989:5
+natalità		574b:46
+natalizi	32873	198a:3;8f94:26
+natalizia	22107	198a:2
+natalizie	26669	198a:4
+natalizio	13319	198a:1;8f94:27
+natante		574c:27
+natanti		574c:26
+natatori		198b:3
+natatoria		198b:2
+natatorie		198b:4
+natatorio		198b:1
+nate	2461	1988:4;5749:45;8570:b5
+nati	7005	1988:3;5749:26;8570:b7
+natica		574d:44
+natiche	28910	574d:45
+natissima		1988:7
+natissime		1988:8
+natissimi		1988:6
+natissimo		1988:5
+nativa	36936	198c:2
+native		198c:4
+nativi	13580	198c:3;574e:26
+nativissima		198c:7
+nativissime		198c:8
+nativissimi		198c:6
+nativissimo		198c:5
+natività		574f:46
+nativo	25038	198c:1;574e:27
+nato	1637	1988:1;5749:27;5749:41;8570:b8
+natura	1593	5750:44
+naturale	2079	198d:9
+naturali	7151	198d:a
+naturalismi		5751:26
+naturalismo		5751:27
+naturalissima		198d:7
+naturalissime		198d:8
+naturalissimi		198d:6
+naturalissimo		198d:5
+naturalista		198e:1;198e:2;5752:27;5752:44
+naturaliste		198e:4;5752:45
+naturalisti		198e:3;5752:26
+naturalistica		198f:2
+naturalistiche		198f:4
+naturalistici		198f:3
+naturalistico		198f:1
+naturalità		5753:46
+naturalizza		8575:a5;8575:be
+naturalizzai		8575:9e
+naturalizzammo		8575:9d
+naturalizzan		8575:bd
+naturalizzando		8575:9c
+naturalizzano		8575:bd
+naturalizzar		8575:a8
+naturalizzare		8575:a8
+naturalizzaron		8575:a1
+naturalizzarono		8575:a1
+naturalizzasse		8575:b4
+naturalizzasser		8575:b3
+naturalizzassero		8575:b3
+naturalizzassi		8575:b0;8575:b2
+naturalizzassimo		8575:af
+naturalizzaste		8575:9f;8575:b1
+naturalizzasti		8575:a0
+naturalizzata		8575:b6
+naturalizzate		8575:a4;8575:b5;8575:bb
+naturalizzati		8575:b7
+naturalizzato		8575:b8
+naturalizzava		8575:ae
+naturalizzavamo		8575:a9
+naturalizzavan		8575:ad
+naturalizzavano		8575:ad
+naturalizzavate		8575:ab
+naturalizzavi		8575:ac
+naturalizzavo		8575:aa
+naturalizzazione		5754:44
+naturalizzazioni		5754:45
+naturalizzerai		8575:99
+naturalizzeran		8575:9a
+naturalizzeranno		8575:9a
+naturalizzerebbe		8575:95
+naturalizzerebber		8575:94
+naturalizzerebbero		8575:94
+naturalizzerei		8575:91
+naturalizzeremmo		8575:90
+naturalizzeremo		8575:96
+naturalizzereste		8575:92
+naturalizzeresti		8575:93
+naturalizzerete		8575:98
+naturalizzerà		8575:9b
+naturalizzerò		8575:97
+naturalizzi		8575:a7;8575:bc;8575:c0;8575:c2;8575:c4
+naturalizziamo		8575:a3;8575:b9;8575:bf
+naturalizziate		8575:c1
+naturalizzin		8575:c3
+naturalizzino		8575:a6;8575:c3
+naturalizzo		8575:ba
+naturalizzò		8575:a2
+naturalmente	1441	2d8a:28
+nature	43459	5750:45
+naturismi		5755:26
+naturismo		5755:27
+naturista		1990:1;1990:2;5756:27;5756:44
+naturiste		1990:4;5756:45
+naturisti		1990:3;5756:26
+naufraga		8576:a5;8576:be
+naufragai		8576:9e
+naufragammo		8576:9d
+naufragan		8576:bd
+naufragando		8576:9c
+naufragano		8576:bd
+naufragar		8576:a8
+naufragare		8576:a8
+naufragaron		8576:a1
+naufragarono		8576:a1
+naufragasse		8576:b4
+naufragasser		8576:b3
+naufragassero		8576:b3
+naufragassi		8576:b0;8576:b2
+naufragassimo		8576:af
+naufragaste		8576:9f;8576:b1
+naufragasti		8576:a0
+naufragata		8576:b6
+naufragate		8576:a4;8576:b5;8576:bb
+naufragati		8576:b7
+naufragato		8576:b8
+naufragava		8576:ae
+naufragavamo		8576:a9
+naufragavan		8576:ad
+naufragavano		8576:ad
+naufragavate		8576:ab
+naufragavi		8576:ac
+naufragavo		8576:aa
+naufragherai		8576:99
+naufragheran		8576:9a
+naufragheranno		8576:9a
+naufragherebbe		8576:95
+naufragherebber		8576:94
+naufragherebbero		8576:94
+naufragherei		8576:91
+naufragheremmo		8576:90
+naufragheremo		8576:96
+naufraghereste		8576:92
+naufragheresti		8576:93
+naufragherete		8576:98
+naufragherà		8576:9b
+naufragherò		8576:97
+naufraghi		5757:26;8576:a7;8576:bc;8576:c0;8576:c2;8576:c4
+naufraghiamo		8576:a3;8576:b9;8576:bf
+naufraghiate		8576:c1
+naufraghin		8576:a6;8576:c3
+naufraghino		8576:a6;8576:c3
+naufragi		5758:26
+naufragio	28167	5758:27
+naufrago		5757:27;8576:ba
+naufragò		8576:a2
+nausea	6196	5759:44;8dc4:a5;8dc4:be
+nauseabonda		1991:2
+nauseabonde		1991:4
+nauseabondi		1991:3
+nauseabondissima		1991:7
+nauseabondissime		1991:8
+nauseabondissimi		1991:6
+nauseabondissimo		1991:5
+nauseabondo		1991:1
+nauseai		8dc4:9e
+nauseammo		8dc4:9d
+nausean		8dc4:bd
+nauseando		8dc4:9c
+nauseano		8dc4:bd
+nauseante	28067	1992:9
+nauseanti		1992:a
+nauseantissima		1992:7
+nauseantissime		1992:8
+nauseantissimi		1992:6
+nauseantissimo		1992:5
+nausear		8dc4:a8
+nauseare		8dc4:a8
+nausearon		8dc4:a1
+nausearono		8dc4:a1
+nauseasse		8dc4:b4
+nauseasser		8dc4:b3
+nauseassero		8dc4:b3
+nauseassi		8dc4:b0;8dc4:b2
+nauseassimo		8dc4:af
+nauseaste		8dc4:9f;8dc4:b1
+nauseasti		8dc4:a0
+nauseata	49478	8dc4:b6
+nauseate		8dc4:a4;8dc4:b5;8dc4:bb
+nauseati		8dc4:b7
+nauseato	46574	8dc4:b8
+nauseava		8dc4:ae
+nauseavamo		8dc4:a9
+nauseavan		8dc4:ad
+nauseavano		8dc4:ad
+nauseavate		8dc4:ab
+nauseavi		8dc4:ac
+nauseavo		8dc4:aa
+nausee	33470	5759:45
+nauseerai		8dc4:99
+nauseeran		8dc4:9a
+nauseeranno		8dc4:9a
+nauseerebbe		8dc4:95
+nauseerebber		8dc4:94
+nauseerebbero		8dc4:94
+nauseerei		8dc4:91
+nauseeremmo		8dc4:90
+nauseeremo		8dc4:96
+nauseereste		8dc4:92
+nauseeresti		8dc4:93
+nauseerete		8dc4:98
+nauseerà		8dc4:9b
+nauseerò		8dc4:97
+nausei		8dc4:a7;8dc4:bc;8dc4:c0;8dc4:c2;8dc4:c4
+nauseiamo		8dc4:a3;8dc4:b9;8dc4:bf
+nauseiate		8dc4:c1
+nausein		8dc4:c3
+nauseino		8dc4:a6;8dc4:c3
+nauseo		8dc4:ba
+nauseò		8dc4:a2
+nautica		1993:2
+nautiche	44975	1993:4
+nautici		1993:3
+nauticissima		1993:7
+nauticissime		1993:8
+nauticissimi		1993:6
+nauticissimo		1993:5
+nautico	41453	1993:1
+navajo	38074	1994:b;575b:48
+navale	11968	1995:9
+navali	24670	1995:a
+navalissima		1995:7
+navalissime		1995:8
+navalissimi		1995:6
+navalissimo		1995:5
+navata	22567	575c:44
+navate		575c:45
+nave	846	575a:44
+navi	3062	575a:45
+navicella	9526	575d:44
+navicelle	42233	575d:45
+naviga	29230	8577:a5;8577:be
+navigabile		1996:9
+navigabili		1996:a
+navigabilissima		1996:7
+navigabilissime		1996:8
+navigabilissimi		1996:6
+navigabilissimo		1996:5
+navigabilità		575e:46
+navigai		8577:9e
+navigammo		8577:9d
+navigan		8577:bd
+navigando	34652	8577:9c
+navigano		8577:bd
+navigante		1997:9;575f:27
+naviganti		1997:a;575f:26
+navigantissima		1997:7
+navigantissime		1997:8
+navigantissimi		1997:6
+navigantissimo		1997:5
+navigar		8577:a8
+navigare	15470	8577:a8
+navigaron		8577:a1
+navigarono		8577:a1
+navigasse		8577:b4
+navigasser		8577:b3
+navigassero		8577:b3
+navigassi		8577:b0;8577:b2
+navigassimo		8577:af
+navigaste		8577:9f;8577:b1
+navigasti		8577:a0
+navigata		1999:2;8577:b6
+navigate		1999:4;8577:a4;8577:b5;8577:bb
+navigati		1999:3;8577:b7
+navigatissima		1999:7
+navigatissime		1999:8
+navigatissimi		1999:6
+navigatissimo		1999:5
+navigato	31094	1999:1;8577:b8
+navigatore	13685	1998:1;5760:27
+navigatori		1998:3;199a:3;5760:26
+navigatoria		199a:2
+navigatorie		199a:4
+navigatorio		199a:1
+navigatrice		1998:2;5760:44
+navigatrici		1998:4;5760:45
+navigava		8577:ae
+navigavamo		8577:a9
+navigavan		8577:ad
+navigavano		8577:ad
+navigavate		8577:ab
+navigavi		8577:ac
+navigavo		8577:aa
+navigazione	12628	5761:44
+navigazioni		5761:45
+navigherai		8577:99
+navigheran		8577:9a
+navigheranno		8577:9a
+navigherebbe		8577:95
+navigherebber		8577:94
+navigherebbero		8577:94
+navigherei		8577:91
+navigheremmo		8577:90
+navigheremo		8577:96
+navighereste		8577:92
+navigheresti		8577:93
+navigherete		8577:98
+navigherà		8577:9b
+navigherò		8577:97
+navighi		8577:a7;8577:bc;8577:c0;8577:c2;8577:c4
+navighiamo	41156	8577:a3;8577:b9;8577:bf
+navighiate		8577:c1
+navighin		8577:a6;8577:c3
+navighino		8577:a6;8577:c3
+navigo		8577:ba
+navigò		8577:a2
+navone		5762:27
+navoni		5762:26
+nazarena		199b:2
+nazarene		199b:4
+nazareni		199b:3
+nazarenissima		199b:7
+nazarenissime		199b:8
+nazarenissimi		199b:6
+nazarenissimo		199b:5
+nazareno		199b:1
+nazi	37995	5763:49
+nazi-fascista		199c:1;199c:2
+nazi-fasciste		199c:4
+nazi-fascisti		199c:3
+nazifascismi		5764:26
+nazifascismo		5764:27
+nazifascista		199d:1;199d:2;5765:27;5765:44
+nazifasciste		199d:4;5765:45
+nazifascisti		199d:3;5765:26
+nazional-popolare		199f:9
+nazional-popolari		199f:a
+nazional-popolarissima		199f:7
+nazional-popolarissime		199f:8
+nazional-popolarissimi		199f:6
+nazional-popolarissimo		199f:5
+nazionale	1943	199e:9;5767:16;5767:27;5767:44
+nazionali	8901	199e:a;5767:15;5767:26;5767:45
+nazionalismi		5768:26
+nazionalismo		5768:27
+nazionalissima		199e:7
+nazionalissime		199e:8
+nazionalissimi		199e:6
+nazionalissimo		199e:5
+nazionalista	46343	19a0:1;19a0:2;5769:27;5769:44
+nazionaliste		19a0:4;5769:45
+nazionalisti	45580	19a0:3;5769:26
+nazionalistica		19a1:2
+nazionalistiche		19a1:4
+nazionalistici		19a1:3
+nazionalistico		19a1:1
+nazionalità	30818	576a:46
+nazionalizazzione		576b:44
+nazionalizazzioni		576b:45
+nazionalizza		8578:a5;8578:be
+nazionalizzai		8578:9e
+nazionalizzammo		8578:9d
+nazionalizzan		8578:bd
+nazionalizzando		8578:9c
+nazionalizzano		8578:bd
+nazionalizzar		8578:a8
+nazionalizzare		8578:a8
+nazionalizzaron		8578:a1
+nazionalizzarono		8578:a1
+nazionalizzasse		8578:b4
+nazionalizzasser		8578:b3
+nazionalizzassero		8578:b3
+nazionalizzassi		8578:b0;8578:b2
+nazionalizzassimo		8578:af
+nazionalizzaste		8578:9f;8578:b1
+nazionalizzasti		8578:a0
+nazionalizzata		8578:b6
+nazionalizzate		8578:a4;8578:b5;8578:bb
+nazionalizzati		8578:b7
+nazionalizzato		8578:b8
+nazionalizzava		8578:ae
+nazionalizzavamo		8578:a9
+nazionalizzavan		8578:ad
+nazionalizzavano		8578:ad
+nazionalizzavate		8578:ab
+nazionalizzavi		8578:ac
+nazionalizzavo		8578:aa
+nazionalizzazione		576c:44
+nazionalizzazioni		576c:45
+nazionalizzerai		8578:99
+nazionalizzeran		8578:9a
+nazionalizzeranno		8578:9a
+nazionalizzerebbe		8578:95
+nazionalizzerebber		8578:94
+nazionalizzerebbero		8578:94
+nazionalizzerei		8578:91
+nazionalizzeremmo		8578:90
+nazionalizzeremo		8578:96
+nazionalizzereste		8578:92
+nazionalizzeresti		8578:93
+nazionalizzerete		8578:98
+nazionalizzerà		8578:9b
+nazionalizzerò		8578:97
+nazionalizzi		8578:a7;8578:bc;8578:c0;8578:c2;8578:c4
+nazionalizziamo		8578:a3;8578:b9;8578:bf
+nazionalizziate		8578:c1
+nazionalizzin		8578:c3
+nazionalizzino		8578:a6;8578:c3
+nazionalizzo		8578:ba
+nazionalizzò		8578:a2
+nazionalsocialismi		576d:26
+nazionalsocialismo		576d:27
+nazionalsocialista		19a2:1;19a2:2;576e:27;576e:44
+nazionalsocialiste		19a2:4;576e:45
+nazionalsocialisti		19a2:3;576e:26
+nazione	2672	5766:44
+nazioni	6132	5766:45
+nazismi		576f:26
+nazismo	49228	576f:27
+nazista	8721	19a3:1;19a3:2;5770:27;5770:44
+naziste		19a3:4;5770:45
+nazisti	7127	19a3:3;5770:26
+naïf		19a4:b
+nba	19357	5771:41
+ne	58	7b5c:54;7c39:66
+neanche	370	2d8b:28;2fc4:2b
+nebbia	6420	5773:44
+nebbie		5773:45
+nebbione		5774:27
+nebbioni		5774:26
+nebbiosa		19a5:2
+nebbiose		19a5:4
+nebbiosi		19a5:3
+nebbiosissima		19a5:7
+nebbiosissime		19a5:8
+nebbiosissimi		19a5:6
+nebbiosissimo		19a5:5
+nebbioso		19a5:1
+nebulosa	23451	19a6:2;5775:44
+nebulose		19a6:4;5775:45
+nebulosi		19a6:3
+nebulosissima		19a6:7
+nebulosissime		19a6:8
+nebulosissimi		19a6:6
+nebulosissimo		19a6:5
+nebulosità		5776:46
+nebuloso		19a6:1
+necessari	9104	19a7:3;5777:26
+necessaria	6179	19a7:2
+necessariamente	7385	2d8c:28
+necessarie	9142	19a7:4
+necessarietà		5778:46
+necessario	1163	19a7:1;5777:27
+necessita	8164	8579:a5;8579:be
+necessitai		8579:9e
+necessitammo		8579:9d
+necessitan		8579:bd
+necessitando		8579:9c
+necessitano	27014	8579:bd
+necessitar		8579:a8
+necessitare		8579:a8
+necessitaron		8579:a1
+necessitarono		8579:a1
+necessitasse		8579:b4
+necessitasser		8579:b3
+necessitassero		8579:b3
+necessitassi		8579:b0;8579:b2
+necessitassimo		8579:af
+necessitaste		8579:9f;8579:b1
+necessitasti		8579:a0
+necessitata		8579:b6
+necessitate		8579:a4;8579:b5;8579:bb
+necessitati		8579:b7
+necessitato		8579:b8
+necessitava		8579:ae
+necessitavamo		8579:a9
+necessitavan		8579:ad
+necessitavano		8579:ad
+necessitavate		8579:ab
+necessitavi		8579:ac
+necessitavo		8579:aa
+necessiterai		8579:99
+necessiteran		8579:9a
+necessiteranno		8579:9a
+necessiterebbe		8579:95
+necessiterebber		8579:94
+necessiterebbero		8579:94
+necessiterei		8579:91
+necessiteremmo		8579:90
+necessiteremo		8579:96
+necessitereste		8579:92
+necessiteresti		8579:93
+necessiterete		8579:98
+necessiterà		8579:9b
+necessiterò		8579:97
+necessiti	43519	8579:a7;8579:bc;8579:c0;8579:c2;8579:c4
+necessitiamo		8579:a3;8579:b9;8579:bf
+necessitiate		8579:c1
+necessitin		8579:c3
+necessitino		8579:a6;8579:c3
+necessito	47565	8579:ba
+necessità	9033	5779:46
+necessitò		8579:a2
+necrofila		19a8:2
+necrofile		19a8:4
+necrofili		19a8:3;577a:26
+necrofilissima		19a8:7
+necrofilissime		19a8:8
+necrofilissimi		19a8:6
+necrofilissimo		19a8:5
+necrofilo		19a8:1;577a:27
+necrofori		577b:26
+necroforo		577b:27
+necrologi	33118	577c:26
+necrologia		577d:44
+necrologica		19a9:2
+necrologiche		19a9:4
+necrologici		19a9:3
+necrologico		19a9:1
+necrologie		577d:45
+necrologio	25179	577c:27
+necropoli		577e:46
+necroscopica		19aa:2
+necroscopiche		19aa:4
+necroscopici		19aa:3
+necroscopicissima		19aa:7
+necroscopicissime		19aa:8
+necroscopicissimi		19aa:6
+necroscopicissimo		19aa:5
+necroscopico		19aa:1
+necrosi	43141	577f:46
+neerlandese		19ab:9;5780:16
+neerlandesi		19ab:a;5780:15
+neerlandofona		19ac:2;5781:44
+neerlandofone		19ac:4;5781:45
+neerlandofoni		19ac:3;5781:26
+neerlandofono		19ac:1;5781:27
+nefanda		19ad:2
+nefande		19ad:4
+nefandezza		5782:44
+nefandezze		5782:45
+nefandi		19ad:3
+nefandissima		19ad:7
+nefandissime		19ad:8
+nefandissimi		19ad:6
+nefandissimo		19ad:5
+nefando		19ad:1
+nefasta		19ae:2
+nefaste		19ae:4
+nefasti		19ae:3;5783:26
+nefastissima		19ae:7
+nefastissime		19ae:8
+nefastissimi		19ae:6
+nefastissimo		19ae:5
+nefasto		19ae:1;5783:27
+nega	11692	857a:a5;857a:be
+negai		857a:9e
+negammo		857a:9d
+negan	49157	857a:bd
+negando	23654	857a:9c
+negano	33168	857a:bd
+negar	33347	857a:a8
+negare	6597	857a:a8
+negaron		857a:a1
+negarono		857a:a1
+negasse		857a:b4
+negasser		857a:b3
+negassero		857a:b3
+negassi		857a:b0;857a:b2
+negassimo		857a:af
+negaste		857a:9f;857a:b1
+negasti		857a:a0
+negata	16333	19af:2;857a:b6
+negate	34069	19af:4;857a:a4;857a:b5;857a:bb
+negati	45127	19af:3;857a:b7
+negatissima		19af:7
+negatissime		19af:8
+negatissimi		19af:6
+negatissimo		19af:5
+negativa	7710	19b0:2
+negativamente	34657	2d8d:28
+negative	14877	19b0:4
+negativi	9561	19b0:3;5785:26
+negativissima		19b0:7
+negativissime		19b0:8
+negativissimi		19b0:6
+negativissimo		19b0:5
+negatività		5786:46
+negativo	3341	19b0:1;5785:27
+negato	6827	19af:1;857a:b8
+negatore		5784:27
+negatori		5784:26
+negatrice		5784:44
+negatrici		5784:45
+negava		857a:ae
+negavamo		857a:a9
+negavan		857a:ad
+negavano		857a:ad
+negavate		857a:ab
+negavi		857a:ac
+negavo		857a:aa
+negazione	17344	5787:44
+negazioni		5787:45
+negazionismi		5788:26
+negazionismo		5788:27
+negazionista		19b1:1;19b1:2;5789:27;5789:44
+negazioniste		19b1:4;5789:45
+negazionisti		19b1:3;5789:26
+negherai		857a:99
+negheran		857a:9a
+negheranno		857a:9a
+negherebbe		857a:95
+negherebber		857a:94
+negherebbero		857a:94
+negherei		857a:91
+negheremmo		857a:90
+negheremo		857a:96
+neghereste		857a:92
+negheresti		857a:93
+negherete		857a:98
+negherà	44405	857a:9b
+negherò	47079	857a:97
+neghi	20038	857a:a7;857a:bc;857a:c0;857a:c2;857a:c4
+neghiamo		857a:a3;857a:b9;857a:bf
+neghiate		857a:c1
+neghin		857a:a6;857a:c3
+neghino		857a:a6;857a:c3
+neghittosa		19b2:2
+neghittose		19b2:4
+neghittosi		19b2:3
+neghittosissima		19b2:7
+neghittosissime		19b2:8
+neghittosissimi		19b2:6
+neghittosissimo		19b2:5
+neghittoso		19b2:1
+negletta		19b3:2
+neglette		19b3:4
+negletti		19b3:3
+neglettissima		19b3:7
+neglettissime		19b3:8
+neglettissimi		19b3:6
+neglettissimo		19b3:5
+negletto		19b3:1
+negli	621	7b5c:54+2fdc:37
+negligente	21635	19b4:9
+negligenti		19b4:a
+negligentissima		19b4:7
+negligentissime		19b4:8
+negligentissimi		19b4:6
+negligentissimo		19b4:5
+negligenza	11595	578a:44
+negligenze		578a:45
+nego	15294	857a:ba
+negozi	5226	578b:26;857b:a7;857b:bc;857b:c0;857b:c2;857b:c4
+negozia		857b:a5;857b:be
+negoziabile	27391	19b5:9
+negoziabili		19b5:a
+negoziabilissima		19b5:7
+negoziabilissime		19b5:8
+negoziabilissimi		19b5:6
+negoziabilissimo		19b5:5
+negoziai		857b:9e
+negoziale		19b6:9
+negoziali		19b6:a
+negozialissima		19b6:7
+negozialissime		19b6:8
+negozialissimi		19b6:6
+negozialissimo		19b6:5
+negoziammo		857b:9d
+negoziamo	43227	857b:a3;857b:b9;857b:bf
+negozian		857b:bd
+negoziando	22531	857b:9c
+negoziano		857b:bd
+negoziante	29407	578c:16
+negozianti	44884	578c:15
+negoziar		857b:a8
+negoziare	6862	857b:a8
+negoziaron		857b:a1
+negoziarono		857b:a1
+negoziasse		857b:b4
+negoziasser		857b:b3
+negoziassero		857b:b3
+negoziassi		857b:b0;857b:b2
+negoziassimo		857b:af
+negoziaste		857b:9f;857b:b1
+negoziasti		857b:a0
+negoziata		19b7:2;857b:b6
+negoziate		19b7:4;857b:a4;857b:b5;857b:bb;857b:c1
+negoziati	19757	19b7:3;578e:26;857b:b7
+negoziatissima		19b7:7
+negoziatissime		19b7:8
+negoziatissimi		19b7:6
+negoziatissimo		19b7:5
+negoziato	18906	19b7:1;578e:27;857b:b8
+negoziatore	22636	578d:27
+negoziatori		578d:26
+negoziatrice		578d:44
+negoziatrici		578d:45
+negoziava		857b:ae
+negoziavamo		857b:a9
+negoziavan		857b:ad
+negoziavano		857b:ad
+negoziavate		857b:ab
+negoziavi		857b:ac
+negoziavo		857b:aa
+negoziazione	16808	578f:44
+negoziazioni	23495	578f:45
+negozierai		857b:99
+negozieran		857b:9a
+negozieranno		857b:9a
+negozierebbe		857b:95
+negozierebber		857b:94
+negozierebbero		857b:94
+negozierei		857b:91
+negozieremmo		857b:90
+negozieremo		857b:96
+negoziereste		857b:92
+negozieresti		857b:93
+negozierete		857b:98
+negozierà		857b:9b
+negozierò		857b:97
+negozietti		5790:26
+negozietto	28383	5790:27
+negozin		857b:a6;857b:c3
+negozino		857b:a6;857b:c3
+negozio	1045	578b:27;857b:ba
+negoziò		857b:a2
+negra	22013	19b8:2;5791:44
+negre		19b8:4;5791:45
+negretti		5792:26
+negretto	43166	5792:27
+negri	6784	19b8:3;5791:26
+negriera		5793:44
+negriere		5793:45
+negrieri		5793:26
+negriero		5793:27
+negrissima		19b8:7
+negrissime		19b8:8
+negrissimi		19b8:6
+negrissimo		19b8:5
+negro	4509	19b8:1;5791:27
+negromantica		19b9:2
+negromantiche		19b9:4
+negromantici		19b9:3
+negromanticissima		19b9:7
+negromanticissime		19b9:8
+negromanticissimi		19b9:6
+negromanticissimo		19b9:5
+negromantico		19b9:1
+negò		857a:a2
+nei	346	5772:26;7b5c:54+2fdc:37
+nel	84	7b5c:54+2fdc:35
+nell'	340	7b5c:54+2fdc:164
+nell'aria		2d8e:28
+nell'entroterra		2d8f:28
+nella	133	7b5c:54+2fdc:36
+nelle	435	7b5c:54+2fdc:38
+nello	890	7b5c:54+2fdc:35
+nembi		5794:26
+nembo		5794:27
+nemesi	24646	5795:46
+nemica	12374	19ba:2;5796:44
+nemiche	15028	19ba:4;5796:45
+nemici	2171	19ba:3;5796:26
+nemicissima		19ba:7
+nemicissime		19ba:8
+nemicissimi		19ba:6
+nemicissimo		19ba:5
+nemico	1560	19ba:1;5796:27
+nemmeno	355	2d90:28
+neo	12046	19bb:b;5772:27;7be3:5c
+neo-centrista		19bc:1;19bc:2
+neo-centriste		19bc:4
+neo-centristi		19bc:3
+neo-classica		19bd:2
+neo-classiche		19bd:4
+neo-classici		19bd:3
+neo-classicissima		19bd:7
+neo-classicissime		19bd:8
+neo-classicissimi		19bd:6
+neo-classicissimo		19bd:5
+neo-classico		19bd:1
+neo-gollismi		5797:26
+neo-gollismo		5797:27
+neo-gollista		19be:1;19be:2;5798:27;5798:44
+neo-golliste		19be:4;5798:45
+neo-gollisti		19be:3;5798:26
+neo-guineana		19bf:2;5799:44
+neo-guineane		19bf:4;5799:45
+neo-guineani		19bf:3;5799:26
+neo-guineano		19bf:1;5799:27
+neo-laburismi		579a:26
+neo-laburismo		579a:27
+neo-laburista		19c0:1;19c0:2;579b:27;579b:44
+neo-laburiste		19c0:4;579b:45
+neo-laburisti		19c0:3;579b:26
+neo-nazista		579c:27;579c:44
+neo-naziste		579c:45
+neo-nazisti		579c:26
+neo-siberiana		19c1:2;579d:44
+neo-siberiane		19c1:4;579d:45
+neo-siberiani		19c1:3;579d:26
+neo-siberiano		19c1:1;579d:27
+neoacquisti		579e:26
+neoacquisto		579e:27
+neoaramaica		19c2:2
+neoaramaiche		19c2:4
+neoaramaici		19c2:3
+neoaramaicissima		19c2:7
+neoaramaicissime		19c2:8
+neoaramaicissimi		19c2:6
+neoaramaicissimo		19c2:5
+neoaramaico		19c2:1;579f:27
+neoaramea		19c3:2
+neoaramee		19c3:4
+neoaramei		19c3:3
+neoarameo		19c3:1;57a0:27
+neoassunti		57a1:26
+neoassunto		57a1:27
+neobabilonese		19c4:9;57a2:27
+neobabilonesi		19c4:a;57a2:26
+neocaledoniana		19c5:2;57a3:44
+neocaledoniane		19c5:4;57a3:45
+neocaledoniani		19c5:3;57a3:26
+neocaledoniano		19c5:1;57a3:27
+neocampione		57a4:27
+neocampionessa		57a4:44
+neocampionesse		57a4:45
+neocampioni		57a4:26
+neocapitalismi		57a5:26
+neocapitalismo		57a5:27
+neocapitalista		19c6:1;19c6:2
+neocapitaliste		19c6:4
+neocapitalisti		19c6:3
+neoclassica		19c7:2
+neoclassiche		19c7:4
+neoclassici		19c7:3
+neoclassicismi		57a6:26
+neoclassicismo		57a6:27
+neoclassicissima		19c7:7
+neoclassicissime		19c7:8
+neoclassicissimi		19c7:6
+neoclassicissimo		19c7:5
+neoclassico		19c7:1
+neocomunista		19c8:1;19c8:2;57a7:27;57a7:44
+neocomuniste		19c8:4;57a7:45
+neocomunisti		19c8:3;57a7:26
+neocortecce		57a8:45
+neocorteccia		57a8:44
+neodeputata		57a9:44
+neodeputate		57a9:45
+neodeputati		57a9:26
+neodeputato		57a9:27
+neodimi		57aa:26
+neodimio		57aa:27
+neodirettore		57ab:27
+neodirettori		57ab:26
+neodirettrice		57ab:44
+neodirettrici		57ab:45
+neoelamita		19c9:1;19c9:2;57ac:44
+neoelamite		19c9:4;57ac:45
+neoelamiti		19c9:3
+neoeletti		57ad:26
+neoeletto		57ad:27
+neofascismi		57ae:26
+neofascismo		57ae:27
+neofascista		19ca:1;19ca:2;57af:27;57af:44
+neofasciste		19ca:4;57af:45
+neofascisti		19ca:3;57af:26
+neoformazione		57b0:44
+neoformazioni		57b0:45
+neogene		57b1:27
+neogeni		57b1:26
+neogollismi		57b2:26
+neogollismo		57b2:27
+neogollista		19cb:1;19cb:2;57b3:27;57b3:44
+neogolliste		19cb:4;57b3:45
+neogollisti		19cb:3;57b3:26
+neogotica		19cc:2
+neogotiche		19cc:4
+neogotici		19cc:3
+neogoticissima		19cc:7
+neogoticissime		19cc:8
+neogoticissimi		19cc:6
+neogoticissimo		19cc:5
+neogotico		19cc:1
+neoguelfa		19cd:2;57b4:44
+neoguelfe		19cd:4;57b4:45
+neoguelfi		19cd:3;57b4:26
+neoguelfismi		57b5:26
+neoguelfismo		57b5:27
+neoguelfo		19cd:1;57b4:27
+neoimprenditore		57b6:27
+neoimprenditori		57b6:26
+neoimprenditrice		57b6:44
+neoimprenditrici		57b6:45
+neolaburismi		57b7:26
+neolaburismo		57b7:27
+neolaburista		19ce:1;19ce:2;57b8:27;57b8:44
+neolaburiste		19ce:4;57b8:45
+neolaburisti		19ce:3;57b8:26
+neolatina		19cf:2
+neolatine		19cf:4
+neolatini		19cf:3
+neolatino		19cf:1
+neolaureata		19d0:2;57b9:44
+neolaureate		19d0:4;57b9:45
+neolaureati		19d0:3;57b9:26
+neolaureatissima		19d0:7
+neolaureatissime		19d0:8
+neolaureatissimi		19d0:6
+neolaureatissimo		19d0:5
+neolaureato		19d0:1;57b9:27
+neoliberale		19d1:9;19d2:16
+neoliberali		19d1:a;19d2:15
+neoliberalismi		8e40:26
+neoliberalismo		8e40:27
+neoliberismi		57ba:26
+neoliberismo		57ba:27
+neolitica		19d3:2
+neolitiche		19d3:4
+neolitici		19d3:3;57bb:26
+neoliticissima		19d3:7
+neoliticissime		19d3:8
+neoliticissimi		19d3:6
+neoliticissimo		19d3:5
+neolitico		19d3:1;57bb:27
+neologismi		57bc:26
+neologismo		57bc:27
+neomaltusiana		19d4:2
+neomaltusiane		19d4:4
+neomaltusiani		19d4:3
+neomaltusianismi		57bd:26
+neomaltusianismo		57bd:27
+neomaltusiano		19d4:1
+neomedievale		19d5:9
+neomedievali		19d5:a
+neoministra		57be:44
+neoministre		57be:45
+neoministri		57be:26
+neoministro		57be:27
+neon	20919	57bf:49
+neonata	27227	19d6:2
+neonatale	42043	19d7:9
+neonatali		19d7:a
+neonatalissima		19d7:7
+neonatalissime		19d7:8
+neonatalissimi		19d7:6
+neonatalissimo		19d7:5
+neonate		19d6:4
+neonati	13669	19d6:3;57c0:26
+neonatissima		19d6:7
+neonatissime		19d6:8
+neonatissimi		19d6:6
+neonatissimo		19d6:5
+neonato	8408	19d6:1;57c0:27
+neonatologa		57c1:44
+neonatologhe		57c1:45
+neonatologhi		57c1:26
+neonatologi		57c1:26
+neonatologia		57c2:44
+neonatologica		19d8:2
+neonatologiche		19d8:4
+neonatologici		19d8:3
+neonatologico		19d8:1
+neonatologie		57c2:45
+neonatologo		57c1:27
+neonazismi		57c3:26
+neonazismo		57c3:27
+neonazista		19d9:1;19d9:2;57c4:27;57c4:44
+neonaziste		19d9:4;57c4:45
+neonazisti		19d9:3;57c4:26
+neopatentata		57c5:44
+neopatentate		57c5:45
+neopatentati		57c5:26
+neopatentato		57c5:27
+neopersiana		19da:2
+neopersiane		19da:4
+neopersiani		19da:3
+neopersiano		19da:1
+neopitagorica		29b0:2;57c6:44
+neopitagoriche		29b0:4;57c6:45
+neopitagorici		29b0:3;57c6:26
+neopitagoricissima		29b0:7
+neopitagoricissime		29b0:8
+neopitagoricissimi		29b0:6
+neopitagoricissimo		29b0:5
+neopitagorico		29b0:1;57c6:27
+neopitagorismi		57c7:26
+neopitagorismo		57c7:27
+neoplasia		57c8:44
+neoplasie		57c8:45
+neoplatonica		29b1:2;57c9:44
+neoplatoniche		29b1:4;57c9:45
+neoplatonici		29b1:3;57c9:26
+neoplatonicissima		29b1:7
+neoplatonicissime		29b1:8
+neoplatonicissimi		29b1:6
+neoplatonicissimo		29b1:5
+neoplatonico		29b1:1;57c9:27
+neoplatonismi		57ca:26
+neoplatonismo		57ca:27
+neopresidente		57cb:27
+neopresidentessa		57cb:44
+neopresidentesse		57cb:45
+neopresidenti		57cb:26
+neopromossi		57cc:26
+neopromosso		57cc:27
+neorealismi		57cd:26
+neorealismo		57cd:27
+neorealista		19db:1;19db:2;57ce:27;57ce:44
+neorealiste		19db:4;57ce:45
+neorealisti		19db:3;57ce:26
+neorealistica		19dc:2
+neorealistiche		19dc:4
+neorealistici		19dc:3
+neorealistico		19dc:1
+neosenatore		57cf:27
+neosenatori		57cf:26
+neosenatrice		57cf:44
+neosenatrici		57cf:45
+neosindaci		57d0:26
+neosindaco		57d0:27
+neosposi		57d1:26
+neosposo		57d1:27
+neosumera		19dd:2
+neosumere		19dd:4
+neosumeri		19dd:3
+neosumero		19dd:1;57d2:27
+neotradizionalismi		57d3:26
+neotradizionalismo		57d3:27
+neotradizionalista		19de:1;19de:2;57d4:27;57d4:44
+neotradizionaliste		19de:4;57d4:45
+neotradizionalisti		19de:3;57d4:26
+neozelandese		19df:9;57d5:16
+neozelandesi		19df:a;57d5:15
+nepalese		19e0:9;57d6:16
+nepalesi		19e0:a;57d6:15
+nepotismi		57d7:26
+nepotismo	42255	57d7:27
+nepotista		57d8:27;57d8:44
+nepotiste		57d8:45
+nepotisti		57d8:26
+nepotistica		19e1:2
+nepotistiche		19e1:4
+nepotistici		19e1:3
+nepotistico		19e1:1
+neppure	2423	2d91:28
+nera	2053	19e2:2;57d9:44;57da:44
+nerastra		19e3:2
+nerastre		19e3:4
+nerastri		19e3:3
+nerastrissima		19e3:7
+nerastrissime		19e3:8
+nerastrissimi		19e3:6
+nerastrissimo		19e3:5
+nerastro		19e3:1
+nerazzurra		19e4:2
+nerazzurre		19e4:4
+nerazzurri		19e4:3;57db:26
+nerazzurrissima		19e4:7
+nerazzurrissime		19e4:8
+nerazzurrissimi		19e4:6
+nerazzurrissimo		19e4:5
+nerazzurro		19e4:1;57db:27
+nerboruta		19e5:2
+nerborute		19e5:4
+nerboruti		19e5:3;57dc:26
+nerborutissima		19e5:7
+nerborutissime		19e5:8
+nerborutissimi		19e5:6
+nerborutissimo		19e5:5
+nerboruto		19e5:1;57dc:27
+nerd	6275	57dd:46
+nere	7074	19e2:4;57d9:45;57da:45
+nereggerai		857c:99
+nereggeran		857c:9a
+nereggeranno		857c:9a
+nereggerebbe		857c:95
+nereggerebber		857c:94
+nereggerebbero		857c:94
+nereggerei		857c:91
+nereggeremmo		857c:90
+nereggeremo		857c:96
+nereggereste		857c:92
+nereggeresti		857c:93
+nereggerete		857c:98
+nereggerà		857c:9b
+nereggerò		857c:97
+nereggi		857c:a7;857c:bc;857c:c0;857c:c2;857c:c4
+nereggia		857c:a5;857c:be
+nereggiai		857c:9e
+nereggiammo		857c:9d
+nereggiamo		857c:a3;857c:b9;857c:bf
+nereggian		857c:bd
+nereggiando		857c:9c
+nereggiano		857c:bd
+nereggiar		857c:a8
+nereggiare		857c:a8
+nereggiaron		857c:a1
+nereggiarono		857c:a1
+nereggiasse		857c:b4
+nereggiasser		857c:b3
+nereggiassero		857c:b3
+nereggiassi		857c:b0;857c:b2
+nereggiassimo		857c:af
+nereggiaste		857c:9f;857c:b1
+nereggiasti		857c:a0
+nereggiata		857c:b6
+nereggiate		857c:a4;857c:b5;857c:bb;857c:c1
+nereggiati		857c:b7
+nereggiato		857c:b8
+nereggiava		857c:ae
+nereggiavamo		857c:a9
+nereggiavan		857c:ad
+nereggiavano		857c:ad
+nereggiavate		857c:ab
+nereggiavi		857c:ac
+nereggiavo		857c:aa
+nereggin		857c:a6;857c:c3
+nereggino		857c:a6;857c:c3
+nereggio		857c:ba
+nereggiò		857c:a2
+neri	2577	19e2:3;57d9:26
+nerissima		19e2:7
+nerissime		19e2:8
+nerissimi		19e2:6
+nerissimo		19e2:5
+nero	1031	19e2:1;57d9:27
+nervatura		57df:44
+nervature		57df:45
+nervi	4852	57de:26
+nervina		19e6:2
+nervine		19e6:4
+nervini		19e6:3
+nervinissima		19e6:7
+nervinissime		19e6:8
+nervinissimi		19e6:6
+nervinissimo		19e6:5
+nervino	20137	19e6:1
+nervo	12907	57de:27
+nervosa	3465	19e7:2
+nervosamente		2d92:28
+nervose	24251	19e7:4
+nervosi	11442	19e7:3
+nervosismi		57e0:26
+nervosismo	24219	57e0:27
+nervosissima		19e7:7
+nervosissime		19e7:8
+nervosissimi		19e7:6
+nervosissimo		19e7:5
+nervoso	2306	19e7:1
+nessi		57e1:26
+nesso	19441	57e1:27
+nessun	385	2fd5:31
+nessun'	6151	2fd5:32
+nessuna	487	2fd5:32;7c3a:69
+nessuno	167	2fd5:31;7c3a:6a
+nestoriana		19e8:2;57e2:44
+nestoriane		19e8:4;57e2:45
+nestoriani		19e8:3;57e2:26
+nestoriano		19e8:1;57e2:27
+netta	23076	19e9:2
+nettamente	38878	2d93:28
+nettare	25834	57e4:27
+nettari		57e4:26
+nette		19e9:4
+netti	35420	19e9:3;57e3:26
+nettissima		19e9:7
+nettissime		19e9:8
+nettissimi		19e9:6
+nettissimo		19e9:5
+netto	13341	19e9:1;57e3:27
+nettunio		57e5:27
+netturbini		57e6:26
+netturbino	47797	57e6:27
+network	8969	57e7:49
+neurale	14681	19ea:9
+neurali	26970	19ea:a
+neuro	23133	7be4:5c
+neuroanatomia		8ca4:44
+neuroanatomie		8ca4:45
+neurobiofisica		8ca8:44
+neurobiofisiche		8ca8:45
+neurobiologa		57e8:44
+neurobiologhe		57e8:45
+neurobiologhi		57e8:26
+neurobiologi		57e8:26
+neurobiologia		57e9:44
+neurobiologica		19eb:2
+neurobiologiche		19eb:4
+neurobiologici		19eb:3
+neurobiologico		19eb:1
+neurobiologie		57e9:45
+neurobiologo		57e8:27
+neurochimica		8ca5:44
+neurochimiche		8ca5:45
+neurochirurghi		57ea:26
+neurochirurgo	22316	57ea:27
+neurocomunicazione		8ca9:44
+neurocomunicazioni		8ca9:45
+neurofisiologa		57eb:44
+neurofisiologhe		57eb:45
+neurofisiologhi		57eb:26
+neurofisiologi		57eb:26
+neurofisiologia		57ec:44
+neurofisiologica		19ec:2
+neurofisiologiche		19ec:4
+neurofisiologici		19ec:3
+neurofisiologico		19ec:1
+neurofisiologie		57ec:45
+neurofisiologo		57eb:27
+neurogenesi		57ed:46
+neurogenetica		8ca7:44
+neurogenetiche		8ca7:45
+neurolettica		19ed:2
+neurolettiche		19ed:4
+neurolettici		19ed:3
+neuroletticissima		19ed:7
+neuroletticissime		19ed:8
+neuroletticissimi		19ed:6
+neuroletticissimo		19ed:5
+neurolettico		19ed:1
+neurolinguista		57ee:27;57ee:44
+neurolinguiste		57ee:45
+neurolinguisti		57ee:26
+neurolinguistica		19ee:2;57ef:44
+neurolinguistiche		19ee:4;57ef:45
+neurolinguistici		19ee:3
+neurolinguistico		19ee:1
+neurologa		57f0:44
+neurologhe		57f0:45
+neurologhi		57f0:26
+neurologi		57f0:26
+neurologia	33180	57f1:44
+neurologica	39329	19ef:2
+neurologiche		19ef:4
+neurologici	32151	19ef:3
+neurologico	22856	19ef:1
+neurologie		57f1:45
+neurologo	25459	57f0:27
+neuronale		19f0:9
+neuronali		19f0:a
+neurone		57f2:27
+neuroni	22832	57f2:26
+neuropatia		57f3:44
+neuropatie		57f3:45
+neuropsicologia		8ca6:44
+neuropsicologie		8ca6:45
+neuroscientifica		8cb3:44
+neuroscientifiche		8cb3:45
+neuroscientifici		8cb3:26
+neuroscientifico		8cb3:27
+neuroscienza		57f4:44
+neuroscienze		57f4:45
+neuroscienziata		57f5:44
+neuroscienziate		57f5:45
+neuroscienziati		57f5:26
+neuroscienziato		57f5:27
+neurotossina	44223	57f6:44
+neurotossine		57f6:45
+neurotrasmettitore		57f7:27
+neurotrasmettitori		57f7:26
+neurovegetativa		19f1:2
+neurovegetative		19f1:4
+neurovegetativi		19f1:3
+neurovegetativissima		19f1:7
+neurovegetativissime		19f1:8
+neurovegetativissimi		19f1:6
+neurovegetativissimo		19f1:5
+neurovegetativo		19f1:1
+neutra		19f2:2
+neutrale	13359	19f3:9
+neutrali	41011	19f3:a
+neutralismi		57f9:26
+neutralismo		57f9:27
+neutralissima		19f3:7
+neutralissime		19f3:8
+neutralissimi		19f3:6
+neutralissimo		19f3:5
+neutralista		19f4:1;19f4:2
+neutraliste		19f4:4
+neutralisti		19f4:3
+neutralità		57fa:46
+neutralizza		857d:a5;857d:be
+neutralizzai		857d:9e
+neutralizzammo		857d:9d
+neutralizzan		857d:bd
+neutralizzando		857d:9c
+neutralizzano		857d:bd
+neutralizzar		857d:a8
+neutralizzare	20321	857d:a8
+neutralizzaron		857d:a1
+neutralizzarono		857d:a1
+neutralizzasse		857d:b4
+neutralizzasser		857d:b3
+neutralizzassero		857d:b3
+neutralizzassi		857d:b0;857d:b2
+neutralizzassimo		857d:af
+neutralizzaste		857d:9f;857d:b1
+neutralizzasti		857d:a0
+neutralizzata		857d:b6
+neutralizzate		857d:a4;857d:b5;857d:bb
+neutralizzati		857d:b7
+neutralizzato	28907	857d:b8
+neutralizzava		857d:ae
+neutralizzavamo		857d:a9
+neutralizzavan		857d:ad
+neutralizzavano		857d:ad
+neutralizzavate		857d:ab
+neutralizzavi		857d:ac
+neutralizzavo		857d:aa
+neutralizzazione		57fb:44
+neutralizzazioni		57fb:45
+neutralizzerai		857d:99
+neutralizzeran		857d:9a
+neutralizzeranno		857d:9a
+neutralizzerebbe		857d:95
+neutralizzerebber		857d:94
+neutralizzerebbero		857d:94
+neutralizzerei		857d:91
+neutralizzeremmo		857d:90
+neutralizzeremo		857d:96
+neutralizzereste		857d:92
+neutralizzeresti		857d:93
+neutralizzerete		857d:98
+neutralizzerà		857d:9b
+neutralizzerò		857d:97
+neutralizzi		857d:a7;857d:bc;857d:c0;857d:c2;857d:c4
+neutralizziamo		857d:a3;857d:b9;857d:bf
+neutralizziate		857d:c1
+neutralizzin		857d:c3
+neutralizzino		857d:a6;857d:c3
+neutralizzo		857d:ba
+neutralizzò		857d:a2
+neutre		19f2:4
+neutri		19f2:3;57f8:26
+neutrini	37828	57fc:26
+neutrino		57fc:27
+neutrissima		19f2:7
+neutrissime		19f2:8
+neutrissimi		19f2:6
+neutrissimo		19f2:5
+neutro	39692	19f2:1;57f8:27
+neutrone		57fd:27
+neutroni	30908	57fd:26
+nevata		57ff:44
+nevate		57ff:45
+neve	2609	57fe:44
+nevi	21622	57fe:45
+nevica	21499	857e:be
+nevican		857e:bd
+nevicando	32350	857e:9c
+nevicano		857e:bd
+nevicar		857e:a8
+nevicare	32981	857e:a8
+nevicaron		857e:a1
+nevicarono		857e:a1
+nevicasse		857e:b4
+nevicasser		857e:b3
+nevicassero		857e:b3
+nevicata	46033	5800:44;857e:b6
+nevicate		5800:45;857e:b5
+nevicati		857e:b7
+nevicato	46697	857e:b8
+nevicava	48314	857e:ae
+nevicavan		857e:ad
+nevicavano		857e:ad
+neviceran		857e:9a
+neviceranno		857e:9a
+nevicerebbe		857e:95
+nevicerebber		857e:94
+nevicerebbero		857e:94
+nevicerà		857e:9b
+nevici		857e:a7;857e:c4
+nevicin		857e:c3
+nevicino		857e:a6;857e:c3
+nevicò		857e:a2
+nevischi		5801:26
+nevischio		5801:27
+nevosa		19f5:2
+nevose		19f5:4
+nevosi		19f5:3
+nevosissima		19f5:7
+nevosissime		19f5:8
+nevosissimi		19f5:6
+nevosissimo		19f5:5
+nevoso		19f5:1
+nevralgia		5802:44
+nevralgica		19f6:2
+nevralgiche		19f6:4
+nevralgici		19f6:3
+nevralgicissima		19f6:7
+nevralgicissime		19f6:8
+nevralgicissimi		19f6:6
+nevralgicissimo		19f6:5
+nevralgico		19f6:1
+nevralgie		5802:45
+nevrastenia		5803:44
+nevrastenica		19f7:2;5804:44
+nevrasteniche		19f7:4;5804:45
+nevrastenici		19f7:3;5804:26
+nevrastenicissima		19f7:7
+nevrastenicissime		19f7:8
+nevrastenicissimi		19f7:6
+nevrastenicissimo		19f7:5
+nevrastenico		19f7:1;5804:27
+nevrastenie		5803:45
+nevrosi	38034	5805:46
+nevrotica	37647	19f8:2
+nevrotiche		19f8:4
+nevrotici		19f8:3
+nevroticissima		19f8:7
+nevroticissime		19f8:8
+nevroticissimi		19f8:6
+nevroticissimo		19f8:5
+nevrotico	33650	19f8:1
+news	7577	5806:46
+newsletter	40731	5807:46
+newyorchese		19f9:9
+newyorchesi		19f9:a
+newyorkese	30717	19fa:9;5808:16
+newyorkesi	38020	19fa:a;5808:15
+nfl	22893	5809:41
+ngc		580a:41
+nhl		580b:41
+nibelunghi		580c:26
+nibelungo		580c:27
+nicaraguense		19fb:9;580d:16
+nicaraguensi		19fb:a;580d:15
+nicaraguensissima		19fb:7
+nicaraguensissime		19fb:8
+nicaraguensissimi		19fb:6
+nicaraguensissimo		19fb:5
+nicchia	31253	580e:44
+nicchie		580e:45
+nichel		580f:27
+nichilismi		5810:26
+nichilismo		5810:27
+nichilista		19fc:1;19fc:2;5811:27;5811:44
+nichiliste		19fc:4;5811:45
+nichilisti		19fc:3;5811:26
+nichilistica		19fd:2
+nichilistiche		19fd:4
+nichilistici		19fd:3
+nichilistico		19fd:1
+nicotina	24235	5812:44
+nicotine		5812:45
+nida		19fe:2
+nide		19fe:4
+nidi	34513	19fe:3;5813:26
+nidiata		5814:44
+nidiate		5814:45
+nidifica		857f:a5;857f:be
+nidificai		857f:9e
+nidificammo		857f:9d
+nidifican		857f:bd
+nidificando		857f:9c
+nidificano		857f:bd
+nidificar		857f:a8
+nidificare		857f:a8
+nidificaron		857f:a1
+nidificarono		857f:a1
+nidificasse		857f:b4
+nidificasser		857f:b3
+nidificassero		857f:b3
+nidificassi		857f:b0;857f:b2
+nidificassimo		857f:af
+nidificaste		857f:9f;857f:b1
+nidificasti		857f:a0
+nidificata		857f:b6
+nidificate		857f:a4;857f:b5;857f:bb
+nidificati		857f:b7
+nidificato		857f:b8
+nidificava		857f:ae
+nidificavamo		857f:a9
+nidificavan		857f:ad
+nidificavano		857f:ad
+nidificavate		857f:ab
+nidificavi		857f:ac
+nidificavo		857f:aa
+nidificazione		5815:44
+nidificazioni		5815:45
+nidificherai		857f:99
+nidificheran		857f:9a
+nidificheranno		857f:9a
+nidificherebbe		857f:95
+nidificherebber		857f:94
+nidificherebbero		857f:94
+nidificherei		857f:91
+nidificheremmo		857f:90
+nidificheremo		857f:96
+nidifichereste		857f:92
+nidificheresti		857f:93
+nidificherete		857f:98
+nidificherà		857f:9b
+nidificherò		857f:97
+nidifichi		857f:a7;857f:bc;857f:c0;857f:c2;857f:c4
+nidifichiamo		857f:a3;857f:b9;857f:bf
+nidifichiate		857f:c1
+nidifichin		857f:a6;857f:c3
+nidifichino		857f:a6;857f:c3
+nidifico		857f:ba
+nidificò		857f:a2
+nidissima		19fe:7
+nidissime		19fe:8
+nidissimi		19fe:6
+nidissimo		19fe:5
+nido	5803	19fe:1;5813:27
+nient'	1976	7c3b:6b
+niente	93	19ff:b;2d94:28;7c3b:6b
+nigeriana		1a00:2;5816:44
+nigeriane		1a00:4;5816:45
+nigeriani		1a00:3;5816:26
+nigerianissima		1a00:7
+nigerianissime		1a00:8
+nigerianissimi		1a00:6
+nigerianissimo		1a00:5
+nigeriano	42650	1a00:1;5816:27
+nigerina		1a01:2;5817:44
+nigerine		1a01:4;5817:45
+nigerini		1a01:3;5817:26
+nigerino		1a01:1;5817:27
+nigero		7be5:5c
+nihonio		5818:27
+ninfa	48856	5819:44
+ninfe		5819:45
+ninfea		581a:44
+ninfee		581a:45
+ninja	6381	581b:49
+ninnoli		581c:26
+ninnolo		581c:27
+niobi		581d:26
+niobio		581d:27
+nipote	1714	581e:16
+nipoti	7038	581e:15
+nipotini	20834	581f:26
+nipotino	19599	581f:27
+nipponica		1a02:2
+nipponiche		1a02:4
+nipponici		1a02:3
+nipponicissima		1a02:7
+nipponicissime		1a02:8
+nipponicissimi		1a02:6
+nipponicissimo		1a02:5
+nipponico		1a02:1
+nisseni		5820:26
+nisseno		5820:27
+nitida	46076	1a03:2
+nitide		1a03:4
+nitidezza		5821:44
+nitidezze		5821:45
+nitidi		1a03:3
+nitidissima		1a03:7
+nitidissime		1a03:8
+nitidissimi		1a03:6
+nitidissimo		1a03:5
+nitido		1a03:1
+nitore		5822:27
+nitori		5822:26
+nitrata		1a04:2
+nitrate		1a04:4
+nitrati		1a04:3;5823:26
+nitratissima		1a04:7
+nitratissime		1a04:8
+nitratissimi		1a04:6
+nitratissimo		1a04:5
+nitrato	25596	1a04:1;5823:27
+nitrendo		8580:9c
+nitriamo		8580:a3;8580:b9;8580:bf
+nitriate		8580:c1
+nitrica		1a05:2
+nitriche		1a05:4
+nitrici		1a05:3
+nitricissima		1a05:7
+nitricissime		1a05:8
+nitricissimi		1a05:6
+nitricissimo		1a05:5
+nitrico		1a05:1
+nitrii		8580:9e
+nitrimmo		8580:9d
+nitrir		8580:a8
+nitrirai		8580:99
+nitriran		8580:9a
+nitriranno		8580:9a
+nitrire		8580:a8
+nitrirebbe		8580:95
+nitrirebber		8580:94
+nitrirebbero		8580:94
+nitrirei		8580:91
+nitriremmo		8580:90
+nitriremo		8580:96
+nitrireste		8580:92
+nitriresti		8580:93
+nitrirete		8580:98
+nitriron		8580:a1
+nitrirono		8580:a1
+nitrirà		8580:9b
+nitrirò		8580:97
+nitrisca		8580:a7;8580:c0;8580:c2;8580:c4
+nitriscan		8580:a6;8580:c3
+nitriscano		8580:a6;8580:c3
+nitrisce		8580:be
+nitrisci		8580:a5;8580:bc
+nitrisco		8580:ba
+nitriscon		8580:bd
+nitriscono		8580:bd
+nitrisse		8580:b4
+nitrisser		8580:b3
+nitrissero		8580:b3
+nitrissi		8580:b0;8580:b2
+nitrissimo		8580:af
+nitriste		8580:9f;8580:b1
+nitristi		8580:a0
+nitrita		8580:b6
+nitrite		8580:a4;8580:b5;8580:bb
+nitriti		5824:26;8580:b7
+nitrito	35984	5824:27;8580:b8
+nitriva		8580:ae
+nitrivamo		8580:a9
+nitrivan		8580:ad
+nitrivano		8580:ad
+nitrivate		8580:ab
+nitrivi		8580:ac
+nitrivo		8580:aa
+nitrogeni		5825:26
+nitrogeno		5825:27
+nitrì		8580:a2
+nizzarda		1a06:2;5826:44
+nizzarde		1a06:4;5826:45
+nizzardi		1a06:3;5826:26
+nizzardo		1a06:1;5826:27
+nkvd		5827:47
+no	23	2d95:28;5828:49
+nobelio		5829:27
+nobildonna		582b:44
+nobildonne		582b:45
+nobile	3865	1a07:9;582a:16
+nobili	8140	1a07:a;582a:15
+nobiliare		1a08:9;582c:16
+nobiliari		1a08:a;1a09:3;582c:15
+nobiliaria		1a09:2
+nobiliarie		1a09:4
+nobiliario		1a09:1
+nobilissima		1a07:7
+nobilissime		1a07:8
+nobilissimi		1a07:6
+nobilissimo		1a07:5
+nobilita		8e63:a5;8e63:be
+nobilitai		8e63:9e
+nobilitammo		8e63:9d
+nobilitan		8e63:bd
+nobilitando		8e63:9c
+nobilitano		8e63:bd
+nobilitar		8e63:a8
+nobilitare		8e63:a8
+nobilitaron		8e63:a1
+nobilitarono		8e63:a1
+nobilitasse		8e63:b4
+nobilitasser		8e63:b3
+nobilitassero		8e63:b3
+nobilitassi		8e63:b0;8e63:b2
+nobilitassimo		8e63:af
+nobilitaste		8e63:9f;8e63:b1
+nobilitasti		8e63:a0
+nobilitata		8e63:b6
+nobilitate		8e63:a4;8e63:b5;8e63:bb
+nobilitati		8e63:b7
+nobilitato		8e63:b8
+nobilitava		8e63:ae
+nobilitavamo		8e63:a9
+nobilitavan		8e63:ad
+nobilitavano		8e63:ad
+nobilitavate		8e63:ab
+nobilitavi		8e63:ac
+nobilitavo		8e63:aa
+nobiliterai		8e63:99
+nobiliteran		8e63:9a
+nobiliteranno		8e63:9a
+nobiliterebbe		8e63:95
+nobiliterebber		8e63:94
+nobiliterebbero		8e63:94
+nobiliterei		8e63:91
+nobiliteremmo		8e63:90
+nobiliteremo		8e63:96
+nobilitereste		8e63:92
+nobiliteresti		8e63:93
+nobiliterete		8e63:98
+nobiliterà		8e63:9b
+nobiliterò		8e63:97
+nobiliti		8e63:a7;8e63:bc;8e63:c0;8e63:c2;8e63:c4
+nobilitiamo		8e63:a3;8e63:b9;8e63:bf
+nobilitiate		8e63:c1
+nobilitin		8e63:c3
+nobilitino		8e63:a6;8e63:c3
+nobilito		8e63:ba
+nobilitò		8e63:a2
+nobiltà	24182	582d:46
+nobiluomini		582e:26
+nobiluomo		582e:27
+noca		856f:c0
+nocchieri		5830:26
+nocchiero		5830:27
+noccia		856f:a7;856f:c0;856f:c2;856f:c4
+nocciano		856f:a6;856f:c3
+noccio		856f:ba
+nocciola	28573	5831:44
+nocciole	27144	5831:45
+noccioleti		5833:26
+noccioleto		5833:27
+noccioli		5832:26
+nocciolo	20713	5832:27
+nocciono		856f:bd
+noce	12484	582f:44
+nocemmo		856f:9d
+noceste		856f:9f
+nocesti		856f:a0
+nocete		856f:a4;856f:bb
+noci	8699	582f:45
+nociamo		856f:a3;856f:b9;856f:bf
+nociate		856f:c1
+nociuto		856f:b5;856f:b6;856f:b7;856f:b8
+nociva		1a0a:2
+nocive		1a0a:4
+nocivi	45939	1a0a:3
+nocivissima		1a0a:7
+nocivissime		1a0a:8
+nocivissimi		1a0a:6
+nocivissimo		1a0a:5
+nocività		5834:46
+nocivo	39652	1a0a:1
+nocque		856f:a2
+nocquer		856f:a1
+nocquero		856f:a1
+nocqui		856f:9e
+nodale		1a0b:9
+nodali		1a0b:a
+nodalissima		1a0b:7
+nodalissime		1a0b:8
+nodalissimi		1a0b:6
+nodalissimo		1a0b:5
+nodi	10127	5835:26
+nodo	9771	5835:27
+nodosa		1a0c:2
+nodose		1a0c:4
+nodosi		1a0c:3
+nodosissima		1a0c:7
+nodosissime		1a0c:8
+nodosissimi		1a0c:6
+nodosissimo		1a0c:5
+nodoso		1a0c:1
+nodulare		8e25:9
+nodulari		8e25:a
+noduli	48310	8e1d:26
+nodulo	38009	8e1d:27
+nodulosa		8e24:2
+nodulose		8e24:4
+nodulosi		8e24:3
+noduloso		8e24:1
+nogai		1a0d:b;5836:48
+noi	112	7c3c:79
+noia	5530	5837:44
+noie	28237	5837:45
+noiosa	5534	1a0e:2
+noiosamente		2d96:28
+noiose	13829	1a0e:4
+noiosi	11949	1a0e:3;5838:26
+noiosissima		1a0e:7
+noiosissime		1a0e:8
+noiosissimi		1a0e:6
+noiosissimo	42874	1a0e:5
+noioso	3435	1a0e:1;5838:27
+noleggi		583a:26
+noleggiatore		583b:27
+noleggiatori		583b:26
+noleggiatrice		583b:44
+noleggiatrici		583b:45
+noleggio	10002	583a:27
+nolente		1a0f:9
+nolenti		1a0f:a
+nolentissima		1a0f:7
+nolentissime		1a0f:8
+nolentissimi		1a0f:6
+nolentissimo		1a0f:5
+noli		5839:26
+nolo		5839:27
+noma	43513	8581:a5;8581:be
+nomade	27290	1a10:9;583d:16
+nomadi	23995	1a10:a;583d:15
+nomadismi		583e:26
+nomadismo		583e:27
+nomadissima		1a10:7
+nomadissime		1a10:8
+nomadissimi		1a10:6
+nomadissimo		1a10:5
+nomai		8581:9e
+nomammo		8581:9d
+noman		8581:bd
+nomando		8581:9c
+nomano		8581:bd
+nomar	40883	8581:a8
+nomare		8581:a8
+nomaron		8581:a1
+nomarono		8581:a1
+nomasse		8581:b4
+nomasser		8581:b3
+nomassero		8581:b3
+nomassi		8581:b0;8581:b2
+nomassimo		8581:af
+nomaste		8581:9f;8581:b1
+nomasti		8581:a0
+nomata		8581:b6
+nomate		8581:a4;8581:b5;8581:bb
+nomati		8581:b7
+nomato		8581:b8
+nomava		8581:ae
+nomavamo		8581:a9
+nomavan		8581:ad
+nomavano		8581:ad
+nomavate		8581:ab
+nomavi		8581:ac
+nomavo		8581:aa
+nome	260	583c:27
+nomenclatura		583f:44
+nomenclature		583f:45
+nomenklatura		5840:44
+nomenklature		5840:45
+nomerai		8581:99
+nomeran		8581:9a
+nomeranno		8581:9a
+nomerebbe		8581:95
+nomerebber		8581:94
+nomerebbero		8581:94
+nomerei		8581:91
+nomeremmo		8581:90
+nomeremo		8581:96
+nomereste		8581:92
+nomeresti		8581:93
+nomerete		8581:98
+nomerà		8581:9b
+nomerò		8581:97
+nomi	1468	583c:26;8581:a7;8581:bc;8581:c0;8581:c2;8581:c4
+nomiamo		8581:a3;8581:b9;8581:bf
+nomiate		8581:c1
+nomignoli	33291	5841:26
+nomignolo	25764	5841:27
+nomin		8581:c3
+nomina	11163	5842:44;8582:a5;8582:be
+nominai		8582:9e
+nominale	47541	1a11:9
+nominali		1a11:a
+nominalismi		5843:26
+nominalismo		5843:27
+nominalissima		1a11:7
+nominalissime		1a11:8
+nominalissimi		1a11:6
+nominalissimo		1a11:5
+nominalistica		1a12:2
+nominalistiche		1a12:4
+nominalistici		1a12:3
+nominalistico		1a12:1
+nominalmente		2d97:28
+nominammo		8582:9d
+nominan		8582:bd
+nominando		8582:9c
+nominano		8582:bd
+nominar		8582:a8
+nominare	6797	8582:a8
+nominaron		8582:a1
+nominarono		8582:a1
+nominasse		8582:b4
+nominasser		8582:b3
+nominassero		8582:b3
+nominassi		8582:b0;8582:b2
+nominassimo		8582:af
+nominaste		8582:9f;8582:b1
+nominasti		8582:a0
+nominata	15528	1a13:2;8582:b6
+nominate		1a13:4;8582:a4;8582:b5;8582:bb
+nominati	28825	1a13:3;8582:b7
+nomination	21268	5844:46
+nominatissima		1a13:7
+nominatissime		1a13:8
+nominatissimi		1a13:6
+nominatissimo		1a13:5
+nominativa		1a14:2
+nominative		1a14:4
+nominativi		1a14:3;5845:26
+nominativissima		1a14:7
+nominativissime		1a14:8
+nominativissimi		1a14:6
+nominativissimo		1a14:5
+nominatività		5846:46
+nominativo		1a14:1;5845:27
+nominato	5674	1a13:1;8582:b8
+nominava		8582:ae
+nominavamo		8582:a9
+nominavan		8582:ad
+nominavano		8582:ad
+nominavate		8582:ab
+nominavi		8582:ac
+nominavo		8582:aa
+nomine	30339	5842:45
+nominerai		8582:99
+nomineran		8582:9a
+nomineranno		8582:9a
+nominerebbe		8582:95
+nominerebber		8582:94
+nominerebbero		8582:94
+nominerei		8582:91
+nomineremmo		8582:90
+nomineremo		8582:96
+nominereste		8582:92
+nomineresti		8582:93
+nominerete		8582:98
+nominerà		8582:9b
+nominerò		8582:97
+nomini	31629	8582:a7;8582:bc;8582:c0;8582:c2;8582:c4
+nominiamo		8582:a3;8582:b9;8582:bf
+nominiate		8582:c1
+nominin		8582:c3
+nominino		8582:a6;8582:c3
+nomino	19676	8581:a6;8581:c3;8582:ba
+nominò		8582:a2
+nomo		8581:ba
+nomò		8581:a2
+non	2	2d98:28
+non-stop		5848:46
+non-violenta		1a16:2
+non-violente		1a16:4
+non-violenti		1a16:3
+non-violentissima		1a16:7
+non-violentissime		1a16:8
+non-violentissimi		1a16:6
+non-violentissimo		1a16:5
+non-violento		1a16:1
+nona	13929	1a15:11
+nonche'		2fa1:2a
+nonchè		2d99:28;2fa1:2a
+nonché	21621	2d99:28;2fa1:2a
+noncurante		1a17:9
+noncuranti		1a17:a
+noncurantissima		1a17:7
+noncurantissime		1a17:8
+noncurantissimi		1a17:6
+noncurantissimo		1a17:5
+noncuranza	39453	5849:44
+nondimeno	46961	2fa2:2a
+none		1a15:13
+noni		1a15:12;5847:26;584a:49
+nonna	947	584b:44
+nonne	27279	584b:45
+nonnetti		584c:26
+nonnetto	23124	584c:27
+nonni	8098	584b:26
+nonnini		584d:26
+nonnino	22131	584d:27
+nonnismi		584e:26
+nonnismo	49949	584e:27
+nonno	1169	584b:27
+nono	12132	1a15:10;5847:27
+nonostante	1767	2fa3:2a;7b60:54
+nonsensi		584f:26
+nonsenso		584f:27
+nonviolenza		5850:44
+nonviolenze		5850:45
+noodle	28937	5851:49
+nord	1312	1a18:b;5852:27;7be6:5c
+nord-africana		1a19:2;5853:44
+nord-africane		1a19:4;5853:45
+nord-africani		1a19:3;5853:26
+nord-africano		1a19:1;5853:27
+nord-americana		1a1a:2;5854:44
+nord-americane		1a1a:4;5854:45
+nord-americani		1a1a:3;5854:26
+nord-americano		1a1a:1;5854:27
+nord-coreana		1a1b:2;5855:44
+nord-coreane		1a1b:4;5855:45
+nord-coreani		1a1b:3;5855:26
+nord-coreano		1a1b:1;5855:27
+nord-est	17212	1a1c:b;5856:27
+nord-europea		1a1d:2
+nord-europee		1a1d:4
+nord-europei		1a1d:3
+nord-europeissima		1a1d:7
+nord-europeissime		1a1d:8
+nord-europeissimi		1a1d:6
+nord-europeissimo		1a1d:5
+nord-europeo		1a1d:1
+nord-irlandese		5857:16
+nord-irlandesi		5857:15
+nord-occidentale		1a1e:9
+nord-occidentali		1a1e:a
+nord-occidentalissima		1a1e:7
+nord-occidentalissime		1a1e:8
+nord-occidentalissimi		1a1e:6
+nord-occidentalissimo		1a1e:5
+nord-orientale		1a1f:9
+nord-orientali		1a1f:a
+nord-orientalissima		1a1f:7
+nord-orientalissime		1a1f:8
+nord-orientalissimi		1a1f:6
+nord-orientalissimo		1a1f:5
+nord-ovest	21026	1a20:b;5858:27
+nord-tirolese		5859:16
+nord-tirolesi		5859:15
+nordafricana		1a21:2;585a:44
+nordafricane		1a21:4;585a:45
+nordafricani		1a21:3;585a:26
+nordafricano		1a21:1;585a:27
+nordamericana		1a22:2;585b:44
+nordamericane		1a22:4;585b:45
+nordamericani		1a22:3;585b:26
+nordamericano		1a22:1;585b:27
+nordcoreana		1a23:2;585c:44
+nordcoreane		1a23:4;585c:45
+nordcoreani	44381	1a23:3;585c:26
+nordcoreano		1a23:1;585c:27
+nordest	27322	5856:27
+nordica		1a24:2;585d:44
+nordiche		1a24:4;585d:45
+nordici		1a24:3;585d:26
+nordicissima		1a24:7
+nordicissime		1a24:8
+nordicissimi		1a24:6
+nordicissimo		1a24:5
+nordico		1a24:1;585d:27
+nordirlandese		1a25:9;585e:16
+nordirlandesi		1a25:a;585e:15
+nordista		1a26:1;1a26:2;585f:27;585f:44
+nordiste		1a26:4;585f:45
+nordisti	43085	1a26:3;585f:26
+nordoccidentale		1a27:9
+nordoccidentali		1a27:a
+nordoccidentalissima		1a27:7
+nordoccidentalissime		1a27:8
+nordoccidentalissimi		1a27:6
+nordoccidentalissimo		1a27:5
+nordorientale		1a28:9
+nordorientali		1a28:a
+nordorientalissima		1a28:7
+nordorientalissime		1a28:8
+nordorientalissimi		1a28:6
+nordorientalissimo		1a28:5
+nordovest	32785	5858:27
+norfolkese		1a29:9;5860:16
+norfolkesi		1a29:a;5860:15
+norma	5144	5861:44
+normale	944	1a2a:9
+normali	3394	1a2a:a
+normalissima	32199	1a2a:7
+normalissime		1a2a:8
+normalissimi		1a2a:6
+normalissimo	28672	1a2a:5
+normalità	13293	5862:46
+normalizza		8583:a5;8583:be
+normalizzai		8583:9e
+normalizzammo		8583:9d
+normalizzan		8583:bd
+normalizzando		8583:9c
+normalizzano		8583:bd
+normalizzar		8583:a8
+normalizzare		8583:a8
+normalizzaron		8583:a1
+normalizzarono		8583:a1
+normalizzasse		8583:b4
+normalizzasser		8583:b3
+normalizzassero		8583:b3
+normalizzassi		8583:b0;8583:b2
+normalizzassimo		8583:af
+normalizzaste		8583:9f;8583:b1
+normalizzasti		8583:a0
+normalizzata		1a2b:2;8583:b6
+normalizzate		1a2b:4;8583:a4;8583:b5;8583:bb
+normalizzati		1a2b:3;8583:b7
+normalizzato		1a2b:1;8583:b8
+normalizzava		8583:ae
+normalizzavamo		8583:a9
+normalizzavan		8583:ad
+normalizzavano		8583:ad
+normalizzavate		8583:ab
+normalizzavi		8583:ac
+normalizzavo		8583:aa
+normalizzazione		5863:44
+normalizzazioni		5863:45
+normalizzerai		8583:99
+normalizzeran		8583:9a
+normalizzeranno		8583:9a
+normalizzerebbe		8583:95
+normalizzerebber		8583:94
+normalizzerebbero		8583:94
+normalizzerei		8583:91
+normalizzeremmo		8583:90
+normalizzeremo		8583:96
+normalizzereste		8583:92
+normalizzeresti		8583:93
+normalizzerete		8583:98
+normalizzerà		8583:9b
+normalizzerò		8583:97
+normalizzi		8583:a7;8583:bc;8583:c0;8583:c2;8583:c4
+normalizziamo		8583:a3;8583:b9;8583:bf
+normalizziate		8583:c1
+normalizzin		8583:c3
+normalizzino		8583:a6;8583:c3
+normalizzo		8583:ba
+normalizzò		8583:a2
+normalmente	4388	2d9a:28
+normanna		1a2c:2;5864:44
+normanne		1a2c:4;5864:45
+normanni	47395	1a2c:3;5864:26
+normannissima		1a2c:7
+normannissime		1a2c:8
+normannissimi		1a2c:6
+normannissimo		1a2c:5
+normanno		1a2c:1;5864:27
+normativa		1a2d:2;5865:44
+normativamente		2d9b:28
+normative		1a2d:4;5865:45
+normativi		1a2d:3
+normativissima		1a2d:7
+normativissime		1a2d:8
+normativissimi		1a2d:6
+normativissimo		1a2d:5
+normativizza		8584:a5;8584:be
+normativizzai		8584:9e
+normativizzammo		8584:9d
+normativizzan		8584:bd
+normativizzando		8584:9c
+normativizzano		8584:bd
+normativizzar		8584:a8
+normativizzare		8584:a8
+normativizzaron		8584:a1
+normativizzarono		8584:a1
+normativizzasse		8584:b4
+normativizzasser		8584:b3
+normativizzassero		8584:b3
+normativizzassi		8584:b0;8584:b2
+normativizzassimo		8584:af
+normativizzaste		8584:9f;8584:b1
+normativizzasti		8584:a0
+normativizzata		8584:b6
+normativizzate		8584:a4;8584:b5;8584:bb
+normativizzati		8584:b7
+normativizzato		8584:b8
+normativizzava		8584:ae
+normativizzavamo		8584:a9
+normativizzavan		8584:ad
+normativizzavano		8584:ad
+normativizzavate		8584:ab
+normativizzavi		8584:ac
+normativizzavo		8584:aa
+normativizzazione		5866:44
+normativizzazioni		5866:45
+normativizzerai		8584:99
+normativizzeran		8584:9a
+normativizzeranno		8584:9a
+normativizzerebbe		8584:95
+normativizzerebber		8584:94
+normativizzerebbero		8584:94
+normativizzerei		8584:91
+normativizzeremmo		8584:90
+normativizzeremo		8584:96
+normativizzereste		8584:92
+normativizzeresti		8584:93
+normativizzerete		8584:98
+normativizzerà		8584:9b
+normativizzerò		8584:97
+normativizzi		8584:a7;8584:bc;8584:c0;8584:c2;8584:c4
+normativizziamo		8584:a3;8584:b9;8584:bf
+normativizziate		8584:c1
+normativizzin		8584:c3
+normativizzino		8584:a6;8584:c3
+normativizzo		8584:ba
+normativizzò		8584:a2
+normativo		1a2d:1
+norme	14548	5861:45
+normografa		5867:44
+normografe		5867:45
+normografi		5867:26
+normografo		5867:27
+norrena		8cba:2
+norrene		8cba:4
+norreni		8cad:26;8cba:3
+norreno		8cad:27;8cba:1
+norvegese	15218	1a2e:9;5868:16
+norvegesi	25572	1a2e:a;5868:15
+nostalgia	9758	5869:44
+nostalgica		1a2f:2
+nostalgiche		1a2f:4
+nostalgici		1a2f:3
+nostalgicissima		1a2f:7
+nostalgicissime		1a2f:8
+nostalgicissimi		1a2f:6
+nostalgicissimo		1a2f:5
+nostalgico	40136	1a2f:1
+nostalgie		5869:45
+nostra	270	1a30:1b;2fe0:3d;7c3d:77
+nostrana		1a31:2;586a:44
+nostrane		1a31:4;586a:45
+nostrani		1a31:3;586a:26
+nostranissima		1a31:7
+nostranissime		1a31:8
+nostranissimi		1a31:6
+nostranissimo		1a31:5
+nostrano		1a31:1;586a:27
+nostratica		1a32:2
+nostratiche		1a32:4
+nostratici		1a32:3
+nostraticissima		1a32:7
+nostraticissime		1a32:8
+nostraticissimi		1a32:6
+nostraticissimo		1a32:5
+nostratico		1a32:1
+nostre	664	1a30:1a;2fe0:3c;7c3d:76
+nostri	399	1a30:18;2fe0:3a;7c3d:74
+nostro	224	1a30:19;2fe0:3b;7c3d:75
+nota	2638	1a33:2;586b:44;8585:a5;8585:be
+notabile		1a34:9;586c:27
+notabili		1a34:a;586c:26
+notabilissima		1a34:7
+notabilissime		1a34:8
+notabilissimi		1a34:6
+notabilissimo		1a34:5
+notai	32167	8585:9e
+notaii		586d:26
+notaio	15534	586d:27
+notammo		8585:9d
+notan		8585:bd
+notando	48215	8585:9c
+notano	29931	8585:bd
+notar		8585:a8
+notare	3738	8585:a8
+notarile		1a35:9
+notarili		1a35:a
+notarilissima		1a35:7
+notarilissime		1a35:8
+notarilissimi		1a35:6
+notarilissimo		1a35:5
+notaron		8585:a1
+notarono		8585:a1
+notasse	40930	8585:b4
+notasser		8585:b3
+notassero		8585:b3
+notassi		8585:b0;8585:b2
+notassimo		8585:af
+notaste		8585:9f;8585:b1
+notasti		8585:a0
+notata	17592	8585:b6
+notate	19805	8585:a4;8585:b5;8585:bb
+notati	34544	8585:b7
+notato	1510	8585:b8
+notava		8585:ae
+notavamo		8585:a9
+notavan		8585:ad
+notavano		8585:ad
+notavate		8585:ab
+notavi		8585:ac
+notavo		8585:aa
+notazione		586e:44
+notazioni		586e:45
+note	6122	1a33:4;586b:45
+notebook		586f:49
+noterai	41950	8585:99
+noteran		8585:9a
+noteranno	37079	8585:9a
+noterebbe	39586	8585:95
+noterebber		8585:94
+noterebbero		8585:94
+noterei		8585:91
+noteremmo		8585:90
+noteremo		8585:96
+notereste		8585:92
+noteresti		8585:93
+noterete	35510	8585:98
+noterà	26223	8585:9b
+noterò		8585:97
+notevole	4306	1a36:9
+notevoli	18285	1a36:a
+notevolissima		1a36:7
+notevolissime		1a36:8
+notevolissimi		1a36:6
+notevolissimo		1a36:5
+notevolmente	22550	2d9c:28
+noti	8034	1a33:3;8585:a7;8585:bc;8585:c0;8585:c2;8585:c4
+notiamo		8585:a3;8585:b9;8585:bf
+notiate		8585:c1
+notifica	15637	5870:44;8586:a5;8586:be
+notificai		8586:9e
+notificammo		8586:9d
+notifican		8586:bd
+notificando		8586:9c
+notificano		8586:bd
+notificar		8586:a8
+notificare		8586:a8
+notificaron		8586:a1
+notificarono		8586:a1
+notificasse		8586:b4
+notificasser		8586:b3
+notificassero		8586:b3
+notificassi		8586:b0;8586:b2
+notificassimo		8586:af
+notificaste		8586:9f;8586:b1
+notificasti		8586:a0
+notificata		8586:b6
+notificate		8586:a4;8586:b5;8586:bb
+notificati		8586:b7
+notificato	35084	8586:b8
+notificava		8586:ae
+notificavamo		8586:a9
+notificavan		8586:ad
+notificavano		8586:ad
+notificavate		8586:ab
+notificavi		8586:ac
+notificavo		8586:aa
+notificazione		5871:44
+notificazioni		5871:45
+notifiche		5870:45
+notificherai		8586:99
+notificheran		8586:9a
+notificheranno		8586:9a
+notificherebbe		8586:95
+notificherebber		8586:94
+notificherebbero		8586:94
+notificherei		8586:91
+notificheremmo		8586:90
+notificheremo		8586:96
+notifichereste		8586:92
+notificheresti		8586:93
+notificherete		8586:98
+notificherà		8586:9b
+notificherò		8586:97
+notifichi		8586:a7;8586:bc;8586:c0;8586:c2;8586:c4
+notifichiamo		8586:a3;8586:b9;8586:bf
+notifichiate		8586:c1
+notifichin		8586:a6;8586:c3
+notifichino		8586:a6;8586:c3
+notifico		8586:ba
+notificò		8586:a2
+notin		8585:c3
+notino		8585:a6;8585:c3
+notissima		1a33:7
+notissime		1a33:8
+notissimi		1a33:6
+notissimo		1a33:5
+notista		5872:27;5872:44
+notiste		5872:45
+notisti		5872:26
+notizia	1052	5873:44
+notiziari	11258	1a37:3;8d1e:26
+notiziaria		1a37:2
+notiziarie		1a37:4
+notiziario	7566	1a37:1;8d1e:27
+notizie	951	5873:45
+noto	4063	1a33:1;8585:ba
+notori		1a38:3
+notoria		1a38:2
+notoriamente	32916	2d9d:28
+notorie		1a38:4
+notorietà	47858	5874:46
+notorio		1a38:1
+nottambula		1a39:2;5876:44
+nottambule		1a39:4;5876:45
+nottambuli		1a39:3;5876:26
+nottambulissima		1a39:7
+nottambulissime		1a39:8
+nottambulissimi		1a39:6
+nottambulissimo		1a39:5
+nottambulo		1a39:1;5876:27
+nottata	9685	5877:44
+nottate	39523	5877:45
+notte	289	2d9e:28;5875:44
+notti	3319	5875:45
+notturna	9398	1a3a:2
+notturne	19429	1a3a:4
+notturni	14921	1a3a:3;5878:26
+notturnissima		1a3a:7
+notturnissime		1a3a:8
+notturnissimi		1a3a:6
+notturnissimo		1a3a:5
+notturno	8151	1a3a:1;5878:27
+notò		8585:a2
+noucentisme		5879:27
+noucentista		1a3b:1;1a3b:2;587a:27;587a:44
+noucentiste		1a3b:4;587a:45
+noucentisti		1a3b:3;587a:26
+nova	11548	587b:44
+novant'		759a:4d
+novant'anni		759a:4d+32ef:26
+novanta	12170	759a:4d
+novantacinque		759c:4d
+novantacinquemila		759d:4d
+novantacinquesima		1a3c:11
+novantacinquesime		1a3c:13
+novantacinquesimi		1a3c:12
+novantacinquesimo		1a3c:10
+novantadue		759e:4d
+novantaduemila		759f:4d
+novantaduesima		1a3d:11
+novantaduesime		1a3d:13
+novantaduesimi		1a3d:12
+novantaduesimo		1a3d:10
+novantamila		759b:4d
+novantanove	39219	75a0:4d
+novantanovemila		75a1:4d
+novantanovesima		1a3e:11
+novantanovesime		1a3e:13
+novantanovesimi		1a3e:12
+novantanovesimo		1a3e:10
+novantaquattresima		1a3f:11
+novantaquattresime		1a3f:13
+novantaquattresimi		1a3f:12
+novantaquattresimo		1a3f:10
+novantaquattro		75a2:4d
+novantaquattromila		75a3:4d
+novantasei		75a4:4d
+novantaseiesima		1a40:11
+novantaseiesime		1a40:13
+novantaseiesimi		1a40:12
+novantaseiesimo		1a40:10
+novantaseimila		75a5:4d
+novantasette		75a6:4d
+novantasettemila		75a7:4d
+novantasettesima		1a41:11
+novantasettesime		1a41:13
+novantasettesimi		1a41:12
+novantasettesimo		1a41:10
+novantatreesima		1a42:11
+novantatreesime		1a42:13
+novantatreesimi		1a42:12
+novantatreesimo		1a42:10
+novantatremila		75a9:4d
+novantatré		75a8:4d
+novantenne		587c:27
+novantenni		587c:26
+novantesima		1a43:11
+novantesime		1a43:13
+novantesimi		1a43:12
+novantesimo		1a43:10
+novantina		587d:44
+novantine		587d:45
+novantottesima		1a44:11
+novantottesime		1a44:13
+novantottesimi		1a44:12
+novantottesimo		1a44:10
+novantotto		75aa:4d
+novantottomila		75ab:4d
+novantun		7b1f:50
+novantuna		7b1f:52
+novantunesima		1a45:11
+novantunesime		1a45:13
+novantunesimi		1a45:12
+novantunesimo		1a45:10
+novantuno		7b20:51
+novantunomila		7b21:4d
+novarese		587e:16
+novaresi		587e:15
+nove	1476	587b:45;75ad:4d
+novecentenari		1a46:3;587f:26
+novecentenaria		1a46:2
+novecentenarie		1a46:4
+novecentenario		1a46:1;587f:27
+novecentesca		1a47:2
+novecentesche		1a47:4
+novecenteschi		1a47:3
+novecenteschissima		1a47:7
+novecenteschissime		1a47:8
+novecenteschissimi		1a47:6
+novecenteschissimo		1a47:5
+novecentesco		1a47:1
+novecentesima		1a48:11
+novecentesime		1a48:13
+novecentesimi		1a48:12
+novecentesimo		1a48:10
+novecentista		1a49:1;1a49:2
+novecentiste		1a49:4
+novecentisti		1a49:3
+novecento	35182	5880:27;75ae:4d
+novecentocinquanta		760a:4d
+novecentocinquantacinque		7612:4d
+novecentocinquantacinquemila		7613:4d
+novecentocinquantadue		760c:4d
+novecentocinquantaduemila		760d:4d
+novecentocinquantamila		760b:4d
+novecentocinquantanove		761a:4d
+novecentocinquantanovemila		761b:4d
+novecentocinquantaquattro		7610:4d
+novecentocinquantaquattromila		7611:4d
+novecentocinquantasei		7614:4d
+novecentocinquantaseimila		7615:4d
+novecentocinquantasette		7616:4d
+novecentocinquantasettemila		7617:4d
+novecentocinquantatremila		760f:4d
+novecentocinquantatré		760e:4d
+novecentocinquantotto		7618:4d
+novecentocinquantottomila		7619:4d
+novecentocinquantun		766d:50
+novecentocinquantuna		766d:52
+novecentocinquantuno		766e:51
+novecentocinquantunomila		766f:4d
+novecentocinque		75b6:4d
+novecentocinquemila		75b7:4d
+novecentodiciannove		75d2:4d
+novecentodiciannovemila		75d3:4d
+novecentodiciassette		75ce:4d
+novecentodiciassettemila		75cf:4d
+novecentodiciotto		75d0:4d
+novecentodiciottomila		75d1:4d
+novecentodieci		75c0:4d
+novecentodiecimila		75c1:4d
+novecentododici		75c4:4d
+novecentododicimila		75c5:4d
+novecentodue		75b0:4d
+novecentoduemila		75b1:4d
+novecentomila		767c:4d
+novecentonovanta		7652:4d
+novecentonovantacinque		765a:4d
+novecentonovantacinquemila		765b:4d
+novecentonovantadue		7654:4d
+novecentonovantaduemila		7655:4d
+novecentonovantamila		7653:4d
+novecentonovantanove		7662:4d
+novecentonovantanovemila		7663:4d
+novecentonovantaquattro		7658:4d
+novecentonovantaquattromila		7659:4d
+novecentonovantasei		765c:4d
+novecentonovantaseimila		765d:4d
+novecentonovantasette		765e:4d
+novecentonovantasettemila		765f:4d
+novecentonovantatremila		7657:4d
+novecentonovantatré		7656:4d
+novecentonovantotto		7660:4d
+novecentonovantottomila		7661:4d
+novecentonovantun		7679:50
+novecentonovantuna		7679:52
+novecentonovantuno		767a:51
+novecentonovantunomila		767b:4d
+novecentonove		75be:4d
+novecentonovemila		75bf:4d
+novecentoottanta		7640:4d
+novecentoottantacinque		7648:4d
+novecentoottantacinquemila		7649:4d
+novecentoottantadue		7642:4d
+novecentoottantaduemila		7643:4d
+novecentoottantamila		7641:4d
+novecentoottantanove		7650:4d
+novecentoottantanovemila		7651:4d
+novecentoottantaquattro		7646:4d
+novecentoottantaquattromila		7647:4d
+novecentoottantasei		764a:4d
+novecentoottantaseimila		764b:4d
+novecentoottantasette		764c:4d
+novecentoottantasettemila		764d:4d
+novecentoottantatremila		7645:4d
+novecentoottantatré		7644:4d
+novecentoottantotto		764e:4d
+novecentoottantottomila		764f:4d
+novecentoottantun		7676:50
+novecentoottantuna		7676:52
+novecentoottantuno		7677:51
+novecentoottantunomila		7678:4d
+novecentootto		75bc:4d
+novecentoottomila		75bd:4d
+novecentoquaranta		75f8:4d
+novecentoquarantacinque		7600:4d
+novecentoquarantacinquemila		7601:4d
+novecentoquarantadue		75fa:4d
+novecentoquarantaduemila		75fb:4d
+novecentoquarantamila		75f9:4d
+novecentoquarantanove		7608:4d
+novecentoquarantanovemila		7609:4d
+novecentoquarantaquattro		75fe:4d
+novecentoquarantaquattromila		75ff:4d
+novecentoquarantasei		7602:4d
+novecentoquarantaseimila		7603:4d
+novecentoquarantasette		7604:4d
+novecentoquarantasettemila		7605:4d
+novecentoquarantatremila		75fd:4d
+novecentoquarantatré		75fc:4d
+novecentoquarantotto		7606:4d
+novecentoquarantottomila		7607:4d
+novecentoquarantun		766a:50
+novecentoquarantuna		766a:52
+novecentoquarantuno		766b:51
+novecentoquarantunomila		766c:4d
+novecentoquattordici		75c8:4d
+novecentoquattordicimila		75c9:4d
+novecentoquattro		75b4:4d
+novecentoquattromila		75b5:4d
+novecentoquindici		75ca:4d
+novecentoquindicimila		75cb:4d
+novecentosedici		75cc:4d
+novecentosedicimila		75cd:4d
+novecentosei		75b8:4d
+novecentoseimila		75b9:4d
+novecentosessanta		761c:4d
+novecentosessantacinque		7624:4d
+novecentosessantacinquemila		7625:4d
+novecentosessantadue		761e:4d
+novecentosessantaduemila		761f:4d
+novecentosessantamila		761d:4d
+novecentosessantanove		762c:4d
+novecentosessantanovemila		762d:4d
+novecentosessantaquattro		7622:4d
+novecentosessantaquattromila		7623:4d
+novecentosessantasei		7626:4d
+novecentosessantaseimila		7627:4d
+novecentosessantasette		7628:4d
+novecentosessantasettemila		7629:4d
+novecentosessantatremila		7621:4d
+novecentosessantatré		7620:4d
+novecentosessantotto		762a:4d
+novecentosessantottomila		762b:4d
+novecentosessantun		7670:50
+novecentosessantuna		7670:52
+novecentosessantuno		7671:51
+novecentosessantunomila		7672:4d
+novecentosettanta		762e:4d
+novecentosettantacinque		7636:4d
+novecentosettantacinquemila		7637:4d
+novecentosettantadue		7630:4d
+novecentosettantaduemila		7631:4d
+novecentosettantamila		762f:4d
+novecentosettantanove		763e:4d
+novecentosettantanovemila		763f:4d
+novecentosettantaquattro		7634:4d
+novecentosettantaquattromila		7635:4d
+novecentosettantasei		7638:4d
+novecentosettantaseimila		7639:4d
+novecentosettantasette		763a:4d
+novecentosettantasettemila		763b:4d
+novecentosettantatremila		7633:4d
+novecentosettantatré		7632:4d
+novecentosettantotto		763c:4d
+novecentosettantottomila		763d:4d
+novecentosettantun		7673:50
+novecentosettantuna		7673:52
+novecentosettantuno		7674:51
+novecentosettantunomila		7675:4d
+novecentosette		75ba:4d
+novecentosettemila		75bb:4d
+novecentotredici		75c6:4d
+novecentotredicimila		75c7:4d
+novecentotremila		75b3:4d
+novecentotrenta		75e6:4d
+novecentotrentacinque		75ee:4d
+novecentotrentacinquemila		75ef:4d
+novecentotrentadue		75e8:4d
+novecentotrentaduemila		75e9:4d
+novecentotrentamila		75e7:4d
+novecentotrentanove		75f6:4d
+novecentotrentanovemila		75f7:4d
+novecentotrentaquattro		75ec:4d
+novecentotrentaquattromila		75ed:4d
+novecentotrentasei		75f0:4d
+novecentotrentaseimila		75f1:4d
+novecentotrentasette		75f2:4d
+novecentotrentasettemila		75f3:4d
+novecentotrentatremila		75eb:4d
+novecentotrentatré		75ea:4d
+novecentotrentotto		75f4:4d
+novecentotrentottomila		75f5:4d
+novecentotrentun		7667:50
+novecentotrentuna		7667:52
+novecentotrentuno		7668:51
+novecentotrentunomila		7669:4d
+novecentotré		75b2:4d
+novecentouna		75af:4f;75af:53
+novecentoundici		75c2:4d
+novecentoundicimila		75c3:4d
+novecentouno		75af:4e;75af:51
+novecentoventi		75d4:4d
+novecentoventicinque		75dc:4d
+novecentoventicinquemila		75dd:4d
+novecentoventidue		75d6:4d
+novecentoventiduemila		75d7:4d
+novecentoventimila		75d5:4d
+novecentoventinove		75e4:4d
+novecentoventinovemila		75e5:4d
+novecentoventiquattro		75da:4d
+novecentoventiquattromila		75db:4d
+novecentoventisei		75de:4d
+novecentoventiseimila		75df:4d
+novecentoventisette		75e0:4d
+novecentoventisettemila		75e1:4d
+novecentoventitremila		75d9:4d
+novecentoventitré		75d8:4d
+novecentoventotto		75e2:4d
+novecentoventottomila		75e3:4d
+novecentoventun		7664:50
+novecentoventuna		7664:52
+novecentoventuno		7665:51
+novecentoventunomila		7666:4d
+novella	24452	1a4a:2;5882:44
+novelle		1a4a:4;5882:45
+novelli	35901	1a4a:3;5881:26
+novelliere		5883:27
+novellieri		5883:26
+novellina	25860	1a4b:2;5884:44
+novelline		1a4b:4;5884:45
+novellini	26907	1a4b:3;5884:26
+novellinissima		1a4b:7
+novellinissime		1a4b:8
+novellinissimi		1a4b:6
+novellinissimo		1a4b:5
+novellino	11342	1a4b:1;5884:27
+novellissima		1a4a:7
+novellissime		1a4a:8
+novellissimi		1a4a:6
+novellissimo		1a4a:5
+novello	42018	1a4a:1;5881:27
+novembre	5738	5885:27
+novembri		5885:26
+novembrina		1a4c:2
+novembrine		1a4c:4
+novembrini		1a4c:3
+novembrinissima		1a4c:7
+novembrinissime		1a4c:8
+novembrinissimi		1a4c:6
+novembrinissimo		1a4c:5
+novembrino		1a4c:1
+novemila		75ac:4d
+novennale		1a4d:9
+novennali		1a4d:a
+novennalissima		1a4d:7
+novennalissime		1a4d:8
+novennalissimi		1a4d:6
+novennalissimo		1a4d:5
+novità	3598	5886:46
+novizi		1a4e:3
+novizia		1a4e:2
+noviziati		5887:26
+noviziato		5887:27
+novizie		1a4e:4
+novizio	40576	1a4e:1
+nozione	28925	5888:44
+nozioni	28670	5888:45
+nozionistica		1a4f:2
+nozionistiche		1a4f:4
+nozionistici		1a4f:3
+nozionistico		1a4f:1
+nozze	3768	5889:45
+nube	16307	588a:44
+nubi	17161	588a:45
+nubiana		1a50:2;588b:44
+nubiane		1a50:4;588b:45
+nubiani		1a50:3;588b:26
+nubiano		1a50:1;588b:27
+nubifragi		588c:26
+nubifragio		588c:27
+nubile	15842	1a51:2;588d:44
+nubili		1a51:4;588d:45
+nuca	12505	588e:44
+nuche		588e:45
+nucleare	4290	1a52:9
+nucleari	7886	1a52:a
+nuclearissima		1a52:7
+nuclearissime		1a52:8
+nuclearissimi		1a52:6
+nuclearissimo		1a52:5
+nuclearizza		8587:a5;8587:be
+nuclearizzai		8587:9e
+nuclearizzammo		8587:9d
+nuclearizzan		8587:bd
+nuclearizzando		8587:9c
+nuclearizzano		8587:bd
+nuclearizzar		8587:a8
+nuclearizzare		8587:a8
+nuclearizzaron		8587:a1
+nuclearizzarono		8587:a1
+nuclearizzasse		8587:b4
+nuclearizzasser		8587:b3
+nuclearizzassero		8587:b3
+nuclearizzassi		8587:b0;8587:b2
+nuclearizzassimo		8587:af
+nuclearizzaste		8587:9f;8587:b1
+nuclearizzasti		8587:a0
+nuclearizzata		8587:b6
+nuclearizzate		8587:a4;8587:b5;8587:bb
+nuclearizzati		8587:b7
+nuclearizzato		8587:b8
+nuclearizzava		8587:ae
+nuclearizzavamo		8587:a9
+nuclearizzavan		8587:ad
+nuclearizzavano		8587:ad
+nuclearizzavate		8587:ab
+nuclearizzavi		8587:ac
+nuclearizzavo		8587:aa
+nuclearizzazione		5890:44
+nuclearizzazioni		5890:45
+nuclearizzerai		8587:99
+nuclearizzeran		8587:9a
+nuclearizzeranno		8587:9a
+nuclearizzerebbe		8587:95
+nuclearizzerebber		8587:94
+nuclearizzerebbero		8587:94
+nuclearizzerei		8587:91
+nuclearizzeremmo		8587:90
+nuclearizzeremo		8587:96
+nuclearizzereste		8587:92
+nuclearizzeresti		8587:93
+nuclearizzerete		8587:98
+nuclearizzerà		8587:9b
+nuclearizzerò		8587:97
+nuclearizzi		8587:a7;8587:bc;8587:c0;8587:c2;8587:c4
+nuclearizziamo		8587:a3;8587:b9;8587:bf
+nuclearizziate		8587:c1
+nuclearizzin		8587:c3
+nuclearizzino		8587:a6;8587:c3
+nuclearizzo		8587:ba
+nuclearizzò		8587:a2
+nuclei	38421	588f:26
+nucleica		1a53:2
+nucleiche		1a53:4
+nucleici		1a53:3
+nucleicissima		1a53:7
+nucleicissime		1a53:8
+nucleicissimi		1a53:6
+nucleicissimo		1a53:5
+nucleico		1a53:1
+nucleo	7727	588f:27
+nucleoproteina		5891:44
+nucleoproteine		5891:45
+nucleoside		5892:27
+nucleosidi		5892:26
+nucleotide		5893:27
+nucleotidi		5893:26
+nuda	4169	1a54:2
+nude	7785	1a54:4
+nudi	6570	1a54:3;5894:26
+nudismi		72f5:26
+nudismo		72f5:27
+nudissima		1a54:7
+nudissime		1a54:8
+nudissimi		1a54:6
+nudissimo		1a54:5
+nudista	37252	1a55:1;1a55:2;72f6:27;72f6:44
+nudiste		1a55:4;72f6:45
+nudisti	41650	1a55:3;72f6:26
+nudità	35268	5895:46
+nudo	3483	1a54:1;5894:27
+nugoli		5896:26
+nugolo		5896:27
+nulla	269	1a56:2;2d9f:28;7c3e:6b
+nullafacente		5897:27
+nullafacenti		5897:26
+nullatenente		1a57:9;5898:27
+nullatenenti		1a57:a;5898:26
+nullatenentissima		1a57:7
+nullatenentissime		1a57:8
+nullatenentissimi		1a57:6
+nullatenentissimo		1a57:5
+nulle	49449	1a56:4
+nulli		1a56:3
+nullissima		1a56:7
+nullissime		1a56:8
+nullissimi		1a56:6
+nullissimo		1a56:5
+nullità	20046	5899:46
+nullo	26512	1a56:1
+nume		589a:27
+numera		8588:a5;8588:be
+numerabile		8e5b:9
+numerabili		8e5b:a
+numerai		8588:9e
+numerale		1a58:9
+numerali		1a58:a
+numeralissima		1a58:7
+numeralissime		1a58:8
+numeralissimi		1a58:6
+numeralissimo		1a58:5
+numerammo		8588:9d
+numeran		8588:bd
+numerando		8588:9c
+numerano		8588:bd
+numerar		8588:a8
+numerare		8588:a8
+numeraron		8588:a1
+numerarono		8588:a1
+numerasse		8588:b4
+numerasser		8588:b3
+numerassero		8588:b3
+numerassi		8588:b0;8588:b2
+numerassimo		8588:af
+numeraste		8588:9f;8588:b1
+numerasti		8588:a0
+numerata		1a59:2;8588:b6
+numerate		1a59:4;8588:a4;8588:b5;8588:bb
+numerati		1a59:3;589c:26;8588:b7
+numeratissima		1a59:7
+numeratissime		1a59:8
+numeratissimi		1a59:6
+numeratissimo		1a59:5
+numerato		1a59:1;589c:27;8588:b8
+numerava		8588:ae
+numeravamo		8588:a9
+numeravan		8588:ad
+numeravano		8588:ad
+numeravate		8588:ab
+numeravi		8588:ac
+numeravo		8588:aa
+numerazione		589d:44
+numerazioni		589d:45
+numererai		8588:99
+numereran		8588:9a
+numereranno		8588:9a
+numererebbe		8588:95
+numererebber		8588:94
+numererebbero		8588:94
+numererei		8588:91
+numereremmo		8588:90
+numereremo		8588:96
+numerereste		8588:92
+numereresti		8588:93
+numererete		8588:98
+numererà		8588:9b
+numererò		8588:97
+numeretti		589e:26
+numeretto		589e:27
+numeri	1969	589b:26;8588:a7;8588:bc;8588:c0;8588:c2;8588:c4
+numeriamo		8588:a3;8588:b9;8588:bf
+numeriate		8588:c1
+numerica	30498	1a5a:2
+numericamente		2da0:28
+numeriche		1a5a:4
+numerici		1a5a:3
+numericissima		1a5a:7
+numericissime		1a5a:8
+numericissimi		1a5a:6
+numericissimo		1a5a:5
+numerico	42267	1a5a:1
+numerin		8588:c3
+numerini		589f:26
+numerino		589f:27;8588:a6;8588:c3
+numero	470	589b:27;8588:ba
+numerosa	28788	1a5b:2
+numerose	12341	1a5b:4
+numerosi	10396	1a5b:3
+numerosissima		1a5b:7
+numerosissime		1a5b:8
+numerosissimi		1a5b:6
+numerosissimo		1a5b:5
+numeroso	49082	1a5b:1
+numerò		8588:a2
+numi	26576	589a:26
+numida		1a5c:1;1a5c:2;58a0:27;58a0:44
+numide		1a5c:4;58a0:45
+numidi		1a5c:3;58a0:26
+numismatica		1a5d:2;58a1:44
+numismatiche		1a5d:4;58a1:45
+numismatici		1a5d:3
+numismaticissima		1a5d:7
+numismaticissime		1a5d:8
+numismaticissimi		1a5d:6
+numismaticissimo		1a5d:5
+numismatico		1a5d:1
+nunzi		58a2:26
+nunziatura		58a3:44
+nunziature		58a3:45
+nunzio		58a2:27
+nuocano		856f:c3
+nuoccia		856f:a7;856f:c0;856f:c2;856f:c4
+nuocciano		856f:a6;856f:c3
+nuoccio		856f:ba
+nuocciono		856f:bd
+nuoce	34295	856f:be
+nuocemmo		856f:9d
+nuocendo		856f:9c
+nuocer		856f:a8
+nuocerai		856f:99
+nuoceran		856f:9a
+nuoceranno		856f:9a
+nuocere	20312	856f:a8
+nuocerebbe		856f:95
+nuocerebber		856f:94
+nuocerebbero		856f:94
+nuocerei		856f:91
+nuoceremmo		856f:90
+nuoceremo		856f:96
+nuocereste		856f:92
+nuoceresti		856f:93
+nuocerete		856f:98
+nuocerà		856f:9b
+nuocerò		856f:97
+nuocesse		856f:b4
+nuocesser		856f:b3
+nuocessero		856f:b3
+nuocessi		856f:b0;856f:b2
+nuocessimo		856f:af
+nuoceste		856f:9f;856f:b1
+nuocesti		856f:a0
+nuocete		856f:a4;856f:bb
+nuoceva		856f:ae
+nuocevamo		856f:a9
+nuocevan		856f:ad
+nuocevano		856f:ad
+nuocevate		856f:ab
+nuocevi		856f:ac
+nuocevo		856f:aa
+nuoci		856f:a5;856f:bc
+nuociamo		856f:a3;856f:b9;856f:bf
+nuociate		856f:c1
+nuociuto		856f:b5;856f:b6;856f:b7;856f:b8
+nuoco		856f:ba
+nuora	15818	58a4:44
+nuore		58a4:45
+nuorese		1a5e:9;58a5:16
+nuoresi		1a5e:a;58a5:15
+nuota	14516	8589:a5;8589:be
+nuotai		8589:9e
+nuotammo		8589:9d
+nuotan		8589:bd
+nuotando	23166	8589:9c
+nuotano	30276	8589:bd
+nuotar		8589:a8
+nuotare	4084	8589:a8
+nuotaron		8589:a1
+nuotarono		8589:a1
+nuotasse		8589:b4
+nuotasser		8589:b3
+nuotassero		8589:b3
+nuotassi		8589:b0;8589:b2
+nuotassimo		8589:af
+nuotaste		8589:9f;8589:b1
+nuotasti		8589:a0
+nuotata	13646	8589:b6
+nuotate	49918	8589:a4;8589:b5;8589:bb
+nuotati		8589:b7
+nuotato	23270	8589:b8
+nuotatore	29628	58a7:27
+nuotatori	46339	58a7:26
+nuotatrice	49697	58a7:44
+nuotatrici		58a7:45
+nuotava	43973	8589:ae
+nuotavamo		8589:a9
+nuotavan		8589:ad
+nuotavano		8589:ad
+nuotavate		8589:ab
+nuotavi		8589:ac
+nuotavo		8589:aa
+nuoterai		8589:99
+nuoteran		8589:9a
+nuoteranno		8589:9a
+nuoterebbe		8589:95
+nuoterebber		8589:94
+nuoterebbero		8589:94
+nuoterei		8589:91
+nuoteremmo		8589:90
+nuoteremo		8589:96
+nuotereste		8589:92
+nuoteresti		8589:93
+nuoterete		8589:98
+nuoterà		8589:9b
+nuoterò		8589:97
+nuoti	35555	58a6:26;8589:a7;8589:bc;8589:c0;8589:c2;8589:c4
+nuotiamo		8589:a3;8589:b9;8589:bf
+nuotiate		8589:c1
+nuotin		8589:c3
+nuotino		8589:a6;8589:c3
+nuoto	8264	58a6:27;8589:ba
+nuotò		8589:a2
+nuova	544	1a5f:2
+nuovaiorchese		1a60:9;58a9:16
+nuovaiorchesi		1a60:a;58a9:15
+nuovamente	5924	2da1:28
+nuovayorchese		1a61:9
+nuovayorchesi		1a61:a
+nuovayorkese		1a62:9;58aa:16
+nuovayorkesi		1a62:a;58aa:15
+nuove	1568	1a5f:4
+nuovi	1302	1a5f:3;58a8:26
+nuovismi		58ab:26
+nuovismo		58ab:27
+nuovissima	41155	1a5f:7
+nuovissime		1a5f:8
+nuovissimi		1a5f:6
+nuovissimo	32208	1a5f:5
+nuovo	199	1a5f:1;58a8:27
+nuraghe		58ac:27
+nuraghese		1a63:9;58ae:16
+nuraghesi		1a63:a;58ae:15
+nuraghi		58ac:26
+nuragica		1a64:2
+nuragiche		1a64:4
+nuragici		1a64:3
+nuragicissima		1a64:7
+nuragicissime		1a64:8
+nuragicissimi		1a64:6
+nuragicissimo		1a64:5
+nuragico		1a64:1
+nursery	37202	58af:46
+nutazione		58b0:44
+nutazioni		58b0:45
+nutra	49826	858a:a7;858a:c0;858a:c2;858a:c4
+nutran		858a:a6;858a:c3
+nutrano		858a:a6;858a:c3
+nutre	12650	858a:be
+nutrendo	39853	858a:9c
+nutri	30606	858a:a5;858a:bc
+nutria		72f7:44
+nutriamo	46206	858a:a3;858a:b9;858a:bf
+nutriate		858a:c1
+nutrica		858b:a5;858b:be
+nutricai		858b:9e
+nutricammo		858b:9d
+nutrican		858b:bd
+nutricando		858b:9c
+nutricano		858b:bd
+nutricar		858b:a8
+nutricare		858b:a8
+nutricaron		858b:a1
+nutricarono		858b:a1
+nutricasse		858b:b4
+nutricasser		858b:b3
+nutricassero		858b:b3
+nutricassi		858b:b0;858b:b2
+nutricassimo		858b:af
+nutricaste		858b:9f;858b:b1
+nutricasti		858b:a0
+nutricata		858b:b6
+nutricate		858b:a4;858b:b5;858b:bb
+nutricati		858b:b7
+nutricato		858b:b8
+nutricava		858b:ae
+nutricavamo		858b:a9
+nutricavan		858b:ad
+nutricavano		858b:ad
+nutricavate		858b:ab
+nutricavi		858b:ac
+nutricavo		858b:aa
+nutricherai		858b:99
+nutricheran		858b:9a
+nutricheranno		858b:9a
+nutricherebbe		858b:95
+nutricherebber		858b:94
+nutricherebbero		858b:94
+nutricherei		858b:91
+nutricheremmo		858b:90
+nutricheremo		858b:96
+nutrichereste		858b:92
+nutricheresti		858b:93
+nutricherete		858b:98
+nutricherà		858b:9b
+nutricherò		858b:97
+nutrichi		858b:a7;858b:bc;858b:c0;858b:c2;858b:c4
+nutrichiamo		858b:a3;858b:b9;858b:bf
+nutrichiate		858b:c1
+nutrichin		858b:a6;858b:c3
+nutrichino		858b:a6;858b:c3
+nutrico		858b:ba
+nutricò		858b:a2
+nutrie		72f7:45
+nutriente	32311	1a65:9;58b1:27
+nutrienti	32165	1a65:a;58b1:26
+nutrientissima		1a65:7
+nutrientissime		1a65:8
+nutrientissimi		1a65:6
+nutrientissimo		1a65:5
+nutrii		858a:9e
+nutrimenti		58b2:26
+nutrimento	22452	58b2:27
+nutrimmo		858a:9d
+nutrir		858a:a8
+nutrirai		858a:99
+nutriran		858a:9a
+nutriranno		858a:9a
+nutrire	12836	858a:a8
+nutrirebbe		858a:95
+nutrirebber		858a:94
+nutrirebbero		858a:94
+nutrirei		858a:91
+nutriremmo		858a:90
+nutriremo		858a:96
+nutrireste		858a:92
+nutriresti		858a:93
+nutrirete		858a:98
+nutriron		858a:a1
+nutrirono		858a:a1
+nutrirà		858a:9b
+nutrirò		858a:97
+nutrisca		858a:a7;858a:c0;858a:c2;858a:c4
+nutriscan		858a:a6;858a:c3
+nutriscano		858a:a6;858a:c3
+nutrisce		858a:be
+nutrisci		858a:a5;858a:bc
+nutrisco		858a:ba
+nutriscon		858a:bd
+nutriscono		858a:bd
+nutrisse		858a:b4
+nutrisser		858a:b3
+nutrissero		858a:b3
+nutrissi		858a:b0;858a:b2
+nutrissimo		858a:af
+nutriste		858a:9f;858a:b1
+nutristi		858a:a0
+nutrita	34041	1a66:2;858a:b6
+nutrite		1a66:4;858a:a4;858a:b5;858a:bb
+nutriti	30273	1a66:3;858a:b7
+nutritissima		1a66:7
+nutritissime		1a66:8
+nutritissimi		1a66:6
+nutritissimo		1a66:5
+nutritiva		1a67:2
+nutritive		1a67:4
+nutritivi		1a67:3
+nutritivissima		1a67:7
+nutritivissime		1a67:8
+nutritivissimi		1a67:6
+nutritivissimo		1a67:5
+nutritivo		1a67:1
+nutrito	17076	1a66:1;858a:b8
+nutriva	38104	858a:ae
+nutrivamo		858a:a9
+nutrivan		858a:ad
+nutrivano		858a:ad
+nutrivate		858a:ab
+nutrivi		858a:ac
+nutrivo		858a:aa
+nutrizionale		1a68:9
+nutrizionali		1a68:a
+nutrizionalissima		1a68:7
+nutrizionalissime		1a68:8
+nutrizionalissimi		1a68:6
+nutrizionalissimo		1a68:5
+nutrizione	40775	58b3:44
+nutrizioni		58b3:45
+nutrizionista	49230	58b4:27;58b4:44
+nutrizioniste		58b4:45
+nutrizionisti		58b4:26
+nutro	21325	858a:ba
+nutron		858a:bd
+nutrono	21855	858a:bd
+nutrì		858a:a2
+nuvola	9283	1a69:2;58b5:44
+nuvole	6166	1a69:4;58b5:45
+nuvoli		1a69:3
+nuvolissima		1a69:7
+nuvolissime		1a69:8
+nuvolissimi		1a69:6
+nuvolissimo		1a69:5
+nuvolo		1a69:1
+nuvolone		58b6:27
+nuvoloni		58b6:26
+nuvolosa		1a6a:2
+nuvolose		1a6a:4
+nuvolosi		1a6a:3
+nuvolosissima		1a6a:7
+nuvolosissime		1a6a:8
+nuvolosissimi		1a6a:6
+nuvolosissimo		1a6a:5
+nuvolosità		58b7:46
+nuvoloso	31913	1a6a:1
+nuziale	9916	1a6b:9
+nuziali	23013	1a6b:a
+nuzialissima		1a6b:7
+nuzialissime		1a6b:8
+nuzialissimi		1a6b:6
+nuzialissimo		1a6b:5
+nylon	30337	58b8:49
+né	1095	2fc5:2b

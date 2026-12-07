@@ -1,0 +1,77 @@
+jacuta		15df:2;503d:44
+jacute		15df:4;503d:45
+jacuti		15df:3;503d:26
+jacuto		15df:1;503d:27
+jakuta		15e0:2
+jakute		15e0:4
+jakuti		15e0:3
+jakuto		15e0:1
+jakutoa		503e:44
+jakutoe		503e:45
+jakutoi		503e:26
+jakutoo		503e:27
+jam	22406	503f:46
+jamesiana		15e1:2
+jamesiane		15e1:4
+jamesiani		15e1:3
+jamesianissima		15e1:7
+jamesianissime		15e1:8
+jamesianissimi		15e1:6
+jamesianissimo		15e1:5
+jamesiano		15e1:1
+jazz	6613	5040:49
+jazzista		5041:27;5041:44
+jazziste		5041:45
+jazzisti		5041:26
+jazzistica		15e2:2
+jazzistiche		15e2:4
+jazzistici		15e2:3
+jazzistico		15e2:1
+jeans	5640	5042:26
+jedi	7630	5043:49
+jeep	10058	5044:46
+jet	5666	5045:49
+jiddisch		5046:27
+jihad	21786	5047:46
+jihadismi		5048:26
+jihadismo		5048:27
+jihadista		15e3:1;15e3:2;5049:27;5049:44
+jihadiste		15e3:4;5049:45
+jihadisti	45423	15e3:3;5049:26
+jonica		15e4:2
+joniche		15e4:4
+jonici		15e4:3
+jonicissima		15e4:7
+jonicissime		15e4:8
+jonicissimi		15e4:6
+jonicissimo		15e4:5
+jonico		15e4:1
+jospiniana		15e5:2
+jospiniane		15e5:4
+jospiniani		15e5:3
+jospinianissima		15e5:7
+jospinianissime		15e5:8
+jospinianissimi		15e5:6
+jospinianissimo		15e5:5
+jospiniano		15e5:1
+joule		8e2d:49
+jr	11036	72fb:27
+judo	29699	504a:49
+jugoslava		15e6:2;504b:44
+jugoslave		15e6:4;504b:45
+jugoslavi		15e6:3;504b:26
+jugoslavo		15e6:1;504b:27
+jumbo	28515	504c:49
+jungla		504d:44
+jungle	35363	504d:45
+junior	3447	15e7:9;504e:16
+juniores		15e7:a;504e:15
+juve		504f:46
+juventina		15e8:2
+juventine		15e8:4
+juventini		15e8:3;5050:26
+juventinissima		15e8:7
+juventinissime		15e8:8
+juventinissimi		15e8:6
+juventinissimo		15e8:5
+juventino		15e8:1;5050:27

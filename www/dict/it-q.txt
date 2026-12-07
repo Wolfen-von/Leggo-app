@@ -1,0 +1,1308 @@
+qatariana		1f34:2;60bd:44
+qatariane		1f34:4;60bd:45
+qatariani		1f34:3;60bd:26
+qatariano		1f34:1;60bd:27
+qatariota		1f35:1;1f35:2;60be:27;60be:44
+qatariote		1f35:4;60be:45
+qatarioti		1f35:3;60be:26
+qua	375	2e43:28
+quaccheri		60bf:26
+quacchero		60bf:27
+quad	33411	60c0:49
+quadernetti		60c2:26
+quadernetto		60c2:27
+quaderni	29010	60c1:26
+quaderno	12197	60c1:27
+quadra	9860	1f36:2;86ed:a5;86ed:be
+quadrai		86ed:9e
+quadrammo		86ed:9d
+quadran		86ed:bd
+quadrando		86ed:9c
+quadrangolare		1f37:9
+quadrangolari		1f37:a
+quadrangolarissima		1f37:7
+quadrangolarissime		1f37:8
+quadrangolarissimi		1f37:6
+quadrangolarissimo		1f37:5
+quadrano		86ed:bd
+quadrante	11995	60c4:27
+quadranti	47083	60c4:26
+quadrar		86ed:a8
+quadrare	31123	60c5:27;86ed:a8
+quadrari		60c5:26
+quadraron		86ed:a1
+quadrarono		86ed:a1
+quadrasse		86ed:b4
+quadrasser		86ed:b3
+quadrassero		86ed:b3
+quadrassi		86ed:b0;86ed:b2
+quadrassimo		86ed:af
+quadraste		86ed:9f;86ed:b1
+quadrasti		86ed:a0
+quadrata	29315	1f38:2;86ed:b6
+quadrate	35207	1f38:4;86ed:a4;86ed:b5;86ed:bb
+quadrati	14778	1f38:3;60c6:26;86ed:b7
+quadratica		1f39:2
+quadratiche		1f39:4
+quadratici		1f39:3
+quadraticissima		1f39:7
+quadraticissime		1f39:8
+quadraticissimi		1f39:6
+quadraticissimo		1f39:5
+quadratico		1f39:1
+quadratini		60c7:26
+quadratino		60c7:27
+quadratissima		1f38:7
+quadratissime		1f38:8
+quadratissimi		1f38:6
+quadratissimo		1f38:5
+quadrato	12028	1f38:1;60c6:27;86ed:b8
+quadratura		60c8:44
+quadrature		60c8:45
+quadrava	46220	86ed:ae
+quadravamo		86ed:a9
+quadravan		86ed:ad
+quadravano		86ed:ad
+quadravate		86ed:ab
+quadravi		86ed:ac
+quadravo		86ed:aa
+quadre		1f36:4
+quadrerai		86ed:99
+quadreran		86ed:9a
+quadreranno		86ed:9a
+quadrerebbe		86ed:95
+quadrerebber		86ed:94
+quadrerebbero		86ed:94
+quadrerei		86ed:91
+quadreremmo		86ed:90
+quadreremo		86ed:96
+quadrereste		86ed:92
+quadreresti		86ed:93
+quadrerete		86ed:98
+quadrerà		86ed:9b
+quadrerò		86ed:97
+quadrettata		1f3a:2
+quadrettate		1f3a:4
+quadrettati		1f3a:3
+quadrettatissima		1f3a:7
+quadrettatissime		1f3a:8
+quadrettatissimi		1f3a:6
+quadrettatissimo		1f3a:5
+quadrettato		1f3a:1
+quadretti		60c9:26
+quadretto	31684	60c9:27
+quadri	6145	1f36:3;60c3:26;86ed:a7;86ed:bc;86ed:c0;86ed:c2;86ed:c4
+quadriamo		86ed:a3;86ed:b9;86ed:bf
+quadriate		86ed:c1
+quadricentenari		1f3b:3;60ca:26
+quadricentenaria		1f3b:2
+quadricentenarie		1f3b:4
+quadricentenario		1f3b:1;60ca:27
+quadricicli		60cb:26
+quadriciclo		60cb:27
+quadricipite		60cc:27
+quadricipiti		60cc:26
+quadriennale		1f3c:9
+quadriennali		1f3c:a
+quadriennalissima		1f3c:7
+quadriennalissime		1f3c:8
+quadriennalissimi		1f3c:6
+quadriennalissimo		1f3c:5
+quadrienni		60cd:26
+quadriennio		60cd:27
+quadrifora		60ce:44
+quadrifore		60ce:45
+quadrilatera		1f3d:2
+quadrilatere		1f3d:4
+quadrilateri		1f3d:3;60cf:26
+quadrilaterissima		1f3d:7
+quadrilaterissime		1f3d:8
+quadrilaterissimi		1f3d:6
+quadrilaterissimo		1f3d:5
+quadrilatero		1f3d:1;60cf:27
+quadrimestrale		1f3e:9
+quadrimestrali		1f3e:a
+quadrimestralissima		1f3e:7
+quadrimestralissime		1f3e:8
+quadrimestralissimi		1f3e:6
+quadrimestralissimo		1f3e:5
+quadrimotore		1f3f:1;60d0:27
+quadrimotori		1f3f:3;60d0:26
+quadrimotrice		1f3f:2
+quadrimotrici		1f3f:4
+quadrin		86ed:c3
+quadrino		86ed:a6;86ed:c3
+quadriparta		86ee:a7;86ee:c0;86ee:c2;86ee:c4
+quadripartan		86ee:a6;86ee:c3
+quadripartano		86ee:a6;86ee:c3
+quadriparte		86ee:be
+quadripartendo		86ee:9c
+quadriparti		86ee:a5;86ee:bc
+quadripartiamo		86ee:a3;86ee:b9;86ee:bf
+quadripartiate		86ee:c1
+quadripartii		86ee:9e
+quadripartimmo		86ee:9d
+quadripartir		86ee:a8
+quadripartirai		86ee:99
+quadripartiran		86ee:9a
+quadripartiranno		86ee:9a
+quadripartire		86ee:a8
+quadripartirebbe		86ee:95
+quadripartirebber		86ee:94
+quadripartirebbero		86ee:94
+quadripartirei		86ee:91
+quadripartiremmo		86ee:90
+quadripartiremo		86ee:96
+quadripartireste		86ee:92
+quadripartiresti		86ee:93
+quadripartirete		86ee:98
+quadripartiron		86ee:a1
+quadripartirono		86ee:a1
+quadripartirà		86ee:9b
+quadripartirò		86ee:97
+quadripartisse		86ee:b4
+quadripartisser		86ee:b3
+quadripartissero		86ee:b3
+quadripartissi		86ee:b0;86ee:b2
+quadripartissimo		86ee:af
+quadripartiste		86ee:9f;86ee:b1
+quadripartisti		86ee:a0
+quadripartita		1f40:2;86ee:b6
+quadripartite		1f40:4;86ee:a4;86ee:b5;86ee:bb
+quadripartiti		1f40:3;60d1:26;86ee:b7
+quadripartitissima		1f40:7
+quadripartitissime		1f40:8
+quadripartitissimi		1f40:6
+quadripartitissimo		1f40:5
+quadripartito		1f40:1;60d1:27;86ee:b8
+quadripartiva		86ee:ae
+quadripartivamo		86ee:a9
+quadripartivan		86ee:ad
+quadripartivano		86ee:ad
+quadripartivate		86ee:ab
+quadripartivi		86ee:ac
+quadripartivo		86ee:aa
+quadriparto		86ee:ba
+quadriparton		86ee:bd
+quadripartono		86ee:bd
+quadripartì		86ee:a2
+quadriplica		86ef:a5;86ef:be
+quadriplicai		86ef:9e
+quadriplicammo		86ef:9d
+quadriplican		86ef:bd
+quadriplicando		86ef:9c
+quadriplicano		86ef:bd
+quadriplicar		86ef:a8
+quadriplicare		86ef:a8
+quadriplicaron		86ef:a1
+quadriplicarono		86ef:a1
+quadriplicasse		86ef:b4
+quadriplicasser		86ef:b3
+quadriplicassero		86ef:b3
+quadriplicassi		86ef:b0;86ef:b2
+quadriplicassimo		86ef:af
+quadriplicaste		86ef:9f;86ef:b1
+quadriplicasti		86ef:a0
+quadriplicata		86ef:b6
+quadriplicate		86ef:a4;86ef:b5;86ef:bb
+quadriplicati		86ef:b7
+quadriplicato		86ef:b8
+quadriplicava		86ef:ae
+quadriplicavamo		86ef:a9
+quadriplicavan		86ef:ad
+quadriplicavano		86ef:ad
+quadriplicavate		86ef:ab
+quadriplicavi		86ef:ac
+quadriplicavo		86ef:aa
+quadriplicherai		86ef:99
+quadriplicheran		86ef:9a
+quadriplicheranno		86ef:9a
+quadriplicherebbe		86ef:95
+quadriplicherebber		86ef:94
+quadriplicherebbero		86ef:94
+quadriplicherei		86ef:91
+quadriplicheremmo		86ef:90
+quadriplicheremo		86ef:96
+quadriplichereste		86ef:92
+quadriplicheresti		86ef:93
+quadriplicherete		86ef:98
+quadriplicherà		86ef:9b
+quadriplicherò		86ef:97
+quadriplichi		86ef:a7;86ef:bc;86ef:c0;86ef:c2;86ef:c4
+quadriplichiamo		86ef:a3;86ef:b9;86ef:bf
+quadriplichiate		86ef:c1
+quadriplichin		86ef:a6;86ef:c3
+quadriplichino		86ef:a6;86ef:c3
+quadriplico		86ef:ba
+quadriplicò		86ef:a2
+quadro	3288	1f36:1;60c3:27;86ed:ba
+quadrumviri		60d2:26
+quadrumviro		60d2:27
+quadrupede		1f41:9;60d3:27
+quadrupedi		1f41:a;60d3:26
+quadrupla		1f42:2
+quadruple		1f42:4
+quadrupli		1f42:3
+quadruplica		86f0:a5;86f0:be
+quadruplicai		86f0:9e
+quadruplicamenti		60d4:26
+quadruplicamento		60d4:27
+quadruplicammo		86f0:9d
+quadruplican		86f0:bd
+quadruplicando		86f0:9c
+quadruplicano		86f0:bd
+quadruplicar		86f0:a8
+quadruplicare		86f0:a8
+quadruplicaron		86f0:a1
+quadruplicarono		86f0:a1
+quadruplicasse		86f0:b4
+quadruplicasser		86f0:b3
+quadruplicassero		86f0:b3
+quadruplicassi		86f0:b0;86f0:b2
+quadruplicassimo		86f0:af
+quadruplicaste		86f0:9f;86f0:b1
+quadruplicasti		86f0:a0
+quadruplicata		86f0:b6
+quadruplicate		86f0:a4;86f0:b5;86f0:bb
+quadruplicati		86f0:b7
+quadruplicato		86f0:b8
+quadruplicava		86f0:ae
+quadruplicavamo		86f0:a9
+quadruplicavan		86f0:ad
+quadruplicavano		86f0:ad
+quadruplicavate		86f0:ab
+quadruplicavi		86f0:ac
+quadruplicavo		86f0:aa
+quadruplice		1f43:9
+quadruplicherai		86f0:99
+quadruplicheran		86f0:9a
+quadruplicheranno		86f0:9a
+quadruplicherebbe		86f0:95
+quadruplicherebber		86f0:94
+quadruplicherebbero		86f0:94
+quadruplicherei		86f0:91
+quadruplicheremmo		86f0:90
+quadruplicheremo		86f0:96
+quadruplichereste		86f0:92
+quadruplicheresti		86f0:93
+quadruplicherete		86f0:98
+quadruplicherà		86f0:9b
+quadruplicherò		86f0:97
+quadruplichi		86f0:a7;86f0:bc;86f0:c0;86f0:c2;86f0:c4
+quadruplichiamo		86f0:a3;86f0:b9;86f0:bf
+quadruplichiate		86f0:c1
+quadruplichin		86f0:a6;86f0:c3
+quadruplichino		86f0:a6;86f0:c3
+quadruplici		1f43:a
+quadruplicissima		1f43:7
+quadruplicissime		1f43:8
+quadruplicissimi		1f43:6
+quadruplicissimo		1f43:5
+quadruplico		86f0:ba
+quadruplicò		86f0:a2
+quadruplissima		1f42:7
+quadruplissime		1f42:8
+quadruplissimi		1f42:6
+quadruplissimo		1f42:5
+quadruplo	38558	1f42:1
+quadrò		86ed:a2
+quaggiù	6661	2e44:28
+quagli		60d5:26
+quaglia	29987	60d6:44
+quaglie	44658	60d6:45
+quaglio		60d5:27
+qual	540	7c41:6e
+qualche	185	2fe2:3e
+qualcosa	94	7c42:6b
+qualcun	1021	2fd3:31
+qualcun'	6428	2fd3:32
+qualcuna	4458	1f45:2;2fd3:32;7c43:69
+qualcune		1f45:4
+qualcuni		1f45:3
+qualcunissima		1f45:7
+qualcunissime		1f45:8
+qualcunissimi		1f45:6
+qualcunissimo		1f45:5
+qualcuno	149	1f45:1;2fd3:31;7c43:6a
+quale	394	1f44:21;7c41:6e;7c65:8b
+quali	930	1f44:20;7c41:7a;7c65:8a
+qualifica	21844	60d7:44;86f1:a5;86f1:be
+qualificabile		8ddc:9
+qualificabili		8ddc:a
+qualificai		86f1:9e
+qualificammo		86f1:9d
+qualifican		86f1:bd
+qualificando		86f1:9c
+qualificano		86f1:bd
+qualificante		1f46:9
+qualificanti		1f46:a
+qualificantissima		1f46:7
+qualificantissime		1f46:8
+qualificantissimi		1f46:6
+qualificantissimo		1f46:5
+qualificar		86f1:a8
+qualificare		86f1:a8
+qualificaron		86f1:a1
+qualificarono		86f1:a1
+qualificasse		86f1:b4
+qualificasser		86f1:b3
+qualificassero		86f1:b3
+qualificassi		86f1:b0;86f1:b2
+qualificassimo		86f1:af
+qualificaste		86f1:9f;86f1:b1
+qualificasti		86f1:a0
+qualificata	15589	1f47:2;86f1:b6
+qualificate		1f47:4;86f1:a4;86f1:b5;86f1:bb
+qualificati	23657	1f47:3;86f1:b7
+qualificatissima		1f47:7
+qualificatissime		1f47:8
+qualificatissimi		1f47:6
+qualificatissimo		1f47:5
+qualificato	11404	1f47:1;86f1:b8
+qualificava		86f1:ae
+qualificavamo		86f1:a9
+qualificavan		86f1:ad
+qualificavano		86f1:ad
+qualificavate		86f1:ab
+qualificavi		86f1:ac
+qualificavo		86f1:aa
+qualificazione		60d8:44
+qualificazioni		60d8:45
+qualifiche	29049	60d7:45
+qualificherai		86f1:99
+qualificheran		86f1:9a
+qualificheranno		86f1:9a
+qualificherebbe		86f1:95
+qualificherebber		86f1:94
+qualificherebbero		86f1:94
+qualificherei		86f1:91
+qualificheremmo		86f1:90
+qualificheremo		86f1:96
+qualifichereste		86f1:92
+qualificheresti		86f1:93
+qualificherete		86f1:98
+qualificherà		86f1:9b
+qualificherò		86f1:97
+qualifichi		86f1:a7;86f1:bc;86f1:c0;86f1:c2;86f1:c4
+qualifichiamo		86f1:a3;86f1:b9;86f1:bf
+qualifichiate		86f1:c1
+qualifichin		86f1:a6;86f1:c3
+qualifichino		86f1:a6;86f1:c3
+qualifico		86f1:ba
+qualificò		86f1:a2
+qualitativa		1f48:2
+qualitativamente		2e45:28
+qualitative		1f48:4
+qualitativi		1f48:3
+qualitativissima		1f48:7
+qualitativissime		1f48:8
+qualitativissimi		1f48:6
+qualitativissimo		1f48:5
+qualitativo		1f48:1
+qualità	4053	60d9:46
+qualora	21920	2e46:28;2fae:2a
+qualsiasi	479	1f49:b;2fe3:3e;7c44:70
+qualsiasia		1f49:b;2fe3:3e;7c44:70
+qualsivoglia	41274	1f4a:b;2fe4:3e;7c45:70
+qualsivogliano		1f4a:b;2fe4:42;7c45:6c
+qualunque	737	1f4b:b;2faf:2a;2fe5:3e;7c46:70
+qualunquismi		60da:26
+qualunquismo		60da:27
+qualunquista		1f4c:1;1f4c:2;60db:27;60db:44
+qualunquiste		1f4c:4;60db:45
+qualunquisti		1f4c:3;60db:26
+qualunquistica		1f4d:2
+qualunquistiche		1f4d:4
+qualunquistici		1f4d:3
+qualunquistico		1f4d:1
+qualvolta		2fb0:2a
+quand'	1975	2e47:29;7c66:89
+quando	53	2e47:29;2fb1:2a;7c66:89
+quant'	3024	7c47:7b;7c67:89
+quanta	3542	1f4e:23;7c47:7c;7c67:8f
+quante	988	1f4e:25;7c47:7e;7c67:8e
+quanti	607	1f4e:24;7c47:7d;7c67:8c
+quantica	49694	1f4f:2
+quantiche		1f4f:4
+quantici		1f4f:3
+quanticissima		1f4f:7
+quanticissime		1f4f:8
+quanticissimi		1f4f:6
+quanticissimo		1f4f:5
+quantico	13644	1f4f:1
+quantifica		86f2:a5;86f2:be
+quantificabile		1f50:9
+quantificabili		1f50:a
+quantificabilissima		1f50:7
+quantificabilissime		1f50:8
+quantificabilissimi		1f50:6
+quantificabilissimo		1f50:5
+quantificai		86f2:9e
+quantificammo		86f2:9d
+quantifican		86f2:bd
+quantificando		86f2:9c
+quantificano		86f2:bd
+quantificar		86f2:a8
+quantificare		86f2:a8
+quantificaron		86f2:a1
+quantificarono		86f2:a1
+quantificasse		86f2:b4
+quantificasser		86f2:b3
+quantificassero		86f2:b3
+quantificassi		86f2:b0;86f2:b2
+quantificassimo		86f2:af
+quantificaste		86f2:9f;86f2:b1
+quantificasti		86f2:a0
+quantificata		1f51:2;86f2:b6
+quantificate		1f51:4;86f2:a4;86f2:b5;86f2:bb
+quantificati		1f51:3;86f2:b7
+quantificato		1f51:1;86f2:b8
+quantificava		86f2:ae
+quantificavamo		86f2:a9
+quantificavan		86f2:ad
+quantificavano		86f2:ad
+quantificavate		86f2:ab
+quantificavi		86f2:ac
+quantificavo		86f2:aa
+quantificazione		1f52:9;60dc:44
+quantificazioni		1f52:a;60dc:45
+quantificherai		86f2:99
+quantificheran		86f2:9a
+quantificheranno		86f2:9a
+quantificherebbe		86f2:95
+quantificherebber		86f2:94
+quantificherebbero		86f2:94
+quantificherei		86f2:91
+quantificheremmo		86f2:90
+quantificheremo		86f2:96
+quantifichereste		86f2:92
+quantificheresti		86f2:93
+quantificherete		86f2:98
+quantificherà		86f2:9b
+quantificherò		86f2:97
+quantifichi		86f2:a7;86f2:bc;86f2:c0;86f2:c2;86f2:c4
+quantifichiamo		86f2:a3;86f2:b9;86f2:bf
+quantifichiate		86f2:c1
+quantifichin		86f2:a6;86f2:c3
+quantifichino		86f2:a6;86f2:c3
+quantifico		86f2:ba
+quantificò		86f2:a2
+quantistica	20352	1f53:2
+quantistiche		1f53:4
+quantistici		1f53:3
+quantistico	34525	1f53:1
+quantitativa		1f54:2
+quantitativamente		2e48:28
+quantitative		1f54:4
+quantitativi		1f54:3;60dd:26
+quantitativissima		1f54:7
+quantitativissime		1f54:8
+quantitativissimi		1f54:6
+quantitativissimo		1f54:5
+quantitativo	33226	1f54:1;60dd:27
+quantità	6106	60de:46
+quanto	140	1f4e:22;2e49:28;2fb2:2a;7c47:7b;7c67:8d;7c67:89
+quantomeno	16324	2e4a:28
+quantum		60df:49
+quarant'	14004	7760:4d
+quarant'anni		7760:4d+32ef:26
+quaranta	7809	7760:4d
+quarantacinque	22451	7762:4d
+quarantacinquemila		7763:4d
+quarantacinquesima		1f55:11
+quarantacinquesime		1f55:13
+quarantacinquesimi		1f55:12
+quarantacinquesimo		1f55:10
+quarantadue	33153	7764:4d
+quarantaduemila		7765:4d
+quarantaduesima		1f56:11
+quarantaduesime		1f56:13
+quarantaduesimi		1f56:12
+quarantaduesimo		1f56:10
+quarantamila	48338	7761:4d
+quarantanove		7766:4d
+quarantanovemila		7767:4d
+quarantanovesima		1f57:11
+quarantanovesime		1f57:13
+quarantanovesimi		1f57:12
+quarantanovesimo		1f57:10
+quarantaquattresima		1f58:11
+quarantaquattresime		1f58:13
+quarantaquattresimi		1f58:12
+quarantaquattresimo		1f58:10
+quarantaquattro		7768:4d
+quarantaquattromila		7769:4d
+quarantasei		776a:4d
+quarantaseiesima		1f59:11
+quarantaseiesime		1f59:13
+quarantaseiesimi		1f59:12
+quarantaseiesimo		1f59:10
+quarantaseimila		776b:4d
+quarantasette	40367	776c:4d
+quarantasettemila		776d:4d
+quarantasettesima		1f5a:11
+quarantasettesime		1f5a:13
+quarantasettesimi		1f5a:12
+quarantasettesimo		1f5a:10
+quarantatreesima		1f5b:11
+quarantatreesime		1f5b:13
+quarantatreesimi		1f5b:12
+quarantatreesimo		1f5b:10
+quarantatremila		776f:4d
+quarantatré		776e:4d
+quarantena	7888	60e0:44
+quarantene		60e0:45
+quarantennale		60e1:27
+quarantennali		60e1:26
+quarantenne	34495	1f5c:9
+quarantenni		1f5c:a
+quarantennissima		1f5c:7
+quarantennissime		1f5c:8
+quarantennissimi		1f5c:6
+quarantennissimo		1f5c:5
+quarantesima		1f5d:11;1f5d:2
+quarantesime		1f5d:13;1f5d:4
+quarantesimi		1f5d:12;1f5d:3
+quarantesimo		1f5d:10;1f5d:1
+quarantottesima		1f5e:11
+quarantottesime		1f5e:13
+quarantottesimi		1f5e:12
+quarantottesimo		1f5e:10
+quarantotto	26199	7770:4d
+quarantottomila		7771:4d
+quarantun		7b10:50
+quarantuna		7b10:52
+quarantunesima		1f5f:11
+quarantunesime		1f5f:13
+quarantunesimi		1f5f:12
+quarantunesimo		1f5f:10
+quarantuno		7b11:51
+quarantunomila		7b12:4d
+quaresima	48185	60e2:44
+quaresimale		1f60:9
+quaresimali		1f60:a
+quaresimalissima		1f60:7
+quaresimalissime		1f60:8
+quaresimalissimi		1f60:6
+quaresimalissimo		1f60:5
+quaresime		60e2:45
+quark	14593	60e3:49
+quarta	4850	1f61:11;60e5:44
+quarte		1f61:13;60e5:45
+quarterback	10413	60e6:49
+quartetti		60e7:26
+quartetto	24344	60e7:27
+quarti	12405	1f61:12;60e4:26
+quartiere	2040	60e8:27
+quartieri	10469	60e8:26
+quartina		60e9:44
+quartine		60e9:45
+quarto	2374	1f61:10;60e4:27
+quarzi		60ea:26
+quarzo	38800	60ea:27
+quasar		60eb:49
+quasi	381	2e4b:28;7b82:55
+quassù	7389	2e4c:28
+quaternari		1f62:3;60ec:26
+quaternaria		1f62:2
+quaternarie		1f62:4
+quaternario		1f62:1;60ec:27
+quatta		1f63:2
+quatte		1f63:4
+quatti		1f63:3
+quattissima		1f63:7
+quattissime		1f63:8
+quattissimi		1f63:6
+quattissimo		1f63:5
+quatto	46251	1f63:1
+quattordicenne	30432	1f64:9;60ed:27
+quattordicenni		1f64:a;60ed:26
+quattordicennissima		1f64:7
+quattordicennissime		1f64:8
+quattordicennissimi		1f64:6
+quattordicennissimo		1f64:5
+quattordicesima		1f65:11
+quattordicesime		1f65:13
+quattordicesimi		1f65:12;60ee:26
+quattordicesimo	39694	1f65:10;60ee:27
+quattordici	8742	7772:4d
+quattordicimila		7773:4d
+quattra		1f66:2
+quattre		1f66:4
+quattri		1f66:3
+quattrini	18592	60ef:26
+quattrino		60ef:27
+quattro	519	1f66:1;7775:4d
+quattrocentesca		1f67:2
+quattrocentesche		1f67:4
+quattrocenteschi		1f67:3
+quattrocenteschissima		1f67:7
+quattrocenteschissime		1f67:8
+quattrocenteschissimi		1f67:6
+quattrocenteschissimo		1f67:5
+quattrocentesco		1f67:1
+quattrocentesima		1f68:11
+quattrocentesime		1f68:13
+quattrocentesimi		1f68:12
+quattrocentesimo		1f68:10
+quattrocentista		60f0:27;60f0:44
+quattrocentiste		60f0:45
+quattrocentisti		60f0:26
+quattrocento	23686	60f1:27;7776:4d
+quattrocentocinquanta		77d2:4d
+quattrocentocinquantacinque		77da:4d
+quattrocentocinquantacinquemila		77db:4d
+quattrocentocinquantadue		77d4:4d
+quattrocentocinquantaduemila		77d5:4d
+quattrocentocinquantamila		77d3:4d
+quattrocentocinquantanove		77e2:4d
+quattrocentocinquantanovemila		77e3:4d
+quattrocentocinquantaquattro		77d8:4d
+quattrocentocinquantaquattromila		77d9:4d
+quattrocentocinquantasei		77dc:4d
+quattrocentocinquantaseimila		77dd:4d
+quattrocentocinquantasette		77de:4d
+quattrocentocinquantasettemila		77df:4d
+quattrocentocinquantatremila		77d7:4d
+quattrocentocinquantatré		77d6:4d
+quattrocentocinquantotto		77e0:4d
+quattrocentocinquantottomila		77e1:4d
+quattrocentocinquantun		7835:50
+quattrocentocinquantuna		7835:52
+quattrocentocinquantuno		7836:51
+quattrocentocinquantunomila		7837:4d
+quattrocentocinque		777e:4d
+quattrocentocinquemila		777f:4d
+quattrocentodiciannove		779a:4d
+quattrocentodiciannovemila		779b:4d
+quattrocentodiciassette		7796:4d
+quattrocentodiciassettemila		7797:4d
+quattrocentodiciotto		7798:4d
+quattrocentodiciottomila		7799:4d
+quattrocentodieci		7788:4d
+quattrocentodiecimila		7789:4d
+quattrocentododici		778c:4d
+quattrocentododicimila		778d:4d
+quattrocentodue		7778:4d
+quattrocentoduemila		7779:4d
+quattrocentomila		7844:4d
+quattrocentonovanta		781a:4d
+quattrocentonovantacinque		7822:4d
+quattrocentonovantacinquemila		7823:4d
+quattrocentonovantadue		781c:4d
+quattrocentonovantaduemila		781d:4d
+quattrocentonovantamila		781b:4d
+quattrocentonovantanove		782a:4d
+quattrocentonovantanovemila		782b:4d
+quattrocentonovantaquattro		7820:4d
+quattrocentonovantaquattromila		7821:4d
+quattrocentonovantasei		7824:4d
+quattrocentonovantaseimila		7825:4d
+quattrocentonovantasette		7826:4d
+quattrocentonovantasettemila		7827:4d
+quattrocentonovantatremila		781f:4d
+quattrocentonovantatré		781e:4d
+quattrocentonovantotto		7828:4d
+quattrocentonovantottomila		7829:4d
+quattrocentonovantun		7841:50
+quattrocentonovantuna		7841:52
+quattrocentonovantuno		7842:51
+quattrocentonovantunomila		7843:4d
+quattrocentonove		7786:4d
+quattrocentonovemila		7787:4d
+quattrocentoottanta		7808:4d
+quattrocentoottantacinque		7810:4d
+quattrocentoottantacinquemila		7811:4d
+quattrocentoottantadue		780a:4d
+quattrocentoottantaduemila		780b:4d
+quattrocentoottantamila		7809:4d
+quattrocentoottantanove		7818:4d
+quattrocentoottantanovemila		7819:4d
+quattrocentoottantaquattro		780e:4d
+quattrocentoottantaquattromila		780f:4d
+quattrocentoottantasei		7812:4d
+quattrocentoottantaseimila		7813:4d
+quattrocentoottantasette		7814:4d
+quattrocentoottantasettemila		7815:4d
+quattrocentoottantatremila		780d:4d
+quattrocentoottantatré		780c:4d
+quattrocentoottantotto		7816:4d
+quattrocentoottantottomila		7817:4d
+quattrocentoottantun		783e:50
+quattrocentoottantuna		783e:52
+quattrocentoottantuno		783f:51
+quattrocentoottantunomila		7840:4d
+quattrocentootto		7784:4d
+quattrocentoottomila		7785:4d
+quattrocentoquaranta		77c0:4d
+quattrocentoquarantacinque		77c8:4d
+quattrocentoquarantacinquemila		77c9:4d
+quattrocentoquarantadue		77c2:4d
+quattrocentoquarantaduemila		77c3:4d
+quattrocentoquarantamila		77c1:4d
+quattrocentoquarantanove		77d0:4d
+quattrocentoquarantanovemila		77d1:4d
+quattrocentoquarantaquattro		77c6:4d
+quattrocentoquarantaquattromila		77c7:4d
+quattrocentoquarantasei		77ca:4d
+quattrocentoquarantaseimila		77cb:4d
+quattrocentoquarantasette		77cc:4d
+quattrocentoquarantasettemila		77cd:4d
+quattrocentoquarantatremila		77c5:4d
+quattrocentoquarantatré		77c4:4d
+quattrocentoquarantotto		77ce:4d
+quattrocentoquarantottomila		77cf:4d
+quattrocentoquarantun		7832:50
+quattrocentoquarantuna		7832:52
+quattrocentoquarantuno		7833:51
+quattrocentoquarantunomila		7834:4d
+quattrocentoquattordici		7790:4d
+quattrocentoquattordicimila		7791:4d
+quattrocentoquattro		777c:4d
+quattrocentoquattromila		777d:4d
+quattrocentoquindici		7792:4d
+quattrocentoquindicimila		7793:4d
+quattrocentosedici		7794:4d
+quattrocentosedicimila		7795:4d
+quattrocentosei		7780:4d
+quattrocentoseimila		7781:4d
+quattrocentosessanta		77e4:4d
+quattrocentosessantacinque		77ec:4d
+quattrocentosessantacinquemila		77ed:4d
+quattrocentosessantadue		77e6:4d
+quattrocentosessantaduemila		77e7:4d
+quattrocentosessantamila		77e5:4d
+quattrocentosessantanove		77f4:4d
+quattrocentosessantanovemila		77f5:4d
+quattrocentosessantaquattro		77ea:4d
+quattrocentosessantaquattromila		77eb:4d
+quattrocentosessantasei		77ee:4d
+quattrocentosessantaseimila		77ef:4d
+quattrocentosessantasette		77f0:4d
+quattrocentosessantasettemila		77f1:4d
+quattrocentosessantatremila		77e9:4d
+quattrocentosessantatré		77e8:4d
+quattrocentosessantotto		77f2:4d
+quattrocentosessantottomila		77f3:4d
+quattrocentosessantun		7838:50
+quattrocentosessantuna		7838:52
+quattrocentosessantuno		7839:51
+quattrocentosessantunomila		783a:4d
+quattrocentosettanta		77f6:4d
+quattrocentosettantacinque		77fe:4d
+quattrocentosettantacinquemila		77ff:4d
+quattrocentosettantadue		77f8:4d
+quattrocentosettantaduemila		77f9:4d
+quattrocentosettantamila		77f7:4d
+quattrocentosettantanove		7806:4d
+quattrocentosettantanovemila		7807:4d
+quattrocentosettantaquattro		77fc:4d
+quattrocentosettantaquattromila		77fd:4d
+quattrocentosettantasei		7800:4d
+quattrocentosettantaseimila		7801:4d
+quattrocentosettantasette		7802:4d
+quattrocentosettantasettemila		7803:4d
+quattrocentosettantatremila		77fb:4d
+quattrocentosettantatré		77fa:4d
+quattrocentosettantotto		7804:4d
+quattrocentosettantottomila		7805:4d
+quattrocentosettantun		783b:50
+quattrocentosettantuna		783b:52
+quattrocentosettantuno		783c:51
+quattrocentosettantunomila		783d:4d
+quattrocentosette		7782:4d
+quattrocentosettemila		7783:4d
+quattrocentotredici		778e:4d
+quattrocentotredicimila		778f:4d
+quattrocentotremila		777b:4d
+quattrocentotrenta		77ae:4d
+quattrocentotrentacinque		77b6:4d
+quattrocentotrentacinquemila		77b7:4d
+quattrocentotrentadue		77b0:4d
+quattrocentotrentaduemila		77b1:4d
+quattrocentotrentamila		77af:4d
+quattrocentotrentanove		77be:4d
+quattrocentotrentanovemila		77bf:4d
+quattrocentotrentaquattro		77b4:4d
+quattrocentotrentaquattromila		77b5:4d
+quattrocentotrentasei		77b8:4d
+quattrocentotrentaseimila		77b9:4d
+quattrocentotrentasette		77ba:4d
+quattrocentotrentasettemila		77bb:4d
+quattrocentotrentatremila		77b3:4d
+quattrocentotrentatré		77b2:4d
+quattrocentotrentotto		77bc:4d
+quattrocentotrentottomila		77bd:4d
+quattrocentotrentun		782f:50
+quattrocentotrentuna		782f:52
+quattrocentotrentuno		7830:51
+quattrocentotrentunomila		7831:4d
+quattrocentotré		777a:4d
+quattrocentouna		7777:4f;7777:53
+quattrocentoundici		778a:4d
+quattrocentoundicimila		778b:4d
+quattrocentouno		7777:4e;7777:51
+quattrocentoventi		779c:4d
+quattrocentoventicinque		77a4:4d
+quattrocentoventicinquemila		77a5:4d
+quattrocentoventidue		779e:4d
+quattrocentoventiduemila		779f:4d
+quattrocentoventimila		779d:4d
+quattrocentoventinove		77ac:4d
+quattrocentoventinovemila		77ad:4d
+quattrocentoventiquattro		77a2:4d
+quattrocentoventiquattromila		77a3:4d
+quattrocentoventisei		77a6:4d
+quattrocentoventiseimila		77a7:4d
+quattrocentoventisette		77a8:4d
+quattrocentoventisettemila		77a9:4d
+quattrocentoventitremila		77a1:4d
+quattrocentoventitré		77a0:4d
+quattrocentoventotto		77aa:4d
+quattrocentoventottomila		77ab:4d
+quattrocentoventun		782c:50
+quattrocentoventuna		782c:52
+quattrocentoventuno		782d:51
+quattrocentoventunomila		782e:4d
+quattromila	28533	7774:4d
+quattroruote		60f2:46
+quechua		1f69:9;60f3:16
+quechuaes		1f69:a;60f3:15
+quegli	1353	2fd1:2f
+quei	406	2fd1:2f
+quel	127	2fd1:2d
+quell'	461	2fd1:40
+quella	118	1f6a:2;2fd1:2e;7c48:69
+quelle	366	1f6a:4;2fd1:30;7c48:68
+quelli	456	1f6a:3;2fd1:2f;7c48:67
+quello	65	1f6a:1;2fd1:2d;7c48:6b;7c48:6a
+querce	35513	60f4:45
+querceti		60f5:26
+querceto		60f5:27
+quercia	13082	60f4:44
+quercina		1f6b:2
+quercine		1f6b:4
+quercini		1f6b:3
+quercinissima		1f6b:7
+quercinissime		1f6b:8
+quercinissimi		1f6b:6
+quercinissimo		1f6b:5
+quercino		1f6b:1
+querela	33653	60f6:44;86f3:a5;86f3:be
+querelai		86f3:9e
+querelammo		86f3:9d
+querelan		86f3:bd
+querelando		86f3:9c
+querelano		86f3:bd
+querelante	20588	60f7:27
+querelanti	36448	60f7:26
+querelar		86f3:a8
+querelare		86f3:a8
+querelaron		86f3:a1
+querelarono		86f3:a1
+querelasse		86f3:b4
+querelasser		86f3:b3
+querelassero		86f3:b3
+querelassi		86f3:b0;86f3:b2
+querelassimo		86f3:af
+querelaste		86f3:9f;86f3:b1
+querelasti		86f3:a0
+querelata		86f3:b6
+querelate		86f3:a4;86f3:b5;86f3:bb
+querelati		86f3:b7
+querelato		86f3:b8
+querelava		86f3:ae
+querelavamo		86f3:a9
+querelavan		86f3:ad
+querelavano		86f3:ad
+querelavate		86f3:ab
+querelavi		86f3:ac
+querelavo		86f3:aa
+querele		60f6:45
+querelerai		86f3:99
+quereleran		86f3:9a
+quereleranno		86f3:9a
+querelerebbe		86f3:95
+querelerebber		86f3:94
+querelerebbero		86f3:94
+querelerei		86f3:91
+quereleremmo		86f3:90
+quereleremo		86f3:96
+querelereste		86f3:92
+quereleresti		86f3:93
+querelerete		86f3:98
+querelerà		86f3:9b
+querelerò		86f3:97
+quereli		86f3:a7;86f3:bc;86f3:c0;86f3:c2;86f3:c4
+quereliamo		86f3:a3;86f3:b9;86f3:bf
+quereliate		86f3:c1
+querelin		86f3:c3
+querelino		86f3:a6;86f3:c3
+querelle		60f8:46
+querelo		86f3:ba
+querelò		86f3:a2
+querula		1f6c:2
+querule		1f6c:4
+queruli		1f6c:3
+querulissima		1f6c:7
+querulissime		1f6c:8
+querulissimi		1f6c:6
+querulissimo		1f6c:5
+querulo		1f6c:1
+quesiti		60f9:26
+quesito	35450	60f9:27
+quest'	503	2fd2:40
+quest'anno		2e4d:28
+questa	60	2fd2:2e;7c49:69
+queste	252	2fd2:30;7c49:68
+questi	237	2fd2:2f;7c49:67
+questiona		86f4:a5;86f4:be
+questionai		86f4:9e
+questionammo		86f4:9d
+questionan		86f4:bd
+questionando		86f4:9c
+questionano		86f4:bd
+questionar		86f4:a8
+questionare		86f4:a8
+questionari		60fb:26
+questionario	25374	60fb:27
+questionaron		86f4:a1
+questionarono		86f4:a1
+questionasse		86f4:b4
+questionasser		86f4:b3
+questionassero		86f4:b3
+questionassi		86f4:b0;86f4:b2
+questionassimo		86f4:af
+questionaste		86f4:9f;86f4:b1
+questionasti		86f4:a0
+questionata		86f4:b6
+questionate		86f4:a4;86f4:b5;86f4:bb
+questionati		86f4:b7
+questionato		86f4:b8
+questionava		86f4:ae
+questionavamo		86f4:a9
+questionavan		86f4:ad
+questionavano		86f4:ad
+questionavate		86f4:ab
+questionavi		86f4:ac
+questionavo		86f4:aa
+questione	1002	60fa:44
+questionerai		86f4:99
+questioneran		86f4:9a
+questioneranno		86f4:9a
+questionerebbe		86f4:95
+questionerebber		86f4:94
+questionerebbero		86f4:94
+questionerei		86f4:91
+questioneremmo		86f4:90
+questioneremo		86f4:96
+questionereste		86f4:92
+questioneresti		86f4:93
+questionerete		86f4:98
+questionerà		86f4:9b
+questionerò		86f4:97
+questioni	3985	60fa:45;86f4:a7;86f4:bc;86f4:c0;86f4:c2;86f4:c4
+questioniamo		86f4:a3;86f4:b9;86f4:bf
+questioniate		86f4:c1
+questionin		86f4:c3
+questionino		86f4:a6;86f4:c3
+questiono		86f4:ba
+questionò		86f4:a2
+questo	33	2fd2:2d;7c49:6b;7c49:6a
+questore	28170	60fc:27
+questori		60fc:26
+questua		86f5:a5;86f5:be
+questuai		86f5:9e
+questuammo		86f5:9d
+questuan		86f5:bd
+questuando		86f5:9c
+questuano		86f5:bd
+questuante		1f6d:9;60fd:27
+questuanti		1f6d:a;60fd:26
+questuantissima		1f6d:7
+questuantissime		1f6d:8
+questuantissimi		1f6d:6
+questuantissimo		1f6d:5
+questuar		86f5:a8
+questuare		86f5:a8
+questuaron		86f5:a1
+questuarono		86f5:a1
+questuasse		86f5:b4
+questuasser		86f5:b3
+questuassero		86f5:b3
+questuassi		86f5:b0;86f5:b2
+questuassimo		86f5:af
+questuaste		86f5:9f;86f5:b1
+questuasti		86f5:a0
+questuata		86f5:b6
+questuate		86f5:a4;86f5:b5;86f5:bb
+questuati		86f5:b7
+questuato		86f5:b8
+questuava		86f5:ae
+questuavamo		86f5:a9
+questuavan		86f5:ad
+questuavano		86f5:ad
+questuavate		86f5:ab
+questuavi		86f5:ac
+questuavo		86f5:aa
+questuerai		86f5:99
+questueran		86f5:9a
+questueranno		86f5:9a
+questuerebbe		86f5:95
+questuerebber		86f5:94
+questuerebbero		86f5:94
+questuerei		86f5:91
+questueremmo		86f5:90
+questueremo		86f5:96
+questuereste		86f5:92
+questueresti		86f5:93
+questuerete		86f5:98
+questuerà		86f5:9b
+questuerò		86f5:97
+questui		86f5:a7;86f5:bc;86f5:c0;86f5:c2;86f5:c4
+questuiamo		86f5:a3;86f5:b9;86f5:bf
+questuiate		86f5:c1
+questuin		86f5:c3
+questuino		86f5:a6;86f5:c3
+questuo		86f5:ba
+questura	26143	60fe:44
+questure		60fe:45
+questurini		60ff:26
+questurino		60ff:27
+questuò		86f5:a2
+qui	35	2e4e:28
+quid	32459	6100:49
+quieta	49501	1f6e:2;86f6:a5;86f6:be
+quietai		86f6:9e
+quietammo		86f6:9d
+quietan		86f6:bd
+quietando		86f6:9c
+quietano		86f6:bd
+quietar		86f6:a8
+quietare		86f6:a8
+quietaron		86f6:a1
+quietarono		86f6:a1
+quietasse		86f6:b4
+quietasser		86f6:b3
+quietassero		86f6:b3
+quietassi		86f6:b0;86f6:b2
+quietassimo		86f6:af
+quietaste		86f6:9f;86f6:b1
+quietasti		86f6:a0
+quietata		86f6:b6
+quietate		86f6:a4;86f6:b5;86f6:bb
+quietati		86f6:b7
+quietato		86f6:b8
+quietava		86f6:ae
+quietavamo		86f6:a9
+quietavan		86f6:ad
+quietavano		86f6:ad
+quietavate		86f6:ab
+quietavi		86f6:ac
+quietavo		86f6:aa
+quiete	14419	1f6e:4;6101:44
+quieterai		86f6:99
+quieteran		86f6:9a
+quieteranno		86f6:9a
+quieterebbe		86f6:95
+quieterebber		86f6:94
+quieterebbero		86f6:94
+quieterei		86f6:91
+quieteremmo		86f6:90
+quieteremo		86f6:96
+quietereste		86f6:92
+quieteresti		86f6:93
+quieterete		86f6:98
+quieterà		86f6:9b
+quieterò		86f6:97
+quieti		1f6e:3;6101:45;86f6:a7;86f6:bc;86f6:c0;86f6:c2;86f6:c4
+quietiamo		86f6:a3;86f6:b9;86f6:bf
+quietiate		86f6:c1
+quietin		86f6:c3
+quietino		86f6:a6;86f6:c3
+quietismi		8c98:26
+quietismo		8c98:27
+quietissima		1f6e:7
+quietissime		1f6e:8
+quietissimi		1f6e:6
+quietissimo		1f6e:5
+quietista		8c99:27;8c99:44
+quietiste		8c99:45
+quietisti		8c99:26
+quietistica		8cb4:2
+quietistiche		8cb4:4
+quietistici		8cb4:3
+quietistico		8cb4:1
+quieto	41201	1f6e:1;86f6:ba
+quietò		86f6:a2
+quindi	114	2e4f:28;2fb3:2a
+quindicenne	23789	1f6f:9;6102:27
+quindicenni		1f6f:a;6102:26;6103:26
+quindicennio		6103:27
+quindicennissima		1f6f:7
+quindicennissime		1f6f:8
+quindicennissimi		1f6f:6
+quindicennissimo		1f6f:5
+quindicesima		1f70:11
+quindicesime		1f70:13
+quindicesimi		1f70:12
+quindicesimo	31100	1f70:10
+quindici	3662	7845:4d
+quindicimila	39961	7846:4d
+quindicinale		1f71:9;6104:27
+quindicinali		1f71:a;6104:26
+quindicinalissima		1f71:7
+quindicinalissime		1f71:8
+quindicinalissimi		1f71:6
+quindicinalissimo		1f71:5
+quinquennale		1f72:9
+quinquennali		1f72:a
+quinquennalissima		1f72:7
+quinquennalissime		1f72:8
+quinquennalissimi		1f72:6
+quinquennalissimo		1f72:5
+quinquenni		6105:26
+quinquennio		6105:27
+quinta	5562	1f73:11;6107:44
+quintale	47275	6108:27
+quintali	40148	6108:26
+quinte	11319	1f73:13;6107:45
+quintetti		6109:26
+quintetto		6109:27
+quinti		1f73:12;6106:26
+quinto	4920	1f73:10;6106:27
+quintultima		1f74:2
+quintultime		1f74:4
+quintultimi		1f74:3
+quintultimissima		1f74:7
+quintultimissime		1f74:8
+quintultimissimi		1f74:6
+quintultimissimo		1f74:5
+quintultimo		1f74:1
+quintupla		1f75:2
+quintuple		1f75:4
+quintupli		1f75:3
+quintuplica		86f7:a5;86f7:be
+quintuplicai		86f7:9e
+quintuplicammo		86f7:9d
+quintuplican		86f7:bd
+quintuplicando		86f7:9c
+quintuplicano		86f7:bd
+quintuplicar		86f7:a8
+quintuplicare		86f7:a8
+quintuplicaron		86f7:a1
+quintuplicarono		86f7:a1
+quintuplicasse		86f7:b4
+quintuplicasser		86f7:b3
+quintuplicassero		86f7:b3
+quintuplicassi		86f7:b0;86f7:b2
+quintuplicassimo		86f7:af
+quintuplicaste		86f7:9f;86f7:b1
+quintuplicasti		86f7:a0
+quintuplicata		86f7:b6
+quintuplicate		86f7:a4;86f7:b5;86f7:bb
+quintuplicati		86f7:b7
+quintuplicato		86f7:b8
+quintuplicava		86f7:ae
+quintuplicavamo		86f7:a9
+quintuplicavan		86f7:ad
+quintuplicavano		86f7:ad
+quintuplicavate		86f7:ab
+quintuplicavi		86f7:ac
+quintuplicavo		86f7:aa
+quintuplicherai		86f7:99
+quintuplicheran		86f7:9a
+quintuplicheranno		86f7:9a
+quintuplicherebbe		86f7:95
+quintuplicherebber		86f7:94
+quintuplicherebbero		86f7:94
+quintuplicherei		86f7:91
+quintuplicheremmo		86f7:90
+quintuplicheremo		86f7:96
+quintuplichereste		86f7:92
+quintuplicheresti		86f7:93
+quintuplicherete		86f7:98
+quintuplicherà		86f7:9b
+quintuplicherò		86f7:97
+quintuplichi		86f7:a7;86f7:bc;86f7:c0;86f7:c2;86f7:c4
+quintuplichiamo		86f7:a3;86f7:b9;86f7:bf
+quintuplichiate		86f7:c1
+quintuplichin		86f7:a6;86f7:c3
+quintuplichino		86f7:a6;86f7:c3
+quintuplico		86f7:ba
+quintuplicò		86f7:a2
+quintuplissima		1f75:7
+quintuplissime		1f75:8
+quintuplissimi		1f75:6
+quintuplissimo		1f75:5
+quintuplo		1f75:1
+quiz	12443	610a:49
+quorum		610b:49
+quota	5882	610c:44;86f8:a5;86f8:be
+quotai		86f8:9e
+quotammo		86f8:9d
+quotan		86f8:bd
+quotando		86f8:9c
+quotano		86f8:bd
+quotar		86f8:a8
+quotare		86f8:a8
+quotaron		86f8:a1
+quotarono		86f8:a1
+quotasse		86f8:b4
+quotasser		86f8:b3
+quotassero		86f8:b3
+quotassi		86f8:b0;86f8:b2
+quotassimo		86f8:af
+quotaste		86f8:9f;86f8:b1
+quotasti		86f8:a0
+quotata	47100	1f76:2;86f8:b6
+quotate		1f76:4;86f8:a4;86f8:b5;86f8:bb
+quotati		1f76:3;86f8:b7
+quotatissima		1f76:7
+quotatissime		1f76:8
+quotatissimi		1f76:6
+quotatissimo		1f76:5
+quotato		1f76:1;86f8:b8
+quotava		86f8:ae
+quotavamo		86f8:a9
+quotavan		86f8:ad
+quotavano		86f8:ad
+quotavate		86f8:ab
+quotavi		86f8:ac
+quotavo		86f8:aa
+quotazione	47856	610d:44
+quotazioni	36312	610d:45
+quote	12990	610c:45
+quoterai		86f8:99
+quoteran		86f8:9a
+quoteranno		86f8:9a
+quoterebbe		86f8:95
+quoterebber		86f8:94
+quoterebbero		86f8:94
+quoterei		86f8:91
+quoteremmo		86f8:90
+quoteremo		86f8:96
+quotereste		86f8:92
+quoteresti		86f8:93
+quoterete		86f8:98
+quoterà		86f8:9b
+quoterò		86f8:97
+quoti		86f8:a7;86f8:bc;86f8:c0;86f8:c2;86f8:c4
+quotiamo		86f8:a3;86f8:b9;86f8:bf
+quotiate		86f8:c1
+quotidiana	15418	1f77:2
+quotidianamente	32740	2e50:28
+quotidiane	29428	1f77:4
+quotidiani	21938	1f77:3;610e:26
+quotidianissima		1f77:7
+quotidianissime		1f77:8
+quotidianissimi		1f77:6
+quotidianissimo		1f77:5
+quotidianità		610f:46
+quotidiano	11215	1f77:1;610e:27
+quotin		86f8:c3
+quotino		86f8:a6;86f8:c3
+quoto		86f8:ba
+quotò		86f8:a2
+quoziente	28952	6110:27
+quozienti		6110:26

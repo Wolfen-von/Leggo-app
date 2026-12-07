@@ -1,0 +1,24 @@
+yacht	8859	72aa:49
+yatch		72ab:49
+yemenita		2983:2;2984:1;2984:2;72ac:27;72ac:44
+yemenite		2983:4;2984:4;72ac:45
+yemeniti		2983:3;2984:3;72ac:26
+yemenitissima		2983:7
+yemenitissime		2983:8
+yemenitissimi		2983:6
+yemenitissimo		2983:5
+yemenito		2983:1
+yen	7221	72ad:49
+yiddish	39771	72ae:27
+yoga	6352	72af:49
+yogurt	8342	72b0:49
+yoruba		2985:b;72b1:48
+youtuber		72b2:48
+youtubista		2986:1;2986:2;72b3:27;72b3:44
+youtubiste		2986:4;72b3:45
+youtubisti		2986:3;72b3:26
+yuan	12694	72b4:49
+yucca		72b5:44
+yucche		72b5:45
+yuppismi		72b6:26
+yuppismo		72b6:27

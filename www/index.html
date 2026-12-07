@@ -1,0 +1,1603 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<!-- The app never talks to the network: this policy makes the WebView refuse any outside request. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Leggo</title>
+<style>
+@font-face{font-family:"Literata";src:url(fonts/literata-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Literata";src:url(fonts/literata-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Literata";src:url(fonts/literata-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+html{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);background:var(--paper)}
+*,*::before,*::after{box-sizing:inherit}
+[hidden]{display:none!important}
+img{max-width:100%}
+input,select,textarea,button{-webkit-tap-highlight-color:transparent}
+/* Layout: one-screen app — four views (Libreria, Leggi, Parole, Ripasso) scroll inside the frame above a bottom tab bar; the reader is a single ~65ch column of book type, word details open in a bottom sheet. */
+:root{
+  --paper:#F4F6F3; --surface:#FFFFFF; --ink:#1A201D; --muted:#5B6862; --line:#D7DFDA;
+  --accent:#1D6A54; --accent-soft:#DDEDE6; --on-accent:#FFFFFF;
+  --hl1:#F3CC63; --hl2:#F7DC92; --hl3:#FBEBC2; --hl4:#C99419;
+  --danger:#B23A2E; --good:#2E7A4D; --warn:#A86A10;
+  --known:#16803F; --learning:#A35F00; --trouble:#C4271F;
+  --scrim:rgba(16,24,20,.38); --shadow:0 -8px 30px rgba(16,26,21,.16);
+  --f-read:"Literata", Georgia, "Times New Roman", serif;
+  --f-ui:"Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --read-size:19px;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#101513; --surface:#19201C; --ink:#E2E8E4; --muted:#98A59E; --line:#2B3530;
+  --accent:#62C2A2; --accent-soft:#1D3A30; --on-accent:#0B1A14;
+  --hl1:rgba(222,168,36,.52); --hl2:rgba(222,168,36,.34); --hl3:rgba(222,168,36,.2); --hl4:#D5A43A;
+  --danger:#E57F70; --good:#7FCB98; --warn:#E3AE55;
+  --known:#5ED68D; --learning:#F6CC4A; --trouble:#FF6E61;
+  --scrim:rgba(0,0,0,.55); --shadow:0 -8px 30px rgba(0,0,0,.5); color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#101513; --surface:#19201C; --ink:#E2E8E4; --muted:#98A59E; --line:#2B3530;
+  --accent:#62C2A2; --accent-soft:#1D3A30; --on-accent:#0B1A14;
+  --hl1:rgba(222,168,36,.52); --hl2:rgba(222,168,36,.34); --hl3:rgba(222,168,36,.2); --hl4:#D5A43A;
+  --danger:#E57F70; --good:#7FCB98; --warn:#E3AE55;
+  --known:#5ED68D; --learning:#F6CC4A; --trouble:#FF6E61;
+  --scrim:rgba(0,0,0,.55); --shadow:0 -8px 30px rgba(0,0,0,.5); color-scheme:dark }
+
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-ui);font-size:15px;line-height:1.45;overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#app{height:100%;display:flex;flex-direction:column}
+.view{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));box-sizing:border-box}
+
+/* ---------- tab bar ---------- */
+#nav{flex:none;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+#nav .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+#nav button{background:none;border:0;padding:8px 0 7px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:11.5px;font-weight:500;letter-spacing:.02em;position:relative}
+#nav button[aria-current="page"]{color:var(--accent)}
+#nav svg{width:22px;height:22px}
+.badge{position:absolute;top:4px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;box-sizing:border-box;border-radius:9px;background:var(--accent);color:var(--on-accent);font-size:11px;font-weight:700;line-height:18px;text-align:center;font-variant-numeric:tabular-nums}
+
+/* ---------- generic ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:14.5px;text-decoration:none;color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.ghost{background:none;border-color:transparent;color:var(--accent);padding:0 8px}
+.btn.small{min-height:34px;padding:0 12px;font-size:13.5px}
+.btn:disabled{opacity:.45;cursor:default}
+.icon-btn{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:10px;border:0;background:none;color:var(--ink)}
+.icon-btn svg{width:22px;height:22px}
+.icon-btn:hover{background:var(--accent-soft)}
+.label{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.muted{color:var(--muted)}
+h1,h2,h3{text-wrap:balance}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:10px;font-size:14px;max-width:min(88vw,460px);z-index:60;box-shadow:var(--shadow)}
+
+/* ---------- reader ---------- */
+.rd-bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.rd-bar-in{display:flex;align-items:center;gap:4px;padding-block:6px}
+.rd-meta{flex:1;min-width:0;padding:0 4px}
+#rd-title{font-family:var(--f-read);font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rd-ch{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#b-tts{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px 0 10px;border-radius:18px;border:1px solid var(--accent);background:none;color:var(--accent);font-weight:600;font-size:13.5px;flex:none}
+#b-tts svg{width:16px;height:16px}
+#b-tts.on{background:var(--accent);color:var(--on-accent)}
+.prog{height:2px;background:var(--line)}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.hint{margin:16px 0 0;padding:10px 12px;border-radius:10px;background:var(--accent-soft);font-size:13.5px;display:flex;gap:10px;align-items:flex-start}
+.hint p{margin:0;flex:1}
+.page{font-family:var(--f-read);font-size:var(--read-size);line-height:1.72;max-width:36em;margin:0 auto;padding-block:20px 8px;font-optical-sizing:auto;-webkit-user-select:text;user-select:text}
+.page p{margin:0 0 .9em;hyphens:auto}
+.page h2{font-size:1.2em;line-height:1.35;font-weight:600;margin:.4em 0 1.1em;text-align:left}
+.page p.reading{background:var(--accent-soft);box-shadow:-8px 0 0 var(--accent-soft),8px 0 0 var(--accent-soft);border-radius:2px}
+.w{border-radius:3px;cursor:pointer;-webkit-tap-highlight-color:transparent;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.w.st-known{color:var(--known)}
+.w.st-learning{color:var(--learning)}
+.w.st-trouble{color:var(--trouble)}
+.ch-done{max-width:36em;margin:4px auto 0;text-align:center}
+.w.tap{outline:2px solid var(--accent);outline-offset:1px}
+.w.speaking{background:var(--accent);color:var(--on-accent)}
+.ch-nav{display:flex;justify-content:space-between;gap:12px;max-width:36em;margin:8px auto 0;padding-block:12px 32px;border-top:1px solid var(--line)}
+.ch-nav .btn{flex:1}
+#selchip{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(82px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:var(--shadow)}
+
+/* audio bar */
+#abar{flex:none;background:var(--surface);border-top:1px solid var(--line)}
+#abar .wrap{display:flex;align-items:center;gap:6px;padding-block:6px}
+#abar .a-name{flex:1;min-width:0;font-size:12.5px}
+#abar .a-name b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#abar .a-time{color:var(--muted);font-variant-numeric:tabular-nums}
+#a-seek{width:100%;accent-color:var(--accent);margin:2px 0 0}
+#a-rate{border:1px solid var(--line);background:var(--surface);border-radius:8px;height:34px;padding:0 4px;font-size:13px}
+
+/* ---------- sheet ---------- */
+#scrim{position:fixed;inset:0;background:var(--scrim);z-index:40}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;background:var(--surface);border-radius:18px 18px 0 0;box-shadow:var(--shadow);max-height:86%;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom,0px)}
+#sheet .grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:8px auto 2px;flex:none}
+#sheet-body{overflow-y:auto;padding:4px max(18px,env(safe-area-inset-right,0px)) 20px max(18px,env(safe-area-inset-left,0px));max-width:720px;width:100%;margin:0 auto;box-sizing:border-box}
+@media (min-width:800px){#sheet{left:50%;right:auto;width:720px;transform:translateX(-50%)}}
+.sh-head{display:flex;align-items:flex-start;gap:8px;padding-top:6px}
+.sh-head .t{flex:1;min-width:0}
+.sh-word{font-family:var(--f-read);font-size:28px;font-weight:600;line-height:1.2;overflow-wrap:anywhere}
+.sh-word.phrase{font-size:20px;font-weight:400;font-style:italic}
+.sh-sub{color:var(--muted);font-size:14px;margin-top:2px}
+.sh-sub .ipa{font-family:var(--f-read)}
+.sh-tr{font-size:21px;font-weight:600;margin:12px 0 2px;color:var(--accent);overflow-wrap:anywhere}
+.sh-other{color:var(--muted);font-size:14px}
+.sh-sec{margin-top:16px}
+.sh-sec h4{margin:0 0 4px}
+.sh-sec p{margin:0}
+.ctx{font-family:var(--f-read);font-size:16px;line-height:1.6}
+.ctx b{background:var(--hl2);font-weight:600;border-radius:3px;padding:0 2px}
+.ctx-tr{margin-top:6px!important;color:var(--muted);font-size:14.5px}
+.ex{font-family:var(--f-read);font-size:16px}
+.skel{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--line),var(--accent-soft),var(--line));background-size:200% 100%;animation:sh 1.2s linear infinite;margin:8px 0}
+@keyframes sh{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.skel{animation:none}.prog i{transition:none}}
+.status{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.status button{height:38px;min-width:38px;padding:0 10px;border-radius:19px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-variant-numeric:tabular-nums}
+.status button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.status .sp{flex:1}
+.status .del{color:var(--danger);border-color:transparent;background:none}
+.status-cap{font-size:12.5px;color:var(--muted);margin-top:6px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-top:8px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.pill.st-known{color:var(--known);border-color:currentColor} .pill.st-known i{background:var(--known)}
+.pill.st-learning{color:var(--learning);border-color:currentColor} .pill.st-learning i{background:var(--learning)}
+.pill.st-trouble{color:var(--trouble);border-color:currentColor} .pill.st-trouble i{background:var(--trouble)}
+.states{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.states button{min-height:54px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);font-weight:700;font-size:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:6px 8px;text-align:center}
+.states button small{font-weight:500;font-size:12px;color:var(--muted)}
+.states .s-learning{color:var(--learning)} .states .s-trouble{color:var(--trouble)} .states .s-known{color:var(--known)} .states .s-ignored{color:var(--muted)}
+.states button[aria-pressed="true"]{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}
+.states .wide{grid-column:1/-1}
+.unsave{margin-top:8px;text-align:center}
+.unsave button{background:none;border:0;color:var(--danger);font-weight:600;font-size:13.5px;padding:6px}
+.dict{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
+.dict .head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.an{margin-top:8px}
+.an:first-of-type{margin-top:6px}
+.an .lem{font-family:var(--f-read);font-weight:600;font-size:17px}
+.an .tr{color:var(--accent);font-weight:600;font-size:16px}
+.an .tr .alt{color:var(--muted);font-weight:500}
+.an .gr{color:var(--muted);font-size:13.5px;margin-top:1px}
+.an .lang{font-size:10.5px;font-weight:700;letter-spacing:.06em;border:1px solid currentColor;border-radius:4px;padding:0 3px;margin-right:4px;vertical-align:1px}
+.gloss{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px}
+.gloss span{display:inline-flex;flex-direction:column;line-height:1.25}
+.gloss b{font-family:var(--f-read);font-weight:400;font-size:16px}
+.gloss small{color:var(--accent);font-size:12.5px}
+.voices{list-style:none;margin:10px 0 0;padding:0}
+.voices li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:10px 2px}
+.voices label{flex:1;min-width:0;display:flex;gap:10px;align-items:center}
+.voices .vn{display:flex;flex-direction:column;min-width:0}
+.voices .vn b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.voices .vn small{color:var(--muted)}
+.tip{font-size:13.5px;color:var(--muted);margin-top:12px}
+.tip ol{margin:6px 0 0;padding-left:20px}
+.err{color:var(--danger);font-size:14px;margin-top:10px}
+.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px;font-size:13.5px}
+.links a{color:var(--accent);font-weight:600}
+details.edit{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
+details.edit summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px}
+.field{display:flex;flex-direction:column;gap:5px;margin-top:10px;min-width:0}
+.field select,.field input,.field textarea{width:100%;max-width:100%;box-sizing:border-box}
+.row2>*{min-width:0}
+.field input,.field textarea,.field select{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px;min-height:22px}
+.field textarea{min-height:90px;resize:vertical}
+.toc{list-style:none;margin:8px 0 0;padding:0}
+.toc button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 2px;display:flex;gap:12px;font-family:var(--f-read);font-size:16px}
+.toc button .n{color:var(--muted);font-family:var(--f-ui);font-size:13px;min-width:2.2em;font-variant-numeric:tabular-nums;padding-top:2px}
+.toc button[aria-current="true"]{color:var(--accent);font-weight:600}
+
+/* ---------- library ---------- */
+.lib-head{padding-block:28px 6px}
+.brand{font-family:var(--f-read);font-size:44px;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1}
+.brand i{color:var(--accent);font-style:italic;font-weight:400}
+.tagline{margin:8px 0 0;color:var(--muted);font-size:15.5px;max-width:34em}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.sec{font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:30px 0 10px}
+.books{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.book{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;min-width:0}
+.cover{width:52px;height:74px;flex:none;border-radius:3px 6px 6px 3px;display:flex;align-items:flex-end;padding:6px;box-sizing:border-box;color:#fff;font-family:var(--f-read);font-size:9.5px;line-height:1.15;font-weight:600;overflow-wrap:anywhere;hyphens:auto;box-shadow:inset 4px 0 0 rgba(0,0,0,.18);overflow:hidden}
+.book .info{flex:1;min-width:0;text-align:left;background:none;border:0;padding:0}
+.book .ti{font-family:var(--f-read);font-weight:600;font-size:16.5px;line-height:1.25;overflow-wrap:anywhere}
+.book .au{color:var(--muted);font-size:13px;margin-top:2px}
+.bar{height:4px;border-radius:2px;background:var(--line);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.book .pct{font-size:12px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
+.chip{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;padding:2px 7px;border-radius:999px;background:var(--accent-soft);color:var(--accent);vertical-align:2px;margin-left:4px;font-family:var(--f-ui)}
+.settings{display:grid;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 14px 14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:520px){.row2{grid-template-columns:1fr}}
+.sync{font-size:13px;color:var(--muted);margin-top:12px;display:flex;gap:8px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
+.dot.on{background:var(--good)} .dot.err{background:var(--danger)}
+.foot{padding-block:28px 32px;color:var(--muted);font-size:12.5px}
+
+/* ---------- words ---------- */
+.v-head{padding-block:24px 4px}
+.v-head h1,.rv-head h1{font-family:var(--f-read);font-size:30px;margin:0;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+@media (max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat.known b{color:var(--known)} .stat.learning b{color:var(--learning)} .stat.trouble b{color:var(--trouble)}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums;line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted)}
+.vtools{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.vtools input{flex:1;min-width:160px;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:0 12px;height:42px}
+.filters{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.filters button{height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--line);background:none;font-size:13px;font-weight:500}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.wlist{list-style:none;margin:12px 0 0;padding:0}
+.wlist li button{width:100%;display:flex;gap:12px;align-items:baseline;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 2px}
+.wlist .lv{width:10px;height:10px;border-radius:3px;flex:none;align-self:center}
+.lv{background:none;border:2px solid var(--line)} .lv.st-known{background:var(--known);border-color:var(--known)} .lv.st-learning{background:var(--learning);border-color:var(--learning)} .lv.st-trouble{background:var(--trouble);border-color:var(--trouble)} .lv.st-ignored{border-style:dashed}
+.wlist .wl{color:var(--muted);font-size:13px;font-family:var(--f-ui)}
+.wlist li.more{text-align:center;padding:14px 0}
+.off-hits{margin-top:12px}
+.quick{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.quick p{margin:0 0 10px}
+.quick .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.quick select{border:1px solid var(--line);border-radius:10px;background:var(--paper);height:38px;padding:0 10px}
+.wlist .ww{font-family:var(--f-read);font-weight:600;font-size:17px;min-width:0;overflow-wrap:anywhere}
+.wlist .wt{flex:1;min-width:0;color:var(--muted);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
+.empty{padding:40px 8px;text-align:center;color:var(--muted)}
+.empty b{display:block;color:var(--ink);font-family:var(--f-read);font-size:19px;margin-bottom:6px}
+
+/* ---------- review ---------- */
+.rv-head{padding-block:24px 4px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rv-count{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.rv-count b{color:var(--ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin-top:16px;min-height:260px;display:flex;flex-direction:column}
+.card .rv-word{font-family:var(--f-read);font-size:36px;font-weight:600;text-align:center;line-height:1.15;margin:8px 0 4px;overflow-wrap:anywhere}
+.card .rv-word.phrase{font-size:22px;font-weight:400;font-style:italic}
+.card .rv-ctx{font-family:var(--f-read);font-size:16px;line-height:1.6;color:var(--muted);text-align:center;margin-top:14px}
+.card .rv-ctx b{color:var(--ink);background:var(--hl3);border-radius:3px;padding:0 2px}
+.card .rv-ans{border-top:1px dashed var(--line);margin-top:18px;padding-top:16px;text-align:center}
+.card .rv-tr{font-size:24px;font-weight:600;color:var(--accent)}
+.card .rv-gr{font-size:14.5px;margin-top:8px;text-align:left}
+.card .speak{align-self:center;margin-top:4px}
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.grades button{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;font-weight:600;font-size:14px}
+.grades button small{font-weight:500;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.grades .g1{color:var(--danger)} .grades .g2{color:var(--warn)} .grades .g3{color:var(--good)} .grades .g4{color:var(--accent)}
+.reveal{width:100%;margin-top:14px;min-height:50px}
+</style>
+</head>
+<body>
+<div id="app">
+  <!-- LIBRERIA -->
+  <section id="v-lib" class="view" hidden>
+    <div class="wrap">
+      <header class="lib-head">
+        <h1 class="brand">Legg<i>o</i></h1>
+        <p class="tagline">Leggi libri veri nella lingua che studi. Tocca una parola per capirla: <span style="color:var(--learning)">gialla</span> se la stai imparando, <span style="color:var(--trouble)">rossa</span> se ti dà problemi, <span style="color:var(--known)">verde</span> quando la sai.</p>
+        <div class="actions">
+          <label class="btn primary" for="f-book">Importa EPUB o TXT</label>
+          <input type="file" id="f-book" accept="application/epub+zip,text/plain,application/octet-stream" multiple hidden>
+          <button class="btn" id="b-paste">Incolla un testo</button>
+        </div>
+      </header>
+      <h2 class="sec">I tuoi libri</h2>
+      <ul class="books" id="books"></ul>
+
+      <h2 class="sec">Impostazioni</h2>
+      <div class="settings">
+        <div class="row2">
+          <label class="field"><span class="label">Lingua che studi</span><select id="s-target"></select></label>
+          <label class="field"><span class="label">Traduzioni e spiegazioni in</span><select id="s-native"></select></label>
+        </div>
+        <div class="row2">
+          <div class="field"><span class="label">Voce</span><button class="btn" id="b-voices" style="justify-content:space-between"><span id="s-voice-name">Automatica</span><span aria-hidden="true">›</span></button></div>
+          <label class="field"><span class="label">Velocità voce · <span id="s-rate-v"></span></span><input type="range" id="s-rate" min="0.6" max="1.3" step="0.05"></label>
+        </div>
+        <div class="row2">
+          <label class="field"><span class="label">Tema</span><select id="s-theme"><option value="dark">Scuro</option><option value="light">Chiaro</option><option value="system">Come il telefono</option></select></label>
+          <div class="field"><span class="label">Prova</span><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn small" id="b-voice-test">Ascolta la voce</button></div></div>
+        </div>
+      </div>
+
+      <h2 class="sec">Backup delle parole</h2>
+      <div class="settings">
+        <p style="margin:10px 0 0">Le parole e i ripassi sono salvati su questo telefono. Fai un backup ogni tanto, o per portarli su un altro dispositivo.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+          <button class="btn small" id="b-backup">Esporta backup</button>
+          <label class="btn small" for="f-restore">Ripristina da backup</label>
+          <input type="file" id="f-restore" accept="application/json,text/plain,application/octet-stream" hidden>
+        </div>
+      </div>
+      <p class="foot">Leggo 1.1 · I libri, gli audiolibri e il dizionario restano su questo telefono. Gli EPUB protetti da DRM non si possono aprire. Dizionario offline: Apertium (GPL) e FrequencyWords (MIT).</p>
+    </div>
+  </section>
+
+  <!-- LEGGI -->
+  <section id="v-read" class="view">
+    <div class="rd-bar">
+      <div class="wrap rd-bar-in">
+        <button class="icon-btn" id="b-toc" aria-label="Indice dei capitoli"></button>
+        <div class="rd-meta"><div id="rd-title">Le avventure di Pinocchio</div><div id="rd-ch">Capitolo I</div></div>
+        <button class="icon-btn" id="b-font" aria-label="Dimensione del testo"></button>
+        <button class="icon-btn" id="b-audio" aria-label="Audiolibro"></button>
+        <button id="b-tts" aria-pressed="false"></button>
+      </div>
+      <div class="prog"><i id="rd-prog"></i></div>
+    </div>
+    <article class="wrap">
+      <div class="hint" id="hint" hidden><p>Tocca una parola per traduzione, grammatica e pronuncia, anche senza internet. Bianca = non la sai ancora, <b style="color:var(--learning)">gialla</b> = la stai studiando, <b style="color:var(--trouble)">rossa</b> = ti dà problemi, <b style="color:var(--known)">verde</b> = la sai.</p><button class="btn ghost small" id="b-hint">Ok</button></div>
+      <div class="page" id="page"></div>
+      <div class="ch-done"><button class="btn ghost small" id="b-allknown">Segna le parole bianche del capitolo come conosciute</button></div>
+      <nav class="ch-nav"><button class="btn" id="b-prev">‹ Precedente</button><button class="btn" id="b-next">Successivo ›</button></nav>
+    </article>
+  </section>
+
+  <!-- DIZIONARIO -->
+  <section id="v-words" class="view" hidden>
+    <div class="wrap">
+      <header class="v-head"><h1>Dizionario</h1></header>
+      <div class="stats">
+        <div class="stat known"><b id="st-known">0</b><span>conosciute</span></div>
+        <div class="stat learning"><b id="st-learn">0</b><span>in studio</span></div>
+        <div class="stat trouble"><b id="st-trouble">0</b><span>difficili</span></div>
+        <div class="stat"><b id="st-due">0</b><span>da ripassare</span></div>
+      </div>
+      <div class="vtools">
+        <input type="search" id="w-q" placeholder="Cerca una parola italiana o una traduzione" aria-label="Cerca">
+      </div>
+      <div class="filters" id="w-filters">
+        <button data-f="all" aria-pressed="true">Tutte</button>
+        <button data-f="learning" aria-pressed="false">In studio</button>
+        <button data-f="trouble" aria-pressed="false">Difficili</button>
+        <button data-f="known" aria-pressed="false">Conosciute</button>
+        <button data-f="phrase" aria-pressed="false">Frasi</button>
+        <button data-f="ignored" aria-pressed="false">Ignorate</button>
+      </div>
+      <div class="off-hits" id="off-hits"></div>
+      <ul class="wlist" id="wlist"></ul>
+      <div class="quick" id="quick">
+        <p><b>Parti dal tuo livello.</b> Segna come conosciute (verdi) le parole italiane più comuni che sai già, così nel testo restano bianche solo quelle nuove.</p>
+        <div class="row">
+          <select id="q-n" aria-label="Quante parole"><option value="250">Le 250 più comuni</option><option value="500">Le 500 più comuni</option><option value="1000" selected>Le 1.000 più comuni</option><option value="2000">Le 2.000 più comuni</option><option value="3000">Le 3.000 più comuni</option><option value="5000">Le 5.000 più comuni</option></select>
+          <button class="btn small" id="b-quick">Segna come conosciute</button>
+          <button class="btn ghost small" id="b-quick-undo" hidden>Annulla l'avvio rapido</button>
+        </div>
+      </div>
+      <div class="vtools" style="margin:18px 0 30px"><button class="btn small" id="b-export">Esporta per Anki</button></div>
+    </div>
+  </section>
+
+  <!-- RIPASSO -->
+  <section id="v-review" class="view" hidden>
+    <div class="wrap">
+      <header class="rv-head"><h1>Ripasso</h1><div class="rv-count" id="rv-count"></div></header>
+      <div id="rv-area"></div>
+    </div>
+  </section>
+
+  <div id="abar" hidden>
+    <div class="wrap">
+      <button class="icon-btn" id="a-back" aria-label="Indietro 15 secondi"></button>
+      <button class="icon-btn" id="a-play" aria-label="Riproduci"></button>
+      <button class="icon-btn" id="a-fwd" aria-label="Avanti 15 secondi"></button>
+      <div class="a-name"><b id="a-name"></b><span class="a-time" id="a-time">0:00</span><input type="range" id="a-seek" min="0" max="1000" value="0" aria-label="Posizione"></div>
+      <select id="a-rate" aria-label="Velocità"><option value="0.75">0,75×</option><option value="0.9">0,9×</option><option value="1" selected>1×</option><option value="1.15">1,15×</option><option value="1.3">1,3×</option></select>
+    </div>
+    <audio id="aud" preload="metadata"></audio>
+  </div>
+
+  <nav id="nav" aria-label="Sezioni">
+    <div class="wrap">
+      <button data-v="lib"><span class="ic" data-i="lib"></span>Libreria</button>
+      <button data-v="read" aria-current="page"><span class="ic" data-i="read"></span>Leggi</button>
+      <button data-v="words"><span class="ic" data-i="words"></span>Dizionario</button>
+      <button data-v="review"><span class="ic" data-i="review"></span>Ripasso<span class="badge" id="due-badge" hidden>0</span></button>
+    </div>
+  </nav>
+</div>
+
+<button class="btn primary" id="selchip" hidden>Traduci la selezione</button>
+<div id="scrim" hidden></div>
+<div id="sheet" role="dialog" aria-modal="true" hidden><div class="grab"></div><div id="sheet-body"></div></div>
+<div id="toast" role="status" hidden></div>
+
+<script src="jszip.min.js"></script>
+<script>
+(() => {
+"use strict";
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } };
+const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const Cap = window.Capacitor || null;
+const isNative = !!(Cap && typeof Cap.isNativePlatform === "function" && Cap.isNativePlatform());
+const Plug = name => (Cap && Cap.Plugins && Cap.Plugins[name]) || null;
+
+/* ---------------- icons ---------------- */
+const svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const I = {
+  lib: svg('<path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16.2 4.6l3.8-1 3.1 15.5-3.8 1z" transform="translate(-2 1)"/>'),
+  read: svg('<path d="M3 5.5c3-1.3 6-1.3 9 .8 3-2.1 6-2.1 9-.8V19c-3-1.3-6-1.3-9 .8-3-2.1-6-2.1-9-.8z"/><path d="M12 6.3v13.5"/>'),
+  words: svg('<path d="M5 4h11l3 3v13H5z"/><path d="M8.5 10h7M8.5 13.5h7M8.5 17h4"/>'),
+  review: svg('<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/><path d="M7 13l2.5 2.5L14 11"/>'),
+  toc: svg('<path d="M4 6h16M4 12h16M4 18h10"/>'),
+  font: svg('<path d="M3 19l5-13 5 13M4.8 15h6.4"/><path d="M14.5 19l3.2-8.5 3.3 8.5M15.6 16.3h4.3"/>'),
+  head: svg('<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="6.5" rx="1.5"/><rect x="16.5" y="14" width="4.5" height="6.5" rx="1.5"/>'),
+  play: svg('<path d="M7 4.5v15l12-7.5z" fill="currentColor"/>'),
+  pause: svg('<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/>'),
+  stop: svg('<rect x="6" y="6" width="12" height="12" rx="1.5" fill="currentColor"/>'),
+  speak: svg('<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>'),
+  close: svg('<path d="M6 6l12 12M18 6L6 18"/>'),
+  back15: svg('<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif" font-weight="700">15</text>'),
+  fwd15: svg('<path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4.5h-4.5"/><text x="12" y="15.5" font-size="7" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif" font-weight="700">15</text>'),
+  slow: svg('<text x="12" y="15.5" font-size="9" text-anchor="middle" fill="currentColor" stroke="none" font-family="sans-serif" font-weight="700">½×</text><path d="M3.5 12a8.5 8.5 0 0 1 17 0" opacity=".45"/>'),
+  trash: svg('<path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13"/>'),
+};
+$$(".ic").forEach(el => el.innerHTML = I[el.dataset.i]);
+$("#b-toc").innerHTML = I.toc; $("#b-font").innerHTML = I.font; $("#b-audio").innerHTML = I.head;
+$("#a-back").innerHTML = I.back15; $("#a-fwd").innerHTML = I.fwd15; $("#a-play").innerHTML = I.play;
+
+/* ---------------- languages & settings ---------------- */
+const LANGS = {
+  it: { name: "Italiano", en: "Italian", tts: "it" },
+  es: { name: "Español", en: "Spanish", tts: "es" },
+  en: { name: "English", en: "English", tts: "en" },
+  fr: { name: "Français", en: "French", tts: "fr" },
+  de: { name: "Deutsch", en: "German", tts: "de" },
+  pt: { name: "Português", en: "Portuguese", tts: "pt" },
+};
+const settings = Object.assign({ target: "it", native: "es", rate: 1, voice: "", font: 19, hint: true, theme: "dark" }, lsGet("leggo.settings", {}));
+delete settings.newPerDay;
+const saveSettings = () => lsSet("leggo.settings", settings);
+const mono = () => settings.native === settings.target;
+function applyTheme() {
+  const r = document.documentElement;
+  if (settings.theme === "light" || settings.theme === "dark") r.setAttribute("data-theme", settings.theme); else r.removeAttribute("data-theme");
+}
+applyTheme();
+
+/* ---------------- personal dictionary (IndexedDB "words", in memory as `words`) ----------------
+   state: "learning" (yellow, in review) | "trouble" (red, in review) | "known" (green) | "ignored" (stays white)
+   A word that is not in `words` is unknown and stays white. */
+let words = {};
+const STATE = {
+  learning: { name: "In studio", short: "gialla" },
+  trouble: { name: "Difficile", short: "rossa" },
+  known: { name: "Conosciuta", short: "verde" },
+  ignored: { name: "Ignorata", short: "bianca" },
+};
+const norm = s => s.normalize("NFC").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
+const clean = w => JSON.parse(JSON.stringify(w, (k, v) => k.startsWith("_") ? undefined : v));
+const newSrs = () => ({ due: Date.now(), iv: 0, ease: 2.5, reps: 0, lapses: 0, failStreak: 0, passStreak: 0, seen: false });
+function newEntry(kind, text, key, ctx, book) {
+  return { key, text: text.replace(/\s+/g, " ").trim(), kind, state: null, tr: "", other: "", lemma: "", pos: "", ipa: "", grammar: "", ex: "", exTr: "", note: "", ctx: ctx || "", book: book || "", lang: settings.target, src: "", added: Date.now(), updated: Date.now(), srs: null };
+}
+function migrateWord(w) {
+  if (!w || !w.key) return null;
+  if (w.demo) return null;                       // example words from version 1.0
+  if (!w.state) w.state = w.status === 5 ? "known" : "learning";
+  delete w.status;
+  if ((w.state === "learning" || w.state === "trouble") && !w.srs) w.srs = newSrs();
+  if (w.srs) { w.srs.failStreak = w.srs.failStreak || 0; w.srs.passStreak = w.srs.passStreak || 0; if (!w.srs.seen && !w.srs.due) w.srs.due = Date.now(); }
+  return w;
+}
+const dirty = new Set(); let saveT = null, wordsInIdb = true;
+function persistWord(k) { dirty.add(k); clearTimeout(saveT); saveT = setTimeout(flushWords, 250); }
+async function flushWords() {
+  if (!dirty.size) return;
+  const keys = [...dirty]; dirty.clear();
+  if (wordsInIdb) {
+    try {
+      await idb.run("words", "readwrite", st => { for (const k of keys) { const w = words[k]; if (w) st.put(clean(w)); else st.delete(k); } });
+      return;
+    } catch (e) { wordsInIdb = false; }
+  }
+  lsSet("leggo.words", Object.fromEntries(Object.entries(words).map(([k, w]) => [k, clean(w)])));
+}
+function touch(w) { w.updated = Date.now(); persistWord(w.key); }
+function removeWord(k) { delete words[k]; persistWord(k); }
+async function loadWords() {
+  let list = null;
+  try { list = await idb.all("words"); } catch { wordsInIdb = false; }
+  const fromLs = lsGet("leggo.words", null);
+  if (wordsInIdb && (!list || !list.length) && fromLs && Object.keys(fromLs).length) {
+    // first start after the update: move words from localStorage to IndexedDB
+    list = Object.values(fromLs);
+    for (const w of list) if (migrateWord(w)) { words[w.key] = w; persistWord(w.key); }
+    await flushWords();
+    if (wordsInIdb) { lsSet("leggo.words.v1-backup", fromLs); try { localStorage.removeItem("leggo.words"); } catch {} }
+    return;
+  }
+  if (!wordsInIdb) list = fromLs ? Object.values(fromLs) : [];
+  for (const w of list || []) if (migrateWord(w)) words[w.key] = w;
+  if (wordsInIdb && fromLs && Object.keys(fromLs).length) {
+    // words written to localStorage while IndexedDB was failing: merge the newer ones, then clear the copy
+    for (const w0 of Object.values(fromLs)) { const w = migrateWord(w0); if (w && (!words[w.key] || (w.updated || 0) > (words[w.key].updated || 0))) { words[w.key] = w; persistWord(w.key); } }
+    await flushWords();
+    if (wordsInIdb) { lsSet("leggo.words.v1-backup", fromLs); try { localStorage.removeItem("leggo.words"); } catch {} }
+  }
+}
+
+/* ---------------- storage hooks (all data stays on the phone) ---------------- */
+function queueSync() {}
+function queueDelete() {}
+
+/* ---------------- books, audio and words (IndexedDB) ---------------- */
+const idb = {
+  db: null,
+  open() {
+    if (this.db) return Promise.resolve(this.db);
+    return new Promise((res, rej) => {
+      try {
+        const r = indexedDB.open("leggo", 2);
+        r.onupgradeneeded = () => {
+          const d = r.result;
+          if (!d.objectStoreNames.contains("books")) d.createObjectStore("books", { keyPath: "id" });
+          if (!d.objectStoreNames.contains("audio")) d.createObjectStore("audio", { keyPath: "bookId" });
+          if (!d.objectStoreNames.contains("words")) d.createObjectStore("words", { keyPath: "key" });
+        };
+        r.onsuccess = () => { this.db = r.result; res(r.result); };
+        r.onerror = () => rej(r.error);
+        r.onblocked = () => rej(new Error("blocked"));
+      } catch (e) { rej(e); }
+    });
+  },
+  async run(store, mode, fn) {
+    const d = await this.open();
+    return new Promise((res, rej) => { const t = d.transaction(store, mode); const r = fn(t.objectStore(store)); t.oncomplete = () => res(r && r.result); t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); });
+  },
+  all(s) { return this.run(s, "readonly", o => o.getAll()); },
+  get(s, k) { return this.run(s, "readonly", o => o.get(k)); },
+  put(s, v) { return this.run(s, "readwrite", o => o.put(v)); },
+  del(s, k) { return this.run(s, "readwrite", o => o.delete(k)); },
+};
+
+const SAMPLE = { id: "sample-pinocchio", sample: true, title: "Le avventure di Pinocchio", author: "Carlo Collodi, 1883", lang: "it", chapters: [{ title: "Capitolo I", paras: [
+  { h: true, t: "Come andò che maestro Ciliegia, falegname, trovò un pezzo di legno che piangeva e rideva come un bambino." },
+  { t: "C'era una volta…" },
+  { t: "— Un re! — diranno subito i miei piccoli lettori." },
+  { t: "— No, ragazzi, avete sbagliato. C'era una volta un pezzo di legno." },
+  { t: "Non era un legno di lusso, ma un semplice pezzo da catasta, di quelli che d'inverno si mettono nelle stufe e nei caminetti per accendere il fuoco e per riscaldare le stanze." },
+  { t: "Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr'Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura." },
+  { t: "Appena maestro Ciliegia ebbe visto quel pezzo di legno, si rallegrò tutto; e dandosi una fregatina di mani per la contentezza, borbottò a mezza voce:" },
+  { t: "— Questo legno è capitato a tempo: voglio servirmene per fare una gamba di tavolino." },
+  { t: "Detto fatto, prese subito l'ascia arrotata per cominciare a levargli la scorza e a digrossarlo; ma quando fu lì per lasciare andare la prima asciata, rimase col braccio sospeso in aria, perché sentì una vocina sottile sottile, che disse raccomandandosi:" },
+  { t: "— Non mi picchiar tanto forte!" },
+  { t: "Figuratevi come rimase quel buon vecchio di maestro Ciliegia!" },
+  { t: "Girò gli occhi smarriti intorno alla stanza per vedere di dove mai poteva essere uscita quella vocina, e non vide nessuno! Guardò sotto il banco, e nessuno; guardò dentro un armadio che stava sempre chiuso, e nessuno; guardò nel corbello dei trucioli e della segatura, e nessuno; aprì l'uscio di bottega per dare un'occhiata anche sulla strada, e nessuno! O dunque?…" },
+  { t: "— Ho capito; — disse allora ridendo e grattandosi la parrucca, — si vede che quella vocina me la son figurata io. Rimettiamoci a lavorare." },
+  { t: "E ripresa l'ascia in mano, tirò giù un solenne colpo sul pezzo di legno." },
+  { t: "— Ohi! tu m'hai fatto male! — gridò rammaricandosi la solita vocina." },
+]}]};
+
+let books = [SAMPLE];
+let idbOk = true;
+const posMap = lsGet("leggo.pos", {});
+const savePos = () => lsSet("leggo.pos", posMap);
+const cur = { book: SAMPLE, ch: 0 };
+
+/* ---------------- tokenizing & rendering the page ---------------- */
+const WORD_RE = /[\p{L}\p{M}]+(?:['’](?=\p{L}))?/gu;
+const clsFor = k => { const w = words[k]; return w && w.kind !== "phrase" && w.state && w.state !== "ignored" ? "w st-" + w.state : "w"; };
+function tokenize(t) {
+  let out = "", last = 0;
+  for (const m of t.matchAll(WORD_RE)) {
+    out += esc(t.slice(last, m.index));
+    const k = norm(m[0]);
+    out += `<span class="${clsFor(k)}" data-k="${esc(k)}" data-o="${m.index}">${esc(m[0])}</span>`;
+    last = m.index + m[0].length;
+  }
+  return out + esc(t.slice(last));
+}
+function recolor(k) {
+  const sel = k == null ? "#page .w" : `#page .w[data-k="${CSS.escape(k)}"]`;
+  $$(sel).forEach(s => { const keep = s.classList.contains("tap") ? " tap" : ""; s.className = clsFor(s.dataset.k) + keep; });
+}
+function renderChapter(restore) {
+  stopRead();
+  const b = cur.book, c = b.chapters[cur.ch];
+  $("#rd-title").textContent = b.title;
+  $("#rd-ch").textContent = (c.title || "Capitolo " + (cur.ch + 1)) + " · " + (cur.ch + 1) + "/" + b.chapters.length;
+  $("#page").innerHTML = c.paras.map((p, i) => p.h ? `<h2 data-pi="${i}">${tokenize(p.t)}</h2>` : `<p data-pi="${i}">${tokenize(p.t)}</p>`).join("");
+  $("#b-prev").disabled = cur.ch === 0; $("#b-next").disabled = cur.ch >= b.chapters.length - 1;
+  const v = $("#v-read");
+  requestAnimationFrame(() => {
+    const p = posMap[b.id];
+    v.scrollTop = restore && p && p.ch === cur.ch ? (p.r || 0) * Math.max(0, v.scrollHeight - v.clientHeight) : 0;
+    updateProgress();
+  });
+  posMap[b.id] = Object.assign(posMap[b.id] || {}, { ch: cur.ch }); lsSet("leggo.last", b.id); savePos();
+  refreshAudioBar();
+}
+function updateProgress() {
+  const v = $("#v-read"), b = cur.book;
+  const r = v.scrollHeight - v.clientHeight > 4 ? v.scrollTop / (v.scrollHeight - v.clientHeight) : 1;
+  const pct = (cur.ch + Math.min(1, Math.max(0, r))) / b.chapters.length;
+  $("#rd-prog").style.width = (pct * 100).toFixed(1) + "%";
+  posMap[b.id] = { ch: cur.ch, r, pct };
+}
+let posT; $("#v-read").addEventListener("scroll", () => { updateProgress(); clearTimeout(posT); posT = setTimeout(savePos, 400); }, { passive: true });
+function openBook(id, ch) {
+  const b = books.find(x => x.id === id) || SAMPLE;
+  cur.book = b;
+  const p = posMap[b.id];
+  cur.ch = ch != null ? ch : (p && p.ch < b.chapters.length ? p.ch : 0);
+  renderChapter(ch == null);
+  show("read");
+}
+$("#b-prev").onclick = () => { if (cur.ch > 0) { cur.ch--; renderChapter(false); } };
+$("#b-next").onclick = () => { if (cur.ch < cur.book.chapters.length - 1) { cur.ch++; renderChapter(false); } };
+$("#page").style.setProperty("--read-size", settings.font + "px");
+document.documentElement.style.setProperty("--read-size", settings.font + "px");
+
+/* sentence helpers */
+function sentenceAt(text, o) {
+  const re = /[.!?…]+["»”’)]*\s+/g; let m, start = 0, end = text.length;
+  while ((m = re.exec(text))) { const b = m.index + m[0].length; if (b <= o) start = b; else { end = b; break; } }
+  return text.slice(start, end).trim();
+}
+function splitSentences(text) {
+  const out = []; const re = /[^.!?…;:]+(?:[.!?…;:]+["»”’)]*\s*|$)/g; let m;
+  while ((m = re.exec(text))) { if (!m[0]) { re.lastIndex++; continue; } if (m[0].trim()) out.push({ t: m[0], o: m.index }); if (re.lastIndex >= text.length) break; }
+  // merge very short pieces
+  const merged = [];
+  for (const c of out) { const l = merged[merged.length - 1]; if (l && l.t.length < 40) l.t += c.t; else merged.push({ ...c }); }
+  return merged.length ? merged : [{ t: text, o: 0 }];
+}
+
+/* tap a word */
+let tapped = null;
+$("#page").addEventListener("click", e => {
+  const sel = getSelection();
+  if (sel && !sel.isCollapsed && /\s/.test(sel.toString().trim())) return;
+  const sp = e.target.closest(".w"); if (!sp) return;
+  const p = sp.closest("[data-pi]"); const para = cur.book.chapters[cur.ch].paras[+p.dataset.pi].t;
+  if (tapped) tapped.classList.remove("tap");
+  tapped = sp; sp.classList.add("tap");
+  lookup({ kind: "word", text: sp.textContent, key: sp.dataset.k, ctx: sentenceAt(para, +sp.dataset.o) });
+});
+/* select a phrase */
+document.addEventListener("selectionchange", () => {
+  const s = getSelection(); const t = s ? s.toString().trim() : "";
+  const inPage = s && s.rangeCount && $("#page").contains(s.anchorNode) && !$("#v-read").hidden;
+  $("#selchip").hidden = !(inPage && t.length > 2 && /\s/.test(t) && t.length < 500);
+});
+$("#selchip").addEventListener("mousedown", e => e.preventDefault());
+$("#selchip").onclick = () => {
+  const s = getSelection(); const text = s.toString().replace(/\s+/g, " ").trim(); if (!text) return;
+  const node = s.anchorNode && (s.anchorNode.nodeType === 1 ? s.anchorNode : s.anchorNode.parentElement);
+  const p = node && node.closest("[data-pi]");
+  let ctx = text;
+  if (p) { const para = cur.book.chapters[cur.ch].paras[+p.dataset.pi].t; const i = para.indexOf(text.split(" ")[0]); ctx = para.length < 360 ? para : sentenceAt(para, Math.max(0, i)); if (!ctx.includes(text.split(" ")[0])) ctx = para.slice(0, 360); }
+  s.removeAllRanges(); $("#selchip").hidden = true;
+  lookup({ kind: "phrase", text, key: norm(text), ctx });
+};
+
+const L = () => LANGS[settings.target], N = () => LANGS[settings.native];
+
+/* ---------------- offline dictionary (www/dict, built from Apertium + FrequencyWords) ---------------- */
+const DICT = { meta: null, metaP: null, shards: {}, loading: {} };
+const dictAvailable = () => settings.target === "it";
+function dictMeta() {
+  if (DICT.meta) return Promise.resolve(DICT.meta);
+  if (!DICT.metaP) DICT.metaP = fetch("dict/it-meta.json").then(r => r.ok ? r.json() : Promise.reject(new Error("meta"))).then(m => (DICT.meta = m)).catch(e => { DICT.metaP = null; throw e; });
+  return DICT.metaP;
+}
+const shardOf = f => { const c = f.normalize("NFD")[0] || "_"; return c >= "a" && c <= "z" ? c : "_"; };
+function dictShard(k) {
+  if (DICT.shards[k]) return Promise.resolve(DICT.shards[k]);
+  if (!DICT.loading[k]) DICT.loading[k] = fetch(`dict/it-${k}.txt`).then(r => r.ok ? r.text() : "").catch(() => "").then(t => {
+    const m = new Map();
+    for (const line of t.split("\n")) { if (!line) continue; const a = line.indexOf("\t"); m.set(line.slice(0, a), line.slice(a + 1)); }
+    DICT.shards[k] = m; return m;
+  });
+  return DICT.loading[k];
+}
+async function rawLookup(f) { if (!f) return null; const m = await dictShard(shardOf(f)); return m.get(f) || null; }
+// Clitic pronouns that Italian attaches to infinitives, gerunds and imperatives (prenderlo, dandosi, dimmelo)
+const CLITICS = [];
+["glie", "me", "te", "ce", "ve", "se"].forEach(a => ["lo", "la", "li", "le", "ne"].forEach(b => CLITICS.push([a + b, [a, b]])));
+["gli", "lo", "la", "li", "le", "ne", "mi", "ti", "ci", "vi", "si"].forEach(c => CLITICS.push([c, [c]]));
+CLITICS.sort((a, b) => b[0].length - a[0].length);
+const CLITIC_ES = { mi: "me", me: "me", ti: "te", te: "te", ci: "nos / ahí", ce: "nos", vi: "os", ve: "os", si: "se", se: "se", lo: "lo", la: "la", li: "los", le: "las / le", ne: "de ello", gli: "le / les", glie: "se" };
+const CLITIC_EN = { mi: "me", me: "me", ti: "you", te: "you", ci: "us / there", ce: "us", vi: "you (pl.)", ve: "you (pl.)", si: "oneself", se: "oneself", lo: "it / him", la: "it / her", li: "them", le: "them / to her", ne: "of it", gli: "to him / them", glie: "to him" };
+const VERB_POS = new Set(["vblex", "vbser", "vbhaver", "vbmod"]);
+function decode(meta, raw, clitics) {
+  const [rank, an] = raw.split("\t");
+  const analyses = an.split(";").map(a => ({ clitics, parts: a.split("+").map(p => {
+    const [li, ti] = p.split(":"); const L = meta.lemmas[parseInt(li, 16)] || ["?", ""];
+    return { lemma: L[0], pos: L[1], es: L[2] ? L[2].split("|") : [], en: L[3] ? L[3].split("|") : [], lrank: L[4] || 0, tags: (meta.tags[parseInt(ti, 16)] || "").split(".") };
+  }) }));
+  return { rank: +rank || 0, analyses };
+}
+const offCache = new Map();
+async function offline(word) {
+  if (!dictAvailable()) return null;
+  const f = norm(word);
+  if (offCache.has(f)) return offCache.get(f);
+  let meta; try { meta = await dictMeta(); } catch { return null; }
+  let res = null;
+  const tries = [f];
+  if (/[èé]$/.test(f)) tries.push(f.slice(0, -1) + (f.endsWith("è") ? "é" : "è"));
+  if (f.endsWith("'")) tries.push(f.slice(0, -1), f.slice(0, -1) + "o", f.slice(0, -1) + "a", f.slice(0, -1) + "e");
+  for (const x of tries) { const r = await rawLookup(x); if (r) { res = decode(meta, r, []); break; } }
+  if (!res) {
+    for (const [suf, parts] of CLITICS) {
+      if (f.length < suf.length + 3 || !f.endsWith(suf)) continue;
+      const base = f.slice(0, -suf.length), cands = [base];
+      if (/r$/.test(base)) cands.push(base + "e");               // prender+lo → prendere
+      if (base.length <= 3 && base.endsWith(suf[0])) { const b = base.slice(0, -1); cands.push(b + "'", b, b + "i"); } // dammi → da'
+      for (const c of cands) {
+        const r = await rawLookup(c); if (!r) continue;
+        const d = decode(meta, r, parts);
+        d.analyses = d.analyses.filter(a => VERB_POS.has(a.parts[0].tags[0]) && a.parts[0].tags.some(t => t === "inf" || t === "ger" || t === "imp" || t === "pprs"));
+        if (d.analyses.length) { res = d; res.base = c; break; }
+      }
+      if (res) break;
+    }
+  }
+  if (res) {
+    const score = a => { const p = a.parts[0]; return (p.es.length || p.en.length ? 0 : 1e7) + (p.lrank || 900000); };
+    res.analyses.sort((a, b) => score(a) - score(b));
+  }
+  offCache.set(f, res);
+  return res;
+}
+/* grammar labels in the explanation language */
+const LBL = {
+  es: {
+    pos: { n: "sustantivo", adj: "adjetivo", adv: "adverbio", vblex: "verbo", vbser: "verbo «essere» (ser/estar, auxiliar)", vbhaver: "verbo «avere» (haber/tener, auxiliar)", vbmod: "verbo modal", pr: "preposición", prn: "pronombre", det: "determinante", cnjcoo: "conjunción", cnjsub: "conjunción subordinante", cnjadv: "conjunción", num: "número", ij: "interjección", preadv: "adverbio", predet: "predeterminante", rel: "relativo", abbr: "abreviatura", acr: "sigla", pref: "prefijo" },
+    det: { def: "artículo determinado", ind: "artículo indeterminado / indefinido", dem: "demostrativo", pos: "posesivo", itg: "interrogativo", qnt: "cuantificador", ord: "ordinal" },
+    prn: { tn: "tónico", pro: "átono", ref: "reflexivo", pos: "posesivo", rel: "relativo", itg: "interrogativo", dem: "demostrativo", ind: "indefinido" },
+    vf: { inf: "infinitivo", ger: "gerundio", pp: "participio pasado", pprs: "participio presente", pri: "presente de indicativo", pii: "imperfetto = pretérito imperfecto", ifi: "passato remoto = pretérito indefinido", fti: "futuro", cni: "condicional", prs: "congiuntivo presente = presente de subjuntivo", pis: "congiuntivo imperfetto = imperfecto de subjuntivo", fts: "futuro de subjuntivo", imp: "imperativo" },
+    g: { m: "masculino", f: "femenino", mf: "masculino y femenino" }, nb: { sg: "singular", pl: "plural", sp: "singular y plural" },
+    pers: (p, n) => `${p}.ª persona del ${n === "pl" ? "plural" : "singular"}`, sup: "superlativo absoluto",
+    contr: "preposición articulada", clit: "con pronombre átono", none: "No está en el diccionario offline.", src: "Diccionario offline",
+  },
+  it: {
+    pos: { n: "nome", adj: "aggettivo", adv: "avverbio", vblex: "verbo", vbser: "verbo «essere» (anche ausiliare)", vbhaver: "verbo «avere» (anche ausiliare)", vbmod: "verbo modale", pr: "preposizione", prn: "pronome", det: "determinante", cnjcoo: "congiunzione", cnjsub: "congiunzione subordinante", cnjadv: "congiunzione", num: "numerale", ij: "interiezione", preadv: "avverbio", predet: "predeterminante", rel: "relativo", abbr: "abbreviazione", acr: "sigla", pref: "prefisso" },
+    det: { def: "articolo determinativo", ind: "articolo indeterminativo / indefinito", dem: "dimostrativo", pos: "possessivo", itg: "interrogativo", qnt: "quantificatore", ord: "ordinale" },
+    prn: { tn: "tonico", pro: "atono", ref: "riflessivo", pos: "possessivo", rel: "relativo", itg: "interrogativo", dem: "dimostrativo", ind: "indefinito" },
+    vf: { inf: "infinito", ger: "gerundio", pp: "participio passato", pprs: "participio presente", pri: "presente indicativo", pii: "imperfetto", ifi: "passato remoto", fti: "futuro semplice", cni: "condizionale presente", prs: "congiuntivo presente", pis: "congiuntivo imperfetto", fts: "futuro", imp: "imperativo" },
+    g: { m: "maschile", f: "femminile", mf: "maschile e femminile" }, nb: { sg: "singolare", pl: "plurale", sp: "singolare e plurale" },
+    pers: (p, n) => `${p}ª persona ${n === "pl" ? "plurale" : "singolare"}`, sup: "superlativo assoluto",
+    contr: "preposizione articolata", clit: "con pronome atono", none: "Non è nel dizionario offline.", src: "Dizionario offline",
+  },
+  en: {
+    pos: { n: "noun", adj: "adjective", adv: "adverb", vblex: "verb", vbser: "verb «essere» (to be, auxiliary)", vbhaver: "verb «avere» (to have, auxiliary)", vbmod: "modal verb", pr: "preposition", prn: "pronoun", det: "determiner", cnjcoo: "conjunction", cnjsub: "subordinating conjunction", cnjadv: "conjunction", num: "number", ij: "interjection", preadv: "adverb", predet: "predeterminer", rel: "relative", abbr: "abbreviation", acr: "acronym", pref: "prefix" },
+    det: { def: "definite article", ind: "indefinite article / determiner", dem: "demonstrative", pos: "possessive", itg: "interrogative", qnt: "quantifier", ord: "ordinal" },
+    prn: { tn: "stressed", pro: "unstressed", ref: "reflexive", pos: "possessive", rel: "relative", itg: "interrogative", dem: "demonstrative", ind: "indefinite" },
+    vf: { inf: "infinitive", ger: "gerund", pp: "past participle", pprs: "present participle", pri: "present indicative", pii: "imperfect", ifi: "passato remoto (simple past)", fti: "future", cni: "conditional", prs: "present subjunctive", pis: "imperfect subjunctive", fts: "future subjunctive", imp: "imperative" },
+    g: { m: "masculine", f: "feminine", mf: "masculine and feminine" }, nb: { sg: "singular", pl: "plural", sp: "singular and plural" },
+    pers: (p, n) => `${p === "1" ? "1st" : p === "2" ? "2nd" : "3rd"} person ${n === "pl" ? "plural" : "singular"}`, sup: "absolute superlative",
+    contr: "articulated preposition", clit: "with attached pronoun", none: "Not in the offline dictionary.", src: "Offline dictionary",
+  },
+};
+const explLang = () => mono() || settings.native === "it" ? "it" : settings.native === "es" ? "es" : "en";
+function describePart(p, lg) {
+  const T = LBL[lg], t = p.tags, out = [];
+  out.push(T.pos[t[0]] || t[0]);
+  if (t[0] === "det" && T.det[t[1]]) out[0] = T.det[t[1]];
+  if (t[0] === "prn") { const sub = t.slice(1).map(x => T.prn[x]).filter(Boolean); if (sub.length) out[0] += " " + sub.join(", "); }
+  const vf = t.find(x => T.vf[x]); if (vf && VERB_POS.has(t[0])) out.push(T.vf[vf]);
+  const per = t.find(x => /^p[123]$/.test(x)), num = t.find(x => x === "sg" || x === "pl" || x === "sp");
+  if (per && VERB_POS.has(t[0])) out.push(T.pers(per[1], num));
+  else {
+    const g = t.find(x => T.g[x]); const gn = [g && T.g[g], num && T.nb[num]].filter(Boolean).join(" ");
+    if (gn && t[0] !== "pr" && t[0] !== "adv") out.push(gn);
+  }
+  if (t.includes("sup")) out.push(T.sup);
+  return out.join(" · ");
+}
+function glossOf(p, lg) {
+  if (lg === "it") return { list: [], tag: "" };
+  const prim = lg === "es" ? p.es : p.en, alt = lg === "es" ? p.en : p.es;
+  if (prim.length) return { list: prim, tag: "" };
+  if (alt.length) return { list: alt, tag: lg === "es" ? "EN" : "ES" };
+  return { list: [], tag: "" };
+}
+/* group analyses by lemma(s) and turn them into display rows */
+function offRows(res) {
+  if (!res) return [];
+  const lg = explLang(), groups = new Map();
+  for (const a of res.analyses) {
+    const key = a.parts.map(p => p.lemma + "/" + p.pos).join("+");
+    if (!groups.has(key)) groups.set(key, { a, descs: [] });
+    const g = groups.get(key);
+    const d = a.parts.length > 1 ? LBL[lg].contr : describePart(a.parts[0], lg);
+    if (!g.descs.includes(d)) g.descs.push(d);
+  }
+  return [...groups.values()].slice(0, 4).map(({ a, descs }) => {
+    const parts = a.parts, gl = parts.map(p => glossOf(p, lg));
+    const lemma = parts.map(p => p.lemma).join(" + ");
+    const tr = parts.length > 1 ? gl.map(g => g.list[0] || "…").join(" + ") : gl[0].list.slice(0, 1).join("");
+    const alt = parts.length > 1 ? "" : gl[0].list.slice(1, 4).join(", ");
+    let gr = descs.slice(0, 3).join(" / ");
+    if (a.clitics && a.clitics.length) {
+      const C = lg === "en" ? CLITIC_EN : CLITIC_ES;
+      gr += " · " + LBL[lg].clit + ": " + a.clitics.map(c => `«${c}»${lg !== "it" ? " (" + C[c] + ")" : ""}`).join(" + ");
+    }
+    return { lemma, tr, alt, gr, tag: gl[0].tag, pos: (LBL[lg].pos[parts[0].tags[0]] || "") };
+  });
+}
+/* what we store on a word when it is saved without the AI */
+function applyOffline(w) {
+  const rows = offRows(w._off); if (!rows.length) return;
+  const r = rows[0];
+  if (!w.tr && r.tr) { w.tr = r.tr + (r.tag ? ` (${r.tag})` : ""); w.src = w.src || "offline"; }
+  if (!w.other && r.alt) w.other = r.alt;
+  if (!w.lemma) w.lemma = r.lemma;
+  if (!w.pos) w.pos = r.pos;
+  if (!w.grammar) w.grammar = r.gr;
+}
+async function glossPhrase(text) {
+  const toks = text.match(/[\p{L}\p{M}]+(?:['’](?=\p{L}))?/gu) || [];
+  const out = [];
+  for (const t of toks.slice(0, 40)) { const rows = offRows(await offline(t)); out.push({ t, g: rows[0] ? (rows[0].tr || rows[0].lemma) : "—" }); }
+  return out;
+}
+
+/* ---------------- sheet ---------------- */
+let sheetWord = null, sheetClose = null;
+function openSheet(html, onClose) {
+  $("#sheet-body").innerHTML = html; $("#sheet").hidden = false; $("#scrim").hidden = false; $("#sheet-body").scrollTop = 0; sheetClose = onClose || null;
+}
+function closeSheet() {
+  $("#sheet").hidden = true; $("#scrim").hidden = true; sheetWord = null;
+  if (tapped) { tapped.classList.remove("tap"); tapped = null; }
+  const f = sheetClose; sheetClose = null; if (f) f();
+}
+$("#scrim").onclick = closeSheet;
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("#sheet").hidden) closeSheet(); });
+
+function lookup({ kind, text, key, ctx }) {
+  let w = words[key];
+  if (!w) w = newEntry(kind, text, key, ctx, cur.book.title);
+  else if (!w.ctx && ctx) { w.ctx = ctx; }
+  sheetWord = w; openSheet(""); renderWordSheet();
+  if (kind === "word" && w._off === undefined && dictAvailable()) {
+    w._off = "loading";
+    offline(text).then(res => { w._off = res; if (words[w.key] === w && !w.tr && res) { applyOffline(w); touch(w); } if (sheetWord === w) renderWordSheet(); });
+  }
+}
+function boldIn(ctx, text) {
+  if (!ctx) return "";
+  const i = ctx.toLowerCase().indexOf(text.toLowerCase());
+  if (i < 0) return esc(ctx);
+  return esc(ctx.slice(0, i)) + "<b>" + esc(ctx.slice(i, i + text.length)) + "</b>" + esc(ctx.slice(i + text.length));
+}
+const fmtDue = t => { const d = (t - Date.now()) / 864e5; return d <= 0 ? "oggi" : d < 1 ? "entro oggi" : d < 1.5 ? "domani" : d < 30 ? "tra " + Math.round(d) + " giorni" : "tra " + Math.round(d / 30) + " mesi"; };
+function stateLine(w) {
+  const saved = !!words[w.key], s = saved ? w.state : null;
+  if (!s) return `<span class="pill"><i></i>Nuova · bianca</span>`;
+  let extra = "";
+  if ((s === "learning" || s === "trouble") && w.srs) extra = " · ripasso " + fmtDue(w.srs.due);
+  if (s === "trouble" && w.srs && w.srs.lapses) extra += ` · sbagliata ${w.srs.lapses} ${w.srs.lapses === 1 ? "volta" : "volte"}`;
+  if (s === "known" && w.srs && w.srs.seen) extra = " · imparata con il ripasso";
+  return `<span class="pill st-${s}"><i></i>${STATE[s].name}${extra}</span>`;
+}
+function offBlock(w) {
+  if (w.kind !== "word" || !dictAvailable()) return "";
+  const lg = explLang();
+  let h = `<div class="dict"><div class="head"><span class="label">${LBL[lg].src}</span></div>`;
+  if (w._off === "loading") h += `<div class="skel" style="width:60%"></div><div class="skel" style="width:85%"></div>`;
+  else {
+    const rows = offRows(w._off);
+    if (!rows.length) h += `<p class="muted" style="margin:6px 0 0;font-size:14px">${LBL[lg].none}</p>`;
+    rows.forEach(r => {
+      h += `<div class="an"><span class="lem">${esc(r.lemma)}</span>${r.tr ? ` <span class="tr">→ ${r.tag ? `<span class="lang">${r.tag}</span>` : ""}${esc(r.tr)}${r.alt ? `<span class="alt">, ${esc(r.alt)}</span>` : ""}</span>` : ""}<div class="gr">${esc(r.gr)}</div></div>`;
+    });
+  }
+  return h + `</div>`;
+}
+function stateButtons(w) {
+  const saved = !!words[w.key], s = saved ? w.state : null, ph = w.kind === "phrase";
+  if (ph) return `<div class="states"><button class="s-learning wide" data-act="state" data-s="learning" aria-pressed="${s === "learning"}">${s ? "Nel ripasso" : "Salva la frase nel ripasso"}<small>la ripasserai con le schede</small></button></div>${saved ? `<div class="unsave"><button data-act="unsave">Togli dal dizionario</button></div>` : ""}`;
+  return `<div class="states" role="group" aria-label="Quanto conosci questa parola">
+    <button class="s-learning" data-act="state" data-s="learning" aria-pressed="${s === "learning"}">Non la so<small>gialla · va nel ripasso</small></button>
+    <button class="s-trouble" data-act="state" data-s="trouble" aria-pressed="${s === "trouble"}">Mi dà problemi<small>rossa · ripasso più spesso</small></button>
+    <button class="s-known" data-act="state" data-s="known" aria-pressed="${s === "known"}">La so<small>verde</small></button>
+    <button class="s-ignored" data-act="state" data-s="ignored" aria-pressed="${s === "ignored"}">Ignora<small>nomi propri, parole straniere</small></button>
+  </div>${saved ? `<div class="unsave"><button data-act="unsave">Togli dal dizionario (torna bianca)</button></div>` : ""}`;
+}
+function renderWordSheet() {
+  const w = sheetWord; if (!w) return;
+  const ph = w.kind === "phrase";
+  const sub = ph ? "Frase" : [w.ipa ? `<span class="ipa">[${esc(w.ipa)}]</span>` : "", esc(w.pos)].filter(Boolean).join(" · ");
+  let body = `<div class="sh-head"><div class="t"><div class="sh-word${ph ? " phrase" : ""}">${esc(w.text)}</div><div class="sh-sub">${sub || "&nbsp;"}</div>${stateLine(w)}</div>
+    <button class="icon-btn" data-act="say" aria-label="Pronuncia">${I.speak}</button><button class="icon-btn" data-act="sayslow" aria-label="Pronuncia lenta">${I.slow}</button><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>`;
+  if (w.tr && w.src !== "offline") body += `<div class="sh-tr">${esc(w.tr)}</div>` + (w.other ? `<div class="sh-other">${ph ? "Alla lettera: " : "Anche: "}${esc(w.other)}</div>` : "");
+  else if (w.tr && w.src === "offline" && (w._off === undefined || w._off === null)) body += `<div class="sh-tr">${esc(w.tr)}</div>`;
+  body += offBlock(w);
+  body += stateButtons(w);
+  if (w.grammar && w.src !== "offline") body += `<div class="sh-sec"><h4 class="label">Spiegazione</h4><p>${esc(w.grammar)}</p></div>`;
+  if (w.ctx) body += `<div class="sh-sec"><h4 class="label">Nel testo</h4><p class="ctx">${boldIn(w.ctx, w.text)}</p>
+     <div style="display:flex;gap:4px;flex-wrap:wrap;margin-top:4px">${dictAvailable() ? `<button class="btn ghost small" data-act="ctxgloss">Parola per parola</button>` : ""}<button class="btn ghost small" data-act="sayctx">Ascolta la frase</button></div>
+     <div class="gloss" id="ctx-gloss"></div></div>`;
+  if (ph && dictAvailable()) body += `<div class="sh-sec"><h4 class="label">Parola per parola (offline)</h4><div class="gloss" id="ph-gloss"><span class="muted">…</span></div></div>`;
+  if (w.ex) body += `<div class="sh-sec"><h4 class="label">Esempio</h4><p class="ex">${esc(w.ex)} <button class="btn ghost small" data-act="sayex" aria-label="Ascolta l'esempio">${I.speak}</button></p>${w.exTr ? `<p class="muted">${esc(w.exTr)}</p>` : ""}</div>`;
+  if (w.note) body += `<div class="sh-sec"><h4 class="label">La tua nota</h4><p>${esc(w.note)}</p></div>`;
+  body += `<details class="edit"><summary>Modifica traduzione e nota</summary>
+     <label class="field"><span class="label">Traduzione</span><input id="ed-tr" value="${esc(w.tr)}"></label>
+     <label class="field"><span class="label">Nota personale</span><textarea id="ed-note">${esc(w.note)}</textarea></label>
+     <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary small" data-act="save">Salva</button></div></details>`;
+  $("#sheet-body").innerHTML = body;
+  if (ph && dictAvailable()) glossPhrase(w.text).then(g => { const el = $("#ph-gloss"); if (el && sheetWord === w) el.innerHTML = g.map(x => `<span><b>${esc(x.t)}</b><small>${esc(x.g)}</small></span>`).join(""); });
+}
+/* change how well you know a word */
+function setState(w, s) {
+  const now = Date.now(), wasSaved = !!words[w.key], prev = wasSaved ? w.state : null;
+  if (!wasSaved) { words[w.key] = w; w.added = now; }
+  w.state = s;
+  if (s === "learning" || s === "trouble") {
+    if (!w.srs || prev === "known" || prev === "ignored" || !prev) w.srs = newSrs();
+    w.srs.due = now;                                   // straight into today's review
+    if (s === "trouble") w.srs.failStreak = Math.max(w.srs.failStreak || 0, 2);
+    if (s === "learning" && prev === "trouble") { w.srs.failStreak = 0; }
+  } else w.srs = null;                                 // known or ignored: no more reviews
+  if (w._off && w._off !== "loading") applyOffline(w);
+  touch(w); recolor(w.key); refreshCounts();
+  if (!$("#v-words").hidden) renderWords();
+  const msg = { learning: w.kind === "phrase" ? "Frase aggiunta al ripasso" : "Gialla · aggiunta al ripasso", trouble: "Rossa · la ripasserai più spesso", known: "Verde · la sai", ignored: "Ignorata" }[s];
+  toast(msg);
+}
+$("#sheet-body").addEventListener("click", e => {
+  const b = e.target.closest("[data-act]"); if (!b) return;
+  const a = b.dataset.act, w = sheetWord;
+  if (a === "close") return closeSheet();
+  if (sheetAct[a]) return sheetAct[a](b, e);
+  if (!w) return;
+  if (a === "say") speak(w.text);
+  if (a === "sayslow") speak(w.text, { rate: Math.min(settings.rate, 1) * 0.65 });
+  if (a === "sayctx") speak(w.ctx);
+  if (a === "sayex") speak(w.ex);
+  if (a === "ctxgloss") glossPhrase(w.ctx).then(g => { const el = $("#ctx-gloss"); if (el && sheetWord === w) el.innerHTML = g.map(x => `<span><b>${esc(x.t)}</b><small>${esc(x.g)}</small></span>`).join(""); });
+  if (a === "state") { setState(w, b.dataset.s); if (!$("#v-read").hidden) setTimeout(closeSheet, 250); else renderWordSheet(); }
+  if (a === "save") { w.tr = $("#ed-tr").value.trim(); w.note = $("#ed-note").value.trim(); w.src = w.tr ? "manual" : w.src; if (!words[w.key]) setState(w, "learning"); else touch(w); renderWordSheet(); toast("Salvato"); if (!$("#v-words").hidden) renderWords(); refreshCounts(); }
+  if (a === "unsave") {
+    if (b.dataset.confirm !== "1") { b.dataset.confirm = "1"; b.textContent = "Tocca di nuovo per togliere"; return; }
+    removeWord(w.key); w.state = null; w.srs = null; recolor(w.key); refreshCounts(); if (!$("#v-words").hidden) renderWords(); renderWordSheet(); toast("Tolta dal dizionario");
+  }
+});
+const sheetAct = {};
+
+/* ---------------- speech: Android TTS engine in the app, Web Speech in a browser ----------------
+   Whole paragraphs are spoken as one utterance (natural intonation instead of choppy fragments),
+   and the best installed OFFLINE voice is chosen (voices that need a server are never used). */
+const NTTS = Plug("TextToSpeech");
+const synth = NTTS ? null : window.speechSynthesis;
+let voices = [], spkToken = 0, rangeCb = null, badVoice = new Set();
+const ttsTag = () => ({ it: "it-IT", es: "es-ES", en: "en-US", fr: "fr-FR", de: "de-DE", pt: "pt-PT" }[settings.target] || settings.target);
+async function loadVoices() {
+  try {
+    if (NTTS) { const r = await NTTS.getSupportedVoices(); voices = ((r && r.voices) || []).map((v, i) => ({ name: v.name || "", lang: (v.lang || "").replace("_", "-"), voiceURI: v.voiceURI || v.name, idx: i, local: v.localService })); }
+    else if (synth) voices = synth.getVoices().map((v, i) => ({ name: v.name, lang: (v.lang || "").replace("_", "-"), voiceURI: v.voiceURI, idx: i, web: v, local: v.localService }));
+  } catch { voices = []; }
+  voices = voices.filter(v => v.local !== false);   // never use voices that send the text to a server
+  updateVoiceName();
+}
+if (NTTS) { loadVoices(); setTimeout(() => { if (!voices.length) loadVoices(); }, 2500); try { NTTS.addListener("onRangeStart", info => { if (rangeCb && info) rangeCb(info.start); }); } catch {} }
+else if (synth) { loadVoices(); try { synth.addEventListener("voiceschanged", loadVoices); } catch { synth.onvoiceschanged = loadVoices; } }
+function langVoices() { return voices.filter(v => v.lang.toLowerCase().startsWith(L().tts)); }
+function voiceInfo(v) {
+  const uri = String(v.voiceURI || "").toLowerCase(), id = (v.name + " " + uri).toLowerCase();
+  const net = false;
+  const google = /^[a-z]{2,3}-[a-z]{2}-x-/.test(uri) || /google/.test(id);
+  const code = (uri.match(/-x-([a-z0-9]{3,5})-/) || [])[1];
+  let label = v.name;
+  if (code) label = "Voce " + code.toUpperCase() + (v.lang && !/^it-it$/i.test(v.lang) ? " (" + v.lang + ")" : "");
+  else if (/-language$/.test(uri)) label = "Voce standard";
+  if (v.web) label = v.name.replace(/^(Microsoft|Google)\s*/, "");
+  const quality = google ? "Offline · buona qualità" : (v.name.toLowerCase().includes("language") ? "Voce predefinita" : "Offline");
+  return { label, quality, net, google, score: (net ? 0 : 10) + (google ? 0 : 5) + (/language$/i.test(v.name) ? 2 : 0) };
+}
+function rankedVoices() {
+  return langVoices().filter(v => !badVoice.has(v.voiceURI)).map(v => ({ v, i: voiceInfo(v) })).sort((a, b) => a.i.score - b.i.score);
+}
+function pickVoice() {
+  const vs = rankedVoices();
+  if (settings.voice) { const m = vs.find(x => x.v.voiceURI === settings.voice); if (m) return m.v; }
+  return vs.length ? vs[0].v : null;
+}
+function updateVoiceName() {
+  const el = $("#s-voice-name"); if (!el) return;
+  const v = settings.voice ? langVoices().find(x => x.voiceURI === settings.voice) : null;
+  el.textContent = v ? voiceInfo(v).label + " · " + voiceInfo(v).quality : "Automatica (la migliore disponibile)";
+}
+function stopSpeech() { rangeCb = null; try { if (NTTS) NTTS.stop().catch(() => {}); else if (synth) synth.cancel(); } catch {} }
+const noVoice = () => toast(isNative ? "Nessuna voce italiana. Libreria › Voce › Installa voci." : "La sintesi vocale non è disponibile in questo browser.");
+function speak(text, opts = {}) {
+  if (!text) return;
+  if (!NTTS && !synth) { noVoice(); if (opts.onFail) opts.onFail(); return; }
+  if (opts.cancel !== false) { if (reader.on) stopRead(); spkToken++; stopSpeech(); }
+  if (NTTS && !voices.length && !opts._vl && opts.voice === undefined) {   // engine may not have been ready at start-up
+    const t0 = spkToken; loadVoices().then(() => { if (t0 === spkToken) speak(text, Object.assign({}, opts, { _vl: true, cancel: false })); }); return;
+  }
+  const my = spkToken, v = opts.voice !== undefined ? opts.voice : pickVoice(), rate = opts.rate || settings.rate;
+  if (NTTS) {
+    rangeCb = opts.onBoundary ? st => { if (my === spkToken) opts.onBoundary(st); } : null;
+    const o = { text, lang: v ? v.lang : ttsTag(), rate, pitch: 1, volume: 1, queueStrategy: 0 };
+    if (v) o.voice = v.idx;
+    NTTS.speak(o).then(() => { if (my === spkToken && opts.onEnd) opts.onEnd(); })
+      .catch(() => {
+        if (my !== spkToken) return;
+        if (v && !opts._retry) { badVoice.add(v.voiceURI); return speak(text, Object.assign({}, opts, { voice: pickVoice(), _retry: true, cancel: false })); }
+        noVoice(); if (opts.onFail) opts.onFail();
+      });
+    return;
+  }
+  const u = new SpeechSynthesisUtterance(text);
+  if (v && v.web) u.voice = v.web;
+  u.lang = v ? v.lang : ttsTag(); u.rate = rate;
+  if (opts.onBoundary) u.onboundary = e => { if (my === spkToken && e.name !== "sentence") opts.onBoundary(e.charIndex); };
+  u.onend = () => { if (my === spkToken && opts.onEnd) opts.onEnd(); };
+  u.onerror = e => { if (my === spkToken && opts.onEnd && e.error !== "interrupted" && e.error !== "canceled") opts.onEnd(); };
+  synth.speak(u);
+}
+/* voice picker */
+$("#b-voices").onclick = async () => {
+  await loadVoices();
+  const vs = rankedVoices();
+  const cur = settings.voice;
+  openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:22px">Voce</div><div class="sh-sub">${vs.length} ${vs.length === 1 ? "voce" : "voci"} per ${esc(L().name)} su questo dispositivo</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
+    <ul class="voices">
+      <li><label><input type="radio" name="vc" value=""${!cur ? " checked" : ""}><span class="vn"><b>Automatica</b><small>La migliore voce installata sul telefono (funziona senza internet)</small></span></label></li>
+      ${vs.map(({ v, i }) => `<li><label><input type="radio" name="vc" value="${esc(v.voiceURI)}"${v.voiceURI === cur ? " checked" : ""}><span class="vn"><b>${esc(i.label)}</b><small>${esc(i.quality)}</small></span></label><button class="icon-btn" data-act="vtry" data-u="${esc(v.voiceURI)}" aria-label="Ascolta ${esc(i.label)}">${I.speak}</button></li>`).join("")}
+    </ul>
+    <div class="tip"><b>Se la voce suona robotica</b>
+      <ol><li>Installa o aggiorna <b>Servizi di sintesi vocale di Google</b> dal Play Store.</li>
+      <li>Impostazioni Android › Sistema › Lingue › <b>Output sintesi vocale</b>: scegli il motore Google.</li>
+      <li>Tocca l'ingranaggio › Installa dati vocali › <b>Italiano</b> e scarica la voce. Dopo il download la voce funziona anche senza internet.</li></ol>
+      Nell'emulatore di Android Studio la voce è quasi sempre più robotica che su un telefono vero.</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">${NTTS ? '<button class="btn small" data-act="vinstall">Installa voci</button>' : ""}</div>`);
+  $$('#sheet-body input[name="vc"]').forEach(r => r.onchange = () => { settings.voice = r.value; saveSettings(); updateVoiceName(); speak(SAMPLE_LINE()); });
+};
+const SAMPLE_LINE = () => ({ it: "C'era una volta un pezzo di legno. Ciao! Leggiamo insieme un buon libro.", es: "Había una vez un trozo de madera.", en: "Once upon a time there was a piece of wood.", fr: "Il était une fois un morceau de bois.", de: "Es war einmal ein Stück Holz.", pt: "Era uma vez um pedaço de madeira." }[settings.target]);
+sheetAct.vtry = b => { const v = langVoices().find(x => x.voiceURI === b.dataset.u); speak(SAMPLE_LINE(), { voice: v || null }); };
+sheetAct.vinstall = () => NTTS.openInstall().catch(() => toast("Apri Impostazioni Android › Sistema › Lingue › Output sintesi vocale."));
+/* read-aloud: one utterance per paragraph, highlighted word by word */
+const reader = { on: false, pi: 0 };
+function setTtsBtn() { const b = $("#b-tts"); b.classList.toggle("on", reader.on); b.setAttribute("aria-pressed", reader.on); b.innerHTML = (reader.on ? I.stop + "Stop" : I.play + "Ascolta"); }
+setTtsBtn();
+function clearReading() { $$("#page .reading").forEach(e => e.classList.remove("reading")); $$("#page .speaking").forEach(e => e.classList.remove("speaking")); }
+function stopRead() { if (reader.on) { reader.on = false; spkToken++; stopSpeech(); } clearReading(); setTtsBtn(); }
+function firstVisiblePara() {
+  const top = $(".rd-bar").getBoundingClientRect().bottom;
+  const el = $$("#page [data-pi]").find(e => e.getBoundingClientRect().bottom > top + 8);
+  return el ? +el.dataset.pi : 0;
+}
+function readFrom(pi) {
+  if (!NTTS && !synth) return noVoice();
+  stopRead(); try { aud.pause(); } catch {} reader.on = true; reader.pi = pi; setTtsBtn(); spkToken++; stopSpeech(); nextPara();
+}
+function chunksOf(text, max = 3500) {
+  if (text.length <= max) return [{ t: text, o: 0 }];
+  const out = []; let start = 0;
+  while (start < text.length) {
+    let end = Math.min(text.length, start + max);
+    if (end < text.length) { const cut = text.lastIndexOf(". ", end); if (cut > start + 200) end = cut + 2; }
+    out.push({ t: text.slice(start, end), o: start }); start = end;
+  }
+  return out;
+}
+function nextPara() {
+  if (!reader.on) return;
+  const paras = cur.book.chapters[cur.ch].paras;
+  if (reader.pi >= paras.length) { stopRead(); toast("Fine del capitolo"); return; }
+  clearReading();
+  const el = $(`#page [data-pi="${reader.pi}"]`);
+  if (el) { el.classList.add("reading"); el.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }
+  const chunks = chunksOf(paras[reader.pi].t); let i = 0;
+  const spans = el ? [...el.querySelectorAll(".w")] : [];
+  const go = () => {
+    if (!reader.on) return;
+    if (i >= chunks.length) { reader.pi++; setTimeout(nextPara, 120); return; }
+    const c = chunks[i++];
+    speak(c.t, { cancel: false, onEnd: go, onFail: stopRead, onBoundary: ci => {
+      const off = c.o + ci; let hit = null;
+      for (const s of spans) { if (+s.dataset.o <= off) hit = s; else break; }
+      spans.forEach(s => s.classList.remove("speaking")); if (hit) hit.classList.add("speaking");
+    }});
+  };
+  go();
+}
+$("#b-tts").onclick = () => reader.on ? stopRead() : readFrom(firstVisiblePara());
+
+/* ---------------- reader controls ---------------- */
+$("#b-toc").onclick = () => {
+  const b = cur.book;
+  openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:22px">${esc(b.title)}</div><div class="sh-sub">${esc(b.author || "")} · ${b.chapters.length} ${b.chapters.length === 1 ? "capitolo" : "capitoli"}</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
+    <ul class="toc">${b.chapters.map((c, i) => `<li><button data-act="goch" data-i="${i}" aria-current="${i === cur.ch}"><span class="n">${i + 1}</span><span>${esc(c.title || "Capitolo " + (i + 1))}</span></button></li>`).join("")}</ul>`);
+};
+sheetAct.goch = b => { cur.ch = +b.dataset.i; closeSheet(); renderChapter(false); };
+$("#b-font").onclick = () => {
+  openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:22px">Testo</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
+    <label class="field"><span class="label">Dimensione · <span id="fs-v">${settings.font}px</span></span><input type="range" id="fs" min="15" max="28" step="1" value="${settings.font}"></label>
+    <p class="ctx" style="margin-top:14px">C'era una volta un pezzo di legno.</p>
+    <label class="field"><span class="label">Tema</span><select id="fs-theme"><option value="dark">Scuro</option><option value="light">Chiaro</option><option value="system">Come il telefono</option></select></label>
+    <div class="sh-sec"><span class="label">Colori delle parole</span>
+    <p class="ctx" style="margin-top:6px"><span class="w">bianca: non la sai</span> · <span class="w st-learning">gialla: la stai studiando</span> · <span class="w st-trouble">rossa: ti dà problemi</span> · <span class="w st-known">verde: la sai</span></p></div>`);
+  $("#fs-theme").value = settings.theme;
+  $("#fs-theme").onchange = e => { settings.theme = e.target.value; saveSettings(); applyTheme(); };
+  $("#fs").oninput = e => { settings.font = +e.target.value; $("#fs-v").textContent = settings.font + "px"; document.documentElement.style.setProperty("--read-size", settings.font + "px"); $("#page").style.setProperty("--read-size", settings.font + "px"); saveSettings(); };
+};
+if (settings.hint) $("#hint").hidden = false;
+$("#b-hint").onclick = () => { $("#hint").hidden = true; settings.hint = false; saveSettings(); };
+
+/* ---------------- audiobook ---------------- */
+const aud = $("#aud"); let audUrl = null, audBook = null;
+const apos = lsGet("leggo.apos", {});
+const fmtT = s => { s = Math.max(0, Math.floor(s || 0)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`; };
+async function refreshAudioBar() {
+  const id = cur.book.id;
+  if (audBook === id) { $("#abar").hidden = !audUrl || $("#v-read").hidden; return; }
+  aud.pause(); if (audUrl) { URL.revokeObjectURL(audUrl); audUrl = null; }
+  audBook = id; $("#abar").hidden = true;
+  let rec = null; try { rec = await idb.get("audio", id); } catch {}
+  if (!rec || audBook !== id) return;
+  audUrl = URL.createObjectURL(rec.blob); aud.src = audUrl; $("#a-name").textContent = rec.name;
+  aud.onloadedmetadata = () => { if (apos[id]) aud.currentTime = apos[id]; updAud(); };
+  $("#abar").hidden = $("#v-read").hidden;
+}
+function updAud() { $("#a-time").textContent = fmtT(aud.currentTime) + " / " + fmtT(aud.duration); if (aud.duration) $("#a-seek").value = Math.round(aud.currentTime / aud.duration * 1000); $("#a-play").innerHTML = aud.paused ? I.play : I.pause; $("#a-play").setAttribute("aria-label", aud.paused ? "Riproduci" : "Pausa"); }
+let apT = 0;
+aud.addEventListener("timeupdate", () => { updAud(); if (Date.now() - apT > 4000 && audBook) { apT = Date.now(); apos[audBook] = aud.currentTime; lsSet("leggo.apos", apos); } });
+aud.addEventListener("play", updAud); aud.addEventListener("pause", () => { updAud(); if (audBook) { apos[audBook] = aud.currentTime; lsSet("leggo.apos", apos); } });
+aud.addEventListener("error", () => { if (audUrl) toast("Questo file audio non si può riprodurre qui."); });
+$("#a-play").onclick = () => { stopRead(); aud.paused ? aud.play().catch(() => toast("Non riesco ad avviare l'audio.")) : aud.pause(); };
+$("#a-back").onclick = () => { aud.currentTime = Math.max(0, aud.currentTime - 15); };
+$("#a-fwd").onclick = () => { aud.currentTime = Math.min(aud.duration || 0, aud.currentTime + 15); };
+$("#a-seek").oninput = e => { if (aud.duration) aud.currentTime = e.target.value / 1000 * aud.duration; };
+$("#a-rate").onchange = e => { aud.playbackRate = +e.target.value; };
+$("#b-audio").onclick = () => {
+  const has = audBook === cur.book.id && audUrl;
+  openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:22px">Audiolibro</div><div class="sh-sub">${esc(cur.book.title)}</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
+    <p style="margin:12px 0 0">Collega un file audio (MP3, M4A, OGG) a questo libro e ascoltalo mentre leggi: il lettore compare sopra la barra in basso e ricorda dove sei arrivato. ${idbOk ? "Il file resta solo su questo dispositivo." : "<b>Su questo browser il file non verrà ricordato.</b>"}</p>
+    ${has ? `<p class="muted" style="margin-top:10px">File attuale: <b>${esc($("#a-name").textContent)}</b></p>` : ""}
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><label class="btn primary" for="f-audio">${has ? "Cambia file" : "Scegli il file audio"}</label>${has ? '<button class="btn" data-act="audrm">Scollega</button>' : ""}</div>
+    <input type="file" id="f-audio" accept="audio/*,.mp3,.m4a,.m4b,.ogg,.opus,.wav" hidden>
+    <p class="muted" style="margin-top:14px;font-size:13.5px">Senza audiolibro puoi usare <b>Ascolta</b> in alto: la voce del dispositivo legge il capitolo ed evidenzia le parole.</p>`);
+  $("#f-audio").onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    const rec = { bookId: cur.book.id, name: f.name.replace(/\.[^.]+$/, ""), blob: f };
+    try { await idb.put("audio", rec); } catch { toast("Non posso salvare il file: resterà solo finché la pagina è aperta."); }
+    audBook = null; delete apos[cur.book.id];
+    if (audUrl) { URL.revokeObjectURL(audUrl); audUrl = null; }
+    audBook = cur.book.id; audUrl = URL.createObjectURL(f); aud.src = audUrl; $("#a-name").textContent = rec.name; aud.onloadedmetadata = updAud;
+    $("#abar").hidden = false; closeSheet(); toast("Audiolibro collegato");
+  };
+};
+sheetAct.audrm = async () => { aud.pause(); try { await idb.del("audio", cur.book.id); } catch {} if (audUrl) URL.revokeObjectURL(audUrl); audUrl = null; $("#abar").hidden = true; closeSheet(); toast("Audiolibro scollegato"); };
+
+/* ---------------- import ---------------- */
+const xmlDoc = s => new DOMParser().parseFromString(s, "application/xml");
+const firstNS = (doc, tag) => { const e = doc.getElementsByTagNameNS("*", tag)[0]; return e ? e.textContent.trim() : ""; };
+function resolvePath(base, href) {
+  const parts = (base + href).split("/"); const out = [];
+  for (const p of parts) { if (p === "..") out.pop(); else if (p !== "." && p !== "") out.push(p); }
+  return out.join("/");
+}
+const BLOCKS = "p,h1,h2,h3,h4,h5,h6,li,blockquote,dt,dd,pre,td,figcaption";
+function extractParas(doc) {
+  const body = doc.body || doc.getElementsByTagName("body")[0] || doc.documentElement;
+  if (!body) return [];
+  body.querySelectorAll("script,style,rt,rp,sup.footnote,a.noteref").forEach(e => e.remove());
+  let els = [...body.querySelectorAll(BLOCKS)].filter(e => !e.querySelector(BLOCKS));
+  if (!els.length) els = [...body.querySelectorAll("div")].filter(d => !d.querySelector("div,p"));
+  let paras = els.map(e => ({ t: e.textContent.replace(/\s+/g, " ").trim(), h: /^h[1-6]$/i.test(e.localName) })).filter(p => p.t);
+  if (!paras.length) paras = (body.textContent || "").split(/\n\s*\n/).map(t => ({ t: t.replace(/\s+/g, " ").trim() })).filter(p => p.t);
+  return paras;
+}
+async function parseEpub(file) {
+  if (!window.JSZip) throw new Error("Il lettore EPUB non si è caricato. Controlla la connessione e ricarica la pagina.");
+  let zip; try { zip = await JSZip.loadAsync(file); } catch { throw new Error("Il file non è un EPUB valido."); }
+  const cont = zip.file("META-INF/container.xml"); if (!cont) throw new Error("EPUB non valido: manca container.xml.");
+  const opfPath = (xmlDoc(await cont.async("string")).getElementsByTagNameNS("*", "rootfile")[0] || {}).getAttribute?.("full-path");
+  if (!opfPath || !zip.file(opfPath)) throw new Error("EPUB non valido: non trovo l'indice del libro.");
+  const enc = zip.file("META-INF/encryption.xml");
+  if (zip.file("META-INF/rights.xml") || (enc && /\.x?html?/i.test(await enc.async("string")))) throw new Error("Questo EPUB è protetto da DRM e non si può aprire.");
+  const opf = xmlDoc(await zip.file(opfPath).async("string"));
+  const base = opfPath.includes("/") ? opfPath.replace(/[^/]*$/, "") : "";
+  const man = {}; let navHref = null, ncxHref = null;
+  for (const it of opf.getElementsByTagNameNS("*", "item")) {
+    const id = it.getAttribute("id"), href = it.getAttribute("href"), mt = it.getAttribute("media-type") || "", pr = it.getAttribute("properties") || "";
+    man[id] = { href, mt };
+    if (/\bnav\b/.test(pr)) navHref = href;
+    if (mt === "application/x-dtbncx+xml") ncxHref = href;
+  }
+  // chapter labels from TOC
+  const labels = {};
+  try {
+    if (navHref && zip.file(resolvePath(base, decodeURIComponent(navHref)))) {
+      const nb = resolvePath(base, decodeURIComponent(navHref)).replace(/[^/]*$/, "");
+      const nd = new DOMParser().parseFromString(await zip.file(resolvePath(base, decodeURIComponent(navHref))).async("string"), "text/html");
+      nd.querySelectorAll("nav a[href]").forEach(a => { const p = resolvePath(nb, decodeURIComponent(a.getAttribute("href").split("#")[0])); if (!labels[p]) labels[p] = a.textContent.replace(/\s+/g, " ").trim(); });
+    } else if (ncxHref && zip.file(resolvePath(base, decodeURIComponent(ncxHref)))) {
+      const np = resolvePath(base, decodeURIComponent(ncxHref)); const nb = np.replace(/[^/]*$/, "");
+      const nd = xmlDoc(await zip.file(np).async("string"));
+      for (const pt of nd.getElementsByTagNameNS("*", "navPoint")) {
+        const txt = pt.getElementsByTagNameNS("*", "text")[0], c = pt.getElementsByTagNameNS("*", "content")[0];
+        if (txt && c) { const p = resolvePath(nb, decodeURIComponent((c.getAttribute("src") || "").split("#")[0])); if (!labels[p]) labels[p] = txt.textContent.replace(/\s+/g, " ").trim(); }
+      }
+    }
+  } catch {}
+  const chapters = [];
+  for (const ref of opf.getElementsByTagNameNS("*", "itemref")) {
+    const it = man[ref.getAttribute("idref")]; if (!it || !/html|xml/i.test(it.mt)) continue;
+    const path = resolvePath(base, decodeURIComponent(it.href)); const f = zip.file(path); if (!f) continue;
+    const src = await f.async("string");
+    let doc = new DOMParser().parseFromString(src, "application/xhtml+xml");
+    if (doc.getElementsByTagName("parsererror").length) doc = new DOMParser().parseFromString(src, "text/html");
+    const paras = extractParas(doc);
+    const chars = paras.reduce((a, p) => a + p.t.length, 0);
+    if (chars < 2) continue;
+    const head = paras.find(p => p.h);
+    chapters.push({ title: labels[path] || (head && head.t.slice(0, 80)) || "", paras });
+  }
+  if (!chapters.length) throw new Error("Non ho trovato testo in questo EPUB.");
+  chapters.forEach((c, i) => { if (!c.title) c.title = "Sezione " + (i + 1); });
+  return { title: firstNS(opf, "title") || file.name.replace(/\.epub$/i, ""), author: firstNS(opf, "creator"), lang: (firstNS(opf, "language") || "").slice(0, 2).toLowerCase(), chapters };
+}
+function textToChapters(text) {
+  text = text.replace(/\r\n?/g, "\n");
+  let blocks = text.split(/\n\s*\n/);
+  if (blocks.length < 4) blocks = text.split("\n");
+  blocks = blocks.map(t => t.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const isHead = t => t.length < 90 && /^(capitolo|cap\.|chapitre|kapitel|chapter|cap[ií]tulo|parte|libro|part|book)\b|^[IVXLC]+\.?$/i.test(t);
+  const chapters = []; let curC = null;
+  for (const t of blocks) {
+    if (isHead(t) || !curC || (curC.paras.length >= 60 && !blocks.some(isHead))) { curC = { title: isHead(t) ? t : "", paras: [] }; chapters.push(curC); if (isHead(t)) { curC.paras.push({ t, h: true }); continue; } }
+    curC.paras.push({ t });
+  }
+  chapters.forEach((c, i) => { if (!c.title) c.title = chapters.length > 1 ? "Parte " + (i + 1) : "Testo"; });
+  return chapters.filter(c => c.paras.length);
+}
+async function readTextFile(file) {
+  const buf = await file.arrayBuffer();
+  let t = new TextDecoder("utf-8").decode(buf);
+  if ((t.match(/\uFFFD/g) || []).length > 5) t = new TextDecoder("windows-1252").decode(buf);
+  return t;
+}
+async function addBook(b) {
+  b.id = "b" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); b.added = Date.now();
+  try { await idb.put("books", b); } catch { idbOk = false; toast("Questo browser non può salvare i libri: resterà aperto solo per questa visita."); }
+  books.push(b); renderLibrary(); return b;
+}
+$("#f-book").onchange = async e => {
+  const files = [...e.target.files]; e.target.value = ""; let last = null;
+  for (const f of files) {
+    toast("Importo «" + f.name + "»…", 60000);
+    try {
+      let b;
+      if (/\.epub$/i.test(f.name) || f.type === "application/epub+zip") b = await parseEpub(f);
+      else { const ch = textToChapters(await readTextFile(f)); if (!ch.length) throw new Error("Il file è vuoto."); b = { title: f.name.replace(/\.[^.]+$/, ""), author: "", chapters: ch }; }
+      last = await addBook(b);
+    } catch (err) { toast((err && err.message) || "Importazione non riuscita.", 5000); last = null; }
+  }
+  if (last) { toast("«" + last.title + "» è nella tua libreria"); openBook(last.id, 0); }
+};
+$("#b-paste").onclick = () => {
+  openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:22px">Incolla un testo</div><div class="sh-sub">Un articolo, un racconto, la pagina di un giornale.</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
+   <label class="field"><span class="label">Titolo</span><input id="p-title" placeholder="Articolo da La Stampa"></label>
+   <label class="field"><span class="label">Testo</span><textarea id="p-text" style="min-height:200px" placeholder="Incolla qui il testo…"></textarea></label>
+   <div style="margin-top:12px"><button class="btn primary" data-act="pastego">Aggiungi e leggi</button></div>`);
+};
+sheetAct.pastego = async () => {
+  const t = $("#p-text").value.trim(); if (!t) { toast("Incolla prima un testo."); return; }
+  const b = await addBook({ title: $("#p-title").value.trim() || t.split(/\s+/).slice(0, 6).join(" ") + "…", author: "Testo incollato", chapters: textToChapters(t) });
+  closeSheet(); openBook(b.id, 0);
+};
+
+/* ---------------- library ---------------- */
+function coverColor(s) { let h = 0; for (const c of s) h = (h * 37 + c.codePointAt(0)) % 360; return `hsl(${h} 38% 34%)`; }
+function renderLibrary() {
+  const list = [...books].sort((a, b) => (b.sample ? -1 : 0) - (a.sample ? -1 : 0) || (b.added || 0) - (a.added || 0));
+  $("#books").innerHTML = list.map(b => {
+    const p = posMap[b.id]; const pct = Math.round(((p && p.pct) || 0) * 100);
+    return `<li class="book"><div class="cover" style="background:${coverColor(b.title)}">${esc(b.title.slice(0, 40))}</div>
+      <button class="info" data-open="${esc(b.id)}"><div class="ti">${esc(b.title)}${b.sample ? '<span class="chip">esempio</span>' : ""}</div><div class="au">${esc(b.author || "")}${b.author ? " · " : ""}${b.chapters.length} ${b.chapters.length === 1 ? "capitolo" : "capitoli"}</div>
+      <div class="bar"><i style="width:${pct}%"></i></div><div class="pct">${pct ? pct + "% letto" : "Da iniziare"}</div></button>
+      ${b.sample ? "" : `<button class="icon-btn" data-delbook="${esc(b.id)}" aria-label="Elimina ${esc(b.title)}">${I.trash}</button>`}</li>`;
+  }).join("");
+}
+$("#books").addEventListener("click", async e => {
+  const o = e.target.closest("[data-open]"); if (o) return openBook(o.dataset.open);
+  const d = e.target.closest("[data-delbook]"); if (!d) return;
+  if (d.dataset.confirm !== "1") { d.dataset.confirm = "1"; d.style.color = "var(--danger)"; d.setAttribute("aria-label", "Tocca di nuovo per eliminare"); toast("Tocca di nuovo il cestino per eliminare il libro. Le parole salvate restano."); setTimeout(() => { d.dataset.confirm = ""; d.style.color = ""; }, 4000); return; }
+  const id = d.dataset.delbook;
+  try { await idb.del("books", id); await idb.del("audio", id); } catch {}
+  books = books.filter(b => b.id !== id); delete posMap[id]; savePos();
+  if (cur.book.id === id) { cur.book = SAMPLE; cur.ch = 0; renderChapter(false); }
+  renderLibrary(); toast("Libro eliminato");
+});
+
+/* settings */
+function fillSelect(sel, val, includeMono) {
+  sel.innerHTML = Object.entries(LANGS).map(([k, v]) => `<option value="${k}"${k === val ? " selected" : ""}>${v.name}${includeMono && k === settings.target ? " (solo spiegazioni nella lingua che studi)" : ""}</option>`).join("");
+}
+function renderSettings() {
+  fillSelect($("#s-target"), settings.target); fillSelect($("#s-native"), settings.native, true); updateVoiceName();
+  $("#s-rate").value = settings.rate; $("#s-rate-v").textContent = settings.rate.toFixed(2).replace(".", ",") + "×"; $("#s-theme").value = settings.theme;
+}
+$("#s-target").onchange = e => { settings.target = e.target.value; settings.voice = ""; saveSettings(); renderSettings(); };
+$("#s-native").onchange = e => { settings.native = e.target.value; saveSettings(); renderSettings(); };
+$("#s-theme").onchange = e => { settings.theme = e.target.value; saveSettings(); applyTheme(); };
+$("#s-rate").oninput = e => { settings.rate = +e.target.value; $("#s-rate-v").textContent = settings.rate.toFixed(2).replace(".", ",") + "×"; saveSettings(); };
+$("#b-voice-test").onclick = () => speak(SAMPLE_LINE());
+
+/* ---------------- spaced repetition ----------------
+   Yellow and red words are in the review. Two misses in a row (or three in total) turn a word red;
+   three right answers in a row turn a red word yellow again; an interval of 21 days or more turns it green. */
+const DAY = 864e5;
+const inReview = w => w.srs && (w.state === "learning" || w.state === "trouble" || (w.state === "known" && w.srs.seen));
+function dueList() {
+  const now = Date.now();
+  return Object.values(words).filter(w => inReview(w) && w.srs.due <= now)
+    .sort((a, b) => (a.state === "trouble" ? 0 : 1) - (b.state === "trouble" ? 0 : 1) || a.srs.due - b.srs.due);
+}
+function nextIv(s, g) {
+  if (g === 1) return 0;
+  if (!s.seen || s.reps === 0) return g === 2 ? 1 : g === 3 ? 1 : 4;
+  if (s.reps === 1) return g === 2 ? 2 : g === 3 ? 3 : 6;
+  const iv = Math.max(1, s.iv);
+  if (g === 2) return Math.max(iv + 1, Math.round(iv * 1.2));
+  if (g === 3) return Math.max(iv + 1, Math.round(iv * s.ease));
+  return Math.max(iv + 2, Math.round(iv * s.ease * 1.3));
+}
+const fmtIv = d => d === 0 ? "1 min" : d < 30 ? d + " g" : d < 365 ? Math.round(d / 30) + " mesi" : (d / 365).toFixed(1).replace(".", ",") + " anni";
+function grade(w, g) {
+  const s = w.srs, now = Date.now(), iv = nextIv(s, g), before = w.state;
+  s.seen = true;
+  if (g === 1) {
+    s.lapses++; s.failStreak = (s.failStreak || 0) + 1; s.passStreak = 0;
+    s.reps = 0; s.iv = 0; s.ease = Math.max(1.3, s.ease - 0.2); s.due = now + 60e3;
+    if (w.state === "known") w.state = "learning";
+    if (s.failStreak >= 2 || s.lapses >= 3) w.state = "trouble";
+  } else {
+    s.reps++; s.failStreak = 0; s.passStreak = (s.passStreak || 0) + 1;
+    s.iv = iv; s.ease = Math.min(3.2, Math.max(1.3, s.ease + (g === 2 ? -0.15 : g === 4 ? 0.15 : 0)));
+    s.due = now + iv * DAY;
+    if (w.state === "trouble" && s.passStreak >= 3) w.state = "learning";
+    if (w.state === "learning" && s.iv >= 21) w.state = "known";
+  }
+  touch(w);
+  if (before !== w.state) toast({ trouble: `«${w.text}» è diventata rossa: la vedrai più spesso`, learning: `«${w.text}» torna gialla`, known: `«${w.text}» è diventata verde: la sai!` }[w.state]);
+}
+const rv = { queue: [], cur: null, shown: false, done: 0 };
+function startReview() { rv.queue = dueList(); rv.cur = rv.queue.shift() || null; rv.shown = false; rv.done = 0; renderReview(); }
+async function fillCardOffline(w) {
+  if (w._off !== undefined || w.kind !== "word" || !dictAvailable()) return;
+  w._off = "loading"; w._off = await offline(w.text);
+  if (!w.tr) { applyOffline(w); if (words[w.key]) touch(w); }
+  if (rv.cur === w && rv.shown) renderReview();
+}
+function renderReview() {
+  const due = dueList().length;
+  const tr = Object.values(words).filter(w => w.state === "trouble").length;
+  $("#rv-count").innerHTML = `<b>${due}</b> da ripassare${tr ? ` · <b style="color:var(--trouble)">${tr}</b> difficili` : ""}`;
+  const a = $("#rv-area"); const w = rv.cur;
+  if (!w || !words[w.key] || !inReview(w)) {
+    if (w && rv.queue.length) { rv.cur = rv.queue.shift(); return renderReview(); }
+    const next = Object.values(words).filter(inReview).sort((x, y) => x.srs.due - y.srs.due)[0];
+    const total = Object.values(words).filter(inReview).length;
+    a.innerHTML = `<div class="card"><div class="empty"><b>${rv.done ? "Ripasso finito, " + rv.done + (rv.done === 1 ? " scheda" : " schede") + "." : total ? "Niente da ripassare adesso." : "Ancora nessuna parola da ripassare."}</b>${
+      total ? (next ? "Prossimo ripasso: " + new Date(next.srs.due).toLocaleString("it-IT", { weekday: "long", hour: "2-digit", minute: "2-digit" }) + "." : "")
+      : "Mentre leggi, tocca una parola e scegli «Non la so»: diventa gialla e arriva qui."}</div>
+      <div style="text-align:center">${due ? '<button class="btn primary" id="rv-restart">Ricomincia</button>' : '<button class="btn primary" id="rv-read">Torna a leggere</button>'}</div></div>`;
+    const r1 = $("#rv-restart"), r2 = $("#rv-read"); if (r1) r1.onclick = startReview; if (r2) r2.onclick = () => show("read");
+    return;
+  }
+  const ph = w.kind === "phrase";
+  let h = `<div class="card"><div style="text-align:center">${stateLine(w)}</div>${w.ctx && !ph ? `<div class="rv-ctx">${boldIn(w.ctx, w.text)}</div>` : ""}
+    <div class="rv-word${ph ? " phrase" : ""}" style="color:var(--${w.state === "trouble" ? "trouble" : w.state === "known" ? "known" : "learning"})">${esc(w.text)}</div>
+    <button class="btn ghost small speak" id="rv-say">${I.speak} Ascolta</button>`;
+  if (rv.shown) {
+    const rows = w.kind === "word" ? offRows(w._off && w._off !== "loading" ? w._off : null) : [];
+    const trTxt = w.tr || (rows[0] && rows[0].tr) || "";
+    h += `<div class="rv-ans"><div class="rv-tr">${esc(trTxt || "—")}</div>${w.lemma && norm(w.lemma) !== w.key ? `<div class="muted" style="margin-top:4px">da <i>${esc(w.lemma)}</i></div>` : ""}
+      ${w.grammar ? `<p class="rv-gr">${esc(w.grammar)}</p>` : rows[0] ? `<p class="rv-gr">${esc(rows[0].gr)}</p>` : ""}${w.ex ? `<p class="rv-gr ex">${esc(w.ex)}${w.exTr ? `<br><span class="muted">${esc(w.exTr)}</span>` : ""}</p>` : ""}${w.note ? `<p class="rv-gr"><b>Nota:</b> ${esc(w.note)}</p>` : ""}${!trTxt ? '<p class="rv-gr muted">Nessuna traduzione salvata: aprila dal Dizionario per aggiungerla.</p>' : ""}</div>`;
+  }
+  h += `</div>`;
+  if (!rv.shown) h += `<button class="btn primary reveal" id="rv-show">Mostra la risposta</button>`;
+  else h += `<div class="grades">${[[1, "Non la so"], [2, "Difficile"], [3, "Bene"], [4, "Facile"]].map(([g, l]) => `<button class="g${g}" data-g="${g}">${l}<small>${fmtIv(nextIv(w.srs, g))}</small></button>`).join("")}</div>`;
+  h += `<p class="muted" style="font-size:12.5px;margin:12px 0 24px">${w.srs.seen ? "Ripasso" : "Prima volta"}${w.book ? " · da «" + esc(w.book) + "»" : ""} · ancora ${rv.queue.length} in coda</p>`;
+  a.innerHTML = h;
+  $("#rv-say").onclick = () => speak(w.text);
+  if (!rv.shown) $("#rv-show").onclick = () => { rv.shown = true; renderReview(); speak(w.text); fillCardOffline(w); };
+  else $$(".grades button").forEach(b => b.onclick = () => {
+    const g = +b.dataset.g; grade(w, g); rv.done++;
+    if (g === 1) rv.queue.splice(Math.min(rv.queue.length, 3), 0, w);   // see it again in a few cards
+    rv.cur = rv.queue.shift() || null; rv.shown = false; renderReview(); refreshCounts();
+  });
+}
+document.addEventListener("keydown", e => {
+  if ($("#v-review").hidden || !$("#sheet").hidden || /input|textarea|select/i.test(e.target.tagName)) return;
+  if (!rv.shown && (e.key === " " || e.key === "Enter") && $("#rv-show")) { e.preventDefault(); $("#rv-show").click(); }
+  else if (rv.shown && /^[1-4]$/.test(e.key)) { const b = $(`.grades [data-g="${e.key}"]`); if (b) b.click(); }
+});
+
+/* ---------------- dictionary view ---------------- */
+let wFilter = "all", wLimit = 300, offQ = 0;
+function refreshCounts() {
+  const all = Object.values(words);
+  const due = dueList().length;
+  $("#st-known").textContent = all.filter(w => w.state === "known" && w.kind !== "phrase").length.toLocaleString("it-IT");
+  $("#st-learn").textContent = all.filter(w => w.state === "learning").length.toLocaleString("it-IT");
+  $("#st-trouble").textContent = all.filter(w => w.state === "trouble").length.toLocaleString("it-IT");
+  $("#st-due").textContent = due.toLocaleString("it-IT");
+  const bd = $("#due-badge"); bd.hidden = !due; bd.textContent = due > 99 ? "99+" : due;
+  $("#b-quick-undo").hidden = !all.some(w => w.src === "freq");
+}
+function renderWords() {
+  const q = norm($("#w-q").value || "");
+  let list = Object.values(words);
+  if (wFilter === "phrase") list = list.filter(w => w.kind === "phrase");
+  else if (wFilter !== "all") list = list.filter(w => w.state === wFilter && w.kind !== "phrase");
+  if (q) list = list.filter(w => w.key.includes(q) || norm(w.tr || "").includes(q) || norm(w.lemma || "").includes(q));
+  const rank = { trouble: 0, learning: 1, known: 2, ignored: 3 };
+  list.sort((a, b) => wFilter === "all" && !q ? (rank[a.state] - rank[b.state]) || (b.updated - a.updated) : q ? (a.key.indexOf(q) - b.key.indexOf(q)) || a.key.localeCompare(b.key) : (b.updated - a.updated));
+  const shown = list.slice(0, wLimit);
+  $("#wlist").innerHTML = list.length ? shown.map(w => `<li><button data-k="${esc(w.key)}"><span class="lv st-${w.state}" title="${esc(STATE[w.state] ? STATE[w.state].name : "")}"></span><span class="ww">${esc(w.text)}${w.lemma && norm(w.lemma) !== w.key && !w.lemma.includes("+") ? ` <span class="wl">${esc(w.lemma)}</span>` : ""}</span><span class="wt">${esc(w.tr || "")}</span></button></li>`).join("")
+      + (list.length > wLimit ? `<li class="more"><button class="btn small" id="w-more" style="width:auto;display:inline-flex;border:1px solid var(--line)">Mostra altre ${Math.min(300, list.length - wLimit)} di ${list.length - wLimit}</button></li>` : "")
+    : `<li class="empty"><b>${q ? "Nessuna parola salvata trovata" : { all: "Il tuo dizionario è vuoto", learning: "Nessuna parola in studio", trouble: "Nessuna parola difficile", known: "Nessuna parola conosciuta", phrase: "Nessuna frase salvata", ignored: "Nessuna parola ignorata" }[wFilter]}</b>${q ? "" : "Tocca le parole mentre leggi e scegli quanto le conosci."}</li>`;
+  const more = $("#w-more"); if (more) more.onclick = () => { wLimit += 300; renderWords(); };
+  refreshCounts();
+  renderOffHits(q);
+}
+async function renderOffHits(q) {
+  const box = $("#off-hits"); const my = ++offQ;
+  if (!q || q.length < 2 || /\s/.test(q) || !dictAvailable()) { box.innerHTML = ""; return; }
+  const res = await offline(q); if (my !== offQ) return;
+  const rows = offRows(res);
+  if (!rows.length) { box.innerHTML = ""; return; }
+  const w = words[q];
+  box.innerHTML = `<div class="dict" style="margin-top:0"><div class="head"><span class="label">${LBL[explLang()].src}: «${esc(q)}»</span>${w ? `<span class="pill st-${w.state}" style="margin:0"><i></i>${STATE[w.state].name}</span>` : `<button class="btn small" id="off-open">Apri</button>`}</div>`
+    + rows.map(r => `<div class="an"><span class="lem">${esc(r.lemma)}</span>${r.tr ? ` <span class="tr">→ ${r.tag ? `<span class="lang">${r.tag}</span>` : ""}${esc(r.tr)}${r.alt ? `<span class="alt">, ${esc(r.alt)}</span>` : ""}</span>` : ""}<div class="gr">${esc(r.gr)}</div></div>`).join("") + `</div>`;
+  const o = $("#off-open"); if (o) o.onclick = () => lookup({ kind: "word", text: q, key: q, ctx: "" });
+}
+$("#w-q").oninput = () => { wLimit = 300; renderWords(); };
+$("#w-filters").onclick = e => { const b = e.target.closest("[data-f]"); if (!b) return; wFilter = b.dataset.f; wLimit = 300; $$("#w-filters button").forEach(x => x.setAttribute("aria-pressed", x === b)); renderWords(); };
+$("#wlist").onclick = e => {
+  const b = e.target.closest("[data-k]"); if (!b) return; const w = words[b.dataset.k]; if (!w) return;
+  sheetWord = w; openSheet("", () => renderWords()); renderWordSheet();
+  if (w.kind === "word" && w._off === undefined && dictAvailable()) { w._off = "loading"; offline(w.text).then(r => { w._off = r; if (!w.tr && r) { applyOffline(w); touch(w); } if (sheetWord === w) renderWordSheet(); }); }
+};
+/* quick start: mark the most frequent words as known */
+$("#b-quick").onclick = async () => {
+  const b = $("#b-quick"), n = +$("#q-n").value;
+  if (!dictAvailable()) return toast("L'avvio rapido c'è per ora solo per l'italiano.");
+  if (b.dataset.confirm !== String(n)) { b.dataset.confirm = String(n); b.textContent = `Confermi? ${n.toLocaleString("it-IT")} parole diventano verdi`; setTimeout(() => { if (b.dataset.confirm) { b.dataset.confirm = ""; b.textContent = "Segna come conosciute"; } }, 6000); return; }
+  b.dataset.confirm = ""; b.textContent = "Segna come conosciute"; b.disabled = true;
+  try {
+    const list = (await (await fetch("dict/it-freq.txt")).text()).split("\n").filter(Boolean).slice(0, n);
+    let added = 0; const now = Date.now();
+    for (const f of list) {
+      if (words[f]) continue;
+      const w = newEntry("word", f, f, "", ""); w.state = "known"; w.src = "freq"; w.added = w.updated = now;
+      words[f] = w; persistWord(f); added++;
+    }
+    await flushWords(); recolor(); renderWords();
+    toast(added ? `${added.toLocaleString("it-IT")} parole segnate come conosciute` : "Le avevi già tutte nel dizionario");
+  } catch { toast("Non riesco a leggere l'elenco delle parole frequenti."); }
+  finally { b.disabled = false; }
+};
+$("#b-quick-undo").onclick = async () => {
+  const b = $("#b-quick-undo");
+  if (b.dataset.confirm !== "1") { b.dataset.confirm = "1"; b.textContent = "Tocca di nuovo per annullare"; return; }
+  b.dataset.confirm = ""; b.textContent = "Annulla l'avvio rapido";
+  let n = 0;
+  for (const w of Object.values(words)) if (w.src === "freq" && w.state === "known" && !w.srs) { removeWord(w.key); n++; }
+  await flushWords(); recolor(); renderWords(); toast(`${n.toLocaleString("it-IT")} parole tolte`);
+};
+/* mark every white word of the chapter as known */
+$("#b-allknown").onclick = async () => {
+  const b = $("#b-allknown");
+  const keys = [...new Set($$("#page .w").map(s => s.dataset.k).filter(k => !words[k]))];
+  if (!keys.length) return toast("In questo capitolo non ci sono parole bianche.");
+  if (b.dataset.confirm !== "1") { b.dataset.confirm = "1"; b.textContent = `Confermi? ${keys.length} parole bianche diventano verdi`; setTimeout(() => { b.dataset.confirm = ""; b.textContent = "Segna le parole bianche del capitolo come conosciute"; }, 6000); return; }
+  b.dataset.confirm = ""; b.textContent = "Segna le parole bianche del capitolo come conosciute";
+  const now = Date.now();
+  for (const k of keys) { const sp = $(`#page .w[data-k="${CSS.escape(k)}"]`); const w = newEntry("word", sp ? sp.textContent : k, k, "", cur.book.title); w.state = "known"; w.src = "page"; w.added = w.updated = now; words[k] = w; persistWord(k); }
+  await flushWords(); recolor(); refreshCounts(); toast(`${keys.length} parole segnate come conosciute`);
+};
+const csvCell = s => '"' + String(s || "").replace(/"/g, '""') + '"';
+function buildCsv() {
+  const rows = [["Fronte", "Retro", "Forma base", "Grammatica", "Contesto", "Esempio", "Stato", "Libro"]];
+  Object.values(words).filter(w => w.tr && (w.state === "learning" || w.state === "trouble")).forEach(w => rows.push([w.text, w.tr + (w.other ? " (" + w.other + ")" : ""), w.lemma, w.grammar + (w.note ? " · " + w.note : ""), w.ctx, w.ex + (w.exTr ? " — " + w.exTr : ""), STATE[w.state].name, w.book]));
+  return rows.map(r => r.map(csvCell).join(",")).join("\n");
+}
+async function shareFile(name, text, title) {
+  const FS = Plug("Filesystem"), SH = Plug("Share");
+  if (!FS || !SH) return false;
+  try {
+    const r = await FS.writeFile({ path: name, data: text, directory: "CACHE", encoding: "utf8" });
+    await SH.share({ title, dialogTitle: title, files: [r.uri] });
+    return true;
+  } catch (e) { return /cancel/i.test(String((e && e.message) || "")); }
+}
+function showCopySheet(title, sub, text) {
+  openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:22px">${esc(title)}</div><div class="sh-sub">${esc(sub)}</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
+    <label class="field"><span class="label">Contenuto</span><textarea id="csv" readonly style="min-height:220px;font-family:ui-monospace,monospace;font-size:12px">${esc(text)}</textarea></label>
+    <div style="margin-top:10px"><button class="btn primary small" data-act="copycsv">Copia</button></div>`);
+}
+$("#b-export").onclick = async () => {
+  const csv = buildCsv(); if (csv.split("\n").length < 2) return toast("Non ci sono ancora parole con traduzione da esportare.");
+  if (await shareFile("leggo-vocabolario.csv", "\uFEFF" + csv, "Vocabolario per Anki")) return;
+  showCopySheet("Esporta per Anki", "Copia il testo e salvalo come file .csv", csv);
+};
+$("#b-backup").onclick = async () => {
+  await flushWords();
+  const data = JSON.stringify({ app: "leggo", v: 2, date: new Date().toISOString(), settings, words: Object.fromEntries(Object.entries(words).map(([k, w]) => [k, clean(w)])), pos: posMap }, null, 1);
+  const d = new Date(), name = `leggo-backup-${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}.json`;
+  if (await shareFile(name, data, "Backup di Leggo")) return;
+  showCopySheet("Backup", "Copia il testo e salvalo come file .json", data);
+};
+$("#f-restore").onchange = async e => {
+  const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+  try {
+    const d = JSON.parse(await f.text());
+    if (!d || d.app !== "leggo" || typeof d.words !== "object") throw 0;
+    let n = 0;
+    for (const [k, w0] of Object.entries(d.words)) { const w = migrateWord(Object.assign({ key: k }, w0)); if (!w) continue; const l = words[k]; if (!l || (w.updated || 0) > (l.updated || 0)) { words[k] = w; persistWord(k); n++; } }
+    if (d.pos && typeof d.pos === "object") for (const [k, v] of Object.entries(d.pos)) if (!posMap[k]) posMap[k] = v;
+    await flushWords(); savePos(); refreshAll(); renderLibrary();
+    toast(n ? `Ripristinate ${n} parole` : "Il backup non contiene parole più recenti di quelle che hai già.");
+  } catch { toast("Questo file non è un backup di Leggo."); }
+};
+sheetAct.copycsv = () => { const t = $("#csv"); navigator.clipboard.writeText(t.value).then(() => toast("Copiato"), () => { t.focus(); t.select(); toast("Seleziona e copia il testo"); }); };
+
+/* ---------------- navigation & misc ---------------- */
+function show(v) {
+  ["lib", "read", "words", "review"].forEach(x => $("#v-" + x).hidden = x !== v);
+  $$("#nav button").forEach(b => b.dataset.v === v ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  if (v !== "read") { stopRead(); $("#selchip").hidden = true; }
+  $("#abar").hidden = v !== "read" || !audUrl;
+  if (v === "lib") { renderLibrary(); renderSettings(); }
+  if (v === "words") renderWords();
+  if (v === "review") startReview();
+  refreshCounts();
+}
+$("#nav").onclick = e => { const b = e.target.closest("[data-v]"); if (b) show(b.dataset.v); };
+function refreshAll() { recolor(); refreshCounts(); if (!$("#v-words").hidden) renderWords(); if (sheetWord && words[sheetWord.key]) { sheetWord = words[sheetWord.key]; renderWordSheet(); } }
+let toastT;
+function toast(msg, ms = 2600) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, ms); }
+
+/* ---------------- Android back button ---------------- */
+const AppP = Plug("App");
+if (AppP) {
+  try {
+    AppP.addListener("backButton", () => {
+      if (!$("#sheet").hidden) return closeSheet();
+      if (reader.on) return stopRead();
+      if ($("#v-read").hidden) return show("read");
+      AppP.minimizeApp().catch(() => AppP.exitApp());
+    });
+    AppP.addListener("pause", () => { savePos(); stopRead(); flushWords(); });
+  } catch {}
+}
+
+/* ---------------- boot ---------------- */
+document.addEventListener("visibilitychange", () => { if (document.hidden) flushWords(); });
+(async () => {
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch {}   // ask the WebView not to evict the data
+  try { await loadWords(); } catch {}
+  lsSet("leggo.dataVersion", 2);
+  try { localStorage.removeItem("leggo.ai"); } catch {}   // v1.0 stored an API key here; the app no longer uses any online service
+  renderChapter(true);
+  refreshCounts();
+  if (dictAvailable()) dictMeta().catch(() => {});
+  try { const stored = await idb.all("books"); books = [SAMPLE, ...(stored || [])]; }
+  catch { idbOk = false; }
+  const last = lsGet("leggo.last", null);
+  if (last && last !== SAMPLE.id && books.some(b => b.id === last)) openBook(last);
+  if (!$("#v-lib").hidden) renderLibrary();
+})();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "appId": "app.leggo.reader",
+  "appName": "Leggo",
+  "webDir": "www",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "native",
+      "initialViewportFitValueHint": "cover"
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

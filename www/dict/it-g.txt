@@ -1,0 +1,6911 @@
+g	5788	5:0;4a11:4b
+gabba		82c4:a5;82c4:be
+gabbai		82c4:9e
+gabbammo		82c4:9d
+gabban		82c4:bd
+gabbando		82c4:9c
+gabbano		82c4:bd
+gabbar		82c4:a8
+gabbare		82c4:a8
+gabbaron		82c4:a1
+gabbarono		82c4:a1
+gabbasse		82c4:b4
+gabbasser		82c4:b3
+gabbassero		82c4:b3
+gabbassi		82c4:b0;82c4:b2
+gabbassimo		82c4:af
+gabbaste		82c4:9f;82c4:b1
+gabbasti		82c4:a0
+gabbata		82c4:b6
+gabbate		82c4:a4;82c4:b5;82c4:bb
+gabbati		82c4:b7
+gabbato		82c4:b8
+gabbava		82c4:ae
+gabbavamo		82c4:a9
+gabbavan		82c4:ad
+gabbavano		82c4:ad
+gabbavate		82c4:ab
+gabbavi		82c4:ac
+gabbavo		82c4:aa
+gabberai		82c4:99
+gabberan		82c4:9a
+gabberanno		82c4:9a
+gabberebbe		82c4:95
+gabberebber		82c4:94
+gabberebbero		82c4:94
+gabberei		82c4:91
+gabberemmo		82c4:90
+gabberemo		82c4:96
+gabbereste		82c4:92
+gabberesti		82c4:93
+gabberete		82c4:98
+gabberà		82c4:9b
+gabberò		82c4:97
+gabbi		82c4:a7;82c4:bc;82c4:c0;82c4:c2;82c4:c4
+gabbia	3706	4a12:44
+gabbiamo		82c4:a3;82c4:b9;82c4:bf
+gabbiani	23407	4a13:26
+gabbiano	24222	4a13:27
+gabbiate		82c4:c1
+gabbie	17859	4a12:45
+gabbin		82c4:c3
+gabbino		82c4:a6;82c4:c3
+gabbione		4a14:27
+gabbioni		4a14:26
+gabbiotti		4a15:26
+gabbiotto		4a15:27
+gabbo		82c4:ba
+gabbò		82c4:a2
+gabelliere		4a16:27
+gabellieri		4a16:26
+gabinetti	29003	4a17:26
+gabinetto	6508	4a17:27
+gabonese		1089:9;4a18:16
+gabonesi		1089:a;4a18:15
+gadolini		4a19:26
+gadolinio		4a19:27
+gaelica		108a:2
+gaeliche		108a:4
+gaelici		108a:3
+gaelicissima		108a:7
+gaelicissime		108a:8
+gaelicissimi		108a:6
+gaelicissimo		108a:5
+gaelico		108a:1
+gag	29419	4a1a:46
+gagliarda		108b:2
+gagliarde		108b:4
+gagliardetti		4a1c:26
+gagliardetto		4a1c:27
+gagliardi		108b:3;4a1b:26
+gagliardissima		108b:7
+gagliardissime		108b:8
+gagliardissimi		108b:6
+gagliardissimo		108b:5
+gagliardo		108b:1;4a1b:27
+gaglioffa		108c:2
+gaglioffe		108c:4
+gaglioffi		108c:3;4a1d:26
+gaglioffissima		108c:7
+gaglioffissime		108c:8
+gaglioffissimi		108c:6
+gaglioffissimo		108c:5
+gaglioffo		108c:1;4a1d:27
+gai	39649	108d:3;4a1e:26
+gaia	15285	108d:2
+gaie		108d:4
+gaio	15561	108d:1;4a1e:27
+gala	11843	4a1f:49
+galante	19547	108e:9;4a20:27
+galanteria	48842	4a21:44
+galanterie		4a21:45
+galanti		108e:a;4a20:26
+galantissima		108e:7
+galantissime		108e:8
+galantissimi		108e:6
+galantissimo		108e:5
+galantuoma		108f:2
+galantuome		108f:4
+galantuomi		108f:3
+galantuomissima		108f:7
+galantuomissime		108f:8
+galantuomissimi		108f:6
+galantuomissimo		108f:5
+galantuomo	33577	108f:1
+galassia	6462	4a22:44
+galassie	16174	4a22:45
+galatei		4a23:26
+galateo	36507	4a23:27
+galattica	28922	1090:2
+galattiche		1090:4
+galattici		1090:3
+galatticissima		1090:7
+galatticissime		1090:8
+galatticissimi		1090:6
+galatticissimo		1090:5
+galattico	29519	1090:1
+galaverna		4a24:44
+galaverne		4a24:45
+galea		4a25:44
+galee		4a25:45
+galeone		4a26:27
+galeoni		4a26:26
+galeotta		1091:2
+galeotte		1091:4
+galeotti	47195	1091:3;4a27:26
+galeottissima		1091:7
+galeottissime		1091:8
+galeottissimi		1091:6
+galeottissimo		1091:5
+galeotto	31045	1091:1;4a27:27
+galera	2693	4a28:44
+galere		4a28:45
+galilea		1092:2;8d99:44
+galilee		1092:4;8d99:45
+galilei		1092:3;8d99:26
+galileo	28418	1092:1;8d99:27
+galiziana		1093:2;4a29:44
+galiziane		1093:4;4a29:45
+galiziani		1093:3;4a29:26
+galiziano		1093:1;4a29:27
+galla	8571	1094:2;4a2a:44
+galle		1094:4;4a2a:45
+galleggerai		82c5:99
+galleggeran		82c5:9a
+galleggeranno		82c5:9a
+galleggerebbe		82c5:95
+galleggerebber		82c5:94
+galleggerebbero		82c5:94
+galleggerei		82c5:91
+galleggeremmo		82c5:90
+galleggeremo		82c5:96
+galleggereste		82c5:92
+galleggeresti		82c5:93
+galleggerete		82c5:98
+galleggerà		82c5:9b
+galleggerò		82c5:97
+galleggi		82c5:a7;82c5:bc;82c5:c0;82c5:c2;82c5:c4
+galleggia	23568	82c5:a5;82c5:be
+galleggiai		82c5:9e
+galleggiamenti		4a2b:26
+galleggiamento		4a2b:27
+galleggiammo		82c5:9d
+galleggiamo		82c5:a3;82c5:b9;82c5:bf
+galleggian		82c5:bd
+galleggiando	41725	82c5:9c
+galleggiano	36589	82c5:bd
+galleggiante	21905	1095:9;4a2c:27
+galleggianti	43518	1095:a;4a2c:26
+galleggiantissima		1095:7
+galleggiantissime		1095:8
+galleggiantissimi		1095:6
+galleggiantissimo		1095:5
+galleggiar		82c5:a8
+galleggiare	25312	82c5:a8
+galleggiaron		82c5:a1
+galleggiarono		82c5:a1
+galleggiasse		82c5:b4
+galleggiasser		82c5:b3
+galleggiassero		82c5:b3
+galleggiassi		82c5:b0;82c5:b2
+galleggiassimo		82c5:af
+galleggiaste		82c5:9f;82c5:b1
+galleggiasti		82c5:a0
+galleggiata		82c5:b6
+galleggiate		82c5:a4;82c5:b5;82c5:bb;82c5:c1
+galleggiati		82c5:b7
+galleggiato		82c5:b8
+galleggiava	45001	82c5:ae
+galleggiavamo		82c5:a9
+galleggiavan		82c5:ad
+galleggiavano		82c5:ad
+galleggiavate		82c5:ab
+galleggiavi		82c5:ac
+galleggiavo		82c5:aa
+galleggin		82c5:a6;82c5:c3
+galleggino		82c5:a6;82c5:c3
+galleggio		82c5:ba
+galleggiò		82c5:a2
+galleria	5319	4a2d:44
+gallerie	16175	4a2d:45
+gallerista		4a2e:27;4a2e:44
+galleriste		4a2e:45
+galleristi		4a2e:26
+gallese	28420	1096:9;4a2f:16
+gallesi		1096:a;4a2f:15
+galletti		4a30:26
+galletto	31417	4a30:27
+galli	18009	1094:3;4a2a:26;4a31:26
+gallica		1097:2
+gallicana		1098:2
+gallicane		1098:4
+gallicani		1098:3
+gallicanismi		4a32:26
+gallicanismo		4a32:27
+gallicano		1098:1
+galliche		1097:4
+gallici		1097:3
+gallicismi		4a33:26
+gallicismo		4a33:27
+gallicissima		1097:7
+gallicissime		1097:8
+gallicissimi		1097:6
+gallicissimo		1097:5
+gallico		1097:1
+gallina	7424	4a34:44
+galline	11041	4a34:45
+gallio		4a31:27
+gallo	8942	1094:1;4a2a:27;7bc2:5c
+gallone	47113	4a35:27
+galloni	30730	4a35:26
+galloromana		1099:2
+galloromane		1099:4
+galloromani		1099:3
+galloromano		1099:1
+galloromanza		109a:2
+galloromanze		109a:4
+galloromanzi		109a:3
+galloromanzo		109a:1
+gallurese		109b:9;4a36:16
+galluresi		109b:a;4a36:15
+galoppa		82c6:a5;82c6:be
+galoppai		82c6:9e
+galoppammo		82c6:9d
+galoppan		82c6:bd
+galoppando		82c6:9c
+galoppano		82c6:bd
+galoppante		109c:9
+galoppanti		109c:a
+galoppantissima		109c:7
+galoppantissime		109c:8
+galoppantissimi		109c:6
+galoppantissimo		109c:5
+galoppar		82c6:a8
+galoppare		82c6:a8
+galopparon		82c6:a1
+galopparono		82c6:a1
+galoppasse		82c6:b4
+galoppasser		82c6:b3
+galoppassero		82c6:b3
+galoppassi		82c6:b0;82c6:b2
+galoppassimo		82c6:af
+galoppaste		82c6:9f;82c6:b1
+galoppasti		82c6:a0
+galoppata		82c6:b6
+galoppate		82c6:a4;82c6:b5;82c6:bb
+galoppati		82c6:b7
+galoppato		82c6:b8
+galoppava		82c6:ae
+galoppavamo		82c6:a9
+galoppavan		82c6:ad
+galoppavano		82c6:ad
+galoppavate		82c6:ab
+galoppavi		82c6:ac
+galoppavo		82c6:aa
+galopperai		82c6:99
+galopperan		82c6:9a
+galopperanno		82c6:9a
+galopperebbe		82c6:95
+galopperebber		82c6:94
+galopperebbero		82c6:94
+galopperei		82c6:91
+galopperemmo		82c6:90
+galopperemo		82c6:96
+galoppereste		82c6:92
+galopperesti		82c6:93
+galopperete		82c6:98
+galopperà		82c6:9b
+galopperò		82c6:97
+galoppi		4a37:26;82c6:a7;82c6:bc;82c6:c0;82c6:c2;82c6:c4
+galoppiamo		82c6:a3;82c6:b9;82c6:bf
+galoppiate		82c6:c1
+galoppin		82c6:c3
+galoppini		4a38:26
+galoppino	33517	4a38:27;82c6:a6;82c6:c3
+galoppo	25751	4a37:27;82c6:ba
+galoppò		82c6:a2
+galvanica		109d:2
+galvaniche		109d:4
+galvanici		109d:3
+galvanicissima		109d:7
+galvanicissime		109d:8
+galvanicissimi		109d:6
+galvanicissimo		109d:5
+galvanico		109d:1
+galvanizza		82c7:a5;82c7:be
+galvanizzai		82c7:9e
+galvanizzammo		82c7:9d
+galvanizzan		82c7:bd
+galvanizzando		82c7:9c
+galvanizzano		82c7:bd
+galvanizzar		82c7:a8
+galvanizzare		82c7:a8
+galvanizzaron		82c7:a1
+galvanizzarono		82c7:a1
+galvanizzasse		82c7:b4
+galvanizzasser		82c7:b3
+galvanizzassero		82c7:b3
+galvanizzassi		82c7:b0;82c7:b2
+galvanizzassimo		82c7:af
+galvanizzaste		82c7:9f;82c7:b1
+galvanizzasti		82c7:a0
+galvanizzata		82c7:b6
+galvanizzate		82c7:a4;82c7:b5;82c7:bb
+galvanizzati		82c7:b7
+galvanizzato		82c7:b8
+galvanizzava		82c7:ae
+galvanizzavamo		82c7:a9
+galvanizzavan		82c7:ad
+galvanizzavano		82c7:ad
+galvanizzavate		82c7:ab
+galvanizzavi		82c7:ac
+galvanizzavo		82c7:aa
+galvanizzerai		82c7:99
+galvanizzeran		82c7:9a
+galvanizzeranno		82c7:9a
+galvanizzerebbe		82c7:95
+galvanizzerebber		82c7:94
+galvanizzerebbero		82c7:94
+galvanizzerei		82c7:91
+galvanizzeremmo		82c7:90
+galvanizzeremo		82c7:96
+galvanizzereste		82c7:92
+galvanizzeresti		82c7:93
+galvanizzerete		82c7:98
+galvanizzerà		82c7:9b
+galvanizzerò		82c7:97
+galvanizzi		82c7:a7;82c7:bc;82c7:c0;82c7:c2;82c7:c4
+galvanizziamo		82c7:a3;82c7:b9;82c7:bf
+galvanizziate		82c7:c1
+galvanizzin		82c7:c3
+galvanizzino		82c7:a6;82c7:c3
+galvanizzo		82c7:ba
+galvanizzò		82c7:a2
+gamba	1366	4a3a:44
+gambe	1372	4a3a:45
+gamberetti	12850	4a3c:26
+gamberetto	32812	4a3c:27
+gamberi	11526	4a3b:26
+gambero	27564	4a3b:27
+gambi		4a39:26
+gambiana		109e:2;4a3d:44
+gambiane		109e:4;4a3d:45
+gambiani		109e:3;4a3d:26
+gambiano		109e:1;4a3d:27
+gambizzazione		4a3e:44
+gambizzazioni		4a3e:45
+gambo	43833	4a39:27
+game	9783	4a3f:49
+gameplay		4a40:49
+gamete		8fcb:27
+gameti		8fcb:26
+gamma	8646	4a41:44
+gamme		4a41:45
+ganci	27253	4a42:26
+gancio	12186	4a42:27
+gang	3460	4a43:46
+gangetica		109f:2
+gangetiche		109f:4
+gangetici		109f:3
+gangeticissima		109f:7
+gangeticissime		109f:8
+gangeticissimi		109f:6
+gangeticissimo		109f:5
+gangetico		109f:1
+gangli		4a44:26
+ganglio		4a44:27
+gangster	6916	4a45:49
+gangsterismi		4a46:26
+gangsterismo		4a46:27
+gara	2022	4a47:44
+garage	3025	4a48:49
+garante	21964	10a0:9;4a49:27
+garantendo		82c8:9c
+garanti		10a0:a;4a49:26
+garantiamo	43293	82c8:a3;82c8:b9;82c8:bf
+garantiate		82c8:c1
+garantii		82c8:9e
+garantimmo		82c8:9d
+garantir		82c8:a8
+garantirai		82c8:99
+garantiran		82c8:9a
+garantiranno		82c8:9a
+garantire	6789	82c8:a8
+garantirebbe		82c8:95
+garantirebber		82c8:94
+garantirebbero		82c8:94
+garantirei		82c8:91
+garantiremmo		82c8:90
+garantiremo		82c8:96
+garantireste		82c8:92
+garantiresti		82c8:93
+garantirete		82c8:98
+garantiron		82c8:a1
+garantirono		82c8:a1
+garantirà		82c8:9b
+garantirò		82c8:97
+garantisca	39967	82c8:a7;82c8:c0;82c8:c2;82c8:c4
+garantiscan		82c8:a6;82c8:c3
+garantiscano		82c8:a6;82c8:c3
+garantisce	14315	82c8:be
+garantisci	47773	82c8:a5;82c8:bc
+garantisco	5670	82c8:ba
+garantiscon		82c8:bd
+garantiscono	41849	82c8:bd
+garantismi		4a4a:26
+garantismo		4a4a:27
+garantisse		82c8:b4
+garantisser		82c8:b3
+garantissero		82c8:b3
+garantissi		82c8:b0;82c8:b2
+garantissima		10a0:7
+garantissime		10a0:8
+garantissimi		10a0:6
+garantissimo		10a0:5;82c8:af
+garantista		10a1:1;10a1:2;4a4b:27;4a4b:44
+garantiste		10a1:4;4a4b:45;82c8:9f;82c8:b1
+garantisti		10a1:3;4a4b:26;82c8:a0
+garantistica		10a2:2
+garantistiche		10a2:4
+garantistici		10a2:3
+garantistico		10a2:1
+garantita	24187	10a3:2;82c8:b6
+garantite		10a3:4;82c8:a4;82c8:b5;82c8:bb
+garantiti	37306	10a3:3;82c8:b7
+garantitissima		10a3:7
+garantitissime		10a3:8
+garantitissimi		10a3:6
+garantitissimo		10a3:5
+garantito	8672	10a3:1;82c8:b8
+garantiva		82c8:ae
+garantivamo		82c8:a9
+garantivan		82c8:ad
+garantivano		82c8:ad
+garantivate		82c8:ab
+garantivi		82c8:ac
+garantivo		82c8:aa
+garantì		82c8:a2
+garanzia	6952	4a4c:44
+garanzie	14611	4a4c:45
+garba		82c9:a5;82c9:be
+garbai		82c9:9e
+garbammo		82c9:9d
+garban		82c9:bd
+garbando		82c9:9c
+garbano		82c9:bd
+garbar		82c9:a8
+garbare		82c9:a8
+garbaron		82c9:a1
+garbarono		82c9:a1
+garbasse		82c9:b4
+garbasser		82c9:b3
+garbassero		82c9:b3
+garbassi		82c9:b0;82c9:b2
+garbassimo		82c9:af
+garbaste		82c9:9f;82c9:b1
+garbasti		82c9:a0
+garbata		10a4:2;82c9:b6
+garbate		10a4:4;82c9:a4;82c9:b5;82c9:bb
+garbati		10a4:3;82c9:b7
+garbatissima		10a4:7
+garbatissime		10a4:8
+garbatissimi		10a4:6
+garbatissimo		10a4:5
+garbato		10a4:1;82c9:b8
+garbava		82c9:ae
+garbavamo		82c9:a9
+garbavan		82c9:ad
+garbavano		82c9:ad
+garbavate		82c9:ab
+garbavi		82c9:ac
+garbavo		82c9:aa
+garberai		82c9:99
+garberan		82c9:9a
+garberanno		82c9:9a
+garberebbe		82c9:95
+garberebber		82c9:94
+garberebbero		82c9:94
+garberei		82c9:91
+garberemmo		82c9:90
+garberemo		82c9:96
+garbereste		82c9:92
+garberesti		82c9:93
+garberete		82c9:98
+garberà		82c9:9b
+garberò		82c9:97
+garbi		4a4d:26;82c9:a7;82c9:bc;82c9:c0;82c9:c2;82c9:c4
+garbiamo		82c9:a3;82c9:b9;82c9:bf
+garbiate		82c9:c1
+garbin		82c9:c3
+garbino		82c9:a6;82c9:c3
+garbo	33896	4a4d:27;82c9:ba
+garbò		82c9:a2
+gardesana		10a5:2
+gardesane		10a5:4
+gardesani		10a5:3
+gardesanissima		10a5:7
+gardesanissime		10a5:8
+gardesanissimi		10a5:6
+gardesanissimo		10a5:5
+gardesano		10a5:1
+gare	9504	4a47:45
+gareggerai		82ca:99
+gareggeran		82ca:9a
+gareggeranno		82ca:9a
+gareggerebbe		82ca:95
+gareggerebber		82ca:94
+gareggerebbero		82ca:94
+gareggerei		82ca:91
+gareggeremmo		82ca:90
+gareggeremo		82ca:96
+gareggereste		82ca:92
+gareggeresti		82ca:93
+gareggerete		82ca:98
+gareggerà		82ca:9b
+gareggerò		82ca:97
+gareggi		82ca:a7;82ca:bc;82ca:c0;82ca:c2;82ca:c4
+gareggia		82ca:a5;82ca:be
+gareggiai		82ca:9e
+gareggiammo		82ca:9d
+gareggiamo		82ca:a3;82ca:b9;82ca:bf
+gareggian		82ca:bd
+gareggiando		82ca:9c
+gareggiano		82ca:bd
+gareggiar		82ca:a8
+gareggiare	18127	82ca:a8
+gareggiaron		82ca:a1
+gareggiarono		82ca:a1
+gareggiasse		82ca:b4
+gareggiasser		82ca:b3
+gareggiassero		82ca:b3
+gareggiassi		82ca:b0;82ca:b2
+gareggiassimo		82ca:af
+gareggiaste		82ca:9f;82ca:b1
+gareggiasti		82ca:a0
+gareggiata		82ca:b6
+gareggiate		82ca:a4;82ca:b5;82ca:bb;82ca:c1
+gareggiati		82ca:b7
+gareggiato	43153	82ca:b8
+gareggiava		82ca:ae
+gareggiavamo		82ca:a9
+gareggiavan		82ca:ad
+gareggiavano		82ca:ad
+gareggiavate		82ca:ab
+gareggiavi		82ca:ac
+gareggiavo		82ca:aa
+gareggin		82ca:a6;82ca:c3
+gareggino		82ca:a6;82ca:c3
+gareggio		82ca:ba
+gareggiò		82ca:a2
+gargarizza		82cb:a5;82cb:be
+gargarizzai		82cb:9e
+gargarizzammo		82cb:9d
+gargarizzan		82cb:bd
+gargarizzando		82cb:9c
+gargarizzano		82cb:bd
+gargarizzar		82cb:a8
+gargarizzare		82cb:a8
+gargarizzaron		82cb:a1
+gargarizzarono		82cb:a1
+gargarizzasse		82cb:b4
+gargarizzasser		82cb:b3
+gargarizzassero		82cb:b3
+gargarizzassi		82cb:b0;82cb:b2
+gargarizzassimo		82cb:af
+gargarizzaste		82cb:9f;82cb:b1
+gargarizzasti		82cb:a0
+gargarizzata		82cb:b6
+gargarizzate		82cb:a4;82cb:b5;82cb:bb
+gargarizzati		82cb:b7
+gargarizzato		82cb:b8
+gargarizzava		82cb:ae
+gargarizzavamo		82cb:a9
+gargarizzavan		82cb:ad
+gargarizzavano		82cb:ad
+gargarizzavate		82cb:ab
+gargarizzavi		82cb:ac
+gargarizzavo		82cb:aa
+gargarizzerai		82cb:99
+gargarizzeran		82cb:9a
+gargarizzeranno		82cb:9a
+gargarizzerebbe		82cb:95
+gargarizzerebber		82cb:94
+gargarizzerebbero		82cb:94
+gargarizzerei		82cb:91
+gargarizzeremmo		82cb:90
+gargarizzeremo		82cb:96
+gargarizzereste		82cb:92
+gargarizzeresti		82cb:93
+gargarizzerete		82cb:98
+gargarizzerà		82cb:9b
+gargarizzerò		82cb:97
+gargarizzi		82cb:a7;82cb:bc;82cb:c0;82cb:c2;82cb:c4
+gargarizziamo		82cb:a3;82cb:b9;82cb:bf
+gargarizziate		82cb:c1
+gargarizzin		82cb:c3
+gargarizzino		82cb:a6;82cb:c3
+gargarizzo		82cb:ba
+gargarizzò		82cb:a2
+garibaldina		10a6:2
+garibaldine		10a6:4
+garibaldini		10a6:3
+garibaldinissima		10a6:7
+garibaldinissime		10a6:8
+garibaldinissimi		10a6:6
+garibaldinissimo		10a6:5
+garibaldino		10a6:1
+garofani	33070	4a4e:26
+garofano	35759	4a4e:27
+garra		82cc:a7;82cc:c0;82cc:c2;82cc:c4
+garran		82cc:a6;82cc:c3
+garrano		82cc:a6;82cc:c3
+garre		82cc:be
+garrendo		82cc:9c
+garretti		4a4f:26
+garretto		4a4f:27
+garri		82cc:a5;82cc:bc
+garriamo		82cc:a3;82cc:b9;82cc:bf
+garriate		82cc:c1
+garrii		82cc:9e
+garrimmo		82cc:9d
+garrir		82cc:a8
+garrirai		82cc:99
+garriran		82cc:9a
+garriranno		82cc:9a
+garrire		82cc:a8
+garrirebbe		82cc:95
+garrirebber		82cc:94
+garrirebbero		82cc:94
+garrirei		82cc:91
+garriremmo		82cc:90
+garriremo		82cc:96
+garrireste		82cc:92
+garriresti		82cc:93
+garrirete		82cc:98
+garriron		82cc:a1
+garrirono		82cc:a1
+garrirà		82cc:9b
+garrirò		82cc:97
+garrisse		82cc:b4
+garrisser		82cc:b3
+garrissero		82cc:b3
+garrissi		82cc:b0;82cc:b2
+garrissimo		82cc:af
+garriste		82cc:9f;82cc:b1
+garristi		82cc:a0
+garrita		82cc:b6
+garrite		82cc:a4;82cc:b5;82cc:bb
+garriti		82cc:b7
+garrito		82cc:b8
+garriva		82cc:ae
+garrivamo		82cc:a9
+garrivan		82cc:ad
+garrivano		82cc:ad
+garrivate		82cc:ab
+garrivi		82cc:ac
+garrivo		82cc:aa
+garro		82cc:ba
+garron		82cc:bd
+garrono		82cc:bd
+garrotta		8f16:44
+garrotte		8f16:45
+garrula		10a7:2
+garrule		10a7:4
+garruli		10a7:3
+garrulissima		10a7:7
+garrulissime		10a7:8
+garrulissimi		10a7:6
+garrulissimo		10a7:5
+garrulo		10a7:1
+garrì		82cc:a2
+garza	12888	4a50:44
+garze	22799	4a50:45
+garzone	31260	4a51:27
+garzoni		4a51:26
+gas	2250	4a52:49
+gasa		82cd:a5;82cd:be
+gasai		82cd:9e
+gasammo		82cd:9d
+gasan		82cd:bd
+gasando		82cd:9c
+gasano		82cd:bd
+gasar		82cd:a8
+gasare		82cd:a8
+gasaron		82cd:a1
+gasarono		82cd:a1
+gasasse		82cd:b4
+gasasser		82cd:b3
+gasassero		82cd:b3
+gasassi		82cd:b0;82cd:b2
+gasassimo		82cd:af
+gasaste		82cd:9f;82cd:b1
+gasasti		82cd:a0
+gasata		10a8:2;82cd:b6
+gasate		10a8:4;82cd:a4;82cd:b5;82cd:bb
+gasati		10a8:3;82cd:b7
+gasatissima		10a8:7
+gasatissime		10a8:8
+gasatissimi		10a8:6
+gasatissimo		10a8:5
+gasato	47337	10a8:1;82cd:b8
+gasava		82cd:ae
+gasavamo		82cd:a9
+gasavan		82cd:ad
+gasavano		82cd:ad
+gasavate		82cd:ab
+gasavi		82cd:ac
+gasavo		82cd:aa
+gasdotti		4a54:26
+gasdotto		4a54:27
+gaserai		82cd:99
+gaseran		82cd:9a
+gaseranno		82cd:9a
+gaserebbe		82cd:95
+gaserebber		82cd:94
+gaserebbero		82cd:94
+gaserei		82cd:91
+gaseremmo		82cd:90
+gaseremo		82cd:96
+gasereste		82cd:92
+gaseresti		82cd:93
+gaserete		82cd:98
+gaserà		82cd:9b
+gaserò		82cd:97
+gasi		82cd:a7;82cd:bc;82cd:c0;82cd:c2;82cd:c4
+gasiamo		82cd:a3;82cd:b9;82cd:bf
+gasiate		82cd:c1
+gasin		82cd:c3
+gasino		82cd:a6;82cd:c3
+gaso		82cd:ba
+gasoli		4a55:26
+gasolio	35214	4a55:27
+gassifica		82ce:a5;82ce:be
+gassificai		82ce:9e
+gassificammo		82ce:9d
+gassifican		82ce:bd
+gassificando		82ce:9c
+gassificano		82ce:bd
+gassificar		82ce:a8
+gassificare		82ce:a8
+gassificaron		82ce:a1
+gassificarono		82ce:a1
+gassificasse		82ce:b4
+gassificasser		82ce:b3
+gassificassero		82ce:b3
+gassificassi		82ce:b0;82ce:b2
+gassificassimo		82ce:af
+gassificaste		82ce:9f;82ce:b1
+gassificasti		82ce:a0
+gassificata		82ce:b6
+gassificate		82ce:a4;82ce:b5;82ce:bb
+gassificati		82ce:b7
+gassificato		82ce:b8
+gassificava		82ce:ae
+gassificavamo		82ce:a9
+gassificavan		82ce:ad
+gassificavano		82ce:ad
+gassificavate		82ce:ab
+gassificavi		82ce:ac
+gassificavo		82ce:aa
+gassificherai		82ce:99
+gassificheran		82ce:9a
+gassificheranno		82ce:9a
+gassificherebbe		82ce:95
+gassificherebber		82ce:94
+gassificherebbero		82ce:94
+gassificherei		82ce:91
+gassificheremmo		82ce:90
+gassificheremo		82ce:96
+gassifichereste		82ce:92
+gassificheresti		82ce:93
+gassificherete		82ce:98
+gassificherà		82ce:9b
+gassificherò		82ce:97
+gassifichi		82ce:a7;82ce:bc;82ce:c0;82ce:c2;82ce:c4
+gassifichiamo		82ce:a3;82ce:b9;82ce:bf
+gassifichiate		82ce:c1
+gassifichin		82ce:a6;82ce:c3
+gassifichino		82ce:a6;82ce:c3
+gassifico		82ce:ba
+gassificò		82ce:a2
+gassosa	37395	10a9:2
+gassose		10a9:4
+gassosi		10a9:3
+gassosissima		10a9:7
+gassosissime		10a9:8
+gassosissimi		10a9:6
+gassosissimo		10a9:5
+gassoso	49019	10a9:1
+gastrica	27490	10aa:2
+gastriche		10aa:4
+gastrici		10aa:3
+gastricissima		10aa:7
+gastricissime		10aa:8
+gastricissimi		10aa:6
+gastricissimo		10aa:5
+gastrico	30682	10aa:1
+gastrite		4a56:44
+gastriti		4a56:45
+gastro		7bc3:5c
+gastroenterica		10ab:2
+gastroenteriche		10ab:4
+gastroenterici		10ab:3
+gastroentericissima		10ab:7
+gastroentericissime		10ab:8
+gastroentericissimi		10ab:6
+gastroentericissimo		10ab:5
+gastroenterico		10ab:1
+gastroenterologa		4a57:44
+gastroenterologhe		4a57:45
+gastroenterologhi		4a57:26
+gastroenterologi		4a57:26
+gastroenterologia		4a58:44
+gastroenterologica		10ac:2
+gastroenterologiche		10ac:4
+gastroenterologici		10ac:3
+gastroenterologico		10ac:1
+gastroenterologie		4a58:45
+gastroenterologo		4a57:27
+gastrointestinale	49877	10ad:9
+gastrointestinali		10ad:a
+gastrointestinalissima		10ad:7
+gastrointestinalissime		10ad:8
+gastrointestinalissimi		10ad:6
+gastrointestinalissimo		10ad:5
+gastronom		4a5a:49
+gastronomi		4a59:26
+gastronomia	37041	4a5b:44
+gastronomica		10ae:2
+gastronomiche		10ae:4
+gastronomici		10ae:3
+gastronomicissima		10ae:7
+gastronomicissime		10ae:8
+gastronomicissimi		10ae:6
+gastronomicissimo		10ae:5
+gastronomico		10ae:1
+gastronomie		4a5b:45
+gastronomo		4a59:27
+gasò		82cd:a2
+gatta	10622	4a5c:44
+gatte	40977	4a5c:45
+gatteggerai		82cf:99
+gatteggeran		82cf:9a
+gatteggeranno		82cf:9a
+gatteggerebbe		82cf:95
+gatteggerebber		82cf:94
+gatteggerebbero		82cf:94
+gatteggerei		82cf:91
+gatteggeremmo		82cf:90
+gatteggeremo		82cf:96
+gatteggereste		82cf:92
+gatteggeresti		82cf:93
+gatteggerete		82cf:98
+gatteggerà		82cf:9b
+gatteggerò		82cf:97
+gatteggi		82cf:a7;82cf:bc;82cf:c0;82cf:c2;82cf:c4
+gatteggia		82cf:a5;82cf:be
+gatteggiai		82cf:9e
+gatteggiammo		82cf:9d
+gatteggiamo		82cf:a3;82cf:b9;82cf:bf
+gatteggian		82cf:bd
+gatteggiando		82cf:9c
+gatteggiano		82cf:bd
+gatteggiar		82cf:a8
+gatteggiare		82cf:a8
+gatteggiaron		82cf:a1
+gatteggiarono		82cf:a1
+gatteggiasse		82cf:b4
+gatteggiasser		82cf:b3
+gatteggiassero		82cf:b3
+gatteggiassi		82cf:b0;82cf:b2
+gatteggiassimo		82cf:af
+gatteggiaste		82cf:9f;82cf:b1
+gatteggiasti		82cf:a0
+gatteggiata		82cf:b6
+gatteggiate		82cf:a4;82cf:b5;82cf:bb;82cf:c1
+gatteggiati		82cf:b7
+gatteggiato		82cf:b8
+gatteggiava		82cf:ae
+gatteggiavamo		82cf:a9
+gatteggiavan		82cf:ad
+gatteggiavano		82cf:ad
+gatteggiavate		82cf:ab
+gatteggiavi		82cf:ac
+gatteggiavo		82cf:aa
+gatteggin		82cf:a6;82cf:c3
+gatteggino		82cf:a6;82cf:c3
+gatteggio		82cf:ba
+gatteggiò		82cf:a2
+gatti	3727	4a5c:26
+gattini	17113	4a5d:26
+gattino	11131	4a5d:27
+gatto	1752	4a5c:27
+gattone		4a5e:27
+gattoneggerai		82d0:99
+gattoneggeran		82d0:9a
+gattoneggeranno		82d0:9a
+gattoneggerebbe		82d0:95
+gattoneggerebber		82d0:94
+gattoneggerebbero		82d0:94
+gattoneggerei		82d0:91
+gattoneggeremmo		82d0:90
+gattoneggeremo		82d0:96
+gattoneggereste		82d0:92
+gattoneggeresti		82d0:93
+gattoneggerete		82d0:98
+gattoneggerà		82d0:9b
+gattoneggerò		82d0:97
+gattoneggi		82d0:a7;82d0:bc;82d0:c0;82d0:c2;82d0:c4
+gattoneggia		82d0:a5;82d0:be
+gattoneggiai		82d0:9e
+gattoneggiammo		82d0:9d
+gattoneggiamo		82d0:a3;82d0:b9;82d0:bf
+gattoneggian		82d0:bd
+gattoneggiando		82d0:9c
+gattoneggiano		82d0:bd
+gattoneggiar		82d0:a8
+gattoneggiare		82d0:a8
+gattoneggiaron		82d0:a1
+gattoneggiarono		82d0:a1
+gattoneggiasse		82d0:b4
+gattoneggiasser		82d0:b3
+gattoneggiassero		82d0:b3
+gattoneggiassi		82d0:b0;82d0:b2
+gattoneggiassimo		82d0:af
+gattoneggiaste		82d0:9f;82d0:b1
+gattoneggiasti		82d0:a0
+gattoneggiata		82d0:b6
+gattoneggiate		82d0:a4;82d0:b5;82d0:bb;82d0:c1
+gattoneggiati		82d0:b7
+gattoneggiato		82d0:b8
+gattoneggiava		82d0:ae
+gattoneggiavamo		82d0:a9
+gattoneggiavan		82d0:ad
+gattoneggiavano		82d0:ad
+gattoneggiavate		82d0:ab
+gattoneggiavi		82d0:ac
+gattoneggiavo		82d0:aa
+gattoneggin		82d0:a6;82d0:c3
+gattoneggino		82d0:a6;82d0:c3
+gattoneggio		82d0:ba
+gattoneggiò		82d0:a2
+gattoni		4a5e:26
+gattopardesca		10af:2
+gattopardesche		10af:4
+gattopardeschi		10af:3
+gattopardeschissima		10af:7
+gattopardeschissime		10af:8
+gattopardeschissimi		10af:6
+gattopardeschissimo		10af:5
+gattopardesco		10af:1
+gattopardi		4a5f:26
+gattopardo		4a5f:27
+gauche		4a60:46
+gaudente		10b0:9;4a61:27
+gaudenti		10b0:a;4a61:26
+gaudentissima		10b0:7
+gaudentissime		10b0:8
+gaudentissimi		10b0:6
+gaudentissimo		10b0:5
+gaudiosa		10b1:2
+gaudiose		10b1:4
+gaudiosi		10b1:3
+gaudiosissima		10b1:7
+gaudiosissime		10b1:8
+gaudiosissimi		10b1:6
+gaudiosissimo		10b1:5
+gaudioso		10b1:1
+gavettone		4a62:27
+gavettoni		4a62:26
+gavianei		4a63:26
+gavianeo		4a63:27
+gay	1130	10b2:b;4a64:48
+gazawi		8c5f:48;8c60:b
+gazzella	31309	4a65:44
+gazzelle		4a65:45
+gazzetta	36999	4a66:44
+gazzette		4a66:45
+gb		6:0;4a67:4b
+gechi		4a68:26
+geco		4a68:27
+geek	23898	4a69:48
+gel	13025	4a6a:49
+gela	15283	82d1:be
+gelan		82d1:bd
+gelando	33364	82d1:9c
+gelano		82d1:bd
+gelar		82d1:a8
+gelare	45256	82d1:a8
+gelaron		82d1:a1
+gelarono		82d1:a1
+gelasse		82d1:b4
+gelasser		82d1:b3
+gelassero		82d1:b3
+gelata	22777	10b3:2;82d1:b6
+gelate	43868	10b3:4;82d1:b5
+gelateria	28970	4a6d:44
+gelaterie		4a6d:45
+gelati	11833	10b3:3;4a6c:26;82d1:b7
+gelatina	9979	4a6e:44
+gelatine	30265	4a6e:45
+gelatinizza		82d2:a5;82d2:be
+gelatinizzai		82d2:9e
+gelatinizzammo		82d2:9d
+gelatinizzan		82d2:bd
+gelatinizzando		82d2:9c
+gelatinizzano		82d2:bd
+gelatinizzar		82d2:a8
+gelatinizzare		82d2:a8
+gelatinizzaron		82d2:a1
+gelatinizzarono		82d2:a1
+gelatinizzasse		82d2:b4
+gelatinizzasser		82d2:b3
+gelatinizzassero		82d2:b3
+gelatinizzassi		82d2:b0;82d2:b2
+gelatinizzassimo		82d2:af
+gelatinizzaste		82d2:9f;82d2:b1
+gelatinizzasti		82d2:a0
+gelatinizzata		82d2:b6
+gelatinizzate		82d2:a4;82d2:b5;82d2:bb
+gelatinizzati		82d2:b7
+gelatinizzato		82d2:b8
+gelatinizzava		82d2:ae
+gelatinizzavamo		82d2:a9
+gelatinizzavan		82d2:ad
+gelatinizzavano		82d2:ad
+gelatinizzavate		82d2:ab
+gelatinizzavi		82d2:ac
+gelatinizzavo		82d2:aa
+gelatinizzerai		82d2:99
+gelatinizzeran		82d2:9a
+gelatinizzeranno		82d2:9a
+gelatinizzerebbe		82d2:95
+gelatinizzerebber		82d2:94
+gelatinizzerebbero		82d2:94
+gelatinizzerei		82d2:91
+gelatinizzeremmo		82d2:90
+gelatinizzeremo		82d2:96
+gelatinizzereste		82d2:92
+gelatinizzeresti		82d2:93
+gelatinizzerete		82d2:98
+gelatinizzerà		82d2:9b
+gelatinizzerò		82d2:97
+gelatinizzi		82d2:a7;82d2:bc;82d2:c0;82d2:c2;82d2:c4
+gelatinizziamo		82d2:a3;82d2:b9;82d2:bf
+gelatinizziate		82d2:c1
+gelatinizzin		82d2:c3
+gelatinizzino		82d2:a6;82d2:c3
+gelatinizzo		82d2:ba
+gelatinizzò		82d2:a2
+gelatinosa		10b4:2
+gelatinose		10b4:4
+gelatinosi		10b4:3
+gelatinosissima		10b4:7
+gelatinosissime		10b4:8
+gelatinosissimi		10b4:6
+gelatinosissimo		10b4:5
+gelatinoso		10b4:1
+gelatissima		10b3:7
+gelatissime		10b3:8
+gelatissimi		10b3:6
+gelatissimo		10b3:5
+gelato	2620	10b3:1;4a6c:27;82d1:b8
+gelava		82d1:ae
+gelavan		82d1:ad
+gelavano		82d1:ad
+geleran		82d1:9a
+geleranno		82d1:9a
+gelerebbe		82d1:95
+gelerebber		82d1:94
+gelerebbero		82d1:94
+gelerà		82d1:9b
+gelese		4a6f:16
+gelesi		4a6f:15
+geli		4a6b:26;82d1:a7;82d1:c4
+gelida	21428	10b5:2
+gelide		10b5:4
+gelidi		10b5:3
+gelidissima		10b5:7
+gelidissime		10b5:8
+gelidissimi		10b5:6
+gelidissimo		10b5:5
+gelido	21304	10b5:1
+gelifica		82d3:a5;82d3:be
+gelificai		82d3:9e
+gelificammo		82d3:9d
+gelifican		82d3:bd
+gelificando		82d3:9c
+gelificano		82d3:bd
+gelificar		82d3:a8
+gelificare		82d3:a8
+gelificaron		82d3:a1
+gelificarono		82d3:a1
+gelificasse		82d3:b4
+gelificasser		82d3:b3
+gelificassero		82d3:b3
+gelificassi		82d3:b0;82d3:b2
+gelificassimo		82d3:af
+gelificaste		82d3:9f;82d3:b1
+gelificasti		82d3:a0
+gelificata		82d3:b6
+gelificate		82d3:a4;82d3:b5;82d3:bb
+gelificati		82d3:b7
+gelificato		82d3:b8
+gelificava		82d3:ae
+gelificavamo		82d3:a9
+gelificavan		82d3:ad
+gelificavano		82d3:ad
+gelificavate		82d3:ab
+gelificavi		82d3:ac
+gelificavo		82d3:aa
+gelificherai		82d3:99
+gelificheran		82d3:9a
+gelificheranno		82d3:9a
+gelificherebbe		82d3:95
+gelificherebber		82d3:94
+gelificherebbero		82d3:94
+gelificherei		82d3:91
+gelificheremmo		82d3:90
+gelificheremo		82d3:96
+gelifichereste		82d3:92
+gelificheresti		82d3:93
+gelificherete		82d3:98
+gelificherà		82d3:9b
+gelificherò		82d3:97
+gelifichi		82d3:a7;82d3:bc;82d3:c0;82d3:c2;82d3:c4
+gelifichiamo		82d3:a3;82d3:b9;82d3:bf
+gelifichiate		82d3:c1
+gelifichin		82d3:a6;82d3:c3
+gelifichino		82d3:a6;82d3:c3
+gelifico		82d3:ba
+gelificò		82d3:a2
+gelin		82d1:c3
+gelino		82d1:a6;82d1:c3
+gelo	17856	4a6b:27
+gelosa	4720	10b6:2
+gelosamente		2c74:28
+gelose	35884	10b6:4
+gelosi	20295	10b6:3
+gelosia	7423	4a70:44
+gelosie		4a70:45
+gelosissima		10b6:7
+gelosissime		10b6:8
+gelosissimi		10b6:6
+gelosissimo		10b6:5
+geloso	3567	10b6:1
+gelsomini		4a71:26
+gelsomino	31396	4a71:27
+gelò		82d1:a2
+gemella	7541	10b7:2;4a72:44;82d4:a5;82d4:be
+gemellaggi		4a73:26
+gemellaggio		4a73:27
+gemellai		82d4:9e
+gemellammo		82d4:9d
+gemellan		82d4:bd
+gemellando		82d4:9c
+gemellano		82d4:bd
+gemellar		82d4:a8
+gemellare		10b8:9;82d4:a8
+gemellari		10b8:a
+gemellarissima		10b8:7
+gemellarissime		10b8:8
+gemellarissimi		10b8:6
+gemellarissimo		10b8:5
+gemellaron		82d4:a1
+gemellarono		82d4:a1
+gemellasse		82d4:b4
+gemellasser		82d4:b3
+gemellassero		82d4:b3
+gemellassi		82d4:b0;82d4:b2
+gemellassimo		82d4:af
+gemellaste		82d4:9f;82d4:b1
+gemellasti		82d4:a0
+gemellata		82d4:b6
+gemellate		82d4:a4;82d4:b5;82d4:bb
+gemellati		82d4:b7
+gemellato		82d4:b8
+gemellava		82d4:ae
+gemellavamo		82d4:a9
+gemellavan		82d4:ad
+gemellavano		82d4:ad
+gemellavate		82d4:ab
+gemellavi		82d4:ac
+gemellavo		82d4:aa
+gemelle	7794	10b7:4;4a72:45
+gemellerai		82d4:99
+gemelleran		82d4:9a
+gemelleranno		82d4:9a
+gemellerebbe		82d4:95
+gemellerebber		82d4:94
+gemellerebbero		82d4:94
+gemellerei		82d4:91
+gemelleremmo		82d4:90
+gemelleremo		82d4:96
+gemellereste		82d4:92
+gemelleresti		82d4:93
+gemellerete		82d4:98
+gemellerà		82d4:9b
+gemellerò		82d4:97
+gemelli	4632	10b7:3;4a72:26;82d4:a7;82d4:bc;82d4:c0;82d4:c2;82d4:c4
+gemelliamo		82d4:a3;82d4:b9;82d4:bf
+gemelliate		82d4:c1
+gemellin		82d4:c3
+gemellini		4a74:26
+gemellino		4a74:27;82d4:a6;82d4:c3
+gemellissima		10b7:7
+gemellissime		10b7:8
+gemellissimi		10b7:6
+gemellissimo		10b7:5
+gemello	10841	10b7:1;4a72:27;82d4:ba
+gemellò		82d4:a2
+gemina		10b9:2;82d5:a5;82d5:be
+geminai		82d5:9e
+geminammo		82d5:9d
+geminan		82d5:bd
+geminando		82d5:9c
+geminano		82d5:bd
+geminar		82d5:a8
+geminare		82d5:a8
+geminaron		82d5:a1
+geminarono		82d5:a1
+geminasse		82d5:b4
+geminasser		82d5:b3
+geminassero		82d5:b3
+geminassi		82d5:b0;82d5:b2
+geminassimo		82d5:af
+geminaste		82d5:9f;82d5:b1
+geminasti		82d5:a0
+geminata		82d5:b6
+geminate		82d5:a4;82d5:b5;82d5:bb
+geminati		82d5:b7
+geminato		82d5:b8
+geminava		82d5:ae
+geminavamo		82d5:a9
+geminavan		82d5:ad
+geminavano		82d5:ad
+geminavate		82d5:ab
+geminavi		82d5:ac
+geminavo		82d5:aa
+geminazione		4a75:44
+geminazioni		4a75:45
+gemine		10b9:4
+geminerai		82d5:99
+gemineran		82d5:9a
+gemineranno		82d5:9a
+geminerebbe		82d5:95
+geminerebber		82d5:94
+geminerebbero		82d5:94
+geminerei		82d5:91
+gemineremmo		82d5:90
+gemineremo		82d5:96
+geminereste		82d5:92
+gemineresti		82d5:93
+geminerete		82d5:98
+geminerà		82d5:9b
+geminerò		82d5:97
+gemini	27937	10b9:3;82d5:a7;82d5:bc;82d5:c0;82d5:c2;82d5:c4
+geminiamo		82d5:a3;82d5:b9;82d5:bf
+geminiate		82d5:c1
+geminin		82d5:c3
+geminino		82d5:a6;82d5:c3
+geminissima		10b9:7
+geminissime		10b9:8
+geminissimi		10b9:6
+geminissimo		10b9:5
+gemino		10b9:1;82d5:ba
+geminò		82d5:a2
+gemiti	14426	4a76:26
+gemito	26582	4a76:27
+gemma	6027	4a77:44;82d6:a5;82d6:be
+gemmai		82d6:9e
+gemmammo		82d6:9d
+gemman		82d6:bd
+gemmando		82d6:9c
+gemmano		82d6:bd
+gemmar		82d6:a8
+gemmare		82d6:a8
+gemmaron		82d6:a1
+gemmarono		82d6:a1
+gemmasse		82d6:b4
+gemmasser		82d6:b3
+gemmassero		82d6:b3
+gemmassi		82d6:b0;82d6:b2
+gemmassimo		82d6:af
+gemmaste		82d6:9f;82d6:b1
+gemmasti		82d6:a0
+gemmata		82d6:b6
+gemmate		82d6:a4;82d6:b5;82d6:bb
+gemmati		82d6:b7
+gemmato		82d6:b8
+gemmava		82d6:ae
+gemmavamo		82d6:a9
+gemmavan		82d6:ad
+gemmavano		82d6:ad
+gemmavate		82d6:ab
+gemmavi		82d6:ac
+gemmavo		82d6:aa
+gemme	18280	4a77:45
+gemmerai		82d6:99
+gemmeran		82d6:9a
+gemmeranno		82d6:9a
+gemmerebbe		82d6:95
+gemmerebber		82d6:94
+gemmerebbero		82d6:94
+gemmerei		82d6:91
+gemmeremmo		82d6:90
+gemmeremo		82d6:96
+gemmereste		82d6:92
+gemmeresti		82d6:93
+gemmerete		82d6:98
+gemmerà		82d6:9b
+gemmerò		82d6:97
+gemmi		82d6:a7;82d6:bc;82d6:c0;82d6:c2;82d6:c4
+gemmiamo		82d6:a3;82d6:b9;82d6:bf
+gemmiate		82d6:c1
+gemmin		82d6:c3
+gemmino		82d6:a6;82d6:c3
+gemmo		82d6:ba
+gemmò		82d6:a2
+gendarme		4a79:27
+gendarmeria	46951	4a7a:44
+gendarmerie		4a7a:45
+gendarmi	35321	4a79:26
+gene	5303	4a78:27
+genealogia	48159	4a7b:44
+genealogica		10ba:2
+genealogiche		10ba:4
+genealogici		10ba:3
+genealogicissima		10ba:7
+genealogicissime		10ba:8
+genealogicissimi		10ba:6
+genealogicissimo		10ba:5
+genealogico	25169	10ba:1
+genealogie		4a7b:45
+genera	16560	82d7:a5;82d7:be
+generai		82d7:9e
+general	11477	4a7e:27
+generale	871	10bb:9;4a7e:16
+generali	9775	10bb:a;4a7e:15
+generalissima		10bb:7
+generalissime		10bb:8
+generalissimi		10bb:6
+generalissimo	42914	10bb:5
+generalista		10bc:1;10bc:2
+generaliste		10bc:4
+generalisti		10bc:3
+generalità		4a7f:46
+generalizi		10bd:3
+generalizia		10bd:2
+generalizie		10bd:4
+generalizio		10bd:1
+generalizza		82d8:a5;82d8:be
+generalizzai		82d8:9e
+generalizzammo		82d8:9d
+generalizzan		82d8:bd
+generalizzando		82d8:9c
+generalizzano		82d8:bd
+generalizzar		82d8:a8
+generalizzare		82d8:a8
+generalizzaron		82d8:a1
+generalizzarono		82d8:a1
+generalizzasse		82d8:b4
+generalizzasser		82d8:b3
+generalizzassero		82d8:b3
+generalizzassi		82d8:b0;82d8:b2
+generalizzassimo		82d8:af
+generalizzaste		82d8:9f;82d8:b1
+generalizzasti		82d8:a0
+generalizzata		10be:2;82d8:b6
+generalizzate		10be:4;82d8:a4;82d8:b5;82d8:bb
+generalizzati		10be:3;82d8:b7
+generalizzatissima		10be:7
+generalizzatissime		10be:8
+generalizzatissimi		10be:6
+generalizzatissimo		10be:5
+generalizzato		10be:1;82d8:b8
+generalizzava		82d8:ae
+generalizzavamo		82d8:a9
+generalizzavan		82d8:ad
+generalizzavano		82d8:ad
+generalizzavate		82d8:ab
+generalizzavi		82d8:ac
+generalizzavo		82d8:aa
+generalizzazione		4a80:44
+generalizzazioni		4a80:45
+generalizzerai		82d8:99
+generalizzeran		82d8:9a
+generalizzeranno		82d8:9a
+generalizzerebbe		82d8:95
+generalizzerebber		82d8:94
+generalizzerebbero		82d8:94
+generalizzerei		82d8:91
+generalizzeremmo		82d8:90
+generalizzeremo		82d8:96
+generalizzereste		82d8:92
+generalizzeresti		82d8:93
+generalizzerete		82d8:98
+generalizzerà		82d8:9b
+generalizzerò		82d8:97
+generalizzi		82d8:a7;82d8:bc;82d8:c0;82d8:c2;82d8:c4
+generalizziamo		82d8:a3;82d8:b9;82d8:bf
+generalizziate		82d8:c1
+generalizzin		82d8:c3
+generalizzino		82d8:a6;82d8:c3
+generalizzo		82d8:ba
+generalizzò		82d8:a2
+generalmente	14868	2c75:28
+generalone		4a81:27
+generaloni		4a81:26
+generammo		82d7:9d
+generan		82d7:bd
+generando	43368	82d7:9c
+generano	35520	82d7:bd
+generar		82d7:a8
+generare	15356	82d7:a8
+generaron		82d7:a1
+generarono		82d7:a1
+generasse		82d7:b4
+generasser		82d7:b3
+generassero		82d7:b3
+generassi		82d7:b0;82d7:b2
+generassimo		82d7:af
+generaste		82d7:9f;82d7:b1
+generasti		82d7:a0
+generata	36169	82d7:b6
+generate		82d7:a4;82d7:b5;82d7:bb
+generati	39344	82d7:b7
+generato	17734	82d7:b8
+generatore	7230	4a82:27
+generatori	17164	4a82:26
+generava		82d7:ae
+generavamo		82d7:a9
+generavan		82d7:ad
+generavano		82d7:ad
+generavate		82d7:ab
+generavi		82d7:ac
+generavo		82d7:aa
+generazionale		10bf:9
+generazionali		10bf:a
+generazionalissima		10bf:7
+generazionalissime		10bf:8
+generazionalissimi		10bf:6
+generazionalissimo		10bf:5
+generazione	4519	4a83:44
+generazioni	6854	4a83:45
+genere	518	4a7d:27
+genererai		82d7:99
+genereran		82d7:9a
+genereranno		82d7:9a
+genererebbe		82d7:95
+genererebber		82d7:94
+genererebbero		82d7:94
+genererei		82d7:91
+genereremmo		82d7:90
+genereremo		82d7:96
+generereste		82d7:92
+genereresti		82d7:93
+genererete		82d7:98
+genererà		82d7:9b
+genererò		82d7:97
+generi	20978	4a7c:26;4a7d:26;82d7:a7;82d7:bc;82d7:c0;82d7:c2;82d7:c4
+generiamo		82d7:a3;82d7:b9;82d7:bf
+generiate		82d7:c1
+generica	39938	10c0:2
+genericamente		2c76:28
+generiche		10c0:4
+generici		10c0:3
+genericissima		10c0:7
+genericissime		10c0:8
+genericissimi		10c0:6
+genericissimo		10c0:5
+genericità		4a84:46
+generico	23345	10c0:1
+generin		82d7:c3
+generino		82d7:a6;82d7:c3
+genero	10844	4a7c:27;82d7:ba
+generone		4a85:27
+generoni		4a85:26
+generosa	8040	10c1:2
+generosamente	27719	2c77:28
+generose	32105	10c1:4
+generosi	19665	10c1:3
+generosissima		10c1:7
+generosissime		10c1:8
+generosissimi		10c1:6
+generosissimo		10c1:5
+generosità	15849	4a86:46
+generoso	5315	10c1:1
+generò	49863	82d7:a2
+genesi	25355	4a87:46
+genetica	8452	10c2:2;4a88:44
+geneticamente	14935	2c78:28
+genetiche	27674	10c2:4;4a88:45
+genetici	24002	10c2:3
+geneticissima		10c2:7
+geneticissime		10c2:8
+geneticissimi		10c2:6
+geneticissimo		10c2:5
+genetico	10684	10c2:1
+genetico-morale		10c3:9
+genetico-morali		10c3:a
+genetico-moralissima		10c3:7
+genetico-moralissime		10c3:8
+genetico-moralissimi		10c3:6
+genetico-moralissimo		10c3:5
+genetismi		8c47:26
+genetismo		8c47:27
+genetista		4a89:27;4a89:44
+genetiste		4a89:45
+genetisti		4a89:26
+genetliaca		10c4:2
+genetliache		10c4:4
+genetliaci		10c4:3
+genetliacissima		10c4:7
+genetliacissime		10c4:8
+genetliacissimi		10c4:6
+genetliacissimo		10c4:5
+genetliaco		10c4:1
+gengiva		4a8a:44
+gengive	24264	4a8a:45
+geni	7200	4a78:26;4a8b:26
+geniale	3464	10c5:9
+geniali	22752	10c5:a
+genialissima		10c5:7
+genialissime		10c5:8
+genialissimi		10c5:6
+genialissimo		10c5:5
+genialità	46615	4a8c:46
+genica		10c6:2
+geniche		10c6:4
+genici		10c6:3
+genicissima		10c6:7
+genicissime		10c6:8
+genicissimi		10c6:6
+genicissimo		10c6:5
+genico		10c6:1
+geniere		4a8d:27
+genieri		4a8d:26
+genietti		4a8e:26
+genietto		4a8e:27
+genio	1944	4a8b:27
+genitale	40351	10c7:9;4a8f:27
+genitali	12329	10c7:a;4a8f:26;4a90:26
+genitalissima		10c7:7
+genitalissime		10c7:8
+genitalissimi		10c7:6
+genitalissimo		10c7:5
+genitiva		10c8:2
+genitive		10c8:4
+genitivi		10c8:3;4a91:26
+genitivissima		10c8:7
+genitivissime		10c8:8
+genitivissimi		10c8:6
+genitivissimo		10c8:5
+genitivo		10c8:1;4a91:27
+genitore	4579	4a92:27
+genitori	633	4a92:26
+genitoriale	38537	8c51:9
+genitoriali		8c51:a
+genitorialità		8c40:46
+gennaio	6396	4a93:27
+genoana		10c9:2;4a94:44
+genoane		10c9:4;4a94:45
+genoani		10c9:3;4a94:26
+genoanissima		10c9:7
+genoanissime		10c9:8
+genoanissimi		10c9:6
+genoanissimo		10c9:5
+genoano		10c9:1;4a94:27
+genocida		10ca:1;10ca:2;4a95:27;4a95:44
+genocide		10ca:4;4a95:45
+genocidi		10ca:3;4a95:26;4a96:26
+genocidiale		10cb:9
+genocidiali		10cb:a
+genocidio	19784	4a96:27
+genoma	26296	4a97:27
+genomi		4a97:26
+genomica		10cc:2;4a98:44
+genomiche		10cc:4;4a98:45
+genomici		10cc:3
+genomicissima		10cc:7
+genomicissime		10cc:8
+genomicissimi		10cc:6
+genomicissimo		10cc:5
+genomico		10cc:1
+genotossica		10cd:2
+genotossiche		10cd:4
+genotossici		10cd:3
+genotossicissima		10cd:7
+genotossicissime		10cd:8
+genotossicissimi		10cd:6
+genotossicissimo		10cd:5
+genotossico		10cd:1
+genovese	35209	10ce:9;4a99:16
+genovesi		10ce:a;4a99:15
+gentacce		8d78:45
+gentaccia		8d78:44
+gentaglia	21078	8d77:44
+gentaglie		8d77:45
+gente	245	4a9a:44
+genti	32925	4a9a:45
+gentile	903	10cf:9
+gentilezza	6082	4a9b:44
+gentilezze		4a9b:45
+gentili	4476	10cf:a
+gentiliana		10d0:2
+gentiliane		10d0:4
+gentiliani		10d0:3
+gentilianissima		10d0:7
+gentilianissime		10d0:8
+gentilianissimi		10d0:6
+gentilianissimo		10d0:5
+gentiliano		10d0:1
+gentilissima	38167	10cf:7
+gentilissime		10cf:8
+gentilissimi		10cf:6
+gentilissimo	36241	10cf:5
+gentilizi		10d1:3;4a9c:26
+gentilizia		10d1:2
+gentilizie		10d1:4
+gentilizio		10d1:1;4a9c:27
+gentilmente	6294	2c79:28
+genuflessa		82d9:b6
+genuflesse		82d9:b5
+genuflessi		82d9:b7
+genuflessione		4a9d:44
+genuflessioni		4a9d:45
+genuflesso		82d9:b8
+genufletta		82d9:a7;82d9:c0;82d9:c2;82d9:c4
+genuflettan		82d9:a6;82d9:c3
+genuflettano		82d9:a6;82d9:c3
+genuflette		82d9:be
+genuflettei		82d9:9e
+genuflettemmo		82d9:9d
+genuflettendo		82d9:9c
+genufletter		82d9:a8
+genufletterai		82d9:99
+genufletteran		82d9:9a
+genufletteranno		82d9:9a
+genuflettere		82d9:a8
+genufletterebbe		82d9:95
+genufletterebber		82d9:94
+genufletterebbero		82d9:94
+genufletterei		82d9:91
+genufletteremmo		82d9:90
+genufletteremo		82d9:96
+genuflettereste		82d9:92
+genufletteresti		82d9:93
+genufletterete		82d9:98
+genufletteron		82d9:a1
+genufletterono		82d9:a1
+genufletterà		82d9:9b
+genufletterò		82d9:97
+genuflettesse		82d9:b4
+genuflettesser		82d9:b3
+genuflettessero		82d9:b3
+genuflettessi		82d9:b0;82d9:b2
+genuflettessimo		82d9:af
+genufletteste		82d9:9f;82d9:b1
+genuflettesti		82d9:a0
+genuflettete		82d9:a4;82d9:bb
+genufletteva		82d9:ae
+genuflettevamo		82d9:a9
+genuflettevan		82d9:ad
+genuflettevano		82d9:ad
+genuflettevate		82d9:ab
+genuflettevi		82d9:ac
+genuflettevo		82d9:aa
+genufletti		82d9:a5;82d9:bc
+genuflettiamo		82d9:a3;82d9:b9;82d9:bf
+genuflettiate		82d9:c1
+genufletto		82d9:ba
+genufletton		82d9:bd
+genuflettono		82d9:bd
+genuflettè		82d9:a2
+genuina	33714	10d2:2
+genuinamente		2c7a:28
+genuine		10d2:4
+genuini		10d2:3;4a9e:26
+genuinissima		10d2:7
+genuinissime		10d2:8
+genuinissimi		10d2:6
+genuinissimo		10d2:5
+genuinità		4a9f:46
+genuino	29045	10d2:1;4a9e:27
+geo		7bc4:5c
+geo-economica		10d3:2
+geo-economiche		10d3:4
+geo-economici		10d3:3
+geo-economicissima		10d3:7
+geo-economicissime		10d3:8
+geo-economicissimi		10d3:6
+geo-economicissimo		10d3:5
+geo-economico		10d3:1
+geo-politica		10d4:2
+geo-politiche		10d4:4
+geo-politici		10d4:3
+geo-politicissima		10d4:7
+geo-politicissime		10d4:8
+geo-politicissimi		10d4:6
+geo-politicissimo		10d4:5
+geo-politico		10d4:1
+geocentrica		10d5:2
+geocentriche		10d5:4
+geocentrici		10d5:3
+geocentricissima		10d5:7
+geocentricissime		10d5:8
+geocentricissimi		10d5:6
+geocentricissimo		10d5:5
+geocentrico		10d5:1
+geocentrismi		4aa0:26
+geocentrismo		4aa0:27
+geodetica		10d6:2
+geodetiche		10d6:4
+geodetici		10d6:3
+geodeticissima		10d6:7
+geodeticissime		10d6:8
+geodeticissimi		10d6:6
+geodeticissimo		10d6:5
+geodetico		10d6:1
+geofisica		10d7:2;4aa1:44;4aa2:44
+geofisiche		10d7:4;4aa1:45;4aa2:45
+geofisici		10d7:3;4aa1:26
+geofisicissima		10d7:7
+geofisicissime		10d7:8
+geofisicissimi		10d7:6
+geofisicissimo		10d7:5
+geofisico		10d7:1;4aa1:27
+geofoni		4aa3:26
+geofono		4aa3:27
+geognostica		10d8:2
+geognostiche		10d8:4
+geognostici		10d8:3
+geognosticissima		10d8:7
+geognosticissime		10d8:8
+geognosticissimi		10d8:6
+geognosticissimo		10d8:5
+geognostico		10d8:1
+geografa		4aa4:44
+geografe		4aa4:45
+geografi		4aa4:26
+geografia	18413	4aa5:44
+geografica	38564	10d9:2
+geograficamente		2c7b:28
+geografiche		10d9:4
+geografici		10d9:3
+geograficissima		10d9:7
+geograficissime		10d9:8
+geograficissimi		10d9:6
+geograficissimo		10d9:5
+geografico	42010	10d9:1
+geografie		4aa5:45
+geografo		4aa4:27
+geoingegnere		3772:16
+geoingegneri		3772:15
+geoingegneria		4aa6:44
+geoingegnerie		4aa6:45
+geolinguistica		10da:2
+geolinguistiche		10da:4
+geolinguistici		10da:3
+geolinguistico		10da:1
+geolocalizza		8cd7:a5;8cd7:be
+geolocalizzai		8cd7:9e
+geolocalizzammo		8cd7:9d
+geolocalizzan		8cd7:bd
+geolocalizzando		8cd7:9c
+geolocalizzano		8cd7:bd
+geolocalizzar		8cd7:a8
+geolocalizzare		8cd7:a8
+geolocalizzaron		8cd7:a1
+geolocalizzarono		8cd7:a1
+geolocalizzasse		8cd7:b4
+geolocalizzasser		8cd7:b3
+geolocalizzassero		8cd7:b3
+geolocalizzassi		8cd7:b0;8cd7:b2
+geolocalizzassimo		8cd7:af
+geolocalizzaste		8cd7:9f;8cd7:b1
+geolocalizzasti		8cd7:a0
+geolocalizzata		8cd7:b6
+geolocalizzate		8cd7:a4;8cd7:b5;8cd7:bb
+geolocalizzati		8cd7:b7
+geolocalizzato		8cd7:b8
+geolocalizzava		8cd7:ae
+geolocalizzavamo		8cd7:a9
+geolocalizzavan		8cd7:ad
+geolocalizzavano		8cd7:ad
+geolocalizzavate		8cd7:ab
+geolocalizzavi		8cd7:ac
+geolocalizzavo		8cd7:aa
+geolocalizzazione		8ce1:44
+geolocalizzazioni		8ce1:45
+geolocalizzerai		8cd7:99
+geolocalizzeran		8cd7:9a
+geolocalizzeranno		8cd7:9a
+geolocalizzerebbe		8cd7:95
+geolocalizzerebber		8cd7:94
+geolocalizzerebbero		8cd7:94
+geolocalizzerei		8cd7:91
+geolocalizzeremmo		8cd7:90
+geolocalizzeremo		8cd7:96
+geolocalizzereste		8cd7:92
+geolocalizzeresti		8cd7:93
+geolocalizzerete		8cd7:98
+geolocalizzerà		8cd7:9b
+geolocalizzerò		8cd7:97
+geolocalizzi		8cd7:a7;8cd7:bc;8cd7:c0;8cd7:c2;8cd7:c4
+geolocalizziamo		8cd7:a3;8cd7:b9;8cd7:bf
+geolocalizziate		8cd7:c1
+geolocalizzin		8cd7:c3
+geolocalizzino		8cd7:a6;8cd7:c3
+geolocalizzo		8cd7:ba
+geolocalizzò		8cd7:a2
+geologa		4aa7:44
+geologhe		4aa7:45
+geologhi		4aa7:26
+geologi		4aa7:26
+geologia	33509	4aa8:44
+geologica		10db:2
+geologicamente		2c7c:28
+geologiche		10db:4
+geologici		10db:3
+geologico	49531	10db:1
+geologie		4aa8:45
+geologo	38362	4aa7:27
+geometra		4aa9:27
+geometri		4aa9:26
+geometria	23095	4aaa:44
+geometrica		10dc:2
+geometricamente		2c7d:28
+geometriche		10dc:4
+geometrici		10dc:3
+geometricissima		10dc:7
+geometricissime		10dc:8
+geometricissimi		10dc:6
+geometricissimo		10dc:5
+geometrico		10dc:1
+geometrie		4aaa:45
+geomorfologa		8cf4:44
+geomorfologhe		8cf4:45
+geomorfologhi		8cf4:26
+geomorfologi		8cf4:26
+geomorfologia		4aab:44
+geomorfologica		8cfd:2
+geomorfologiche		8cfd:4
+geomorfologici		8cfd:3
+geomorfologico		8cfd:1
+geomorfologie		4aab:45
+geomorfologo		8cf4:27
+geopolitica		10dd:2;4aac:44
+geopolitiche		10dd:4;4aac:45
+geopolitici		10dd:3
+geopoliticissima		10dd:7
+geopoliticissime		10dd:8
+geopoliticissimi		10dd:6
+geopoliticissimo		10dd:5
+geopolitico		10dd:1
+georgiana	32598	10de:2;4aad:44
+georgiane		10de:4;4aad:45
+georgiani		10de:3;4aad:26
+georgianissima		10de:7
+georgianissime		10de:8
+georgianissimi		10de:6
+georgianissimo		10de:5
+georgiano	47129	10de:1;4aad:27
+georgica		10df:2
+georgiche		10df:4
+georgici		10df:3
+georgicissima		10df:7
+georgicissime		10df:8
+georgicissimi		10df:6
+georgicissimo		10df:5
+georgico		10df:1
+geosincrona		8d76:2
+geosincrone		8d76:4
+geosincroni		8d76:3
+geosincrono		8d76:1
+geosinonimi		4aae:26
+geosinonimo		4aae:27
+geostazionari		10e0:3
+geostazionaria		10e0:2
+geostazionarie		10e0:4
+geostazionario		10e0:1
+geostrategica		10e1:2
+geostrategiche		10e1:4
+geostrategici		10e1:3
+geostrategicissima		10e1:7
+geostrategicissime		10e1:8
+geostrategicissimi		10e1:6
+geostrategicissimo		10e1:5
+geostrategico		10e1:1
+geotermale		10e2:9
+geotermali		10e2:a
+geotermica		10e3:2
+geotermiche		10e3:4
+geotermici		10e3:3
+geotermicissima		10e3:7
+geotermicissime		10e3:8
+geotermicissimi		10e3:6
+geotermicissimo		10e3:5
+geotermico		10e3:1
+geotermoelettrica		10e4:2
+geotermoelettriche		10e4:4
+geotermoelettrici		10e4:3
+geotermoelettricissima		10e4:7
+geotermoelettricissime		10e4:8
+geotermoelettricissimi		10e4:6
+geotermoelettricissimo		10e4:5
+geotermoelettrico		10e4:1
+gerani		4aaf:26
+geranio		4aaf:27
+gerarca		4ab0:16
+gerarchi		4ab0:15
+gerarchia	20293	4ab1:44
+gerarchica		10e5:2
+gerarchiche		10e5:4
+gerarchici		10e5:3
+gerarchicissima		10e5:7
+gerarchicissime		10e5:8
+gerarchicissimi		10e5:6
+gerarchicissimo		10e5:5
+gerarchico		10e5:1
+gerarchie		4ab1:45
+gergale		10e6:9
+gergali		10e6:a
+gergalissima		10e6:7
+gergalissime		10e6:8
+gergalissimi		10e6:6
+gergalissimo		10e6:5
+gerghi		4ab2:26
+gergo	16825	4ab2:27
+germana		10e7:2;4ab4:44
+germane		10e7:4;4ab4:45
+germani		10e7:3;4ab4:26;4ab5:26
+germanica		10e8:2;4ab6:44
+germaniche		10e8:4;4ab6:45
+germanici		10e8:3;4ab6:26
+germanicissima		10e8:7
+germanicissime		10e8:8
+germanicissimi		10e8:6
+germanicissimo		10e8:5
+germanico		10e8:1;4ab6:27
+germanio		4ab5:27
+germanismi		4ab7:26
+germanismo		4ab7:27
+germanissima		10e7:7
+germanissime		10e7:8
+germanissimi		10e7:6
+germanissimo		10e7:5
+germanista		4ab8:27;4ab8:44
+germaniste		4ab8:45
+germanisti		4ab8:26
+germanistica		4ab9:44
+germanistiche		4ab9:45
+germanizza		82da:a5;82da:be
+germanizzai		82da:9e
+germanizzammo		82da:9d
+germanizzan		82da:bd
+germanizzando		82da:9c
+germanizzano		82da:bd
+germanizzar		82da:a8
+germanizzare		82da:a8
+germanizzaron		82da:a1
+germanizzarono		82da:a1
+germanizzasse		82da:b4
+germanizzasser		82da:b3
+germanizzassero		82da:b3
+germanizzassi		82da:b0;82da:b2
+germanizzassimo		82da:af
+germanizzaste		82da:9f;82da:b1
+germanizzasti		82da:a0
+germanizzata		82da:b6
+germanizzate		82da:a4;82da:b5;82da:bb
+germanizzati		82da:b7
+germanizzato		82da:b8
+germanizzava		82da:ae
+germanizzavamo		82da:a9
+germanizzavan		82da:ad
+germanizzavano		82da:ad
+germanizzavate		82da:ab
+germanizzavi		82da:ac
+germanizzavo		82da:aa
+germanizzazione		4aba:44
+germanizzazioni		4aba:45
+germanizzerai		82da:99
+germanizzeran		82da:9a
+germanizzeranno		82da:9a
+germanizzerebbe		82da:95
+germanizzerebber		82da:94
+germanizzerebbero		82da:94
+germanizzerei		82da:91
+germanizzeremmo		82da:90
+germanizzeremo		82da:96
+germanizzereste		82da:92
+germanizzeresti		82da:93
+germanizzerete		82da:98
+germanizzerà		82da:9b
+germanizzerò		82da:97
+germanizzi		82da:a7;82da:bc;82da:c0;82da:c2;82da:c4
+germanizziamo		82da:a3;82da:b9;82da:bf
+germanizziate		82da:c1
+germanizzin		82da:c3
+germanizzino		82da:a6;82da:c3
+germanizzo		82da:ba
+germanizzò		82da:a2
+germano		10e7:1;4ab4:27
+germanofila		10e9:2;4abb:44
+germanofile		10e9:4;4abb:45
+germanofili		10e9:3;4abb:26
+germanofilia		4abc:44
+germanofilie		4abc:45
+germanofilissima		10e9:7
+germanofilissime		10e9:8
+germanofilissimi		10e9:6
+germanofilissimo		10e9:5
+germanofilo		10e9:1;4abb:27
+germanofoba		10ea:2;4abd:44
+germanofobe		10ea:4;4abd:45
+germanofobi		10ea:3;4abd:26
+germanofobia		4abe:44
+germanofobie		4abe:45
+germanofobissima		10ea:7
+germanofobissime		10ea:8
+germanofobissimi		10ea:6
+germanofobissimo		10ea:5
+germanofobo		10ea:1;4abd:27
+germanofona		10eb:2;4abf:44
+germanofone		10eb:4;4abf:45
+germanofoni		10eb:3;4abf:26
+germanofono		10eb:1;4abf:27
+germe	46538	4ab3:27
+germi	14871	4ab3:26
+germina		82db:a5;82db:be
+germinai		82db:9e
+germinale		10ec:9
+germinali		10ec:a
+germinalissima		10ec:7
+germinalissime		10ec:8
+germinalissimi		10ec:6
+germinalissimo		10ec:5
+germinammo		82db:9d
+germinan		82db:bd
+germinando		82db:9c
+germinano		82db:bd
+germinar		82db:a8
+germinare		82db:a8
+germinaron		82db:a1
+germinarono		82db:a1
+germinasse		82db:b4
+germinasser		82db:b3
+germinassero		82db:b3
+germinassi		82db:b0;82db:b2
+germinassimo		82db:af
+germinaste		82db:9f;82db:b1
+germinasti		82db:a0
+germinata		82db:b6
+germinate		82db:a4;82db:b5;82db:bb
+germinati		82db:b7
+germinato		82db:b8
+germinava		82db:ae
+germinavamo		82db:a9
+germinavan		82db:ad
+germinavano		82db:ad
+germinavate		82db:ab
+germinavi		82db:ac
+germinavo		82db:aa
+germinazione		4ac0:44
+germinazioni		4ac0:45
+germinerai		82db:99
+germineran		82db:9a
+germineranno		82db:9a
+germinerebbe		82db:95
+germinerebber		82db:94
+germinerebbero		82db:94
+germinerei		82db:91
+germineremmo		82db:90
+germineremo		82db:96
+germinereste		82db:92
+germineresti		82db:93
+germinerete		82db:98
+germinerà		82db:9b
+germinerò		82db:97
+germini		82db:a7;82db:bc;82db:c0;82db:c2;82db:c4
+germiniamo		82db:a3;82db:b9;82db:bf
+germiniate		82db:c1
+germinin		82db:c3
+germinino		82db:a6;82db:c3
+germino		82db:ba
+germinò		82db:a2
+germogli	29706	4ac1:26;82dc:a7;82dc:bc;82dc:c0;82dc:c2;82dc:c4
+germoglia		82dc:a5;82dc:be
+germogliai		82dc:9e
+germogliammo		82dc:9d
+germogliamo		82dc:a3;82dc:b9;82dc:bf
+germoglian		82dc:bd
+germogliando		82dc:9c
+germogliano		82dc:bd
+germogliar		82dc:a8
+germogliare		82dc:a8
+germogliaron		82dc:a1
+germogliarono		82dc:a1
+germogliasse		82dc:b4
+germogliasser		82dc:b3
+germogliassero		82dc:b3
+germogliassi		82dc:b0;82dc:b2
+germogliassimo		82dc:af
+germogliaste		82dc:9f;82dc:b1
+germogliasti		82dc:a0
+germogliata		82dc:b6
+germogliate		82dc:a4;82dc:b5;82dc:bb;82dc:c1
+germogliati		82dc:b7
+germogliato		82dc:b8
+germogliava		82dc:ae
+germogliavamo		82dc:a9
+germogliavan		82dc:ad
+germogliavano		82dc:ad
+germogliavate		82dc:ab
+germogliavi		82dc:ac
+germogliavo		82dc:aa
+germoglierai		82dc:99
+germoglieran		82dc:9a
+germoglieranno		82dc:9a
+germoglierebbe		82dc:95
+germoglierebber		82dc:94
+germoglierebbero		82dc:94
+germoglierei		82dc:91
+germoglieremmo		82dc:90
+germoglieremo		82dc:96
+germogliereste		82dc:92
+germoglieresti		82dc:93
+germoglierete		82dc:98
+germoglierà		82dc:9b
+germoglierò		82dc:97
+germoglin		82dc:a6;82dc:c3
+germoglino		82dc:a6;82dc:c3
+germoglio	49073	4ac1:27;82dc:ba
+germogliò		82dc:a2
+geroglifica		10ed:2
+geroglifiche		10ed:4
+geroglifici	33092	10ed:3;4ac2:26
+geroglificissima		10ed:7
+geroglificissime		10ed:8
+geroglificissimi		10ed:6
+geroglificissimo		10ed:5
+geroglifico		10ed:1;4ac2:27
+gerontocrate		4ac3:16
+gerontocrati		4ac3:15
+gerontocratica		10ee:2
+gerontocratiche		10ee:4
+gerontocratici		10ee:3
+gerontocraticissima		10ee:7
+gerontocraticissime		10ee:8
+gerontocraticissimi		10ee:6
+gerontocraticissimo		10ee:5
+gerontocratico		10ee:1
+gerontocrazia		4ac4:44
+gerontocrazie		4ac4:45
+gerontologa		4ac5:44
+gerontologhe		4ac5:45
+gerontologhi		4ac5:26
+gerontologi		4ac5:26
+gerontologia		4ac6:44
+gerontologica		10ef:2
+gerontologiche		10ef:4
+gerontologici		10ef:3
+gerontologico		10ef:1
+gerontologie		4ac6:45
+gerontologo		4ac5:27
+gerundi		4ac7:26
+gerundio		4ac7:27
+gerundiva		10f0:2
+gerundive		10f0:4
+gerundivi		10f0:3
+gerundivo		10f0:1
+gessata		10f1:2
+gessate		10f1:4
+gessati		10f1:3;4ac9:26
+gessatissima		10f1:7
+gessatissime		10f1:8
+gessatissimi		10f1:6
+gessatissimo		10f1:5
+gessato		10f1:1;4ac9:27
+gessetti		4aca:26
+gessetto		4aca:27
+gessi		4ac8:26
+gesso	11824	4ac8:27
+gessosa		10f2:2
+gessose		10f2:4
+gessosi		10f2:3
+gessosissima		10f2:7
+gessosissime		10f2:8
+gessosissimi		10f2:6
+gessosissimo		10f2:5
+gessoso		10f2:1
+gestante		4acd:44
+gestanti		4acd:45
+gestazione	42984	4ace:44
+gestazioni		4ace:45
+gestendo	16820	82dd:9c
+gesti	12997	4acc:26
+gestiamo	23770	82dd:a3;82dd:b9;82dd:bf
+gestiate		82dd:c1
+gesticola		82de:a5;82de:be
+gesticolai		82de:9e
+gesticolammo		82de:9d
+gesticolan		82de:bd
+gesticolando		82de:9c
+gesticolano		82de:bd
+gesticolar		82de:a8
+gesticolare		82de:a8
+gesticolaron		82de:a1
+gesticolarono		82de:a1
+gesticolasse		82de:b4
+gesticolasser		82de:b3
+gesticolassero		82de:b3
+gesticolassi		82de:b0;82de:b2
+gesticolassimo		82de:af
+gesticolaste		82de:9f;82de:b1
+gesticolasti		82de:a0
+gesticolata		82de:b6
+gesticolate		82de:a4;82de:b5;82de:bb
+gesticolati		82de:b7
+gesticolato		82de:b8
+gesticolava		82de:ae
+gesticolavamo		82de:a9
+gesticolavan		82de:ad
+gesticolavano		82de:ad
+gesticolavate		82de:ab
+gesticolavi		82de:ac
+gesticolavo		82de:aa
+gesticolazione		4acf:44
+gesticolazioni		4acf:45
+gesticolerai		82de:99
+gesticoleran		82de:9a
+gesticoleranno		82de:9a
+gesticolerebbe		82de:95
+gesticolerebber		82de:94
+gesticolerebbero		82de:94
+gesticolerei		82de:91
+gesticoleremmo		82de:90
+gesticoleremo		82de:96
+gesticolereste		82de:92
+gesticoleresti		82de:93
+gesticolerete		82de:98
+gesticolerà		82de:9b
+gesticolerò		82de:97
+gesticoli		82de:a7;82de:bc;82de:c0;82de:c2;82de:c4
+gesticoliamo		82de:a3;82de:b9;82de:bf
+gesticoliate		82de:c1
+gesticolin		82de:c3
+gesticolino		82de:a6;82de:c3
+gesticolo		82de:ba
+gesticolò		82de:a2
+gestii		82dd:9e
+gestimmo		82dd:9d
+gestionale		10f4:9
+gestionali		10f4:a
+gestionalissima		10f4:7
+gestionalissime		10f4:8
+gestionalissimi		10f4:6
+gestionalissimo		10f4:5
+gestione	6982	4ad0:44
+gestioni		4ad0:45
+gestir		82dd:a8
+gestirai		82dd:99
+gestiran		82dd:9a
+gestiranno		82dd:9a
+gestire	2159	82dd:a8
+gestirebbe		82dd:95
+gestirebber		82dd:94
+gestirebbero		82dd:94
+gestirei		82dd:91
+gestiremmo		82dd:90
+gestiremo	47169	82dd:96
+gestireste		82dd:92
+gestiresti		82dd:93
+gestirete		82dd:98
+gestiron		82dd:a1
+gestirono		82dd:a1
+gestirà		82dd:9b
+gestirò		82dd:97
+gestisca	27078	82dd:a7;82dd:c0;82dd:c2;82dd:c4
+gestiscan		82dd:a6;82dd:c3
+gestiscano		82dd:a6;82dd:c3
+gestisce	6696	82dd:be
+gestisci	18776	82dd:a5;82dd:bc
+gestisco	11648	82dd:ba
+gestiscon		82dd:bd
+gestiscono	23267	82dd:bd
+gestisse		82dd:b4
+gestisser		82dd:b3
+gestissero		82dd:b3
+gestissi		82dd:b0;82dd:b2
+gestissimo		82dd:af
+gestiste		82dd:9f;82dd:b1
+gestisti		82dd:a0
+gestita	15759	10f5:2;82dd:b6
+gestite	30701	10f5:4;82dd:a4;82dd:b5;82dd:bb
+gestiti	41025	10f5:3;82dd:b7
+gestito	8320	10f5:1;82dd:b8
+gestiva	16813	82dd:ae
+gestivamo		82dd:a9
+gestivan		82dd:ad
+gestivano		82dd:ad
+gestivate		82dd:ab
+gestivi		82dd:ac
+gestivo	43353	82dd:aa
+gesto	3690	4acc:27
+gestore	18597	10f3:1;4acb:27
+gestori		10f3:3;4acb:26
+gestrice		10f3:2;4acb:44
+gestrici		10f3:4;4acb:45
+gestuale		10f6:9
+gestuali		10f6:a
+gestualissima		10f6:7
+gestualissime		10f6:8
+gestualissimi		10f6:6
+gestualissimo		10f6:5
+gestualità		4ad1:46
+gestì		82dd:a2
+gesuita		10f7:1;10f7:2;4ad2:27;4ad2:44
+gesuite		10f7:4;4ad2:45
+gesuiti		10f7:3;4ad2:26
+gesuitica		10f8:2
+gesuitiche		10f8:4
+gesuitici		10f8:3
+gesuiticissima		10f8:7
+gesuiticissime		10f8:8
+gesuiticissimi		10f8:6
+gesuiticissimo		10f8:5
+gesuitico		10f8:1
+getta	4574	82df:a5;82df:be
+gettai		82df:9e
+gettammo		82df:9d
+gettan		82df:bd
+gettando	22277	82df:9c
+gettano	29609	82df:bd
+gettar		82df:a8
+gettare	7069	82df:a8
+gettaron		82df:a1
+gettarono		82df:a1
+gettasse		82df:b4
+gettasser		82df:b3
+gettassero		82df:b3
+gettassi		82df:b0;82df:b2
+gettassimo		82df:af
+gettaste		82df:9f;82df:b1
+gettasti		82df:a0
+gettata	13873	4ad4:44;82df:b6
+gettate	11398	4ad4:45;82df:a4;82df:b5;82df:bb
+gettati	23116	82df:b7
+gettato	5146	82df:b8
+gettava		82df:ae
+gettavamo		82df:a9
+gettavan		82df:ad
+gettavano		82df:ad
+gettavate		82df:ab
+gettavi		82df:ac
+gettavo		82df:aa
+getterai		82df:99
+getteran		82df:9a
+getteranno		82df:9a
+getterebbe		82df:95
+getterebber		82df:94
+getterebbero		82df:94
+getterei		82df:91
+getteremmo		82df:90
+getteremo		82df:96
+gettereste		82df:92
+getteresti		82df:93
+getterete		82df:98
+getterà		82df:9b
+getterò	47572	82df:97
+getti	14252	4ad3:26;82df:a7;82df:bc;82df:c0;82df:c2;82df:c4
+gettiamo	34237	82df:a3;82df:b9;82df:bf
+gettiate		82df:c1
+gettin		82df:c3
+gettino		82df:a6;82df:c3
+gettiti		4ad5:26
+gettito		4ad5:27
+getto	14977	4ad3:27;82df:ba
+gettonata		10f9:2
+gettonate		10f9:4
+gettonati		10f9:3
+gettonatissima		10f9:7
+gettonatissime		10f9:8
+gettonatissimi		10f9:6
+gettonatissimo		10f9:5
+gettonato		10f9:1
+gettone	29954	4ad6:27
+gettoni	20809	4ad6:26
+gettò	37384	82df:a2
+ghanese		10fa:9;4ad7:16
+ghanesi		10fa:a;4ad7:15
+ghaznavide		10fb:9;4ad8:16
+ghaznavidi		10fb:a;4ad8:15
+ghepardi		4ad9:26
+ghepardo	33157	4ad9:27
+ghetta		10fc:2
+ghette		10fc:4
+ghetti		10fc:3;4ada:26
+ghettizzazione		4adb:44
+ghettizzazioni		4adb:45
+ghetto	11925	10fc:1;4ada:27
+ghiaccerai		82e0:99
+ghiacceran		82e0:9a
+ghiacceranno		82e0:9a
+ghiaccerebbe		82e0:95
+ghiaccerebber		82e0:94
+ghiaccerebbero		82e0:94
+ghiaccerei		82e0:91
+ghiacceremmo		82e0:90
+ghiacceremo		82e0:96
+ghiaccereste		82e0:92
+ghiacceresti		82e0:93
+ghiaccerete		82e0:98
+ghiaccerà		82e0:9b
+ghiaccerò		82e0:97
+ghiacci	29774	4adc:26;82e0:a7;82e0:bc;82e0:c0;82e0:c2;82e0:c4
+ghiaccia		82e0:a5;82e0:be
+ghiacciai	35440	4add:26;82e0:9e
+ghiacciaio	27358	4add:27
+ghiacciammo		82e0:9d
+ghiacciamo		82e0:a3;82e0:b9;82e0:bf
+ghiaccian		82e0:bd
+ghiacciando		82e0:9c
+ghiacciano		82e0:bd
+ghiacciar		82e0:a8
+ghiacciare		82e0:a8
+ghiacciaron		82e0:a1
+ghiacciarono		82e0:a1
+ghiacciasse		82e0:b4
+ghiacciasser		82e0:b3
+ghiacciassero		82e0:b3
+ghiacciassi		82e0:b0;82e0:b2
+ghiacciassimo		82e0:af
+ghiacciaste		82e0:9f;82e0:b1
+ghiacciasti		82e0:a0
+ghiacciata	16351	10fd:2;82e0:b6
+ghiacciate	35404	10fd:4;82e0:a4;82e0:b5;82e0:bb;82e0:c1
+ghiacciati	42322	10fd:3;82e0:b7
+ghiacciatissima		10fd:7
+ghiacciatissime		10fd:8
+ghiacciatissimi		10fd:6
+ghiacciatissimo		10fd:5
+ghiacciato	16233	10fd:1;82e0:b8
+ghiacciava		82e0:ae
+ghiacciavamo		82e0:a9
+ghiacciavan		82e0:ad
+ghiacciavano		82e0:ad
+ghiacciavate		82e0:ab
+ghiacciavi		82e0:ac
+ghiacciavo		82e0:aa
+ghiaccin		82e0:a6;82e0:c3
+ghiaccino		82e0:a6;82e0:c3
+ghiaccio	1861	4adc:27;82e0:ba
+ghiaccioli	24780	4ade:26
+ghiacciolo	20686	4ade:27
+ghiacciò		82e0:a2
+ghiaia	23660	4adf:44
+ghiaie		4adf:45
+ghiaione		4ae0:27
+ghiaioni		4ae0:26
+ghiaiosa		10fe:2
+ghiaiose		10fe:4
+ghiaiosi		10fe:3
+ghiaiosissima		10fe:7
+ghiaiosissime		10fe:8
+ghiaiosissimi		10fe:6
+ghiaiosissimo		10fe:5
+ghiaioso		10fe:1
+ghianda	40237	4ae1:44
+ghiande	40264	4ae1:45
+ghiandola	30300	4ae2:44
+ghiandolare		10ff:9
+ghiandolari		10ff:a
+ghiandole	24150	4ae2:45
+ghibellina		1100:2
+ghibelline		1100:4
+ghibellini		1100:3;4ae3:26
+ghibellino		1100:1;4ae3:27
+ghigliottina	24941	4ae4:44;82e1:a5;82e1:be
+ghigliottinai		82e1:9e
+ghigliottinammo		82e1:9d
+ghigliottinan		82e1:bd
+ghigliottinando		82e1:9c
+ghigliottinano		82e1:bd
+ghigliottinar		82e1:a8
+ghigliottinare		82e1:a8
+ghigliottinaron		82e1:a1
+ghigliottinarono		82e1:a1
+ghigliottinasse		82e1:b4
+ghigliottinasser		82e1:b3
+ghigliottinassero		82e1:b3
+ghigliottinassi		82e1:b0;82e1:b2
+ghigliottinassimo		82e1:af
+ghigliottinaste		82e1:9f;82e1:b1
+ghigliottinasti		82e1:a0
+ghigliottinata		82e1:b6
+ghigliottinate		82e1:a4;82e1:b5;82e1:bb
+ghigliottinati		82e1:b7
+ghigliottinato		82e1:b8
+ghigliottinava		82e1:ae
+ghigliottinavamo		82e1:a9
+ghigliottinavan		82e1:ad
+ghigliottinavano		82e1:ad
+ghigliottinavate		82e1:ab
+ghigliottinavi		82e1:ac
+ghigliottinavo		82e1:aa
+ghigliottine		4ae4:45
+ghigliottinerai		82e1:99
+ghigliottineran		82e1:9a
+ghigliottineranno		82e1:9a
+ghigliottinerebbe		82e1:95
+ghigliottinerebber		82e1:94
+ghigliottinerebbero		82e1:94
+ghigliottinerei		82e1:91
+ghigliottineremmo		82e1:90
+ghigliottineremo		82e1:96
+ghigliottinereste		82e1:92
+ghigliottineresti		82e1:93
+ghigliottinerete		82e1:98
+ghigliottinerà		82e1:9b
+ghigliottinerò		82e1:97
+ghigliottini		82e1:a7;82e1:bc;82e1:c0;82e1:c2;82e1:c4
+ghigliottiniamo		82e1:a3;82e1:b9;82e1:bf
+ghigliottiniate		82e1:c1
+ghigliottinin		82e1:c3
+ghigliottinino		82e1:a6;82e1:c3
+ghigliottino		82e1:ba
+ghigliottinò		82e1:a2
+ghigni		4ae5:26
+ghigno	33624	4ae5:27
+ghiotta		1101:2
+ghiotte		1101:4
+ghiotti		1101:3
+ghiottissima		1101:7
+ghiottissime		1101:8
+ghiottissimi		1101:6
+ghiottissimo		1101:5
+ghiotto		1101:1
+ghiottona		4ae6:44
+ghiottone		4ae6:27;4ae6:45
+ghiottoni		4ae6:26
+ghiribizzi		4ae7:26
+ghiribizzo		4ae7:27
+ghirigori		4ae8:26
+ghirigoro		4ae8:27
+ghirlanda	40371	4ae9:44
+ghirlande	43090	4ae9:45
+ghironda		4aea:44
+ghironde		4aea:45
+giacca	2210	4aeb:44
+giacche	15993	4aeb:45
+giacchini		4aec:26
+giacchino		4aec:27
+giacché	48025	2f9b:2a
+giaccia		82e2:a7;82e2:c0;82e2:c2;82e2:c4
+giacciamo		82e2:a3;82e2:b9;82e2:bf
+giaccian		82e2:a6;82e2:c3
+giacciano		82e2:a6;82e2:c3
+giacciate		82e2:c1
+giaccio		82e2:ba
+giaccion		82e2:bd
+giacciono	31643	82e2:bd
+giaccone	40507	4aed:27
+giacconi		4aed:26
+giace	12674	82e2:be
+giacemmo		82e2:9d
+giacendo		82e2:9c
+giacente		1102:9
+giacenti		1102:a
+giacentissima		1102:7
+giacentissime		1102:8
+giacentissimi		1102:6
+giacentissimo		1102:5
+giacer		82e2:a8
+giacerai		82e2:99
+giaceran		82e2:9a
+giaceranno		82e2:9a
+giacere	30301	82e2:a8
+giacerebbe		82e2:95
+giacerebber		82e2:94
+giacerebbero		82e2:94
+giacerei		82e2:91
+giaceremmo		82e2:90
+giaceremo		82e2:96
+giacereste		82e2:92
+giaceresti		82e2:93
+giacerete		82e2:98
+giacerà		82e2:9b
+giacerò		82e2:97
+giacesse		82e2:b4
+giacesser		82e2:b3
+giacessero		82e2:b3
+giacessi		82e2:b0;82e2:b2
+giacessimo		82e2:af
+giaceste		82e2:9f;82e2:b1
+giacesti		82e2:a0
+giacete		82e2:a4;82e2:bb
+giaceva	27748	82e2:ae
+giacevamo		82e2:a9
+giacevan		82e2:ad
+giacevano		82e2:ad
+giacevate		82e2:ab
+giacevi		82e2:ac
+giacevo		82e2:aa
+giache'		2f9c:2a
+giaci		82e2:a5;82e2:bc
+giacimenti	46117	4aee:26
+giacimento	41952	4aee:27
+giacinti		4aef:26
+giacinto	28892	4aef:27
+giaciuta		82e2:b6
+giaciute		82e2:b5
+giaciuti		82e2:b7
+giaciuto		82e2:b8
+giacobina		1103:2;4af0:44
+giacobine		1103:4;4af0:45
+giacobini		1103:3;4af0:26
+giacobinismi		4af1:26
+giacobinismo		4af1:27
+giacobinissima		1103:7
+giacobinissime		1103:8
+giacobinissimi		1103:6
+giacobinissimo		1103:5
+giacobino		1103:1;4af0:27
+giacque		82e2:a2
+giacquer		82e2:a1
+giacquero		82e2:a1
+giacqui		82e2:9e
+giada	15901	4af2:44
+giade		4af2:45
+giaguari		4af3:26
+giaguaro	39810	4af3:27
+giainismi		4af4:26
+giainismo		4af4:27
+giainista		1104:1;1104:2;4af5:27;4af5:44
+giainiste		1104:4;4af5:45
+giainisti		1104:3;4af5:26
+gialla	8012	1105:2
+giallastra		1106:2
+giallastre		1106:4
+giallastri		1106:3
+giallastrissima		1106:7
+giallastrissime		1106:8
+giallastrissimi		1106:6
+giallastrissimo		1106:5
+giallastro		1106:1
+gialle	15482	1105:4
+gialli	10032	1105:3;4af6:26
+giallissima		1105:7
+giallissime		1105:8
+giallissimi		1105:6
+giallissimo		1105:5
+giallista		4af7:27;4af7:44
+gialliste		4af7:45
+giallisti		4af7:26
+giallo	4512	1105:1;4af6:27
+giallognola		1107:2
+giallognole		1107:4
+giallognoli		1107:3
+giallognolissima		1107:7
+giallognolissime		1107:8
+giallognolissimi		1107:6
+giallognolissimo		1107:5
+giallognolo		1107:1
+giallorossa		1108:2
+giallorosse		1108:4
+giallorossi		1108:3;4af8:26
+giallorossissima		1108:7
+giallorossissime		1108:8
+giallorossissimi		1108:6
+giallorossissimo		1108:5
+giallorosso		1108:1;4af8:27
+gialloverde		1109:9
+gialloverdi		1109:a
+gialloverdissima		1109:7
+gialloverdissime		1109:8
+gialloverdissimi		1109:6
+gialloverdissimo		1109:5
+giamaicana		110a:2;4af9:44
+giamaicane		110a:4;4af9:45
+giamaicani	46988	110a:3;4af9:26
+giamaicanissima		110a:7
+giamaicanissime		110a:8
+giamaicanissimi		110a:6
+giamaicanissimo		110a:5
+giamaicano	37359	110a:1;4af9:27
+giambica		110b:2
+giambiche		110b:4
+giambici		110b:3
+giambicissima		110b:7
+giambicissime		110b:8
+giambicissimi		110b:6
+giambicissimo		110b:5
+giambico		110b:1
+gianduiotti		4afa:26
+gianduiotto		4afa:27
+giansenista		4afb:27;4afb:44
+gianseniste		4afb:45
+giansenisti		4afb:26
+giapponese	3741	110c:9;4afc:16
+giapponesi	5260	110c:a;4afc:15
+giapponesini		4afd:26
+giapponesino		4afd:27
+giardinaggi		4aff:26
+giardinaggio	14992	4aff:27
+giardinetti		4b00:26
+giardinetto		4b00:27
+giardini	11923	4afe:26
+giardiniera		4b01:44
+giardiniere	9891	110d:9;4b01:27;4b01:45
+giardinieri	36256	110d:a;4b01:26
+giardinierissima		110d:7
+giardinierissime		110d:8
+giardinierissimi		110d:6
+giardinierissimo		110d:5
+giardino	2050	4afe:27
+giavanese		110e:9;4b02:16
+giavanesi		110e:a;4b02:15
+giavellotti		4b03:26
+giavellotto		4b03:27
+gibbosa		110f:2
+gibbose		110f:4
+gibbosi		110f:3
+gibbosissima		110f:7
+gibbosissime		110f:8
+gibbosissimi		110f:6
+gibbosissimo		110f:5
+gibboso		110f:1
+gibutiana		1110:2;4b04:44
+gibutiane		1110:4;4b04:45
+gibutiani		1110:3;4b04:26
+gibutiano		1110:1;4b04:27
+giga	43068	4b05:46
+gigabyte		4b06:49
+gigante	3339	1111:9;4b07:16
+giganteggerai		82e3:99
+giganteggeran		82e3:9a
+giganteggeranno		82e3:9a
+giganteggerebbe		82e3:95
+giganteggerebber		82e3:94
+giganteggerebbero		82e3:94
+giganteggerei		82e3:91
+giganteggeremmo		82e3:90
+giganteggeremo		82e3:96
+giganteggereste		82e3:92
+giganteggeresti		82e3:93
+giganteggerete		82e3:98
+giganteggerà		82e3:9b
+giganteggerò		82e3:97
+giganteggi		82e3:a7;82e3:bc;82e3:c0;82e3:c2;82e3:c4
+giganteggia		82e3:a5;82e3:be
+giganteggiai		82e3:9e
+giganteggiammo		82e3:9d
+giganteggiamo		82e3:a3;82e3:b9;82e3:bf
+giganteggian		82e3:bd
+giganteggiando		82e3:9c
+giganteggiano		82e3:bd
+giganteggiar		82e3:a8
+giganteggiare		82e3:a8
+giganteggiaron		82e3:a1
+giganteggiarono		82e3:a1
+giganteggiasse		82e3:b4
+giganteggiasser		82e3:b3
+giganteggiassero		82e3:b3
+giganteggiassi		82e3:b0;82e3:b2
+giganteggiassimo		82e3:af
+giganteggiaste		82e3:9f;82e3:b1
+giganteggiasti		82e3:a0
+giganteggiata		82e3:b6
+giganteggiate		82e3:a4;82e3:b5;82e3:bb;82e3:c1
+giganteggiati		82e3:b7
+giganteggiato		82e3:b8
+giganteggiava		82e3:ae
+giganteggiavamo		82e3:a9
+giganteggiavan		82e3:ad
+giganteggiavano		82e3:ad
+giganteggiavate		82e3:ab
+giganteggiavi		82e3:ac
+giganteggiavo		82e3:aa
+giganteggin		82e3:a6;82e3:c3
+giganteggino		82e3:a6;82e3:c3
+giganteggio		82e3:ba
+giganteggiò		82e3:a2
+gigantesca	13668	1112:2
+gigantesche	36639	1112:4
+giganteschi	34299	1112:3
+gigantesco	10886	1112:1
+giganti	7459	1111:a;4b07:15
+gigantismi		4b08:26
+gigantismo		4b08:27
+gigantissima		1111:7
+gigantissime		1111:8
+gigantissimi		1111:6
+gigantissimo		1111:5
+gigantografia		4b09:44
+gigantografie		4b09:45
+gigantone		4b0a:27
+gigantoni		4b0a:26
+gigionismi		4b0b:26
+gigionismo		4b0b:27
+gigli	22711	4b0c:26
+gigliata		1113:2
+gigliate		1113:4
+gigliati		1113:3
+gigliatissima		1113:7
+gigliatissime		1113:8
+gigliatissimi		1113:6
+gigliatissimo		1113:5
+gigliato		1113:1
+giglio	23909	4b0c:27
+gilbertese		1114:9;4b0d:16
+gilbertesi		1114:a;4b0d:15
+gilda	20190	4b0e:44
+gilde		4b0e:45
+gilè		8ee4:49
+gimnosperma		1115:2;4b0f:44
+gimnosperme		1115:4;4b0f:45
+gimnospermi		1115:3
+gimnospermo		1115:1
+gin	7090	4b10:49
+gincana		4b11:44
+gincane		4b11:45
+ginecologa	42129	4b12:44
+ginecologhe		4b12:45
+ginecologhi		4b12:26
+ginecologi		4b12:26
+ginecologia	47575	4b13:44
+ginecologica		1116:2
+ginecologiche		1116:4
+ginecologici		1116:3
+ginecologico		1116:1
+ginecologie		4b13:45
+ginecologo	18164	4b12:27
+ginepri		4b14:26
+ginepro	48541	4b14:27
+ginestra		4b15:44
+ginestre		4b15:45
+ginevrina		1117:2
+ginevrine		1117:4
+ginevrini		1117:3;4b16:26
+ginevrinissima		1117:7
+ginevrinissime		1117:8
+ginevrinissimi		1117:6
+ginevrinissimo		1117:5
+ginevrino		1117:1;4b16:27
+gingilla		82e4:a5;82e4:be
+gingillai		82e4:9e
+gingillammo		82e4:9d
+gingillan		82e4:bd
+gingillando		82e4:9c
+gingillano		82e4:bd
+gingillar		82e4:a8
+gingillare		82e4:a8
+gingillaron		82e4:a1
+gingillarono		82e4:a1
+gingillasse		82e4:b4
+gingillasser		82e4:b3
+gingillassero		82e4:b3
+gingillassi		82e4:b0;82e4:b2
+gingillassimo		82e4:af
+gingillaste		82e4:9f;82e4:b1
+gingillasti		82e4:a0
+gingillata		82e4:b6
+gingillate		82e4:a4;82e4:b5;82e4:bb
+gingillati		82e4:b7
+gingillato		82e4:b8
+gingillava		82e4:ae
+gingillavamo		82e4:a9
+gingillavan		82e4:ad
+gingillavano		82e4:ad
+gingillavate		82e4:ab
+gingillavi		82e4:ac
+gingillavo		82e4:aa
+gingillerai		82e4:99
+gingilleran		82e4:9a
+gingilleranno		82e4:9a
+gingillerebbe		82e4:95
+gingillerebber		82e4:94
+gingillerebbero		82e4:94
+gingillerei		82e4:91
+gingilleremmo		82e4:90
+gingilleremo		82e4:96
+gingillereste		82e4:92
+gingilleresti		82e4:93
+gingillerete		82e4:98
+gingillerà		82e4:9b
+gingillerò		82e4:97
+gingilli	35608	4b17:26;82e4:a7;82e4:bc;82e4:c0;82e4:c2;82e4:c4
+gingilliamo		82e4:a3;82e4:b9;82e4:bf
+gingilliate		82e4:c1
+gingillin		82e4:c3
+gingillino		82e4:a6;82e4:c3
+gingillo	31699	4b17:27;82e4:ba
+gingillò		82e4:a2
+ginnasi		4b18:26
+ginnasiale		4b19:27
+ginnasiali		4b19:26
+ginnasio		4b18:27
+ginnasta	25089	4b1a:16
+ginnasti		4b1a:15
+ginnastica	6349	1118:2;4b1b:44
+ginnastiche		1118:4;4b1b:45
+ginnastici		1118:3
+ginnasticissima		1118:7
+ginnasticissime		1118:8
+ginnasticissimi		1118:6
+ginnasticissimo		1118:5
+ginnastico		1118:1
+ginnica		1119:2
+ginniche		1119:4
+ginnici		1119:3
+ginnicissima		1119:7
+ginnicissime		1119:8
+ginnicissimi		1119:6
+ginnicissimo		1119:5
+ginnico		1119:1
+ginocchi		4b1c:26
+ginocchia	5597	4b1c:45
+ginocchio	2692	4b1c:27
+gioca	2906	82e5:a5;82e5:be
+giocai		82e5:9e
+giocammo		82e5:9d
+giocan		82e5:bd
+giocando	2668	82e5:9c
+giocano	7357	82e5:bd
+giocar		82e5:a8
+giocare	800	82e5:a8
+giocaron		82e5:a1
+giocarono		82e5:a1
+giocasse	39722	82e5:b4
+giocasser		82e5:b3
+giocassero		82e5:b3
+giocassi	38664	82e5:b0;82e5:b2
+giocassimo		82e5:af
+giocaste		82e5:9f;82e5:b1
+giocasti		82e5:a0
+giocata	14662	4b1f:44;82e5:b6
+giocate	11350	4b1f:45;82e5:a4;82e5:b5;82e5:bb
+giocati	33739	82e5:b7
+giocato	3343	82e5:b8
+giocatore	3592	4b1e:27
+giocatori	4586	4b1e:26
+giocatrice	25778	4b1e:44
+giocatrici		4b1e:45
+giocattoli	5672	4b20:26
+giocattolini	45014	4b21:26
+giocattolino	28001	4b21:27
+giocattolo	5983	4b20:27
+giocava	9875	82e5:ae
+giocavamo	14993	82e5:a9
+giocavan		82e5:ad
+giocavano	18936	82e5:ad
+giocavate	39111	82e5:ab
+giocavi	20542	82e5:ac
+giocavo	12728	82e5:aa
+giocherai	24949	82e5:99
+giocheran		82e5:9a
+giocheranno	40105	82e5:9a
+giocherebbe		82e5:95
+giocherebber		82e5:94
+giocherebbero		82e5:94
+giocherei	49442	82e5:91
+giocherellone		4b22:27
+giocherelloni		4b22:26
+giocheremmo		82e5:90
+giocheremo	16237	82e5:96
+giochereste		82e5:92
+giocheresti		82e5:93
+giocherete		82e5:98
+giocherà	34232	82e5:9b
+giocherò	26028	82e5:97
+giochetti	7064	4b23:26
+giochetto	14825	4b23:27
+giochi	1659	4b1d:26;82e5:a7;82e5:bc;82e5:c0;82e5:c2;82e5:c4
+giochiamo	4068	82e5:a3;82e5:b9;82e5:bf
+giochiate		82e5:c1
+giochin		82e5:a6;82e5:c3
+giochini	24903	4b24:26
+giochino	16877	4b24:27;82e5:a6;82e5:c3
+gioco	577	4b1d:27;82e5:ba
+giocoliere	30931	4b25:27
+giocolieri		4b25:26
+gioconda		111a:2
+gioconde		111a:4
+giocondi		111a:3
+giocondissima		111a:7
+giocondissime		111a:8
+giocondissimi		111a:6
+giocondissimo		111a:5
+giocondo		111a:1
+giocosa		111b:2
+giocose		111b:4
+giocosi		111b:3
+giocosissima		111b:7
+giocosissime		111b:8
+giocosissimi		111b:6
+giocosissimo		111b:5
+giocoso		111b:1
+giocò		82e5:a2
+gioghi		4b26:26
+giogo	35151	4b26:27
+gioia	2319	4b27:44
+gioie	17539	4b27:45
+gioielleria	15437	4b29:44
+gioiellerie		4b29:45
+gioielli	3722	4b28:26
+gioielliere	26549	4b2a:27
+gioiellieri		4b2a:26
+gioiellini		4b2b:26
+gioiellino	25983	4b2b:27
+gioiello	10084	4b28:27
+gioiosa	28950	111c:2
+gioiose		111c:4
+gioiosi		111c:3;4b2c:26
+gioiosissima		111c:7
+gioiosissime		111c:8
+gioiosissimi		111c:6
+gioiosissimo		111c:5
+gioioso	30171	111c:1;4b2c:27
+giordana		111d:2;4b2d:44
+giordane		111d:4;4b2d:45
+giordani		111d:3;4b2d:26
+giordano	26739	111d:1;4b2d:27;7bc5:5c
+giordano-palestinese		111e:9
+giordano-palestinesi		111e:a
+giornale	2072	4b2f:27
+giornaletti		4b30:26
+giornaletto		4b30:27
+giornali	2559	4b2f:26
+giornaliera	27293	111f:2
+giornaliere	34486	111f:4
+giornalieri	33743	111f:3;4b31:26
+giornalierissima		111f:7
+giornalierissime		111f:8
+giornalierissimi		111f:6
+giornalierissimo		111f:5
+giornaliero	27482	111f:1;4b31:27
+giornalini		4b32:26
+giornalino	42691	4b32:27
+giornalismi		4b33:26
+giornalismo	14035	4b33:27
+giornalista	2851	4b34:27;4b34:44
+giornaliste		4b34:45
+giornalisti	4880	4b34:26
+giornalistica	48094	1120:2
+giornalisticamente		8e12:28
+giornalistiche		1120:4
+giornalistici		1120:3
+giornalistico		1120:1
+giornalmente		2c7e:28
+giornata	701	4b35:44
+giornate	7862	4b35:45
+giorni	354	4b2e:26
+giorno	178	4b2e:27
+giostra	12934	82e6:a5;82e6:be
+giostrai		82e6:9e
+giostrammo		82e6:9d
+giostran		82e6:bd
+giostrando		82e6:9c
+giostrano		82e6:bd
+giostrar		82e6:a8
+giostrare		82e6:a8
+giostraron		82e6:a1
+giostrarono		82e6:a1
+giostrasse		82e6:b4
+giostrasser		82e6:b3
+giostrassero		82e6:b3
+giostrassi		82e6:b0;82e6:b2
+giostrassimo		82e6:af
+giostraste		82e6:9f;82e6:b1
+giostrasti		82e6:a0
+giostrata		82e6:b6
+giostrate		82e6:a4;82e6:b5;82e6:bb
+giostrati		82e6:b7
+giostrato		82e6:b8
+giostrava		82e6:ae
+giostravamo		82e6:a9
+giostravan		82e6:ad
+giostravano		82e6:ad
+giostravate		82e6:ab
+giostravi		82e6:ac
+giostravo		82e6:aa
+giostrerai		82e6:99
+giostreran		82e6:9a
+giostreranno		82e6:9a
+giostrerebbe		82e6:95
+giostrerebber		82e6:94
+giostrerebbero		82e6:94
+giostrerei		82e6:91
+giostreremmo		82e6:90
+giostreremo		82e6:96
+giostrereste		82e6:92
+giostreresti		82e6:93
+giostrerete		82e6:98
+giostrerà		82e6:9b
+giostrerò		82e6:97
+giostri		82e6:a7;82e6:bc;82e6:c0;82e6:c2;82e6:c4
+giostriamo		82e6:a3;82e6:b9;82e6:bf
+giostriate		82e6:c1
+giostrin		82e6:c3
+giostrino		82e6:a6;82e6:c3
+giostro		82e6:ba
+giostrò		82e6:a2
+giovane	738	1121:9;4b36:16
+giovanetti		4b37:26
+giovanetto		4b37:27
+giovani	1566	1121:a;4b36:15
+giovanile	11712	1122:9
+giovanili	31808	1122:a
+giovanilismi		4b38:26
+giovanilismo		4b38:27
+giovanilissima		1122:7
+giovanilissime		1122:8
+giovanilissimi		1122:6
+giovanilissimo		1122:5
+giovanissima		1121:7
+giovanissime		1121:8
+giovanissimi		1121:6
+giovanissimo		1121:5
+giovannea		1123:2
+giovannee		1123:4
+giovannei		1123:3
+giovanneissima		1123:7
+giovanneissime		1123:8
+giovanneissimi		1123:6
+giovanneissimo		1123:5
+giovanneo		1123:1
+giovanotta		1124:2
+giovanotte		1124:4
+giovanotti	19156	1124:3;4b39:26
+giovanotto	3407	1124:1;4b39:27
+giovanottone		4b3a:27
+giovanottoni		4b3a:26
+giovedì	5974	4b3b:49
+gioventù	11254	4b3c:46
+giovevole		1125:9
+giovevoli		1125:a
+giovevolissima		1125:7
+giovevolissime		1125:8
+giovevolissimi		1125:6
+giovevolissimo		1125:5
+gioviale		1126:9
+gioviali		1126:a
+giovialissima		1126:7
+giovialissime		1126:8
+giovialissimi		1126:6
+giovialissimo		1126:5
+gioviana		1127:2
+gioviane		1127:4
+gioviani		1127:3
+gioviano		1127:1
+giovinastri		4b3d:26
+giovinastro		4b3d:27
+giovincelli		4b3e:26
+giovincello		4b3e:27
+giovine		1128:9
+giovinetti		4b3f:26
+giovinetto		4b3f:27
+giovinezza	9673	4b40:44
+giovinezze		4b40:45
+giovini		1128:a
+giovinissima		1128:7
+giovinissime		1128:8
+giovinissimi		1128:6
+giovinissimo		1128:5
+giovinotti		4b41:26
+giovinotto		4b41:27
+gipeti		4b42:26
+gipeto		4b42:27
+gippone		4b43:27
+gipponi		4b43:26
+gira	2202	82e7:a5;82e7:be
+giraffa	18128	4b45:44
+giraffe	36656	4b45:45
+girai	43504	82e7:9e
+giramenti		4b46:26
+giramento		4b46:27
+girammo		82e7:9d
+giran		82e7:bd
+girando	5876	82e7:9c
+girandola		4b47:44
+girandole		4b47:45
+girano	6674	82e7:bd
+girar		82e7:a8
+girare	2087	82e7:a8
+giraron		82e7:a1
+girarono		82e7:a1
+girasole	32304	4b48:27
+girasoli	47402	4b48:26
+girasse	45981	82e7:b4
+girasser		82e7:b3
+girassero		82e7:b3
+girassi		82e7:b0;82e7:b2
+girassimo		82e7:af
+giraste		82e7:9f;82e7:b1
+girasti		82e7:a0
+girata	14445	1129:2;82e7:b6
+girate	12648	1129:4;82e7:a4;82e7:b5;82e7:bb
+girati	4673	1129:3;82e7:b7
+giratissima		1129:7
+giratissime		1129:8
+giratissimi		1129:6
+giratissimo		1129:5
+girato	3761	1129:1;82e7:b8
+girava	12462	82e7:ae
+giravamo	39378	82e7:a9
+giravan		82e7:ad
+giravano	22014	82e7:ad
+giravate		82e7:ab
+giravi		82e7:ac
+giravo	33998	82e7:aa
+girerai		82e7:99
+gireran		82e7:9a
+gireranno		82e7:9a
+girerebbe		82e7:95
+girerebber		82e7:94
+girerebbero		82e7:94
+girerei		82e7:91
+gireremmo		82e7:90
+gireremo	26995	82e7:96
+girereste		82e7:92
+gireresti		82e7:93
+girerete		82e7:98
+girerà	42205	82e7:9b
+girerò	44016	82e7:97
+giretti		4b49:26
+giretto	11766	4b49:27
+girevole	40951	112a:9
+girevoli		112a:a
+girevolissima		112a:7
+girevolissime		112a:8
+girevolissimi		112a:6
+girevolissimo		112a:5
+giri	3391	4b44:26;82e7:a7;82e7:bc;82e7:c0;82e7:c2;82e7:c4
+giriamo	11551	82e7:a3;82e7:b9;82e7:bf
+giriate		82e7:c1
+girin		82e7:c3
+girini		4b4a:26
+girino	41408	4b4a:27;82e7:a6;82e7:c3
+girl	4943	4b4b:46
+giro	372	4b44:27;82e7:ba
+giroconti		4b4c:26
+giroconto		4b4c:27
+girone	34224	4b4d:27
+gironi		4b4d:26
+giroscopi		4b4e:26
+giroscopio		4b4e:27
+girotondi		4b4f:26
+girotondo		4b4f:27
+girovaga		112b:2;82e8:a5;82e8:be
+girovagai		82e8:9e
+girovagammo		82e8:9d
+girovagan		82e8:bd
+girovagando		82e8:9c
+girovagano		82e8:bd
+girovagar		82e8:a8
+girovagare	29908	82e8:a8
+girovagaron		82e8:a1
+girovagarono		82e8:a1
+girovagasse		82e8:b4
+girovagasser		82e8:b3
+girovagassero		82e8:b3
+girovagassi		82e8:b0;82e8:b2
+girovagassimo		82e8:af
+girovagaste		82e8:9f;82e8:b1
+girovagasti		82e8:a0
+girovagata		82e8:b6
+girovagate		82e8:a4;82e8:b5;82e8:bb
+girovagati		82e8:b7
+girovagato		82e8:b8
+girovagava		82e8:ae
+girovagavamo		82e8:a9
+girovagavan		82e8:ad
+girovagavano		82e8:ad
+girovagavate		82e8:ab
+girovagavi		82e8:ac
+girovagavo		82e8:aa
+girovaghe		112b:4
+girovagherai		82e8:99
+girovagheran		82e8:9a
+girovagheranno		82e8:9a
+girovagherebbe		82e8:95
+girovagherebber		82e8:94
+girovagherebbero		82e8:94
+girovagherei		82e8:91
+girovagheremmo		82e8:90
+girovagheremo		82e8:96
+girovaghereste		82e8:92
+girovagheresti		82e8:93
+girovagherete		82e8:98
+girovagherà		82e8:9b
+girovagherò		82e8:97
+girovaghi		112b:3;4b50:26;82e8:a7;82e8:bc;82e8:c0;82e8:c2;82e8:c4
+girovaghiamo		82e8:a3;82e8:b9;82e8:bf
+girovaghiate		82e8:c1
+girovaghin		82e8:a6;82e8:c3
+girovaghino		82e8:a6;82e8:c3
+girovaghissima		112b:7
+girovaghissime		112b:8
+girovaghissimi		112b:6
+girovaghissimo		112b:5
+girovago		112b:1;4b50:27;82e8:ba
+girovagò		82e8:a2
+girò	36522	82e7:a2
+gita	5170	4b51:46
+gitana	42976	112c:2;4b52:44
+gitane		112c:4;4b52:45
+gitani	49034	112c:3;4b52:26
+gitanissima		112c:7
+gitanissime		112c:8
+gitanissimi		112c:6
+gitanissimo		112c:5
+gitano	43841	112c:1;4b52:27
+gittata	41278	4b53:44
+gittate		4b53:45
+giubba	43233	4b54:44
+giubbe	30047	4b54:45
+giubbetti		4b55:26
+giubbetto		4b55:27
+giubbini		4b56:26
+giubbino		4b56:27
+giubbotti	21558	4b57:26
+giubbotto	7449	4b57:27
+giubila		82e9:a5;82e9:be
+giubilai		82e9:9e
+giubilammo		82e9:9d
+giubilan		82e9:bd
+giubilando		82e9:9c
+giubilano		82e9:bd
+giubilar		82e9:a8
+giubilare		82e9:a8
+giubilaron		82e9:a1
+giubilarono		82e9:a1
+giubilasse		82e9:b4
+giubilasser		82e9:b3
+giubilassero		82e9:b3
+giubilassi		82e9:b0;82e9:b2
+giubilassimo		82e9:af
+giubilaste		82e9:9f;82e9:b1
+giubilasti		82e9:a0
+giubilata		82e9:b6
+giubilate		82e9:a4;82e9:b5;82e9:bb
+giubilati		82e9:b7
+giubilato		82e9:b8
+giubilava		82e9:ae
+giubilavamo		82e9:a9
+giubilavan		82e9:ad
+giubilavano		82e9:ad
+giubilavate		82e9:ab
+giubilavi		82e9:ac
+giubilavo		82e9:aa
+giubilazione		4b59:44
+giubilazioni		4b59:45
+giubilei		4b5a:26
+giubileo	44379	4b5a:27
+giubilerai		82e9:99
+giubileran		82e9:9a
+giubileranno		82e9:9a
+giubilerebbe		82e9:95
+giubilerebber		82e9:94
+giubilerebbero		82e9:94
+giubilerei		82e9:91
+giubileremmo		82e9:90
+giubileremo		82e9:96
+giubilereste		82e9:92
+giubileresti		82e9:93
+giubilerete		82e9:98
+giubilerà		82e9:9b
+giubilerò		82e9:97
+giubili		4b58:26;82e9:a7;82e9:bc;82e9:c0;82e9:c2;82e9:c4
+giubiliamo		82e9:a3;82e9:b9;82e9:bf
+giubiliate		82e9:c1
+giubilin		82e9:c3
+giubilino		82e9:a6;82e9:c3
+giubilo	48681	4b58:27;82e9:ba
+giubilò		82e9:a2
+giubotti		4b5b:26
+giubotto		4b5b:27
+giudaica		112d:2
+giudaiche		112d:4
+giudaici		112d:3
+giudaicissima		112d:7
+giudaicissime		112d:8
+giudaicissimi		112d:6
+giudaicissimo		112d:5
+giudaico		112d:1
+giudaismi		4b5c:26
+giudaismo		4b5c:27
+giudaizza		82ea:a5;82ea:be
+giudaizzai		82ea:9e
+giudaizzammo		82ea:9d
+giudaizzan		82ea:bd
+giudaizzando		82ea:9c
+giudaizzano		82ea:bd
+giudaizzar		82ea:a8
+giudaizzare		82ea:a8
+giudaizzaron		82ea:a1
+giudaizzarono		82ea:a1
+giudaizzasse		82ea:b4
+giudaizzasser		82ea:b3
+giudaizzassero		82ea:b3
+giudaizzassi		82ea:b0;82ea:b2
+giudaizzassimo		82ea:af
+giudaizzaste		82ea:9f;82ea:b1
+giudaizzasti		82ea:a0
+giudaizzata		82ea:b6
+giudaizzate		82ea:a4;82ea:b5;82ea:bb
+giudaizzati		82ea:b7
+giudaizzato		82ea:b8
+giudaizzava		82ea:ae
+giudaizzavamo		82ea:a9
+giudaizzavan		82ea:ad
+giudaizzavano		82ea:ad
+giudaizzavate		82ea:ab
+giudaizzavi		82ea:ac
+giudaizzavo		82ea:aa
+giudaizzerai		82ea:99
+giudaizzeran		82ea:9a
+giudaizzeranno		82ea:9a
+giudaizzerebbe		82ea:95
+giudaizzerebber		82ea:94
+giudaizzerebbero		82ea:94
+giudaizzerei		82ea:91
+giudaizzeremmo		82ea:90
+giudaizzeremo		82ea:96
+giudaizzereste		82ea:92
+giudaizzeresti		82ea:93
+giudaizzerete		82ea:98
+giudaizzerà		82ea:9b
+giudaizzerò		82ea:97
+giudaizzi		82ea:a7;82ea:bc;82ea:c0;82ea:c2;82ea:c4
+giudaizziamo		82ea:a3;82ea:b9;82ea:bf
+giudaizziate		82ea:c1
+giudaizzin		82ea:c3
+giudaizzino		82ea:a6;82ea:c3
+giudaizzo		82ea:ba
+giudaizzò		82ea:a2
+giudea	42241	112e:2;4b5d:44
+giudee		112e:4;4b5d:45
+giudei	34642	112e:3;4b5d:26
+giudeo	31797	112e:1;4b5d:27;7bc6:5c
+giudeo-cristiana		112f:2
+giudeo-cristiane		112f:4
+giudeo-cristiani		112f:3
+giudeo-cristiano		112f:1
+giudica	15537	82eb:a5;82eb:be
+giudicabile		1130:9
+giudicabili		1130:a
+giudicabilissima		1130:7
+giudicabilissime		1130:8
+giudicabilissimi		1130:6
+giudicabilissimo		1130:5
+giudicai		82eb:9e
+giudicale		1131:9
+giudicali		1131:a
+giudicammo		82eb:9d
+giudican		82eb:bd
+giudicando	14137	82eb:9c
+giudicano	29387	82eb:bd
+giudicante		1132:9;4b5f:16
+giudicanti		1132:a;4b5f:15
+giudicar		82eb:a8
+giudicare	3817	82eb:a8
+giudicaron		82eb:a1
+giudicarono		82eb:a1
+giudicasse		82eb:b4
+giudicasser		82eb:b3
+giudicassero		82eb:b3
+giudicassi		82eb:b0;82eb:b2
+giudicassimo		82eb:af
+giudicaste		82eb:9f;82eb:b1
+giudicasti		82eb:a0
+giudicata	17931	1133:2;4b60:44;82eb:b6
+giudicate	24582	1133:4;4b60:45;82eb:a4;82eb:b5;82eb:bb
+giudicati	24413	1133:3;4b60:26;82eb:b7
+giudicatissima		1133:7
+giudicatissime		1133:8
+giudicatissimi		1133:6
+giudicatissimo		1133:5
+giudicato	9396	1133:1;4b60:27;82eb:b8
+giudicava		82eb:ae
+giudicavamo		82eb:a9
+giudicavan		82eb:ad
+giudicavano		82eb:ad
+giudicavate		82eb:ab
+giudicavi		82eb:ac
+giudicavo		82eb:aa
+giudice	1283	4b5e:16
+giudicessa		4b61:44
+giudicesse		4b61:45
+giudicherai		82eb:99
+giudicheran		82eb:9a
+giudicheranno		82eb:9a
+giudicherebbe		82eb:95
+giudicherebber		82eb:94
+giudicherebbero		82eb:94
+giudicherei		82eb:91
+giudicheremmo		82eb:90
+giudicheremo		82eb:96
+giudichereste		82eb:92
+giudicheresti		82eb:93
+giudicherete		82eb:98
+giudicherà	45685	82eb:9b
+giudicherò		82eb:97
+giudichessa		4b61:44
+giudichesse		4b61:45
+giudichi	19634	82eb:a7;82eb:bc;82eb:c0;82eb:c2;82eb:c4
+giudichiamo	32770	82eb:a3;82eb:b9;82eb:bf
+giudichiate		82eb:c1
+giudichin		82eb:a6;82eb:c3
+giudichino		82eb:a6;82eb:c3
+giudici	6839	4b5e:15
+giudico	17078	82eb:ba
+giudicò		82eb:a2
+giudizi	17849	4b62:26
+giudiziale		1134:9
+giudiziali		1134:a
+giudizialissima		1134:7
+giudizialissime		1134:8
+giudizialissimi		1134:6
+giudizialissimo		1134:5
+giudiziari	38618	1135:3
+giudiziaria	23379	1135:2
+giudiziariamente		2c7f:28
+giudiziarie		1135:4
+giudiziario	10175	1135:1
+giudizio	2996	4b62:27
+giudiziosa		1136:2
+giudiziose		1136:4
+giudiziosi		1136:3
+giudiziosissima		1136:7
+giudiziosissime		1136:8
+giudiziosissimi		1136:6
+giudiziosissimo		1136:5
+giudizioso		1136:1
+giugno	5192	4b63:27
+giuliana	34721	1137:2
+giuliane		1137:4
+giuliani		1137:3
+giulianissima		1137:7
+giulianissime		1137:8
+giulianissimi		1137:6
+giulianissimo		1137:5
+giuliano	26950	1137:1
+giuliva		1138:2
+giulive		1138:4
+giulivi		1138:3
+giulivissima		1138:7
+giulivissime		1138:8
+giulivissimi		1138:6
+giulivissimo		1138:5
+giulivo		1138:1
+giullare	31152	4b64:27
+giullaresca		1139:2
+giullaresche		1139:4
+giullareschi		1139:3
+giullareschissima		1139:7
+giullareschissime		1139:8
+giullareschissimi		1139:6
+giullareschissimo		1139:5
+giullaresco		1139:1
+giullari		4b64:26
+giumenta	45159	4b65:44
+giumente		4b65:45
+giunchi		4b66:26
+giunco		4b66:27
+giunga	38246	82ec:a7;82ec:c0;82ec:c2;82ec:c4
+giungan		82ec:a6;82ec:c3
+giungano		82ec:a6;82ec:c3
+giunge	19823	82ec:be
+giungemmo		82ec:9d
+giungendo	49490	82ec:9c
+giunger		82ec:a8
+giungerai		82ec:99
+giungeran		82ec:9a
+giungeranno		82ec:9a
+giungere	16151	82ec:a8
+giungerebbe		82ec:95
+giungerebber		82ec:94
+giungerebbero		82ec:94
+giungerei		82ec:91
+giungeremmo		82ec:90
+giungeremo		82ec:96
+giungereste		82ec:92
+giungeresti		82ec:93
+giungerete		82ec:98
+giungerà	40291	82ec:9b
+giungerò		82ec:97
+giungesse		82ec:b4
+giungesser		82ec:b3
+giungessero		82ec:b3
+giungessi		82ec:b0;82ec:b2
+giungessimo		82ec:af
+giungeste		82ec:9f;82ec:b1
+giungesti		82ec:a0
+giungete		82ec:a4;82ec:bb
+giungeva		82ec:ae
+giungevamo		82ec:a9
+giungevan		82ec:ad
+giungevano		82ec:ad
+giungevate		82ec:ab
+giungevi		82ec:ac
+giungevo		82ec:aa
+giungi		82ec:a5;82ec:bc
+giungiamo		82ec:a3;82ec:b9;82ec:bf
+giungiate		82ec:c1
+giungla	5578	4b67:44
+giungle		4b67:45
+giungo		82ec:ba
+giungon		82ec:bd
+giungono	32839	82ec:bd
+giunse	23012	82ec:a2
+giunser		82ec:a1
+giunsero	46273	82ec:a1
+giunsi		82ec:9e
+giunta	5520	113a:2;4b68:44;82ec:b6
+giunte	28844	113a:4;4b68:45;82ec:b5
+giunti	12390	113a:3;82ec:b7
+giuntissima		113a:7
+giuntissime		113a:8
+giuntissimi		113a:6
+giuntissimo		113a:5
+giunto	4599	113a:1;82ec:b8
+giuntura		4b69:44
+giunture	36275	4b69:45
+giunzione	48692	4b6a:44
+giunzioni		4b6a:45
+giura	9785	82ed:a5;82ed:be
+giurai	33259	82ed:9e
+giuramenti	35581	4b6b:26
+giuramento	5215	4b6b:27
+giurammo		82ed:9d
+giuran		82ed:bd
+giurando		82ed:9c
+giurano	41828	82ed:bd
+giurar		82ed:a8
+giurare	8889	82ed:a8
+giuraron		82ed:a1
+giurarono		82ed:a1
+giurasse		82ed:b4
+giurasser		82ed:b3
+giurassero		82ed:b3
+giurassi		82ed:b0;82ed:b2
+giurassica		113b:2
+giurassiche		113b:4
+giurassici		113b:3;4b6c:26
+giurassicissima		113b:7
+giurassicissime		113b:8
+giurassicissimi		113b:6
+giurassicissimo		113b:5
+giurassico		113b:1;4b6c:27
+giurassimo		82ed:af
+giuraste		82ed:9f;82ed:b1
+giurasti		82ed:a0
+giurata	15576	113c:2;4b6d:44;82ed:b6
+giurate	24859	113c:4;4b6d:45;82ed:a4;82ed:b5;82ed:bb
+giurati	11409	113c:3;4b6d:26;82ed:b7
+giuratissima		113c:7
+giuratissime		113c:8
+giuratissimi		113c:6
+giuratissimo		113c:5
+giurato	3769	113c:1;4b6d:27;82ed:b8
+giurava		82ed:ae
+giuravamo		82ed:a9
+giuravan		82ed:ad
+giuravano		82ed:ad
+giuravate		82ed:ab
+giuravi		82ed:ac
+giuravo		82ed:aa
+giureconsulti		4b6e:26
+giureconsulto		4b6e:27
+giurerai		82ed:99
+giureran		82ed:9a
+giureranno		82ed:9a
+giurerebbe		82ed:95
+giurerebber		82ed:94
+giurerebbero		82ed:94
+giurerei	23251	82ed:91
+giureremmo		82ed:90
+giureremo		82ed:96
+giurereste		82ed:92
+giureresti		82ed:93
+giurerete		82ed:98
+giurerà		82ed:9b
+giurerò		82ed:97
+giuri	11286	82ed:a7;82ed:bc;82ed:c0;82ed:c2;82ed:c4
+giuria	2555	4b6f:44
+giuriamo	37577	82ed:a3;82ed:b9;82ed:bf
+giuriate		82ed:c1
+giuridica	43562	113d:2
+giuridicamente		2c80:28
+giuridiche		113d:4
+giuridici		113d:3
+giuridicissima		113d:7
+giuridicissime		113d:8
+giuridicissimi		113d:6
+giuridicissimo		113d:5
+giuridico	34365	113d:1
+giurie	33534	4b6f:45
+giurin	36022	82ed:c3
+giurino		82ed:a6;82ed:c3
+giurisdizionale		113e:9
+giurisdizionali		113e:a
+giurisdizionalissima		113e:7
+giurisdizionalissime		113e:8
+giurisdizionalissimi		113e:6
+giurisdizionalissimo		113e:5
+giurisdizione	9694	4b70:44
+giurisdizioni		4b70:45
+giurisprudenza	17056	4b71:44
+giurisprudenze		4b71:45
+giurisprudenziale		113f:9
+giurisprudenziali		113f:a
+giurisprudenzialissima		113f:7
+giurisprudenzialissime		113f:8
+giurisprudenzialissimi		113f:6
+giurisprudenzialissimo		113f:5
+giurista		4b72:27;4b72:44
+giuriste		4b72:45
+giuristi		4b72:26
+giuro	876	82ed:ba
+giurò	41591	82ed:a2
+giusta	872	1140:2
+giustamente	18045	2c81:28
+giustappone		82ee:be
+giustapponemmo		82ee:9d
+giustapponendo		82ee:9c
+giustapponesse		82ee:b4
+giustapponesser		82ee:b3
+giustapponessero		82ee:b3
+giustapponessi		82ee:b0;82ee:b2
+giustapponessimo		82ee:af
+giustapponeste		82ee:9f;82ee:b1
+giustapponesti		82ee:a0
+giustapponete		82ee:a4;82ee:bb
+giustapponeva		82ee:ae
+giustapponevamo		82ee:a9
+giustapponevan		82ee:ad
+giustapponevano		82ee:ad
+giustapponevate		82ee:ab
+giustapponevi		82ee:ac
+giustapponevo		82ee:aa
+giustapponga		82ee:a7;82ee:c0;82ee:c2;82ee:c4
+giustappongan		82ee:a6;82ee:c3
+giustappongano		82ee:a6;82ee:c3
+giustappongo		82ee:ba
+giustappongon		82ee:bd
+giustappongono		82ee:bd
+giustapponi		82ee:a5;82ee:bc
+giustapponiamo		82ee:a3;82ee:b9;82ee:bf
+giustapponiate		82ee:c1
+giustapporr		82ee:a8
+giustapporrai		82ee:99
+giustapporran		82ee:9a
+giustapporranno		82ee:9a
+giustapporre		82ee:a8
+giustapporrebbe		82ee:95
+giustapporrebber		82ee:94
+giustapporrebbero		82ee:94
+giustapporrei		82ee:91
+giustapporremmo		82ee:90
+giustapporremo		82ee:96
+giustapporreste		82ee:92
+giustapporresti		82ee:93
+giustapporrete		82ee:98
+giustapporrà		82ee:9b
+giustapporrò		82ee:97
+giustappose		82ee:a2
+giustapposer		82ee:a1
+giustapposero		82ee:a1
+giustapposi		82ee:9e
+giustapposizione		4b74:44
+giustapposizioni		4b74:45
+giustapposta		82ee:b6
+giustapposte		82ee:b5
+giustapposti		82ee:b7
+giustapposto		82ee:b8
+giuste	5125	1140:4
+giusti	7311	1140:3;4b73:26
+giustifica	14830	82ef:a5;82ef:be
+giustificabile		1141:9
+giustificabili		1141:a
+giustificabilissima		1141:7
+giustificabilissime		1141:8
+giustificabilissimi		1141:6
+giustificabilissimo		1141:5
+giustificai		82ef:9e
+giustificammo		82ef:9d
+giustifican		82ef:bd
+giustificando		82ef:9c
+giustificano		82ef:bd
+giustificar		82ef:a8
+giustificare	10602	82ef:a8
+giustificaron		82ef:a1
+giustificarono		82ef:a1
+giustificasse		82ef:b4
+giustificasser		82ef:b3
+giustificassero		82ef:b3
+giustificassi		82ef:b0;82ef:b2
+giustificassimo		82ef:af
+giustificaste		82ef:9f;82ef:b1
+giustificasti		82ef:a0
+giustificata	30553	82ef:b6
+giustificate		82ef:a4;82ef:b5;82ef:bb
+giustificati		82ef:b7
+giustificativa		1142:2
+giustificative		1142:4
+giustificativi		1142:3
+giustificativissima		1142:7
+giustificativissime		1142:8
+giustificativissimi		1142:6
+giustificativissimo		1142:5
+giustificativo		1142:1
+giustificato	24315	82ef:b8
+giustificava		82ef:ae
+giustificavamo		82ef:a9
+giustificavan		82ef:ad
+giustificavano		82ef:ad
+giustificavate		82ef:ab
+giustificavi		82ef:ac
+giustificavo		82ef:aa
+giustificazione	17090	4b75:44
+giustificazioni	33725	4b75:45
+giustificazionismi		4b76:26
+giustificazionismo		4b76:27
+giustificherai		82ef:99
+giustificheran		82ef:9a
+giustificheranno		82ef:9a
+giustificherebbe		82ef:95
+giustificherebber		82ef:94
+giustificherebbero		82ef:94
+giustificherei		82ef:91
+giustificheremmo		82ef:90
+giustificheremo		82ef:96
+giustifichereste		82ef:92
+giustificheresti		82ef:93
+giustificherete		82ef:98
+giustificherà		82ef:9b
+giustificherò		82ef:97
+giustifichi	26917	82ef:a7;82ef:bc;82ef:c0;82ef:c2;82ef:c4
+giustifichiamo		82ef:a3;82ef:b9;82ef:bf
+giustifichiate		82ef:c1
+giustifichin		82ef:a6;82ef:c3
+giustifichino		82ef:a6;82ef:c3
+giustifico		82ef:ba
+giustificò		82ef:a2
+giustissima		1140:7
+giustissime		1140:8
+giustissimi		1140:6
+giustissimo	31792	1140:5
+giustizi		82f0:a7;82f0:bc;82f0:c0;82f0:c2;82f0:c4
+giustizia	1495	4b77:44;82f0:a5;82f0:be
+giustiziai		82f0:9e
+giustizialismi		4b78:26
+giustizialismo		4b78:27
+giustizialista		4b79:27;4b79:44
+giustizialiste		4b79:45
+giustizialisti		4b79:26
+giustiziammo		82f0:9d
+giustiziamo		82f0:a3;82f0:b9;82f0:bf
+giustizian		82f0:bd
+giustiziando		82f0:9c
+giustiziano		82f0:bd
+giustiziar		82f0:a8
+giustiziare	21329	82f0:a8
+giustiziaron		82f0:a1
+giustiziarono		82f0:a1
+giustiziasse		82f0:b4
+giustiziasser		82f0:b3
+giustiziassero		82f0:b3
+giustiziassi		82f0:b0;82f0:b2
+giustiziassimo		82f0:af
+giustiziaste		82f0:9f;82f0:b1
+giustiziasti		82f0:a0
+giustiziata	34113	1143:2;4b7a:44;82f0:b6
+giustiziate		1143:4;4b7a:45;82f0:a4;82f0:b5;82f0:bb;82f0:c1
+giustiziati	23785	1143:3;4b7a:26;82f0:b7
+giustiziatissima		1143:7
+giustiziatissime		1143:8
+giustiziatissimi		1143:6
+giustiziatissimo		1143:5
+giustiziato	11627	1143:1;4b7a:27;82f0:b8
+giustiziava		82f0:ae
+giustiziavamo		82f0:a9
+giustiziavan		82f0:ad
+giustiziavano		82f0:ad
+giustiziavate		82f0:ab
+giustiziavi		82f0:ac
+giustiziavo		82f0:aa
+giustizie		4b77:45
+giustizierai		82f0:99
+giustizieran		82f0:9a
+giustizieranno		82f0:9a
+giustiziere	24837	4b7b:27;8e6d:9
+giustizierebbe		82f0:95
+giustizierebber		82f0:94
+giustizierebbero		82f0:94
+giustizierei		82f0:91
+giustizieremmo		82f0:90
+giustizieremo		82f0:96
+giustiziereste		82f0:92
+giustizieresti		82f0:93
+giustizierete		82f0:98
+giustizieri		4b7b:26;8e6d:a
+giustizierà		82f0:9b
+giustizierò		82f0:97
+giustizin		82f0:a6;82f0:c3
+giustizino		82f0:a6;82f0:c3
+giustizio		82f0:ba
+giustiziò		82f0:a2
+giusto	208	1140:1;2c82:28;4b73:27
+già	192	2c83:28
+giù	725	2c84:28
+gl'	40383	2fdc:37
+glaciale	22055	1144:9
+glaciali		1144:a
+glacialissima		1144:7
+glacialissime		1144:8
+glacialissimi		1144:6
+glacialissimo		1144:5
+glaciazione		4b7c:44
+glaciazioni		4b7c:45
+gladiatore	22788	4b7d:27
+gladiatori	23836	1145:3;4b7d:26
+gladiatoria		1145:2
+gladiatorie		1145:4
+gladiatorio		1145:1
+gladioli		4b7e:26
+gladiolo		4b7e:27
+glagolitica		1146:2
+glagolitiche		1146:4
+glagolitici		1146:3
+glagoliticissima		1146:7
+glagoliticissime		1146:8
+glagoliticissimi		1146:6
+glagoliticissimo		1146:5
+glagolitico		1146:1
+glamour	26754	4b7f:49
+glasnost		4b80:46
+glauca		1147:2
+glauche		1147:4
+glauci		1147:3
+glaucissima		1147:7
+glaucissime		1147:8
+glaucissimi		1147:6
+glaucissimo		1147:5
+glauco		1147:1
+glaucoma	40694	4b81:27
+glaucomi		4b81:26
+gli	57	2fdc:37;7c30:61;7c30:64
+glicidi		4b82:26
+glicido		4b82:27
+glicina		4b84:44
+glicine		4b83:27;4b84:45
+glicini		4b83:26
+glicoproteina		4b85:44
+glicoproteine		4b85:45
+gliela	4029	7c30:87+7c1d:63;7c30:61+7c1d:63;7c30:63+7c1d:63
+gliele	9085	7c30:87+7c1d:65;7c30:64+7c1d:65;7c30:65+7c1d:65
+glieli	7685	7c30:87+7c1d:64;7c30:64+7c1d:64;7c30:65+7c1d:64
+glielo	894	7c30:87+7c1d:61;7c30:87+7c1d:62;7c30:61+7c1d:61;7c30:63+7c1d:61;7c30:61+7c1d:62;7c30:63+7c1d:62
+gliene	3271	7c30:87+7c39:66
+globale	7222	1148:9
+globali	38685	1148:a
+globalissima		1148:7
+globalissime		1148:8
+globalissimi		1148:6
+globalissimo		1148:5
+globalità		4b87:46
+globalizza		82f1:a5;82f1:be
+globalizzai		82f1:9e
+globalizzammo		82f1:9d
+globalizzan		82f1:bd
+globalizzando		82f1:9c
+globalizzano		82f1:bd
+globalizzar		82f1:a8
+globalizzare		82f1:a8
+globalizzaron		82f1:a1
+globalizzarono		82f1:a1
+globalizzasse		82f1:b4
+globalizzasser		82f1:b3
+globalizzassero		82f1:b3
+globalizzassi		82f1:b0;82f1:b2
+globalizzassimo		82f1:af
+globalizzaste		82f1:9f;82f1:b1
+globalizzasti		82f1:a0
+globalizzata		1149:2;82f1:b6
+globalizzate		1149:4;82f1:a4;82f1:b5;82f1:bb
+globalizzati		1149:3;82f1:b7
+globalizzatissima		1149:7
+globalizzatissime		1149:8
+globalizzatissimi		1149:6
+globalizzatissimo		1149:5
+globalizzato		1149:1;82f1:b8
+globalizzava		82f1:ae
+globalizzavamo		82f1:a9
+globalizzavan		82f1:ad
+globalizzavano		82f1:ad
+globalizzavate		82f1:ab
+globalizzavi		82f1:ac
+globalizzavo		82f1:aa
+globalizzazione		4b88:44
+globalizzazioni		4b88:45
+globalizzerai		82f1:99
+globalizzeran		82f1:9a
+globalizzeranno		82f1:9a
+globalizzerebbe		82f1:95
+globalizzerebber		82f1:94
+globalizzerebbero		82f1:94
+globalizzerei		82f1:91
+globalizzeremmo		82f1:90
+globalizzeremo		82f1:96
+globalizzereste		82f1:92
+globalizzeresti		82f1:93
+globalizzerete		82f1:98
+globalizzerà		82f1:9b
+globalizzerò		82f1:97
+globalizzi		82f1:a7;82f1:bc;82f1:c0;82f1:c2;82f1:c4
+globalizziamo		82f1:a3;82f1:b9;82f1:bf
+globalizziate		82f1:c1
+globalizzin		82f1:c3
+globalizzino		82f1:a6;82f1:c3
+globalizzo		82f1:ba
+globalizzò		82f1:a2
+globalmente		2c85:28
+globi		4b86:26
+globo	17862	4b86:27
+globulare		114a:9
+globulari		114a:a
+globuli	18189	4b89:26
+globulo		4b89:27
+gloria	2277	4b8a:44
+glorie	47621	4b8a:45
+glorifica		82f2:a5;82f2:be
+glorificai		82f2:9e
+glorificammo		82f2:9d
+glorifican		82f2:bd
+glorificando		82f2:9c
+glorificano		82f2:bd
+glorificar		82f2:a8
+glorificare		82f2:a8
+glorificaron		82f2:a1
+glorificarono		82f2:a1
+glorificasse		82f2:b4
+glorificasser		82f2:b3
+glorificassero		82f2:b3
+glorificassi		82f2:b0;82f2:b2
+glorificassimo		82f2:af
+glorificaste		82f2:9f;82f2:b1
+glorificasti		82f2:a0
+glorificata		82f2:b6
+glorificate		82f2:a4;82f2:b5;82f2:bb
+glorificati		82f2:b7
+glorificato		82f2:b8
+glorificava		82f2:ae
+glorificavamo		82f2:a9
+glorificavan		82f2:ad
+glorificavano		82f2:ad
+glorificavate		82f2:ab
+glorificavi		82f2:ac
+glorificavo		82f2:aa
+glorificazione		4b8b:44
+glorificazioni		4b8b:45
+glorificherai		82f2:99
+glorificheran		82f2:9a
+glorificheranno		82f2:9a
+glorificherebbe		82f2:95
+glorificherebber		82f2:94
+glorificherebbero		82f2:94
+glorificherei		82f2:91
+glorificheremmo		82f2:90
+glorificheremo		82f2:96
+glorifichereste		82f2:92
+glorificheresti		82f2:93
+glorificherete		82f2:98
+glorificherà		82f2:9b
+glorificherò		82f2:97
+glorifichi		82f2:a7;82f2:bc;82f2:c0;82f2:c2;82f2:c4
+glorifichiamo		82f2:a3;82f2:b9;82f2:bf
+glorifichiate		82f2:c1
+glorifichin		82f2:a6;82f2:c3
+glorifichino		82f2:a6;82f2:c3
+glorifico		82f2:ba
+glorificò		82f2:a2
+gloriosa	15705	114b:2
+gloriosamente		2c86:28
+gloriose		114b:4
+gloriosi	32062	114b:3
+gloriosissima		114b:7
+gloriosissime		114b:8
+gloriosissimi		114b:6
+gloriosissimo		114b:5
+glorioso	14298	114b:1
+glossa		4b8c:44;82f3:a5;82f3:be
+glossai		82f3:9e
+glossammo		82f3:9d
+glossan		82f3:bd
+glossando		82f3:9c
+glossano		82f3:bd
+glossar		82f3:a8
+glossare		82f3:a8
+glossari		4b8d:26
+glossario		4b8d:27
+glossaron		82f3:a1
+glossarono		82f3:a1
+glossasse		82f3:b4
+glossasser		82f3:b3
+glossassero		82f3:b3
+glossassi		82f3:b0;82f3:b2
+glossassimo		82f3:af
+glossaste		82f3:9f;82f3:b1
+glossasti		82f3:a0
+glossata		82f3:b6
+glossate		82f3:a4;82f3:b5;82f3:bb
+glossati		82f3:b7
+glossato		82f3:b8
+glossava		82f3:ae
+glossavamo		82f3:a9
+glossavan		82f3:ad
+glossavano		82f3:ad
+glossavate		82f3:ab
+glossavi		82f3:ac
+glossavo		82f3:aa
+glosse		4b8c:45
+glosserai		82f3:99
+glosseran		82f3:9a
+glosseranno		82f3:9a
+glosserebbe		82f3:95
+glosserebber		82f3:94
+glosserebbero		82f3:94
+glosserei		82f3:91
+glosseremmo		82f3:90
+glosseremo		82f3:96
+glossereste		82f3:92
+glosseresti		82f3:93
+glosserete		82f3:98
+glosserà		82f3:9b
+glosserò		82f3:97
+glossi		82f3:a7;82f3:bc;82f3:c0;82f3:c2;82f3:c4
+glossiamo		82f3:a3;82f3:b9;82f3:bf
+glossiate		82f3:c1
+glossin		82f3:c3
+glossino		82f3:a6;82f3:c3
+glosso		82f3:ba
+glossò		82f3:a2
+glottologa		114c:2
+glottologhe		114c:4
+glottologhi		114c:3
+glottologhissima		114c:7
+glottologhissime		114c:8
+glottologhissimi		114c:6
+glottologhissimo		114c:5
+glottologo		114c:1
+glucidi		4b8e:26
+glucido		4b8e:27
+glucosi		4b8f:26
+glucosio	26311	4b8f:27
+glutei	33922	4b90:26
+gluteo		4b90:27
+glutine	15897	4b91:27
+glutini		4b91:26
+gmt		4b92:47
+gnomi	23955	4b93:26
+gnomica		114d:2
+gnomiche		114d:4
+gnomici		114d:3
+gnomicissima		114d:7
+gnomicissime		114d:8
+gnomicissimi		114d:6
+gnomicissimo		114d:5
+gnomico		114d:1
+gnomo	23320	4b93:27
+gnostica		114e:2;4b94:44
+gnostiche		114e:4;4b94:45
+gnostici		114e:3;4b94:26
+gnosticismi		4b95:26
+gnosticismo		4b95:27
+gnosticissima		114e:7
+gnosticissime		114e:8
+gnosticissimi		114e:6
+gnosticissimo		114e:5
+gnostico		114e:1;4b94:27
+gnu		4b96:49
+goal	14674	4b97:49
+gobba	28684	114f:2;4b98:44;4b99:44
+gobbe		114f:4;4b98:45;4b99:45
+gobbi		114f:3;4b98:26
+gobbissima		114f:7
+gobbissime		114f:8
+gobbissimi		114f:6
+gobbissimo		114f:5
+gobbo	20777	114f:1;4b98:27
+gocce	9012	4b9a:45
+goccerai		82f4:99
+gocceran		82f4:9a
+gocceranno		82f4:9a
+goccerebbe		82f4:95
+goccerebber		82f4:94
+goccerebbero		82f4:94
+goccerei		82f4:91
+gocceremmo		82f4:90
+gocceremo		82f4:96
+goccereste		82f4:92
+gocceresti		82f4:93
+goccerete		82f4:98
+goccerà		82f4:9b
+goccerò		82f4:97
+gocci		82f4:a7;82f4:bc;82f4:c0;82f4:c2;82f4:c4
+goccia	6054	4b9a:44;82f4:a5;82f4:be
+gocciai		82f4:9e
+gocciammo		82f4:9d
+gocciamo		82f4:a3;82f4:b9;82f4:bf
+goccian		82f4:bd
+gocciando		82f4:9c
+gocciano		82f4:bd
+gocciar		82f4:a8
+gocciare		82f4:a8
+gocciaron		82f4:a1
+gocciarono		82f4:a1
+gocciasse		82f4:b4
+gocciasser		82f4:b3
+gocciassero		82f4:b3
+gocciassi		82f4:b0;82f4:b2
+gocciassimo		82f4:af
+gocciaste		82f4:9f;82f4:b1
+gocciasti		82f4:a0
+gocciata		82f4:b6
+gocciate		82f4:a4;82f4:b5;82f4:bb;82f4:c1
+gocciati		82f4:b7
+gocciato		82f4:b8
+gocciava		82f4:ae
+gocciavamo		82f4:a9
+gocciavan		82f4:ad
+gocciavano		82f4:ad
+gocciavate		82f4:ab
+gocciavi		82f4:ac
+gocciavo		82f4:aa
+goccin		82f4:a6;82f4:c3
+goccino		82f4:a6;82f4:c3
+goccio	10662	82f4:ba
+gocciola	38446	82f5:a5;82f5:be
+gocciolai		82f5:9e
+gocciolammo		82f5:9d
+gocciolan		82f5:bd
+gocciolando		82f5:9c
+gocciolano		82f5:bd
+gocciolar		82f5:a8
+gocciolare		82f5:a8
+gocciolaron		82f5:a1
+gocciolarono		82f5:a1
+gocciolasse		82f5:b4
+gocciolasser		82f5:b3
+gocciolassero		82f5:b3
+gocciolassi		82f5:b0;82f5:b2
+gocciolassimo		82f5:af
+gocciolaste		82f5:9f;82f5:b1
+gocciolasti		82f5:a0
+gocciolata		82f5:b6
+gocciolate		82f5:a4;82f5:b5;82f5:bb
+gocciolati		82f5:b7
+gocciolato		82f5:b8
+gocciolava		82f5:ae
+gocciolavamo		82f5:a9
+gocciolavan		82f5:ad
+gocciolavano		82f5:ad
+gocciolavate		82f5:ab
+gocciolavi		82f5:ac
+gocciolavo		82f5:aa
+gocciolerai		82f5:99
+goccioleran		82f5:9a
+goccioleranno		82f5:9a
+gocciolerebbe		82f5:95
+gocciolerebber		82f5:94
+gocciolerebbero		82f5:94
+gocciolerei		82f5:91
+goccioleremmo		82f5:90
+goccioleremo		82f5:96
+gocciolereste		82f5:92
+goccioleresti		82f5:93
+gocciolerete		82f5:98
+gocciolerà		82f5:9b
+gocciolerò		82f5:97
+goccioli		4b9b:26;82f5:a7;82f5:bc;82f5:c0;82f5:c2;82f5:c4
+goccioliamo		82f5:a3;82f5:b9;82f5:bf
+goccioliate		82f5:c1
+gocciolin		82f5:c3
+gocciolino		82f5:a6;82f5:c3
+gocciolio		4b9b:27
+gocciolo		82f5:ba
+gocciolò		82f5:a2
+gocciò		82f4:a2
+goda	13772	82f6:a7;82f6:c0;82f6:c2;82f6:c4
+godan		82f6:a6;82f6:c3
+godano		82f6:a6;82f6:c3
+gode	15869	82f6:be
+godei		82f6:9e
+godemmo		82f6:9d
+godendo	10392	82f6:9c
+goder		82f6:a8
+goderai		82f6:99
+goderan		82f6:9a
+goderanno		82f6:9a
+godere	9475	82f6:a8
+goderebbe		82f6:95
+goderebber		82f6:94
+goderebbero		82f6:94
+goderei		82f6:91
+goderemmo		82f6:90
+goderemo		82f6:96
+godereste		82f6:92
+goderesti		82f6:93
+goderete		82f6:98
+goderono		82f6:a1
+goderà		82f6:9b
+goderò		82f6:97
+godesse		82f6:b4
+godesser		82f6:b3
+godessero		82f6:b3
+godessi		82f6:b0;82f6:b2
+godessimo		82f6:af
+godeste		82f6:9f;82f6:b1
+godesti		82f6:a0
+godete		82f6:a4;82f6:bb
+godette		82f6:a2
+godettero		82f6:a1
+godetti		82f6:9e
+godeva	40164	82f6:ae
+godevamo		82f6:a9
+godevan		82f6:ad
+godevano		82f6:ad
+godevate		82f6:ab
+godevi		82f6:ac
+godevo		82f6:aa
+godi	20771	82f6:a5;82f6:bc
+godiamo	31010	82f6:a3;82f6:b9;82f6:bf
+godiate		82f6:c1
+godibile		1150:9
+godibili		1150:a
+godibilissima		1150:7
+godibilissime		1150:8
+godibilissimi		1150:6
+godibilissimo		1150:5
+godimenti		4b9c:26
+godimento	40068	4b9c:27
+godo	19781	82f6:ba
+godon		82f6:bd
+godono	27573	82f6:bd
+goduta	34732	82f6:b6
+godute		82f6:b5
+goduti		82f6:b7
+goduto	21055	82f6:b8
+godè		82f6:a2
+goffa	29817	1151:2
+goffamente		2c87:28
+goffe		1151:4
+goffi		1151:3;4b9d:26
+goffissima		1151:7
+goffissime		1151:8
+goffissimi		1151:6
+goffissimo		1151:5
+goffo	22047	1151:1;4b9d:27
+gol	14364	4b9f:49
+gola	2301	4b9e:44
+gole	32280	4b9e:45
+golf	3259	4ba0:49
+golfetti		4ba2:26
+golfetto		4ba2:27
+golfi		4ba1:26
+golfini		4ba3:26
+golfino		4ba3:27
+golfista	34013	4ba4:27;4ba4:44
+golfiste		4ba4:45
+golfisti		4ba4:26
+golfo	11037	4ba1:27
+golfone		4ba5:27
+golfoni		4ba5:26
+goliardi		4ba6:26
+goliardica		1152:2
+goliardiche		1152:4
+goliardici		1152:3
+goliardicissima		1152:7
+goliardicissime		1152:8
+goliardicissimi		1152:6
+goliardicissimo		1152:5
+goliardico		1152:1
+goliardo		4ba6:27
+golletti		4ba7:26
+golletto		4ba7:27
+gollismi		4ba8:26
+gollismo		4ba8:27
+gollista		1153:1;1153:2;4ba9:27;4ba9:44
+golliste		1153:4;4ba9:45
+gollisti		1153:3;4ba9:26
+golosa		1154:2
+golose		1154:4
+golosi		1154:3
+golosissima		1154:7
+golosissime		1154:8
+golosissimi		1154:6
+golosissimo		1154:5
+golosità		4baa:46
+goloso	47983	1154:1
+golpe	43216	4bab:49
+golpista		1155:1;1155:2;4bac:27;4bac:44
+golpiste		1155:4;4bac:45
+golpisti		1155:3;4bac:26
+gomitata	45578	4bae:44
+gomitate		4bae:45
+gomiti	19354	4bad:26
+gomito	9549	4bad:27
+gomitoli		4baf:26
+gomitolo	49861	4baf:27
+gomma	4049	4bb0:44
+gomme	6938	4bb0:45
+gommista		4bb1:27;4bb1:44
+gommiste		4bb1:45
+gommisti		4bb1:26
+gommone	22680	4bb2:27
+gommoni		4bb2:26
+gommosa		1156:2
+gommose	31488	1156:4
+gommosi	30530	1156:3
+gommosissima		1156:7
+gommosissime		1156:8
+gommosissimi		1156:6
+gommosissimo		1156:5
+gommoso		1156:1
+gonade		4bb3:44
+gonadi		4bb3:45
+gondoliere		4bb4:27
+gondolieri		4bb4:26
+gondolini		4bb5:26
+gondolino		4bb5:27
+gonfalone		4bb6:27
+gonfaloni		4bb6:26
+gonfi	21387	1157:3
+gonfia	14487	1157:2;82f7:a5;82f7:be
+gonfiai		82f7:9e
+gonfiamenti		4bb7:26
+gonfiamento		4bb7:27
+gonfiammo		82f7:9d
+gonfian		82f7:bd
+gonfiando	35061	82f7:9c
+gonfiano	44907	82f7:bd
+gonfiar		82f7:a8
+gonfiare	24699	82f7:a8
+gonfiaron		82f7:a1
+gonfiarono		82f7:a1
+gonfiasse		82f7:b4
+gonfiasser		82f7:b3
+gonfiassero		82f7:b3
+gonfiassi		82f7:b0;82f7:b2
+gonfiassimo		82f7:af
+gonfiaste		82f7:9f;82f7:b1
+gonfiasti		82f7:a0
+gonfiata		1158:2;82f7:b6
+gonfiate		1158:4;82f7:a4;82f7:b5;82f7:bb
+gonfiati	41478	1158:3;82f7:b7
+gonfiatissima		1158:7
+gonfiatissime		1158:8
+gonfiatissimi		1158:6
+gonfiatissimo		1158:5
+gonfiato	16217	1158:1;82f7:b8
+gonfiava		82f7:ae
+gonfiavamo		82f7:a9
+gonfiavan		82f7:ad
+gonfiavano		82f7:ad
+gonfiavate		82f7:ab
+gonfiavi		82f7:ac
+gonfiavo		82f7:aa
+gonfie	16798	1157:4
+gonfierai		82f7:99
+gonfieran		82f7:9a
+gonfieranno		82f7:9a
+gonfierebbe		82f7:95
+gonfierebber		82f7:94
+gonfierebbero		82f7:94
+gonfierei		82f7:91
+gonfieremmo		82f7:90
+gonfieremo		82f7:96
+gonfiereste		82f7:92
+gonfieresti		82f7:93
+gonfierete		82f7:98
+gonfierà		82f7:9b
+gonfierò		82f7:97
+gonfii		82f7:a7;82f7:bc;82f7:c0;82f7:c2;82f7:c4
+gonfiiamo		82f7:a3;82f7:b9;82f7:bf
+gonfiiate		82f7:c1
+gonfiin		82f7:c3
+gonfiino		82f7:a6;82f7:c3
+gonfio	14927	1157:1;82f7:ba
+gonfiore	15778	4bb8:27
+gonfiori		4bb8:26
+gonfiò		82f7:a2
+gongolante		1159:9
+gongolanti		1159:a
+gongolantissima		1159:7
+gongolantissime		1159:8
+gongolantissimi		1159:6
+gongolantissimo		1159:5
+goniometri		4bb9:26
+goniometria		4bba:44
+goniometrica		115a:2
+goniometriche		115a:4
+goniometrici		115a:3
+goniometricissima		115a:7
+goniometricissime		115a:8
+goniometricissimi		115a:6
+goniometricissimo		115a:5
+goniometrico		115a:1
+goniometrie		4bba:45
+goniometrista		4bbb:27;4bbb:44
+goniometriste		4bbb:45
+goniometristi		4bbb:26
+goniometro		4bb9:27
+gonna	5153	4bbc:44
+gonne	22246	4bbc:45
+gonnellini		4bbd:26
+gonnellino		4bbd:27
+gonza		115b:2
+gonze		115b:4
+gonzi		115b:3;4bbe:26
+gonzissima		115b:7
+gonzissime		115b:8
+gonzissimi		115b:6
+gonzissimo		115b:5
+gonzo	29121	115b:1;4bbe:27
+gorbacioviana		115c:2
+gorbacioviane		115c:4
+gorbacioviani		115c:3
+gorbaciovianissima		115c:7
+gorbaciovianissime		115c:8
+gorbaciovianissimi		115c:6
+gorbaciovianissimo		115c:5
+gorbacioviano		115c:1
+gorbaciovismi		4bbf:26
+gorbaciovismo		4bbf:27
+gordiana		115d:2
+gordiane		115d:4
+gordiani		115d:3
+gordianissima		115d:7
+gordianissime		115d:8
+gordianissimi		115d:6
+gordianissimo		115d:5
+gordiano		115d:1
+gorgheggerai		82f8:99
+gorgheggeran		82f8:9a
+gorgheggeranno		82f8:9a
+gorgheggerebbe		82f8:95
+gorgheggerebber		82f8:94
+gorgheggerebbero		82f8:94
+gorgheggerei		82f8:91
+gorgheggeremmo		82f8:90
+gorgheggeremo		82f8:96
+gorgheggereste		82f8:92
+gorgheggeresti		82f8:93
+gorgheggerete		82f8:98
+gorgheggerà		82f8:9b
+gorgheggerò		82f8:97
+gorgheggi		82f8:a7;82f8:bc;82f8:c0;82f8:c2;82f8:c4
+gorgheggia		82f8:a5;82f8:be
+gorgheggiai		82f8:9e
+gorgheggiammo		82f8:9d
+gorgheggiamo		82f8:a3;82f8:b9;82f8:bf
+gorgheggian		82f8:bd
+gorgheggiando		82f8:9c
+gorgheggiano		82f8:bd
+gorgheggiar		82f8:a8
+gorgheggiare		82f8:a8
+gorgheggiaron		82f8:a1
+gorgheggiarono		82f8:a1
+gorgheggiasse		82f8:b4
+gorgheggiasser		82f8:b3
+gorgheggiassero		82f8:b3
+gorgheggiassi		82f8:b0;82f8:b2
+gorgheggiassimo		82f8:af
+gorgheggiaste		82f8:9f;82f8:b1
+gorgheggiasti		82f8:a0
+gorgheggiata		82f8:b6
+gorgheggiate		82f8:a4;82f8:b5;82f8:bb;82f8:c1
+gorgheggiati		82f8:b7
+gorgheggiato		82f8:b8
+gorgheggiava		82f8:ae
+gorgheggiavamo		82f8:a9
+gorgheggiavan		82f8:ad
+gorgheggiavano		82f8:ad
+gorgheggiavate		82f8:ab
+gorgheggiavi		82f8:ac
+gorgheggiavo		82f8:aa
+gorgheggin		82f8:a6;82f8:c3
+gorgheggino		82f8:a6;82f8:c3
+gorgheggio		82f8:ba
+gorgheggiò		82f8:a2
+gorghi		4bc0:26
+gorgo		4bc0:27
+gorgogli		4bc1:26
+gorgoglio		4bc1:27
+gorilla	8238	4bc2:49
+gospel	37015	4bc3:49
+gota		115e:2;4bc4:44;4bc5:44
+gote		115e:4;4bc4:45;4bc5:45
+goti		115e:3;4bc4:26
+gotica		115f:2
+gotiche		115f:4
+gotici		115f:3
+goticissima		115f:7
+goticissime		115f:8
+goticissimi		115f:6
+goticissimo		115f:5
+gotico	36381	115f:1
+goto		115e:1;4bc4:27
+governa	22291	82f9:a5;82f9:be
+governabile		1160:9
+governabili		1160:a
+governabilissima		1160:7
+governabilissime		1160:8
+governabilissimi		1160:6
+governabilissimo		1160:5
+governabilità		4bc7:46
+governai		82f9:9e
+governammo		82f9:9d
+governan		82f9:bd
+governance		4bc8:46
+governando		82f9:9c
+governano	37693	82f9:bd
+governante	12677	1161:9;4bc9:16
+governanti	40931	1161:a;4bc9:15
+governantissima		1161:7
+governantissime		1161:8
+governantissimi		1161:6
+governantissimo		1161:5
+governar		82f9:a8
+governare	10637	82f9:a8
+governaron		82f9:a1
+governarono		82f9:a1
+governasse		82f9:b4
+governasser		82f9:b3
+governassero		82f9:b3
+governassi		82f9:b0;82f9:b2
+governassimo		82f9:af
+governaste		82f9:9f;82f9:b1
+governasti		82f9:a0
+governata	43651	82f9:b6
+governate		82f9:a4;82f9:b5;82f9:bb
+governati		4bca:26;82f9:b7
+governativa	17643	1162:2
+governative	23596	1162:4
+governativi	18397	1162:3
+governativissima		1162:7
+governativissime		1162:8
+governativissimi		1162:6
+governativissimo		1162:5
+governativo	15520	1162:1
+governato	24880	4bca:27;82f9:b8
+governatorati		4bcc:26
+governatorato		4bcc:27
+governatore	2589	4bcb:27
+governatori	36820	4bcb:26
+governatrice	28605	4bcb:44
+governatrici		4bcb:45
+governava		82f9:ae
+governavamo		82f9:a9
+governavan		82f9:ad
+governavano		82f9:ad
+governavate		82f9:ab
+governavi		82f9:ac
+governavo		82f9:aa
+governerai		82f9:99
+governeran		82f9:9a
+governeranno		82f9:9a
+governerebbe		82f9:95
+governerebber		82f9:94
+governerebbero		82f9:94
+governerei		82f9:91
+governeremmo		82f9:90
+governeremo		82f9:96
+governereste		82f9:92
+governeresti		82f9:93
+governerete		82f9:98
+governerà		82f9:9b
+governerò		82f9:97
+governi	13612	4bc6:26;82f9:a7;82f9:bc;82f9:c0;82f9:c2;82f9:c4
+governiamo		82f9:a3;82f9:b9;82f9:bf
+governiate		82f9:c1
+governin		82f9:c3
+governino		82f9:a6;82f9:c3
+governo	1146	4bc6:27;82f9:ba
+governò		82f9:a2
+gozzi		4bcd:26
+gozzo		4bcd:27
+gozzuta		1163:2
+gozzute		1163:4
+gozzuti		1163:3
+gozzutissima		1163:7
+gozzutissime		1163:8
+gozzutissimi		1163:6
+gozzutissimo		1163:5
+gozzuto		1163:1
+gpl	40433	4bce:41
+gprs		4bcf:47;4bcf:49
+gps	5186	4bd0:47;4bd0:49;4bd0:4a
+graal	16814	8cae:49
+gracile		1164:9;4bd1:27
+gracili		1164:a;4bd1:26
+gracilissima		1164:7
+gracilissime		1164:8
+gracilissimi		1164:6
+gracilissimo		1164:5
+gracilità		4bd2:46
+grada		82fa:a7;82fa:c0;82fa:c2;82fa:c4
+gradan		82fa:a6;82fa:c3
+gradano		82fa:a6;82fa:c3
+gradassi		4bd4:26
+gradasso	38553	4bd4:27
+gradata		1165:2
+gradatamente		2c88:28
+gradate		1165:4
+gradati		1165:3
+gradatissima		1165:7
+gradatissime		1165:8
+gradatissimi		1165:6
+gradatissimo		1165:5
+gradato		1165:1
+gradazione		4bd5:44
+gradazioni		4bd5:45
+grade		82fa:be
+gradendo		82fa:9c
+gradevole	14314	1166:9
+gradevoli	49210	1166:a
+gradevolissima		1166:7
+gradevolissime		1166:8
+gradevolissimi		1166:6
+gradevolissimo		1166:5
+gradi	3173	4bd3:26;82fa:a5;82fa:bc
+gradiamo		82fa:a3;82fa:b9;82fa:bf
+gradiate		82fa:c1
+gradiente		4bd6:27
+gradienti		4bd6:26
+gradii		82fa:9e
+gradimenti		4bd7:26
+gradimento	15044	4bd7:27
+gradimmo		82fa:9d
+gradinata		8e85:44
+gradinate	39519	8e85:45
+gradini	14892	4bd8:26
+gradino	13749	4bd8:27
+gradir		82fa:a8
+gradirai		82fa:99
+gradiran		82fa:9a
+gradiranno		82fa:9a
+gradire	38189	82fa:a8
+gradirebbe	21985	82fa:95
+gradirebber		82fa:94
+gradirebbero		82fa:94
+gradirei	10955	82fa:91
+gradiremmo		82fa:90
+gradiremo		82fa:96
+gradireste		82fa:92
+gradiresti	44564	82fa:93
+gradirete		82fa:98
+gradiron		82fa:a1
+gradirono		82fa:a1
+gradirà		82fa:9b
+gradirò		82fa:97
+gradisse		82fa:b4
+gradisser		82fa:b3
+gradissero		82fa:b3
+gradissi		82fa:b0;82fa:b2
+gradissimo		82fa:af
+gradiste		82fa:9f;82fa:b1
+gradisti		82fa:a0
+gradita	21237	1167:2;82fa:b6
+gradite	21324	1167:4;82fa:a4;82fa:b5;82fa:bb
+graditi	44187	1167:3;82fa:b7
+graditissima		1167:7
+graditissime		1167:8
+graditissimi		1167:6
+graditissimo		1167:5
+gradito	11482	1167:1;82fa:b8
+gradiva		82fa:ae
+gradivamo		82fa:a9
+gradivan		82fa:ad
+gradivano		82fa:ad
+gradivate		82fa:ab
+gradivi		82fa:ac
+gradivo		82fa:aa
+grado	844	4bd3:27;82fa:ba
+gradon		82fa:bd
+gradone		4bd9:27
+gradoni		4bd9:26
+gradono		82fa:bd
+gradua		82fb:a5;82fb:be
+graduai		82fb:9e
+graduale	35332	1168:9
+graduali		1168:a
+gradualismi		4bda:26
+gradualismo		4bda:27
+gradualissima		1168:7
+gradualissime		1168:8
+gradualissimi		1168:6
+gradualissimo		1168:5
+gradualità		4bdb:46
+gradualmente	19118	2c89:28
+graduammo		82fb:9d
+graduan		82fb:bd
+graduando		82fb:9c
+graduano		82fb:bd
+graduar		82fb:a8
+graduare		1169:9;82fb:a8
+graduari		1169:a
+graduaron		82fb:a1
+graduarono		82fb:a1
+graduasse		82fb:b4
+graduasser		82fb:b3
+graduassero		82fb:b3
+graduassi		82fb:b0;82fb:b2
+graduassimo		82fb:af
+graduaste		82fb:9f;82fb:b1
+graduasti		82fb:a0
+graduata		116a:2;82fb:b6
+graduate		116a:4;82fb:a4;82fb:b5;82fb:bb
+graduati		116a:3;4bdc:26;82fb:b7
+graduatissima		116a:7
+graduatissime		116a:8
+graduatissimi		116a:6
+graduatissimo		116a:5
+graduato		116a:1;4bdc:27;82fb:b8
+graduatoria	48900	4bdd:44
+graduatorie		4bdd:45
+graduava		82fb:ae
+graduavamo		82fb:a9
+graduavan		82fb:ad
+graduavano		82fb:ad
+graduavate		82fb:ab
+graduavi		82fb:ac
+graduavo		82fb:aa
+graduazione		4bde:44
+graduazioni		4bde:45
+graduerai		82fb:99
+gradueran		82fb:9a
+gradueranno		82fb:9a
+graduerebbe		82fb:95
+graduerebber		82fb:94
+graduerebbero		82fb:94
+graduerei		82fb:91
+gradueremmo		82fb:90
+gradueremo		82fb:96
+graduereste		82fb:92
+gradueresti		82fb:93
+graduerete		82fb:98
+graduerà		82fb:9b
+graduerò		82fb:97
+gradui		82fb:a7;82fb:bc;82fb:c0;82fb:c2;82fb:c4
+graduiamo		82fb:a3;82fb:b9;82fb:bf
+graduiate		82fb:c1
+graduin		82fb:c3
+graduino		82fb:a6;82fb:c3
+graduo		82fb:ba
+graduò		82fb:a2
+gradì		82fa:a2
+grafema		4bdf:27
+grafemi		4bdf:26
+graffa		4be0:44;82fc:a7;82fc:c0;82fc:c2;82fc:c4
+graffan		82fc:a6;82fc:c3
+graffano		82fc:a6;82fc:c3
+graffe		4be0:45;82fc:be
+graffendo		82fc:9c
+graffetta	42460	8d75:44
+graffette	31986	8d75:45
+graffi	12908	4be1:26;82fc:a5;82fc:bc;82fd:a7;82fd:bc;82fd:c0;82fd:c2;82fd:c4
+graffia		82fd:a5;82fd:be
+graffiai		82fd:9e
+graffiammo		82fd:9d
+graffiamo		82fc:a3;82fc:b9;82fc:bf;82fd:a3;82fd:b9;82fd:bf
+graffian		82fd:bd
+graffiando		82fd:9c
+graffiano		82fd:bd
+graffiante		116b:9
+graffianti		116b:a
+graffiantissima		116b:7
+graffiantissime		116b:8
+graffiantissimi		116b:6
+graffiantissimo		116b:5
+graffiar		82fd:a8
+graffiare	41102	82fd:a8
+graffiaron		82fd:a1
+graffiarono		82fd:a1
+graffiasse		82fd:b4
+graffiasser		82fd:b3
+graffiassero		82fd:b3
+graffiassi		82fd:b0;82fd:b2
+graffiassimo		82fd:af
+graffiaste		82fd:9f;82fd:b1
+graffiasti		82fd:a0
+graffiata	36532	82fd:b6
+graffiate		82fc:c1;82fd:a4;82fd:b5;82fd:bb;82fd:c1
+graffiati		82fd:b7
+graffiato	17316	82fd:b8
+graffiava		82fd:ae
+graffiavamo		82fd:a9
+graffiavan		82fd:ad
+graffiavano		82fd:ad
+graffiavate		82fd:ab
+graffiavi		82fd:ac
+graffiavo		82fd:aa
+graffierai		82fd:99
+graffieran		82fd:9a
+graffieranno		82fd:9a
+graffierebbe		82fd:95
+graffierebber		82fd:94
+graffierebbero		82fd:94
+graffierei		82fd:91
+graffieremmo		82fd:90
+graffieremo		82fd:96
+graffiereste		82fd:92
+graffieresti		82fd:93
+graffierete		82fd:98
+graffierà		82fd:9b
+graffierò		82fd:97
+graffii		82fc:9e
+graffimmo		82fc:9d
+graffin		82fd:a6;82fd:c3
+graffino		82fd:a6;82fd:c3
+graffio	8068	4be1:27;82fd:ba
+graffir		82fc:a8
+graffirai		82fc:99
+graffiran		82fc:9a
+graffiranno		82fc:9a
+graffire		82fc:a8
+graffirebbe		82fc:95
+graffirebber		82fc:94
+graffirebbero		82fc:94
+graffirei		82fc:91
+graffiremmo		82fc:90
+graffiremo		82fc:96
+graffireste		82fc:92
+graffiresti		82fc:93
+graffirete		82fc:98
+graffiron		82fc:a1
+graffirono		82fc:a1
+graffirà		82fc:9b
+graffirò		82fc:97
+graffisse		82fc:b4
+graffisser		82fc:b3
+graffissero		82fc:b3
+graffissi		82fc:b0;82fc:b2
+graffissimo		82fc:af
+graffiste		82fc:9f;82fc:b1
+graffisti		82fc:a0
+graffita		82fc:b6
+graffite		82fc:a4;82fc:b5;82fc:bb
+graffiti	16826	4be2:26;4be3:49;82fc:b7
+graffito		4be2:27;82fc:b8
+graffiva		82fc:ae
+graffivamo		82fc:a9
+graffivan		82fc:ad
+graffivano		82fc:ad
+graffivate		82fc:ab
+graffivi		82fc:ac
+graffivo		82fc:aa
+graffiò		82fd:a2
+graffo		82fc:ba
+graffon		82fc:bd
+graffono		82fc:bd
+graffì		82fc:a2
+grafia	25569	4be4:44
+grafica	19860	116c:2;4be6:44
+graficamente		2c8a:28
+grafiche		116c:4;4be6:45
+grafici	23849	116c:3;4be5:26
+graficissima		116c:7
+graficissime		116c:8
+graficissimi		116c:6
+graficissimo		116c:5
+grafico	17037	116c:1;4be5:27
+grafie		4be4:45
+grafite		8f2b:44
+grafiti		8f2b:45
+grafomane		4be7:16
+grafomani		4be7:15
+grafomania		4be8:44
+grafomanie		4be8:45
+gragnuola		82fe:a5;82fe:be
+gragnuolai		82fe:9e
+gragnuolammo		82fe:9d
+gragnuolan		82fe:bd
+gragnuolando		82fe:9c
+gragnuolano		82fe:bd
+gragnuolar		82fe:a8
+gragnuolare		82fe:a8
+gragnuolaron		82fe:a1
+gragnuolarono		82fe:a1
+gragnuolasse		82fe:b4
+gragnuolasser		82fe:b3
+gragnuolassero		82fe:b3
+gragnuolassi		82fe:b0;82fe:b2
+gragnuolassimo		82fe:af
+gragnuolaste		82fe:9f;82fe:b1
+gragnuolasti		82fe:a0
+gragnuolata		82fe:b6
+gragnuolate		82fe:a4;82fe:b5;82fe:bb
+gragnuolati		82fe:b7
+gragnuolato		82fe:b8
+gragnuolava		82fe:ae
+gragnuolavamo		82fe:a9
+gragnuolavan		82fe:ad
+gragnuolavano		82fe:ad
+gragnuolavate		82fe:ab
+gragnuolavi		82fe:ac
+gragnuolavo		82fe:aa
+gragnuolerai		82fe:99
+gragnuoleran		82fe:9a
+gragnuoleranno		82fe:9a
+gragnuolerebbe		82fe:95
+gragnuolerebber		82fe:94
+gragnuolerebbero		82fe:94
+gragnuolerei		82fe:91
+gragnuoleremmo		82fe:90
+gragnuoleremo		82fe:96
+gragnuolereste		82fe:92
+gragnuoleresti		82fe:93
+gragnuolerete		82fe:98
+gragnuolerà		82fe:9b
+gragnuolerò		82fe:97
+gragnuoli		82fe:a7;82fe:bc;82fe:c0;82fe:c2;82fe:c4
+gragnuoliamo		82fe:a3;82fe:b9;82fe:bf
+gragnuoliate		82fe:c1
+gragnuolin		82fe:c3
+gragnuolino		82fe:a6;82fe:c3
+gragnuolo		82fe:ba
+gragnuolò		82fe:a2
+grama		116d:2
+grame		116d:4
+grami		116d:3
+graminacea		116e:2;4be9:44
+graminacee		116e:4;4be9:45
+graminacei		116e:3
+graminaceo		116e:1
+gramissima		116d:7
+gramissime		116d:8
+gramissimi		116d:6
+gramissimo		116d:5
+grammatica	23102	116f:2;4beb:44
+grammaticale		1170:9
+grammaticali		1170:a
+grammaticalissima		1170:7
+grammaticalissime		1170:8
+grammaticalissimi		1170:6
+grammaticalissimo		1170:5
+grammaticalmente		2c8b:28
+grammatiche		116f:4;4beb:45
+grammatici		116f:3;4bec:26
+grammaticissima		116f:7
+grammaticissime		116f:8
+grammaticissimi		116f:6
+grammaticissimo		116f:5
+grammatico		116f:1;4bec:27
+grammi	9569	4bea:26
+grammo	19465	4bea:27
+grammofoni		4bed:26
+grammofono	33426	4bed:27
+gramo		116d:1
+gran	748	1172:9
+grana	9794	4bef:44
+granai		4bf0:26
+granaio	15843	4bf0:27
+granata	9746	1171:2;4bf1:44
+granate	13684	1171:4;4bf1:45
+granati		1171:3
+granatiere		4bf2:27
+granatieri		4bf2:26
+granatissima		1171:7
+granatissime		1171:8
+granatissimi		1171:6
+granatissimo		1171:5
+granato		1171:1
+grancassa		4bf3:44
+grancasse		4bf3:45
+granchendo		82ff:9c
+granchi	16041	4bf4:26
+granchiamo		82ff:a3;82ff:b9;82ff:bf
+granchiate		82ff:c1
+granchii		82ff:9e
+granchimmo		82ff:9d
+granchio	9880	4bf4:27
+granchir		82ff:a8
+granchirai		82ff:99
+granchiran		82ff:9a
+granchiranno		82ff:9a
+granchire		82ff:a8
+granchirebbe		82ff:95
+granchirebber		82ff:94
+granchirebbero		82ff:94
+granchirei		82ff:91
+granchiremmo		82ff:90
+granchiremo		82ff:96
+granchireste		82ff:92
+granchiresti		82ff:93
+granchirete		82ff:98
+granchiron		82ff:a1
+granchirono		82ff:a1
+granchirà		82ff:9b
+granchirò		82ff:97
+granchisca		82ff:a7;82ff:c0;82ff:c2;82ff:c4
+granchiscan		82ff:a6;82ff:c3
+granchiscano		82ff:a6;82ff:c3
+granchisce		82ff:be
+granchisci		82ff:a5;82ff:bc
+granchisco		82ff:ba
+granchiscon		82ff:bd
+granchiscono		82ff:bd
+granchisse		82ff:b4
+granchisser		82ff:b3
+granchissero		82ff:b3
+granchissi		82ff:b0;82ff:b2
+granchissimo		82ff:af
+granchiste		82ff:9f;82ff:b1
+granchisti		82ff:a0
+granchita		82ff:b6
+granchite		82ff:a4;82ff:b5;82ff:bb
+granchiti		82ff:b7
+granchito		82ff:b8
+granchiva		82ff:ae
+granchivamo		82ff:a9
+granchivan		82ff:ad
+granchivano		82ff:ad
+granchivate		82ff:ab
+granchivi		82ff:ac
+granchivo		82ff:aa
+granchè	26768	2c8c:28;4bf5:46;7b7b:55
+granché	8097	2c8c:28;4bf5:46;7b7b:55
+granchì		82ff:a2
+grande	227	1172:9
+grandeggerai		8300:99
+grandeggeran		8300:9a
+grandeggeranno		8300:9a
+grandeggerebbe		8300:95
+grandeggerebber		8300:94
+grandeggerebbero		8300:94
+grandeggerei		8300:91
+grandeggeremmo		8300:90
+grandeggeremo		8300:96
+grandeggereste		8300:92
+grandeggeresti		8300:93
+grandeggerete		8300:98
+grandeggerà		8300:9b
+grandeggerò		8300:97
+grandeggi		8300:a7;8300:bc;8300:c0;8300:c2;8300:c4
+grandeggia		8300:a5;8300:be
+grandeggiai		8300:9e
+grandeggiammo		8300:9d
+grandeggiamo		8300:a3;8300:b9;8300:bf
+grandeggian		8300:bd
+grandeggiando		8300:9c
+grandeggiano		8300:bd
+grandeggiar		8300:a8
+grandeggiare		8300:a8
+grandeggiaron		8300:a1
+grandeggiarono		8300:a1
+grandeggiasse		8300:b4
+grandeggiasser		8300:b3
+grandeggiassero		8300:b3
+grandeggiassi		8300:b0;8300:b2
+grandeggiassimo		8300:af
+grandeggiaste		8300:9f;8300:b1
+grandeggiasti		8300:a0
+grandeggiata		8300:b6
+grandeggiate		8300:a4;8300:b5;8300:bb;8300:c1
+grandeggiati		8300:b7
+grandeggiato		8300:b8
+grandeggiava		8300:ae
+grandeggiavamo		8300:a9
+grandeggiavan		8300:ad
+grandeggiavano		8300:ad
+grandeggiavate		8300:ab
+grandeggiavi		8300:ac
+grandeggiavo		8300:aa
+grandeggin		8300:a6;8300:c3
+grandeggino		8300:a6;8300:c3
+grandeggio		8300:ba
+grandeggiò		8300:a2
+grandemente		2c8d:28
+grandezza	7409	4bf6:44
+grandezze		4bf6:45
+grandi	852	1172:a
+grandicelli		4bf7:26
+grandicello		4bf7:27
+grandine	36184	4bf8:44
+grandini		4bf8:45
+grandiosa	6977	1173:2
+grandiose	25132	1173:4
+grandiosi	22036	1173:3
+grandiosissima		1173:7
+grandiosissime		1173:8
+grandiosissimi		1173:6
+grandiosissimo		1173:5
+grandiosità		4bf9:46
+grandioso	1735	1173:1
+grandissima	12804	1172:7
+grandissime		1172:8
+grandissimi	37310	1172:6
+grandissimo	10089	1172:5
+granduca	42899	4bfa:27
+granducale		1174:9
+granducali		1174:a
+granducati		4bfb:26
+granducato		4bfb:27
+granduchessa		4bfa:44
+granduchesse		4bfa:45
+granduchi		4bfa:26
+grane	24386	4bef:45
+granelli	34516	4bfc:26
+granellini		4bfd:26
+granellino		4bfd:27
+granello	23259	4bfc:27
+grani	48458	4bee:26
+graniti		4bfe:26
+granitica		1175:2
+granitiche		1175:4
+granitici		1175:3
+graniticissima		1175:7
+graniticissime		1175:8
+graniticissimi		1175:6
+graniticissimo		1175:5
+granitico		1175:1
+granito	24863	4bfe:27
+grano	6452	4bee:27
+granturco	27294	4bff:27
+granula		8301:a5;8301:be
+granulai		8301:9e
+granulammo		8301:9d
+granulan		8301:bd
+granulando		8301:9c
+granulano		8301:bd
+granular		8301:a8
+granulare		8301:a8
+granularon		8301:a1
+granularono		8301:a1
+granulasse		8301:b4
+granulasser		8301:b3
+granulassero		8301:b3
+granulassi		8301:b0;8301:b2
+granulassimo		8301:af
+granulaste		8301:9f;8301:b1
+granulasti		8301:a0
+granulata		8301:b6
+granulate		8301:a4;8301:b5;8301:bb
+granulati		8301:b7
+granulato		8301:b8
+granulava		8301:ae
+granulavamo		8301:a9
+granulavan		8301:ad
+granulavano		8301:ad
+granulavate		8301:ab
+granulavi		8301:ac
+granulavo		8301:aa
+granulerai		8301:99
+granuleran		8301:9a
+granuleranno		8301:9a
+granulerebbe		8301:95
+granulerebber		8301:94
+granulerebbero		8301:94
+granulerei		8301:91
+granuleremmo		8301:90
+granuleremo		8301:96
+granulereste		8301:92
+granuleresti		8301:93
+granulerete		8301:98
+granulerà		8301:9b
+granulerò		8301:97
+granuli		8301:a7;8301:bc;8301:c0;8301:c2;8301:c4
+granuliamo		8301:a3;8301:b9;8301:bf
+granuliate		8301:c1
+granulin		8301:c3
+granulino		8301:a6;8301:c3
+granulo		8301:ba
+granulosa		1176:2
+granulose		1176:4
+granulosi		1176:3
+granulosissima		1176:7
+granulosissime		1176:8
+granulosissimi		1176:6
+granulosissimo		1176:5
+granuloso		1176:1
+granulò		8301:a2
+grappa	24484	4c00:44
+grappe		4c00:45
+grappini		4c01:26
+grappino		4c01:27
+grappoli		4c02:26
+grappolo	35224	4c02:27
+grassa	5898	1177:2;4c04:44
+grasse	15871	1177:4;4c04:45
+grassetta		1178:2
+grassette		1178:4
+grassetti		1178:3
+grassettissima		1178:7
+grassettissime		1178:8
+grassettissimi		1178:6
+grassettissimo		1178:5
+grassetto		1178:1
+grassi	8564	1177:3;4c03:26
+grassissima		1177:7
+grassissime		1177:8
+grassissimi		1177:6
+grassissimo		1177:5
+grasso	3172	1177:1;4c03:27
+grassone	11954	4c05:27
+grassoni	44462	4c05:26
+grata	5016	1179:2
+gratamente		2c8e:28
+grate	34453	1179:4
+grati	8554	1179:3
+gratifica	35620	8302:a5;8302:be
+gratificai		8302:9e
+gratificammo		8302:9d
+gratifican		8302:bd
+gratificando		8302:9c
+gratificano		8302:bd
+gratificante	21069	117a:9
+gratificanti		117a:a
+gratificantissima		117a:7
+gratificantissime		117a:8
+gratificantissimi		117a:6
+gratificantissimo		117a:5
+gratificar		8302:a8
+gratificare		8302:a8
+gratificaron		8302:a1
+gratificarono		8302:a1
+gratificasse		8302:b4
+gratificasser		8302:b3
+gratificassero		8302:b3
+gratificassi		8302:b0;8302:b2
+gratificassimo		8302:af
+gratificaste		8302:9f;8302:b1
+gratificasti		8302:a0
+gratificata		8302:b6
+gratificate		8302:a4;8302:b5;8302:bb
+gratificati		8302:b7
+gratificato		8302:b8
+gratificava		8302:ae
+gratificavamo		8302:a9
+gratificavan		8302:ad
+gratificavano		8302:ad
+gratificavate		8302:ab
+gratificavi		8302:ac
+gratificavo		8302:aa
+gratificazione	47562	4c06:44
+gratificazioni		4c06:45
+gratificherai		8302:99
+gratificheran		8302:9a
+gratificheranno		8302:9a
+gratificherebbe		8302:95
+gratificherebber		8302:94
+gratificherebbero		8302:94
+gratificherei		8302:91
+gratificheremmo		8302:90
+gratificheremo		8302:96
+gratifichereste		8302:92
+gratificheresti		8302:93
+gratificherete		8302:98
+gratificherà		8302:9b
+gratificherò		8302:97
+gratifichi		8302:a7;8302:bc;8302:c0;8302:c2;8302:c4
+gratifichiamo		8302:a3;8302:b9;8302:bf
+gratifichiate		8302:c1
+gratifichin		8302:a6;8302:c3
+gratifichino		8302:a6;8302:c3
+gratifico		8302:ba
+gratificò		8302:a2
+gratina		8303:a5;8303:be
+gratinai		8303:9e
+gratinammo		8303:9d
+gratinan		8303:bd
+gratinando		8303:9c
+gratinano		8303:bd
+gratinar		8303:a8
+gratinare		8303:a8
+gratinaron		8303:a1
+gratinarono		8303:a1
+gratinasse		8303:b4
+gratinasser		8303:b3
+gratinassero		8303:b3
+gratinassi		8303:b0;8303:b2
+gratinassimo		8303:af
+gratinaste		8303:9f;8303:b1
+gratinasti		8303:a0
+gratinata		8303:b6
+gratinate		8303:a4;8303:b5;8303:bb
+gratinati		8303:b7
+gratinato		8303:b8
+gratinava		8303:ae
+gratinavamo		8303:a9
+gratinavan		8303:ad
+gratinavano		8303:ad
+gratinavate		8303:ab
+gratinavi		8303:ac
+gratinavo		8303:aa
+gratinerai		8303:99
+gratineran		8303:9a
+gratineranno		8303:9a
+gratinerebbe		8303:95
+gratinerebber		8303:94
+gratinerebbero		8303:94
+gratinerei		8303:91
+gratineremmo		8303:90
+gratineremo		8303:96
+gratinereste		8303:92
+gratineresti		8303:93
+gratinerete		8303:98
+gratinerà		8303:9b
+gratinerò		8303:97
+gratini		8303:a7;8303:bc;8303:c0;8303:c2;8303:c4
+gratiniamo		8303:a3;8303:b9;8303:bf
+gratiniate		8303:c1
+gratinin		8303:c3
+gratinino		8303:a6;8303:c3
+gratino		8303:ba
+gratinò		8303:a2
+gratis	2112	2c8f:28
+gratissima		1179:7
+gratissime		1179:8
+gratissimi		1179:6
+gratissimo		1179:5
+gratitudine	7291	4c07:44
+gratitudini		4c07:45
+grato	3799	1179:1
+gratta	22086	8304:a5;8304:be
+grattacapi		4c08:26
+grattacapo		4c08:27
+grattacieli	30643	4c09:26
+grattacielo	25552	4c09:27
+grattai		8304:9e
+grattammo		8304:9d
+grattan		8304:bd
+grattando		8304:9c
+grattano		8304:bd
+grattar		8304:a8
+grattare	27097	8304:a8
+grattaron		8304:a1
+grattarono		8304:a1
+grattasse		8304:b4
+grattasser		8304:b3
+grattassero		8304:b3
+grattassi		8304:b0;8304:b2
+grattassimo		8304:af
+grattaste		8304:9f;8304:b1
+grattasti		8304:a0
+grattata		8304:b6
+grattate		8304:a4;8304:b5;8304:bb
+grattati		8304:b7
+grattato	41612	8304:b8
+grattava		8304:ae
+grattavamo		8304:a9
+grattavan		8304:ad
+grattavano		8304:ad
+grattavate		8304:ab
+grattavi		8304:ac
+grattavo		8304:aa
+gratterai		8304:99
+gratteran		8304:9a
+gratteranno		8304:9a
+gratterebbe		8304:95
+gratterebber		8304:94
+gratterebbero		8304:94
+gratterei		8304:91
+gratteremmo		8304:90
+gratteremo		8304:96
+grattereste		8304:92
+gratteresti		8304:93
+gratterete		8304:98
+gratterà		8304:9b
+gratterò		8304:97
+gratti	41477	8304:a7;8304:bc;8304:c0;8304:c2;8304:c4
+grattiamo		8304:a3;8304:b9;8304:bf
+grattiate		8304:c1
+grattin		8304:c3
+grattino		8304:a6;8304:c3
+gratto		8304:ba
+grattò		8304:a2
+gratuita	14526	117b:2
+gratuitamente	20176	2c90:28
+gratuite	33500	117b:4
+gratuiti	24624	117b:3
+gratuitissima		117b:7
+gratuitissime		117b:8
+gratuitissimi		117b:6
+gratuitissimo		117b:5
+gratuito	11863	117b:1
+gratuità		4c0a:46
+grava	38040	8305:a5;8305:be
+gravai		8305:9e
+gravame		4c0c:27
+gravami		4c0c:26
+gravammo		8305:9d
+gravan		8305:bd
+gravando		8305:9c
+gravano		8305:bd
+gravar		8305:a8
+gravare		8305:a8
+gravaron		8305:a1
+gravarono		8305:a1
+gravasse		8305:b4
+gravasser		8305:b3
+gravassero		8305:b3
+gravassi		8305:b0;8305:b2
+gravassimo		8305:af
+gravaste		8305:9f;8305:b1
+gravasti		8305:a0
+gravata		117d:2;8305:b6
+gravate		117d:4;8305:a4;8305:b5;8305:bb
+gravati		117d:3;8305:b7
+gravatissima		117d:7
+gravatissime		117d:8
+gravatissimi		117d:6
+gravatissimo		117d:5
+gravato		117d:1;8305:b8
+gravava		8305:ae
+gravavamo		8305:a9
+gravavan		8305:ad
+gravavano		8305:ad
+gravavate		8305:ab
+gravavi		8305:ac
+gravavo		8305:aa
+grave	1551	117c:9;4c0b:27
+gravemente	8085	2c91:28
+graverai		8305:99
+graveran		8305:9a
+graveranno		8305:9a
+graverebbe		8305:95
+graverebber		8305:94
+graverebbero		8305:94
+graverei		8305:91
+graveremmo		8305:90
+graveremo		8305:96
+gravereste		8305:92
+graveresti		8305:93
+graverete		8305:98
+graverà		8305:9b
+graverò		8305:97
+gravi	5314	117c:a;4c0b:26;8305:a7;8305:bc;8305:c0;8305:c2;8305:c4
+graviamo		8305:a3;8305:b9;8305:bf
+graviate		8305:c1
+gravida		117e:2
+gravidanza	5032	4c0d:44
+gravidanze	31099	4c0d:45
+gravide		117e:4
+gravidi		117e:3
+gravidissima		117e:7
+gravidissime		117e:8
+gravidissimi		117e:6
+gravidissimo		117e:5
+gravido		117e:1
+gravin		8305:c3
+gravino		8305:a6;8305:c3
+gravissima	45810	117c:7
+gravissime		117c:8
+gravissimi		117c:6
+gravissimo	30755	117c:5
+gravita	10003	8306:a5;8306:be
+gravitai		8306:9e
+gravitammo		8306:9d
+gravitan		8306:bd
+gravitando		8306:9c
+gravitano		8306:bd
+gravitar		8306:a8
+gravitare		8306:a8
+gravitaron		8306:a1
+gravitarono		8306:a1
+gravitasse		8306:b4
+gravitasser		8306:b3
+gravitassero		8306:b3
+gravitassi		8306:b0;8306:b2
+gravitassimo		8306:af
+gravitaste		8306:9f;8306:b1
+gravitasti		8306:a0
+gravitata		8306:b6
+gravitate		8306:a4;8306:b5;8306:bb
+gravitati		8306:b7
+gravitato		8306:b8
+gravitava		8306:ae
+gravitavamo		8306:a9
+gravitavan		8306:ad
+gravitavano		8306:ad
+gravitavate		8306:ab
+gravitavi		8306:ac
+gravitavo		8306:aa
+gravitazionale	17887	117f:9
+gravitazionali	34848	117f:a
+gravitazionalissima		117f:7
+gravitazionalissime		117f:8
+gravitazionalissimi		117f:6
+gravitazionalissimo		117f:5
+gravitazionalmente		2c92:28
+gravitazione		4c0e:44
+gravitazioni		4c0e:45
+graviterai		8306:99
+graviteran		8306:9a
+graviteranno		8306:9a
+graviterebbe		8306:95
+graviterebber		8306:94
+graviterebbero		8306:94
+graviterei		8306:91
+graviteremmo		8306:90
+graviteremo		8306:96
+gravitereste		8306:92
+graviteresti		8306:93
+graviterete		8306:98
+graviterà		8306:9b
+graviterò		8306:97
+graviti		8306:a7;8306:bc;8306:c0;8306:c2;8306:c4
+gravitiamo		8306:a3;8306:b9;8306:bf
+gravitiate		8306:c1
+gravitin		8306:c3
+gravitino		8306:a6;8306:c3
+gravito		8306:ba
+gravità	9312	4c0f:46
+gravitò		8306:a2
+gravo		8305:ba
+gravosa		1180:2
+gravose		1180:4
+gravosi		1180:3
+gravosissima		1180:7
+gravosissime		1180:8
+gravosissimi		1180:6
+gravosissimo		1180:5
+gravoso		1180:1
+gravò		8305:a2
+grazi		8307:a7;8307:bc;8307:c0;8307:c2;8307:c4
+grazia	2922	4c10:44;8307:a5;8307:be
+graziai		8307:9e
+graziammo		8307:9d
+graziamo		8307:a3;8307:b9;8307:bf
+grazian		8307:bd
+graziando		8307:9c
+graziano		8307:bd
+graziar		8307:a8
+graziare		8307:a8
+graziaron		8307:a1
+graziarono		8307:a1
+graziasse		8307:b4
+graziasser		8307:b3
+graziassero		8307:b3
+graziassi		8307:b0;8307:b2
+graziassimo		8307:af
+graziaste		8307:9f;8307:b1
+graziasti		8307:a0
+graziata		1181:2;8307:b6
+graziate		1181:4;8307:a4;8307:b5;8307:bb;8307:c1
+graziati		1181:3;8307:b7
+graziatissima		1181:7
+graziatissime		1181:8
+graziatissimi		1181:6
+graziatissimo		1181:5
+graziato	47913	1181:1;8307:b8
+graziava		8307:ae
+graziavamo		8307:a9
+graziavan		8307:ad
+graziavano		8307:ad
+graziavate		8307:ab
+graziavi		8307:ac
+graziavo		8307:aa
+grazie	74	2c93:28;2ffc:43;4c10:45
+grazierai		8307:99
+grazieran		8307:9a
+grazieranno		8307:9a
+grazierebbe		8307:95
+grazierebber		8307:94
+grazierebbero		8307:94
+grazierei		8307:91
+grazieremmo		8307:90
+grazieremo		8307:96
+graziereste		8307:92
+grazieresti		8307:93
+grazierete		8307:98
+grazierà		8307:9b
+grazierò		8307:97
+grazin		8307:a6;8307:c3
+grazino		8307:a6;8307:c3
+grazio		8307:ba
+graziosa	10506	1182:2
+graziose	33173	1182:4
+graziosi	32955	1182:3;4c11:26
+graziosissima		1182:7
+graziosissime		1182:8
+graziosissimi		1182:6
+graziosissimo		1182:5
+grazioso	14540	1182:1;4c11:27
+graziò		8307:a2
+greca	14781	1183:2;4c12:44
+grecale		1184:9
+grecali		1184:a
+grecalissima		1184:7
+grecalissime		1184:8
+grecalissimi		1184:6
+grecalissimo		1184:5
+grecanica		1185:2
+grecaniche		1185:4
+grecanici		1185:3
+grecanicissima		1185:7
+grecanicissime		1185:8
+grecanicissimi		1185:6
+grecanicissimo		1185:5
+grecanico		1185:1
+greche	36862	1183:4;4c12:45
+greci	11752	1183:3;4c12:26
+grecissima		1183:7
+grecissime		1183:8
+grecissimi		1183:6
+grecissimo		1183:5
+grecista		4c13:27;4c13:44
+greciste		4c13:45
+grecisti		4c13:26
+grecità		4c14:46
+grecizza		8308:a5;8308:be
+grecizzai		8308:9e
+grecizzammo		8308:9d
+grecizzan		8308:bd
+grecizzando		8308:9c
+grecizzano		8308:bd
+grecizzar		8308:a8
+grecizzare		8308:a8
+grecizzaron		8308:a1
+grecizzarono		8308:a1
+grecizzasse		8308:b4
+grecizzasser		8308:b3
+grecizzassero		8308:b3
+grecizzassi		8308:b0;8308:b2
+grecizzassimo		8308:af
+grecizzaste		8308:9f;8308:b1
+grecizzasti		8308:a0
+grecizzata		8308:b6
+grecizzate		8308:a4;8308:b5;8308:bb
+grecizzati		8308:b7
+grecizzato		8308:b8
+grecizzava		8308:ae
+grecizzavamo		8308:a9
+grecizzavan		8308:ad
+grecizzavano		8308:ad
+grecizzavate		8308:ab
+grecizzavi		8308:ac
+grecizzavo		8308:aa
+grecizzerai		8308:99
+grecizzeran		8308:9a
+grecizzeranno		8308:9a
+grecizzerebbe		8308:95
+grecizzerebber		8308:94
+grecizzerebbero		8308:94
+grecizzerei		8308:91
+grecizzeremmo		8308:90
+grecizzeremo		8308:96
+grecizzereste		8308:92
+grecizzeresti		8308:93
+grecizzerete		8308:98
+grecizzerà		8308:9b
+grecizzerò		8308:97
+grecizzi		8308:a7;8308:bc;8308:c0;8308:c2;8308:c4
+grecizziamo		8308:a3;8308:b9;8308:bf
+grecizziate		8308:c1
+grecizzin		8308:c3
+grecizzino		8308:a6;8308:c3
+grecizzo		8308:ba
+grecizzò		8308:a2
+greco	7018	1183:1;4c12:27;7bc7:5c
+greco-ortodossa		1186:2
+greco-ortodosse		1186:4
+greco-ortodossi		1186:3
+greco-ortodossissima		1186:7
+greco-ortodossissime		1186:8
+greco-ortodossissimi		1186:6
+greco-ortodossissimo		1186:5
+greco-ortodosso		1186:1
+greco-romana		1187:2
+greco-romane		1187:4
+greco-romani		1187:3
+greco-romanissima		1187:7
+greco-romanissime		1187:8
+greco-romanissimi		1187:6
+greco-romanissimo		1187:5
+greco-romano		1187:1
+gregari		1188:3;4c15:26
+gregaria		1188:2
+gregarie		1188:4
+gregario		1188:1;4c15:27
+gregge	13423	4c16:27
+greggi		4c16:26
+gregoriana		1189:2
+gregoriane		1189:4
+gregoriani		1189:3
+gregorianissima		1189:7
+gregorianissime		1189:8
+gregorianissimi		1189:6
+gregorianissimo		1189:5
+gregoriano		1189:1
+grembi		4c17:26
+grembiale		4c18:27;8d91:27
+grembiali		4c18:26;8d91:26
+grembiule	14600	4c18:27
+grembiuli		4c18:26
+grembiulini		4c19:26
+grembiulino		4c19:27
+grembiulone		4c1a:27
+grembiuloni		4c1a:26
+grembo	8986	4c17:27
+grenadina		118a:2;4c1b:44
+grenadine		118a:4;4c1b:45
+grenadini		118a:3;4c1b:26
+grenadino		118a:1;4c1b:27
+greti		4c1c:26
+greto		4c1c:27
+gretta	47381	118b:2
+grette		118b:4
+gretti		118b:3;4c1d:26
+grettissima		118b:7
+grettissime		118b:8
+grettissimi		118b:6
+grettissimo		118b:5
+gretto		118b:1;4c1d:27
+greve		118c:9
+grevi		118c:a
+grevissima		118c:7
+grevissime		118c:8
+grevissimi		118c:6
+grevissimo		118c:5
+grezza	38204	118d:2
+grezze		118d:4
+grezzi	37846	118d:3;4c1e:26
+grezzissima		118d:7
+grezzissime		118d:8
+grezzissimi		118d:6
+grezzissimo		118d:5
+grezzo	19574	118d:1;4c1e:27
+grica		118e:2;4c1f:44
+griche		118e:4;4c1f:45
+grici		118e:3;4c1f:26
+gricissima		118e:7
+gricissime		118e:8
+gricissimi		118e:6
+gricissimo		118e:5
+grico		118e:1;4c1f:27
+grida	3243	4c20:45;8309:a5;8309:be
+gridai		8309:9e
+gridammo		8309:9d
+gridan		8309:bd
+gridando	10480	8309:9c
+gridano	15104	8309:bd
+gridar		8309:a8
+gridare	5584	8309:a8
+gridaron		8309:a1
+gridarono		8309:a1
+gridasse		8309:b4
+gridasser		8309:b3
+gridassero		8309:b3
+gridassi		8309:b0;8309:b2
+gridassimo		8309:af
+gridaste		8309:9f;8309:b1
+gridasti		8309:a0
+gridata		8309:b6
+gridate	32952	8309:a4;8309:b5;8309:bb
+gridati		8309:b7
+gridato	13924	8309:b8
+gridava	17617	8309:ae
+gridavamo		8309:a9
+gridavan		8309:ad
+gridavano	35967	8309:ad
+gridavate		8309:ab
+gridavi		8309:ac
+gridavo		8309:aa
+griderai		8309:99
+grideran		8309:9a
+grideranno		8309:9a
+griderebbe		8309:95
+griderebber		8309:94
+griderebbero		8309:94
+griderei		8309:91
+grideremmo		8309:90
+grideremo		8309:96
+gridereste		8309:92
+grideresti		8309:93
+griderete		8309:98
+griderà		8309:9b
+griderò		8309:97
+gridi	20843	4c20:26;8309:a7;8309:bc;8309:c0;8309:c2;8309:c4
+gridiamo		8309:a3;8309:b9;8309:bf
+gridiate		8309:c1
+gridin		8309:c3
+gridino		8309:a6;8309:c3
+grido	8725	4c20:27;8309:ba
+gridolini		4c21:26
+gridolino		4c21:27
+gridò	40979	8309:a2
+grifagna		118f:2
+grifagne		118f:4
+grifagni		118f:3
+grifagnissima		118f:7
+grifagnissime		118f:8
+grifagnissimi		118f:6
+grifagnissimo		118f:5
+grifagno		118f:1
+grifone		4c22:27
+grifoni		4c22:26
+grige		4c23:45
+grigi	13740	1190:3;4c24:26
+grigia	9954	1190:2;4c23:44;4c24:44
+grigiastra		1191:2
+grigiastre		1191:4
+grigiastri		1191:3
+grigiastrissima		1191:7
+grigiastrissime		1191:8
+grigiastrissimi		1191:6
+grigiastrissimo		1191:5
+grigiastro		1191:1
+grigie	29758	1190:4;4c24:45
+grigio	6760	1190:1;4c24:27
+grigione		1192:9;4c25:16
+grigioni		1192:a;4c25:15
+grigiore		4c26:27
+grigiori		4c26:26
+grigiorossa		1193:2;4c27:44
+grigiorosse		1193:4;4c27:45
+grigiorossi		1193:3;4c27:26
+grigiorosso		1193:1;4c27:27
+grigioverde		1194:9
+grigioverdi		1194:a
+grigioverdissima		1194:7
+grigioverdissime		1194:8
+grigioverdissimi		1194:6
+grigioverdissimo		1194:5
+grigli		830a:a7;830a:bc;830a:c0;830a:c2;830a:c4
+griglia	8073	4c28:44;830a:be
+grigliai		830a:9e
+grigliammo		830a:9d
+grigliamo		830a:a3;830a:b9;830a:bf
+griglian		830a:bd
+grigliando		830a:9c
+grigliano		830a:bd
+grigliar		830a:a8
+grigliare		830a:a8
+grigliaron		830a:a1
+grigliarono		830a:a1
+grigliasse		830a:b4
+grigliasser		830a:b3
+grigliassero		830a:b3
+grigliassi		830a:b0;830a:b2
+grigliassimo		830a:af
+grigliaste		830a:9f;830a:b1
+grigliasti		830a:a0
+grigliata	20357	830a:b6
+grigliate	42521	830a:a4;830a:b5;830a:bb;830a:c1
+grigliati		830a:b7
+grigliato	30605	830a:b8
+grigliava		830a:ae
+grigliavamo		830a:a9
+grigliavan		830a:ad
+grigliavano		830a:ad
+grigliavate		830a:ab
+grigliavi		830a:ac
+grigliavo		830a:aa
+griglie	46696	4c28:45
+griglierai		830a:99
+griglieran		830a:9a
+griglieranno		830a:9a
+griglierebbe		830a:95
+griglierebber		830a:94
+griglierebbero		830a:94
+griglierei		830a:91
+griglieremmo		830a:90
+griglieremo		830a:96
+grigliereste		830a:92
+griglieresti		830a:93
+griglierete		830a:98
+griglierà		830a:9b
+griglierò		830a:97
+griglii		830a:a5
+griglin		830a:a6;830a:c3
+griglino		830a:a6;830a:c3
+griglio		830a:ba
+grigliò		830a:a2
+grill	24366	4c2a:49
+grilletti		4c2b:26
+grilletto	4491	4c2b:27
+grilli	25255	4c29:26
+grillina		4c2c:44
+grilline		4c2c:45
+grillini		4c2c:26
+grillino		4c2c:27
+grillo	18565	4c29:27
+grimaldelli		4c2d:26
+grimaldello		4c2d:27
+grintosa		1195:2
+grintose		1195:4
+grintosi		1195:3
+grintosissima		1195:7
+grintosissime		1195:8
+grintosissimi		1195:6
+grintosissimo		1195:5
+grintoso		1195:1
+grinzosa		1196:2
+grinzose		1196:4
+grinzosi		1196:3
+grinzosissima		1196:7
+grinzosissime		1196:8
+grinzosissimi		1196:6
+grinzosissimo		1196:5
+grinzoso		1196:1
+grissini	42541	4c2e:26
+grissino		4c2e:27
+groenlandese		1197:9;4c2f:16
+groenlandesi		1197:a;4c2f:15
+grondaia	38090	4c30:44
+grondaie	40256	4c30:45
+grondante		1198:9
+grondanti		1198:a
+grondantissima		1198:7
+grondantissime		1198:8
+grondantissimi		1198:6
+grondantissimo		1198:5
+groppa	32573	4c32:44
+groppe		4c32:45
+groppi		4c31:26
+groppo		4c31:27
+groppone		4c33:27
+gropponi		4c33:26
+grossa	2084	1199:2
+grosse	5747	1199:4
+grossi	3281	1199:3
+grossissima		1199:7
+grossissime		1199:8
+grossissimi		1199:6
+grossissimo		1199:5
+grossista		119a:1;119a:2;4c34:27;4c34:44
+grossiste		119a:4;4c34:45
+grossisti		119a:3;4c34:26
+grosso	994	1199:1
+grossolana		119b:2
+grossolanamente		2c94:28
+grossolane		119b:4
+grossolaneria		4c35:44
+grossolanerie		4c35:45
+grossolani		119b:3
+grossolanissima		119b:7
+grossolanissime		119b:8
+grossolanissimi		119b:6
+grossolanissimo		119b:5
+grossolanità		4c36:46
+grossolano	47432	119b:1
+grotta	8353	4c37:44
+grotte	18625	4c37:45
+grottesca		119c:2
+grottesche		119c:4
+grotteschi		119c:3
+grotteschissima		119c:7
+grotteschissime		119c:8
+grotteschissimi		119c:6
+grotteschissimo		119c:5
+grottesco	32438	119c:1
+gru	12257	4c38:46
+grucce		4c39:45
+gruccia		4c39:44
+grufola		830b:a5;830b:be
+grufolai		830b:9e
+grufolammo		830b:9d
+grufolan		830b:bd
+grufolando		830b:9c
+grufolano		830b:bd
+grufolar		830b:a8
+grufolare		830b:a8
+grufolaron		830b:a1
+grufolarono		830b:a1
+grufolasse		830b:b4
+grufolasser		830b:b3
+grufolassero		830b:b3
+grufolassi		830b:b0;830b:b2
+grufolassimo		830b:af
+grufolaste		830b:9f;830b:b1
+grufolasti		830b:a0
+grufolata		830b:b6
+grufolate		830b:a4;830b:b5;830b:bb
+grufolati		830b:b7
+grufolato		830b:b8
+grufolava		830b:ae
+grufolavamo		830b:a9
+grufolavan		830b:ad
+grufolavano		830b:ad
+grufolavate		830b:ab
+grufolavi		830b:ac
+grufolavo		830b:aa
+grufolerai		830b:99
+grufoleran		830b:9a
+grufoleranno		830b:9a
+grufolerebbe		830b:95
+grufolerebber		830b:94
+grufolerebbero		830b:94
+grufolerei		830b:91
+grufoleremmo		830b:90
+grufoleremo		830b:96
+grufolereste		830b:92
+grufoleresti		830b:93
+grufolerete		830b:98
+grufolerà		830b:9b
+grufolerò		830b:97
+grufoli		830b:a7;830b:bc;830b:c0;830b:c2;830b:c4
+grufoliamo		830b:a3;830b:b9;830b:bf
+grufoliate		830b:c1
+grufolin		830b:c3
+grufolino		830b:a6;830b:c3
+grufolo		830b:ba
+grufolò		830b:a2
+grugna		830c:a7;830c:c0;830c:c2;830c:c4
+grugnan		830c:a6;830c:c3
+grugnano		830c:a6;830c:c3
+grugne		830c:be
+grugnendo		830c:9c
+grugni		830c:a5;830c:bc
+grugniamo		830c:a3;830c:b9;830c:bf
+grugniate		830c:c1
+grugnii		830c:9e
+grugnimmo		830c:9d
+grugnir		830c:a8
+grugnirai		830c:99
+grugniran		830c:9a
+grugniranno		830c:9a
+grugnire		830c:a8
+grugnirebbe		830c:95
+grugnirebber		830c:94
+grugnirebbero		830c:94
+grugnirei		830c:91
+grugniremmo		830c:90
+grugniremo		830c:96
+grugnireste		830c:92
+grugniresti		830c:93
+grugnirete		830c:98
+grugniron		830c:a1
+grugnirono		830c:a1
+grugnirà		830c:9b
+grugnirò		830c:97
+grugnisse		830c:b4
+grugnisser		830c:b3
+grugnissero		830c:b3
+grugnissi		830c:b0;830c:b2
+grugnissimo		830c:af
+grugniste		830c:9f;830c:b1
+grugnisti		830c:a0
+grugnita		830c:b6
+grugnite		830c:a4;830c:b5;830c:bb
+grugniti	32111	4c3a:26;830c:b7
+grugnito	39700	4c3a:27;830c:b8
+grugniva		830c:ae
+grugnivamo		830c:a9
+grugnivan		830c:ad
+grugnivano		830c:ad
+grugnivate		830c:ab
+grugnivi		830c:ac
+grugnivo		830c:aa
+grugno		830c:ba
+grugnon		830c:bd
+grugnono		830c:bd
+grugnì		830c:a2
+grulla		119d:2
+grulle		119d:4
+grulli		119d:3
+grullissima		119d:7
+grullissime		119d:8
+grullissimi		119d:6
+grullissimo		119d:5
+grullo		119d:1
+grumi		4c3b:26
+grumo		4c3b:27
+gruppettari		4c3e:26
+gruppettaro		4c3e:27
+gruppetti		4c3d:26
+gruppetto	18960	4c3d:27
+gruppi	4397	4c3c:26
+gruppo	745	4c3c:27
+gruppone		4c3f:27
+grupponi		4c3f:26
+gruppuscoli		4c40:26
+gruppuscolo		4c40:27
+gruzzoletti		4c42:26
+gruzzoletto	47501	4c42:27
+gruzzoli		4c41:26
+gruzzolo	25859	4c41:27
+gt	30000	4c43:46
+gu	9150	4c44:41
+guada		830d:a5;830d:be
+guadabile		119e:9
+guadabili		119e:a
+guadabilissima		119e:7
+guadabilissime		119e:8
+guadabilissimi		119e:6
+guadabilissimo		119e:5
+guadagna	6537	830e:a5;830e:be
+guadagnai		830e:9e
+guadagnammo		830e:9d
+guadagnan		830e:bd
+guadagnando	19415	830e:9c
+guadagnano	16231	830e:bd
+guadagnar		830e:a8
+guadagnare	3167	830e:a8
+guadagnaron		830e:a1
+guadagnarono		830e:a1
+guadagnasse		830e:b4
+guadagnasser		830e:b3
+guadagnassero		830e:b3
+guadagnassi		830e:b0;830e:b2
+guadagnassimo		830e:af
+guadagnaste		830e:9f;830e:b1
+guadagnasti		830e:a0
+guadagnata	16223	119f:2;830e:b6
+guadagnate	29715	119f:4;830e:a4;830e:b5;830e:bb
+guadagnati	15348	119f:3;830e:b7
+guadagnato	4087	119f:1;830e:b8
+guadagnava	27058	830e:ae
+guadagnavamo		830e:a9
+guadagnavan		830e:ad
+guadagnavano		830e:ad
+guadagnavate		830e:ab
+guadagnavi		830e:ac
+guadagnavo	39143	830e:aa
+guadagnerai	27731	830e:99
+guadagneran		830e:9a
+guadagneranno		830e:9a
+guadagnerebbe	46142	830e:95
+guadagnerebber		830e:94
+guadagnerebbero		830e:94
+guadagnerei	45129	830e:91
+guadagneremmo		830e:90
+guadagneremo	29597	830e:96
+guadagnereste		830e:92
+guadagneresti		830e:93
+guadagnerete		830e:98
+guadagnerà	41633	830e:9b
+guadagnerò	37507	830e:97
+guadagni	6039	4c46:26;830e:a7;830e:bc;830e:c0;830e:c2;830e:c4
+guadagniamo	18167	830e:a3;830e:b9;830e:bf
+guadagniate		830e:c1
+guadagnin		830e:c3
+guadagnino		830e:a6;830e:c3
+guadagno	5082	4c46:27;830e:ba
+guadagnò		830e:a2
+guadai		830d:9e
+guadalupense		11a0:9;4c47:16
+guadalupensi		11a0:a;4c47:15
+guadammo		830d:9d
+guadan		830d:bd
+guadando		830d:9c
+guadano		830d:bd
+guadar		830d:a8
+guadare		830d:a8
+guadaron		830d:a1
+guadarono		830d:a1
+guadasse		830d:b4
+guadasser		830d:b3
+guadassero		830d:b3
+guadassi		830d:b0;830d:b2
+guadassimo		830d:af
+guadaste		830d:9f;830d:b1
+guadasti		830d:a0
+guadata		830d:b6
+guadate		830d:a4;830d:b5;830d:bb
+guadati		830d:b7
+guadato		830d:b8
+guadava		830d:ae
+guadavamo		830d:a9
+guadavan		830d:ad
+guadavano		830d:ad
+guadavate		830d:ab
+guadavi		830d:ac
+guadavo		830d:aa
+guaderai		830d:99
+guaderan		830d:9a
+guaderanno		830d:9a
+guaderebbe		830d:95
+guaderebber		830d:94
+guaderebbero		830d:94
+guaderei		830d:91
+guaderemmo		830d:90
+guaderemo		830d:96
+guadereste		830d:92
+guaderesti		830d:93
+guaderete		830d:98
+guaderà		830d:9b
+guaderò		830d:97
+guadi		4c45:26;830d:a7;830d:bc;830d:c0;830d:c2;830d:c4
+guadiamo		830d:a3;830d:b9;830d:bf
+guadiate		830d:c1
+guadin		830d:c3
+guadino		830d:a6;830d:c3
+guado		4c45:27;830d:ba
+guadò		830d:a2
+guaglione		4c48:27
+guaglioni		4c48:26
+guai	989	4c49:26
+guaianese		11a1:9;4c4a:16
+guaianesi		11a1:a;4c4a:15
+guaina		4c4b:44
+guaine		4c4b:45
+guaio	5576	4c49:27
+guaiti		4c4c:26
+guaito		4c4c:27
+gualca		830f:a7;830f:c0;830f:c2;830f:c4
+gualcan		830f:a6;830f:c3
+gualcano		830f:a6;830f:c3
+gualce		830f:be
+gualcendo		830f:9c
+gualci		830f:a5;830f:bc
+gualciamo		830f:a3;830f:b9;830f:bf
+gualciate		830f:c1
+gualcii		830f:9e
+gualcimmo		830f:9d
+gualcir		830f:a8
+gualcirai		830f:99
+gualciran		830f:9a
+gualciranno		830f:9a
+gualcire		830f:a8
+gualcirebbe		830f:95
+gualcirebber		830f:94
+gualcirebbero		830f:94
+gualcirei		830f:91
+gualciremmo		830f:90
+gualciremo		830f:96
+gualcireste		830f:92
+gualciresti		830f:93
+gualcirete		830f:98
+gualciron		830f:a1
+gualcirono		830f:a1
+gualcirà		830f:9b
+gualcirò		830f:97
+gualcisse		830f:b4
+gualcisser		830f:b3
+gualcissero		830f:b3
+gualcissi		830f:b0;830f:b2
+gualcissimo		830f:af
+gualciste		830f:9f;830f:b1
+gualcisti		830f:a0
+gualcita		830f:b6
+gualcite		830f:a4;830f:b5;830f:bb
+gualciti		830f:b7
+gualcito		830f:b8
+gualciva		830f:ae
+gualcivamo		830f:a9
+gualcivan		830f:ad
+gualcivano		830f:ad
+gualcivate		830f:ab
+gualcivi		830f:ac
+gualcivo		830f:aa
+gualco		830f:ba
+gualcon		830f:bd
+gualcono		830f:bd
+gualcì		830f:a2
+guamese		11a2:9;4c4d:16
+guamesi		11a2:a;4c4d:15
+guance	13302	4c4e:45
+guancia	9460	4c4e:44
+guanina		4c4f:44
+guanine		4c4f:45
+guanti	4658	4c50:26
+guanto	9207	4c50:27
+guantone	28858	4c51:27
+guantoni	27108	4c51:26
+guappi		4c52:26
+guappo		4c52:27
+guaraní		11a3:b;4c53:48
+guarda	249	8311:a5;8311:be
+guardai	18647	8311:9e
+guardamani		4c54:26
+guardamano		4c54:27
+guardammo		8311:9d
+guardan		8311:bd
+guardando	1288	8311:9c
+guardano	5059	8311:bd
+guardar	49553	8311:a8
+guardare	719	8311:a8
+guardaroba	9980	4c55:49
+guardaron		8311:a1
+guardarono		8311:a1
+guardasse	21927	8311:b4
+guardasser		8311:b3
+guardassero		8311:b3
+guardassi	22991	8311:b0;8311:b2
+guardassimo		8311:af
+guardaste		8311:9f;8311:b1
+guardasti		8311:a0
+guardata	9480	11a4:2;8311:b6
+guardate	897	11a4:4;8311:a4;8311:b5;8311:bb
+guardati	2166	11a4:3;8311:b7
+guardato	2015	11a4:1;8311:b8
+guardava	5862	8311:ae
+guardavamo	18386	8311:a9
+guardavan		8311:ad
+guardavano	15024	8311:ad
+guardavate		8311:ab
+guardavi	12922	8311:ac
+guardavo	6487	8311:aa
+guarderai	19640	8311:99
+guarderan		8311:9a
+guarderanno	21472	8311:9a
+guarderebbe	41243	8311:95
+guarderebber		8311:94
+guarderebbero		8311:94
+guarderei	27842	8311:91
+guarderemmo		8311:90
+guarderemo	16907	8311:96
+guardereste		8311:92
+guarderesti		8311:93
+guarderete	45549	8311:98
+guarderà	24850	8311:9b
+guarderò	16157	8311:97
+guardi	1005	8311:a7;8311:bc;8311:c0;8311:c2;8311:c4
+guardia	1121	4c56:44;4c56:49
+guardiamo	5039	8311:a3;8311:b9;8311:bf
+guardiana	32122	11a5:2;4c57:44
+guardiane		11a5:4;4c57:45
+guardiani	11801	11a5:3;4c57:26
+guardiano	6574	11a5:1;4c57:27
+guardiate	42447	8311:c1
+guardie	2201	4c56:45
+guardin		8311:c3
+guardinga		11a6:2
+guardinghe		11a6:4
+guardinghi		11a6:3
+guardinghissima		11a6:7
+guardinghissime		11a6:8
+guardinghissimi		11a6:6
+guardinghissimo		11a6:5
+guardingo		11a6:1
+guardino	27520	8311:a6;8311:c3
+guardiola	39335	4c58:44
+guardiole		4c58:45
+guardo	2296	8311:ba
+guardona		4c59:44
+guardone	25993	4c59:27;4c59:45
+guardoni	49683	4c59:26
+guardò	20415	8311:a2
+guarendo	18201	8310:9c
+guarentigia		4c5a:44
+guarentigie		4c5a:45
+guariamo		8310:a3;8310:b9;8310:bf
+guariate		8310:c1
+guaribile		11a7:9
+guaribili		11a7:a
+guaribilissima		11a7:7
+guaribilissime		11a7:8
+guaribilissimi		11a7:6
+guaribilissimo		11a7:5
+guarigione	7592	4c5b:44
+guarigioni		4c5b:45
+guarii		8310:9e
+guarimmo		8310:9d
+guarir		8310:a8
+guarirai	28587	8310:99
+guariran		8310:9a
+guariranno	42222	8310:9a
+guarire	5541	8310:a8
+guarirebbe		8310:95
+guarirebber		8310:94
+guarirebbero		8310:94
+guarirei		8310:91
+guariremmo		8310:90
+guariremo		8310:96
+guarireste		8310:92
+guariresti		8310:93
+guarirete		8310:98
+guariron		8310:a1
+guarirono		8310:a1
+guarirà	20602	8310:9b
+guarirò		8310:97
+guarisca	25957	8310:a7;8310:c0;8310:c2;8310:c4
+guariscan		8310:a6;8310:c3
+guariscano		8310:a6;8310:c3
+guarisce	17909	8310:be
+guarisci	23639	8310:a5;8310:bc
+guarisco	47605	8310:ba
+guariscon		8310:bd
+guariscono	34869	8310:bd
+guarisse		8310:b4
+guarisser		8310:b3
+guarissero		8310:b3
+guarissi		8310:b0;8310:b2
+guarissimo		8310:af
+guariste		8310:9f;8310:b1
+guaristi		8310:a0
+guarita	12078	8310:b6
+guarite	34687	8310:a4;8310:b5;8310:bb
+guariti	37766	8310:b7
+guarito	8014	8310:b8
+guaritore	23199	4c5c:27
+guaritori	44900	4c5c:26
+guaritrice	30415	4c5c:44
+guaritrici		4c5c:45
+guariva		8310:ae
+guarivamo		8310:a9
+guarivan		8310:ad
+guarivano		8310:ad
+guarivate		8310:ab
+guarivi		8310:ac
+guarivo		8310:aa
+guarnendo		8312:9c
+guarniamo		8312:a3;8312:b9;8312:bf
+guarniate		8312:c1
+guarnigione	24608	4c5d:44
+guarnigioni		4c5d:45
+guarnii		8312:9e
+guarnimmo		8312:9d
+guarnir		8312:a8
+guarnirai		8312:99
+guarniran		8312:9a
+guarniranno		8312:9a
+guarnire		8312:a8
+guarnirebbe		8312:95
+guarnirebber		8312:94
+guarnirebbero		8312:94
+guarnirei		8312:91
+guarniremmo		8312:90
+guarniremo		8312:96
+guarnireste		8312:92
+guarniresti		8312:93
+guarnirete		8312:98
+guarniron		8312:a1
+guarnirono		8312:a1
+guarnirà		8312:9b
+guarnirò		8312:97
+guarnisca		8312:a7;8312:c0;8312:c2;8312:c4
+guarniscan		8312:a6;8312:c3
+guarniscano		8312:a6;8312:c3
+guarnisce		8312:be
+guarnisci		8312:a5;8312:bc
+guarnisco		8312:ba
+guarniscon		8312:bd
+guarniscono		8312:bd
+guarnisse		8312:b4
+guarnisser		8312:b3
+guarnissero		8312:b3
+guarnissi		8312:b0;8312:b2
+guarnissimo		8312:af
+guarniste		8312:9f;8312:b1
+guarnisti		8312:a0
+guarnita		8312:b6
+guarnite		8312:a4;8312:b5;8312:bb
+guarniti		8312:b7
+guarnito		8312:b8
+guarniva		8312:ae
+guarnivamo		8312:a9
+guarnivan		8312:ad
+guarnivano		8312:ad
+guarnivate		8312:ab
+guarnivi		8312:ac
+guarnivo		8312:aa
+guarnizione	32890	4c5e:44
+guarnizioni	39988	4c5e:45
+guarnì		8312:a2
+guarì		8310:a2
+guascone		11a8:9;4c5f:16
+guasconi		11a8:a;4c5f:15
+guasta	21524	11a9:2;8313:a5;8313:be
+guastai		8313:9e
+guastammo		8313:9d
+guastan		8313:bd
+guastando		8313:9c
+guastano		8313:bd
+guastar		8313:a8
+guastare		8313:a8
+guastaron		8313:a1
+guastarono		8313:a1
+guastasse		8313:b4
+guastasser		8313:b3
+guastassero		8313:b3
+guastassi		8313:b0;8313:b2
+guastassimo		8313:af
+guastaste		8313:9f;8313:b1
+guastasti		8313:a0
+guastata		8313:b6
+guastate		8313:a4;8313:b5;8313:bb
+guastati		8313:b7
+guastato	42931	8313:b8
+guastatore		4c61:27
+guastatori		4c61:26
+guastatrice		4c61:44
+guastatrici		4c61:45
+guastava		8313:ae
+guastavamo		8313:a9
+guastavan		8313:ad
+guastavano		8313:ad
+guastavate		8313:ab
+guastavi		8313:ac
+guastavo		8313:aa
+guaste		11a9:4
+guasterai		8313:99
+guasteran		8313:9a
+guasteranno		8313:9a
+guasterebbe	45855	8313:95
+guasterebber		8313:94
+guasterebbero		8313:94
+guasterei		8313:91
+guasteremmo		8313:90
+guasteremo		8313:96
+guastereste		8313:92
+guasteresti		8313:93
+guasterete		8313:98
+guasterà		8313:9b
+guasterò		8313:97
+guasti	28804	11a9:3;4c60:26;8313:a7;8313:bc;8313:c0;8313:c2;8313:c4
+guastiamo		8313:a3;8313:b9;8313:bf
+guastiate		8313:c1
+guastin		8313:c3
+guastino		8313:a6;8313:c3
+guastissima		11a9:7
+guastissime		11a9:8
+guastissimi		11a9:6
+guastissimo		11a9:5
+guasto	9247	11a9:1;4c60:27;8313:ba
+guastò		8313:a2
+guatemalteca		11aa:2;4c62:44
+guatemalteche		11aa:4;4c62:45
+guatemaltechi		11aa:3
+guatemalteci		4c62:26
+guatemalteco		11aa:1;4c62:27
+guava		4c63:44
+guave		4c63:45
+guazzabugli		4c64:26
+guazzabuglio		4c64:27
+guazzalochiana		11ab:2
+guazzalochiane		11ab:4
+guazzalochiani		11ab:3
+guazzalochianissima		11ab:7
+guazzalochianissime		11ab:8
+guazzalochianissimi		11ab:6
+guazzalochianissimo		11ab:5
+guazzalochiano		11ab:1
+guelfa		11ac:2
+guelfe		11ac:4
+guelfi		11ac:3;4c65:26
+guelfissima		11ac:7
+guelfissime		11ac:8
+guelfissimi		11ac:6
+guelfissimo		11ac:5
+guelfo		11ac:1;4c65:27
+guerci		4c66:26;8e07:3
+guercia		8e07:2
+guercie		8e07:4
+guercio		4c66:27;8e07:1
+guerra	537	4c67:44
+guerrafondai		11ad:3
+guerrafondaia		11ad:2
+guerrafondaie		11ad:4
+guerrafondaio		11ad:1
+guerre	6165	4c67:45
+guerreggerai		8314:99
+guerreggeran		8314:9a
+guerreggeranno		8314:9a
+guerreggerebbe		8314:95
+guerreggerebber		8314:94
+guerreggerebbero		8314:94
+guerreggerei		8314:91
+guerreggeremmo		8314:90
+guerreggeremo		8314:96
+guerreggereste		8314:92
+guerreggeresti		8314:93
+guerreggerete		8314:98
+guerreggerà		8314:9b
+guerreggerò		8314:97
+guerreggi		8314:a7;8314:bc;8314:c0;8314:c2;8314:c4
+guerreggia		8314:a5;8314:be
+guerreggiai		8314:9e
+guerreggiammo		8314:9d
+guerreggiamo		8314:a3;8314:b9;8314:bf
+guerreggian		8314:bd
+guerreggiando		8314:9c
+guerreggiano		8314:bd
+guerreggiar		8314:a8
+guerreggiare		8314:a8
+guerreggiaron		8314:a1
+guerreggiarono		8314:a1
+guerreggiasse		8314:b4
+guerreggiasser		8314:b3
+guerreggiassero		8314:b3
+guerreggiassi		8314:b0;8314:b2
+guerreggiassimo		8314:af
+guerreggiaste		8314:9f;8314:b1
+guerreggiasti		8314:a0
+guerreggiata		8314:b6
+guerreggiate		8314:a4;8314:b5;8314:bb;8314:c1
+guerreggiati		8314:b7
+guerreggiato		8314:b8
+guerreggiava		8314:ae
+guerreggiavamo		8314:a9
+guerreggiavan		8314:ad
+guerreggiavano		8314:ad
+guerreggiavate		8314:ab
+guerreggiavi		8314:ac
+guerreggiavo		8314:aa
+guerreggin		8314:a6;8314:c3
+guerreggino		8314:a6;8314:c3
+guerreggio		8314:ba
+guerreggiò		8314:a2
+guerresca		11ae:2
+guerresche		11ae:4
+guerreschi		11ae:3
+guerreschissima		11ae:7
+guerreschissime		11ae:8
+guerreschissimi		11ae:6
+guerreschissimo		11ae:5
+guerresco		11ae:1
+guerriera	15394	11af:2;4c68:44
+guerriere	33458	11af:4;4c68:45
+guerrieri	6543	11af:3;4c68:26
+guerrierissima		11af:7
+guerrierissime		11af:8
+guerrierissimi		11af:6
+guerrierissimo		11af:5
+guerriero	5043	11af:1;4c68:27
+guerriglia	26189	4c69:44
+guerriglie		4c69:45
+guerriglier		4c6a:26
+guerrigliera		4c6a:44
+guerrigliere		4c6a:45
+guerrigliero		4c6a:27
+guest-star		4c6b:46
+gufi	23139	4c6c:26
+gufo	12942	4c6c:27
+guglia		4c6d:44
+guglie		4c6d:45
+guida	1423	4c6e:44;8315:a5;8315:be
+guidabilità		4c6f:46
+guidai		8315:9e
+guidammo		8315:9d
+guidan		8315:bd
+guidando	6354	8315:9c
+guidano	18685	8315:bd
+guidar		8315:a8
+guidare	1683	8315:a8
+guidaron		8315:a1
+guidarono		8315:a1
+guidasse	43452	8315:b4
+guidasser		8315:b3
+guidassero		8315:b3
+guidassi		8315:b0;8315:b2
+guidassimo		8315:af
+guidaste		8315:9f;8315:b1
+guidasti		8315:a0
+guidata	12399	8315:b6
+guidate	17890	8315:a4;8315:b5;8315:bb
+guidati	19491	8315:b7
+guidato	4754	8315:b8
+guidatore	10832	4c70:27
+guidatori	37119	4c70:26
+guidatrice		4c70:44
+guidatrici		4c70:45
+guidava	8791	8315:ae
+guidavamo		8315:a9
+guidavan		8315:ad
+guidavano		8315:ad
+guidavate		8315:ab
+guidavi	32678	8315:ac
+guidavo	19305	8315:aa
+guide	17241	4c6e:45
+guiderai	27112	8315:99
+guideran		8315:9a
+guideranno		8315:9a
+guiderebbe		8315:95
+guiderebber		8315:94
+guiderebbero		8315:94
+guiderei		8315:91
+guideremmo		8315:90
+guideremo	41439	8315:96
+guidereste		8315:92
+guideresti		8315:93
+guiderete		8315:98
+guiderà	21286	8315:9b
+guiderò	26690	8315:97
+guidi	5805	8315:a7;8315:bc;8315:c0;8315:c2;8315:c4
+guidiamo	29730	8315:a3;8315:b9;8315:bf
+guidiate		8315:c1
+guidin		8315:c3
+guidino		8315:a6;8315:c3
+guido	4775	8315:ba
+guidò		8315:a2
+guineana		11b0:2;4c71:44
+guineane		11b0:4;4c71:45
+guineani		11b0:3;4c71:26
+guineano		11b0:1;4c71:27
+guineense		11b1:9;4c72:16
+guineensi		11b1:a;4c72:15
+guinzagli		4c73:26
+guinzaglio	10719	4c73:27
+guisa		4c74:44
+guise	47283	4c74:45
+guitta		11b2:2
+guitte		11b2:4
+guitti		11b2:3;4c75:26
+guittissima		11b2:7
+guittissime		11b2:8
+guittissimi		11b2:6
+guittissimo		11b2:5
+guitto		11b2:1;4c75:27
+guizzi		4c76:26
+guizzo		4c76:27
+gujarati		11b3:b;4c77:27
+gulag	40099	4c78:49
+gullottiana		11b4:2
+gullottiane		11b4:4
+gullottiani		11b4:3
+gullottianissima		11b4:7
+gullottianissime		11b4:8
+gullottianissimi		11b4:6
+gullottianissimo		11b4:5
+gullottiano		11b4:1
+gusci	26874	4c79:26
+guscio	9720	4c79:27
+gusta	39064	8316:a5;8316:be
+gustai		8316:9e
+gustammo		8316:9d
+gustan		8316:bd
+gustando		8316:9c
+gustano		8316:bd
+gustar		8316:a8
+gustare	30501	8316:a8
+gustaron		8316:a1
+gustarono		8316:a1
+gustasse		8316:b4
+gustasser		8316:b3
+gustassero		8316:b3
+gustassi		8316:b0;8316:b2
+gustassimo		8316:af
+gustaste		8316:9f;8316:b1
+gustasti		8316:a0
+gustata		8316:b6
+gustate		8316:a4;8316:b5;8316:bb
+gustati		8316:b7
+gustativa		11b5:2
+gustative	41323	11b5:4
+gustativi		11b5:3
+gustativissima		11b5:7
+gustativissime		11b5:8
+gustativissimi		11b5:6
+gustativissimo		11b5:5
+gustativo		11b5:1
+gustato		8316:b8
+gustava		8316:ae
+gustavamo		8316:a9
+gustavan		8316:ad
+gustavano		8316:ad
+gustavate		8316:ab
+gustavi		8316:ac
+gustavo	21813	8316:aa
+gusterai		8316:99
+gusteran		8316:9a
+gusteranno		8316:9a
+gusterebbe		8316:95
+gusterebber		8316:94
+gusterebbero		8316:94
+gusterei		8316:91
+gusteremmo		8316:90
+gusteremo		8316:96
+gustereste		8316:92
+gusteresti		8316:93
+gusterete		8316:98
+gusterà		8316:9b
+gusterò		8316:97
+gusti	5735	4c7a:26;8316:a7;8316:bc;8316:c0;8316:c2;8316:c4
+gustiamo		8316:a3;8316:b9;8316:bf
+gustiate		8316:c1
+gustin		8316:c3
+gustino		8316:a6;8316:c3
+gusto	2881	4c7a:27;8316:ba
+gustosa	34136	11b6:2
+gustose		11b6:4
+gustosi	48899	11b6:3
+gustosissima		11b6:7
+gustosissime		11b6:8
+gustosissimi		11b6:6
+gustosissimo		11b6:5
+gustoso	22016	11b6:1
+gustò		8316:a2
+gutturale		11b7:9
+gutturali		11b7:a
+gutturalissima		11b7:7
+gutturalissime		11b7:8
+gutturalissimi		11b7:6
+gutturalissimo		11b7:5
