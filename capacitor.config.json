@@ -5,10 +5,12 @@
   "plugins": {
     "SystemBars": {
       "insetsHandling": "native",
-      "initialViewportFitValueHint": "cover"
+      "initialViewportFitValueHint": "cover",
+      "style": "DARK"
     }
   },
   "server": {
     "androidScheme": "https"
-  }
+  },
+  "backgroundColor": "#1B1B1F"
 }

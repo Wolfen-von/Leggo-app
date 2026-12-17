@@ -3,383 +3,406 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
 <!-- The app never talks to the network: this policy makes the WebView refuse any outside request. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <title>Leggo</title>
 <style>
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jetbrains-mono-latin-wght-normal.woff2) format("woff2");font-weight:100 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jetbrains-mono-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 800;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jetbrains-mono-latin-wght-italic.woff2) format("woff2");font-weight:100 800;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jetbrains-mono-latin-ext-wght-italic.woff2) format("woff2");font-weight:100 800;font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Literata";src:url(fonts/literata-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Literata";src:url(fonts/literata-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Literata";src:url(fonts/literata-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-html{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);background:var(--paper)}
+/* Hyprland style (see "Guía de estilo Hyprland"): tiled console windows on a dark grey desktop, square corners,
+   a 2px border that is pink-to-lavender on the active window and grey on the others, JetBrains Mono everywhere,
+   a waybar-like strip on top. The palette is fixed and dark. Word colours: red = new, yellow = learning,
+   lavender = trouble, white = known. */
+:root{
+  color-scheme:dark;
+  --bg:#1B1B1F; --win:#2A2A2F; --panel:rgba(255,255,255,.05); --line:#6A6878;
+  --pink:#F5C2E7; --lav:#CBA6F7; --pink-20:rgba(245,194,231,.2);
+  --ink:#ECEAF1; --muted:#A7A4B4; --on-acc:#1B1B1F;
+  --grad:linear-gradient(135deg,var(--pink),var(--lav));
+  --c-new:#FF6B6B; --c-learning:#F9D262; --c-trouble:#CBA6F7; --c-known:var(--ink);
+  --danger:#FF6B6B;
+  --gap:8px;
+  --f-mono:"JetBrains Mono",ui-monospace,"Roboto Mono","Droid Sans Mono",monospace;
+  --f-serif:"Literata",Georgia,"Times New Roman",serif;
+  --f-read:var(--f-mono);
+  --read-size:17px;
+}
+html{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
 *,*::before,*::after{box-sizing:inherit}
 [hidden]{display:none!important}
 img{max-width:100%}
 input,select,textarea,button{-webkit-tap-highlight-color:transparent}
-/* Layout: one-screen app — four views (Libreria, Leggi, Parole, Ripasso) scroll inside the frame above a bottom tab bar; the reader is a single ~65ch column of book type, word details open in a bottom sheet. */
-:root{
-  --paper:#F4F6F3; --surface:#FFFFFF; --ink:#1A201D; --muted:#5B6862; --line:#D7DFDA;
-  --accent:#1D6A54; --accent-soft:#DDEDE6; --on-accent:#FFFFFF;
-  --hl1:#F3CC63; --hl2:#F7DC92; --hl3:#FBEBC2; --hl4:#C99419;
-  --danger:#B23A2E; --good:#2E7A4D; --warn:#A86A10;
-  --known:#16803F; --learning:#A35F00; --trouble:#C4271F;
-  --scrim:rgba(16,24,20,.38); --shadow:0 -8px 30px rgba(16,26,21,.16);
-  --f-read:"Literata", Georgia, "Times New Roman", serif;
-  --f-ui:"Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --read-size:19px;
-}
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --paper:#101513; --surface:#19201C; --ink:#E2E8E4; --muted:#98A59E; --line:#2B3530;
-  --accent:#62C2A2; --accent-soft:#1D3A30; --on-accent:#0B1A14;
-  --hl1:rgba(222,168,36,.52); --hl2:rgba(222,168,36,.34); --hl3:rgba(222,168,36,.2); --hl4:#D5A43A;
-  --danger:#E57F70; --good:#7FCB98; --warn:#E3AE55;
-  --known:#5ED68D; --learning:#F6CC4A; --trouble:#FF6E61;
-  --scrim:rgba(0,0,0,.55); --shadow:0 -8px 30px rgba(0,0,0,.5); color-scheme:dark }}
-:root[data-theme="dark"]{
-  --paper:#101513; --surface:#19201C; --ink:#E2E8E4; --muted:#98A59E; --line:#2B3530;
-  --accent:#62C2A2; --accent-soft:#1D3A30; --on-accent:#0B1A14;
-  --hl1:rgba(222,168,36,.52); --hl2:rgba(222,168,36,.34); --hl3:rgba(222,168,36,.2); --hl4:#D5A43A;
-  --danger:#E57F70; --good:#7FCB98; --warn:#E3AE55;
-  --known:#5ED68D; --learning:#F6CC4A; --trouble:#FF6E61;
-  --scrim:rgba(0,0,0,.55); --shadow:0 -8px 30px rgba(0,0,0,.5); color-scheme:dark }
-
 html,body{height:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-ui);font-size:15px;line-height:1.45;overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-mono);font-size:14px;line-height:1.5;overflow:hidden}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#app{height:100%;display:flex;flex-direction:column}
-.view{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
-.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));box-sizing:border-box}
+:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+::selection{background:var(--lav);color:var(--on-acc)}
+h1,h2,h3{text-wrap:balance}
+#app{height:100%;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom,0px)}
+.c-new{color:var(--c-new)} .c-learning{color:var(--c-learning)} .c-trouble{color:var(--c-trouble)} .c-known{color:var(--c-known)}
 
-/* ---------- tab bar ---------- */
-#nav{flex:none;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
-#nav .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-#nav button{background:none;border:0;padding:8px 0 7px;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--muted);font-size:11.5px;font-weight:500;letter-spacing:.02em;position:relative}
-#nav button[aria-current="page"]{color:var(--accent)}
-#nav svg{width:22px;height:22px}
-.badge{position:absolute;top:4px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;box-sizing:border-box;border-radius:9px;background:var(--accent);color:var(--on-accent);font-size:11px;font-weight:700;line-height:18px;text-align:center;font-variant-numeric:tabular-nums}
+/* ---------- waybar ---------- */
+#nav{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;height:40px;padding:0 max(var(--gap),env(safe-area-inset-right,0px)) 0 max(var(--gap),env(safe-area-inset-left,0px))}
+#nav .ws{display:flex;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none}
+#nav .ws::-webkit-scrollbar{display:none}
+#nav button{height:28px;padding:0 7px;border:0;background:none;color:var(--muted);font-size:12px;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;flex:none}
+#nav button b{color:var(--lav);font-weight:700}
+#nav button[aria-current="page"]{background:var(--pink);color:var(--on-acc);font-weight:700}
+#nav button[aria-current="page"] b{color:var(--on-acc)}
+.badge{min-width:18px;height:16px;padding:0 4px;line-height:16px;font-size:11px;font-weight:700;text-align:center;background:var(--pink-20);color:var(--pink)}
+#nav button[aria-current="page"] .badge{background:var(--on-acc);color:var(--pink)}
+#clock{flex:none;font-size:12px;color:var(--muted);padding-left:6px}
+@media (max-width:400px){#clock{display:none}}
+@media (max-width:350px){#nav button{padding:0 5px;gap:3px}}
+
+/* ---------- windows ---------- */
+.view{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 max(var(--gap),env(safe-area-inset-right,0px)) var(--gap) max(var(--gap),env(safe-area-inset-left,0px))}
+.tiles{display:grid;gap:var(--gap);max-width:1180px;margin:0 auto}
+.win{background:var(--win);border:2px solid var(--line);padding:12px 14px 14px;min-width:0}
+.win.active{border-color:transparent;background:linear-gradient(var(--win),var(--win)) padding-box,var(--grad) border-box}
+.wtitle{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin:0 0 10px}
+.wtitle::before{content:"";width:8px;height:8px;flex:none;background:var(--line)}
+.win.active .wtitle::before{background:var(--pink)}
 
 /* ---------- generic ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:14.5px;text-decoration:none;color:var(--ink)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.btn.ghost{background:none;border-color:transparent;color:var(--accent);padding:0 8px}
-.btn.small{min-height:34px;padding:0 12px;font-size:13.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:600;font-size:13px;text-decoration:none;text-transform:lowercase}
+.btn:active{border-color:var(--pink)}
+.btn.primary{background:var(--pink);border-color:var(--pink);color:var(--on-acc);font-weight:700}
+.btn.ghost{background:none;border-color:transparent;color:var(--pink);padding:0 8px}
+.btn.small{min-height:34px;padding:0 10px;font-size:12.5px}
 .btn:disabled{opacity:.45;cursor:default}
-.icon-btn{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:10px;border:0;background:none;color:var(--ink)}
-.icon-btn svg{width:22px;height:22px}
-.icon-btn:hover{background:var(--accent-soft)}
-.label{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.icon-btn{width:40px;height:40px;flex:none;display:grid;place-items:center;border:0;background:none;color:var(--ink)}
+.icon-btn svg{width:20px;height:20px}
+.icon-btn:hover,.icon-btn:active{background:var(--panel)}
+.label{font-size:12px;color:var(--muted);text-transform:lowercase}
 .muted{color:var(--muted)}
-h1,h2,h3{text-wrap:balance}
-#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:10px;font-size:14px;max-width:min(88vw,460px);z-index:60;box-shadow:var(--shadow)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 48px);background:var(--win);border:2px solid var(--lav);color:var(--ink);padding:9px 14px;font-size:13px;max-width:min(92vw,460px);z-index:60}
 
-/* ---------- reader ---------- */
-.rd-bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
-.rd-bar-in{display:flex;align-items:center;gap:4px;padding-block:6px}
+/* ---------- reader: the whole view is one active window; the text scrolls inside it ---------- */
+#v-read.view{padding:0;margin:0 max(var(--gap),env(safe-area-inset-right,0px)) var(--gap) max(var(--gap),env(safe-area-inset-left,0px))}
+.rd-bar{position:sticky;top:0;z-index:5;background:var(--win)}
+.rd-bar-in{display:flex;align-items:center;gap:2px;padding:6px 8px 6px 4px}
 .rd-meta{flex:1;min-width:0;padding:0 4px}
-#rd-title{font-family:var(--f-read);font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#rd-ch{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#b-tts{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px 0 10px;border-radius:18px;border:1px solid var(--accent);background:none;color:var(--accent);font-weight:600;font-size:13.5px;flex:none}
-#b-tts svg{width:16px;height:16px}
-#b-tts.on{background:var(--accent);color:var(--on-accent)}
-.prog{height:2px;background:var(--line)}
-.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
-.hint{margin:16px 0 0;padding:10px 12px;border-radius:10px;background:var(--accent-soft);font-size:13.5px;display:flex;gap:10px;align-items:flex-start}
+#rd-title{font-weight:700;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rd-ch{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#b-tts{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px;border:1px solid var(--pink);background:none;color:var(--pink);font-weight:700;font-size:12.5px;flex:none;text-transform:lowercase}
+#b-tts svg{width:14px;height:14px}
+#b-tts.on{background:var(--pink);color:var(--on-acc)}
+.prog{height:3px;background:var(--pink-20)}
+.prog i{display:block;height:100%;width:0;background:var(--pink);transition:width .2s}
+.rd{padding:0 16px}
+.hint{margin:14px auto 0;max-width:42em;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--pink);font-size:12.5px;display:flex;gap:10px;align-items:flex-start}
 .hint p{margin:0;flex:1}
-.page{font-family:var(--f-read);font-size:var(--read-size);line-height:1.72;max-width:36em;margin:0 auto;padding-block:20px 8px;font-optical-sizing:auto;-webkit-user-select:text;user-select:text}
+.page{font-family:var(--f-read);font-size:var(--read-size);line-height:1.7;max-width:42em;margin:0 auto;padding-block:18px 8px;-webkit-user-select:text;user-select:text}
 .page p{margin:0 0 .9em;hyphens:auto}
-.page h2{font-size:1.2em;line-height:1.35;font-weight:600;margin:.4em 0 1.1em;text-align:left}
-.page p.reading{background:var(--accent-soft);box-shadow:-8px 0 0 var(--accent-soft),8px 0 0 var(--accent-soft);border-radius:2px}
-.w{border-radius:3px;cursor:pointer;-webkit-tap-highlight-color:transparent;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.w.st-known{color:var(--known)}
-.w.st-learning{color:var(--learning)}
-.w.st-trouble{color:var(--trouble)}
-.ch-done{max-width:36em;margin:4px auto 0;text-align:center}
-.w.tap{outline:2px solid var(--accent);outline-offset:1px}
-.w.speaking{background:var(--accent);color:var(--on-accent)}
-.ch-nav{display:flex;justify-content:space-between;gap:12px;max-width:36em;margin:8px auto 0;padding-block:12px 32px;border-top:1px solid var(--line)}
+.page h2{font-size:1.1em;line-height:1.4;font-weight:700;margin:.4em 0 1.1em}
+.page p.reading{background:var(--panel);box-shadow:-8px 0 0 var(--panel),8px 0 0 var(--panel)}
+.w{cursor:pointer;-webkit-tap-highlight-color:transparent;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.w.st-new{color:var(--c-new)}
+.w.st-learning{color:var(--c-learning)}
+.w.st-trouble{color:var(--c-trouble)}
+.w.tap{outline:2px solid var(--pink);outline-offset:1px}
+.w.speaking{background:var(--pink);color:var(--on-acc)}
+.ch-done{max-width:42em;margin:4px auto 0;text-align:center}
+.ch-nav{display:flex;justify-content:space-between;gap:var(--gap);max-width:42em;margin:8px auto 0;padding-block:12px 20px;border-top:1px solid var(--line)}
 .ch-nav .btn{flex:1}
-#selchip{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(82px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:var(--shadow)}
+#selchip{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:30}
 
 /* audio bar */
-#abar{flex:none;background:var(--surface);border-top:1px solid var(--line)}
-#abar .wrap{display:flex;align-items:center;gap:6px;padding-block:6px}
-#abar .a-name{flex:1;min-width:0;font-size:12.5px}
-#abar .a-name b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#abar .a-time{color:var(--muted);font-variant-numeric:tabular-nums}
-#a-seek{width:100%;accent-color:var(--accent);margin:2px 0 0}
-#a-rate{border:1px solid var(--line);background:var(--surface);border-radius:8px;height:34px;padding:0 4px;font-size:13px}
+#abar{flex:none;margin:0 max(var(--gap),env(safe-area-inset-right,0px)) var(--gap) max(var(--gap),env(safe-area-inset-left,0px));padding:4px 8px 4px 2px}
+.abar-in{display:flex;align-items:center;gap:4px}
+#abar .a-name{flex:1;min-width:0;font-size:12px}
+#abar .a-name b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#abar .a-time{color:var(--muted)}
+#a-seek{width:100%;accent-color:var(--pink);margin:2px 0 0}
+#a-rate{height:34px;padding:0 4px;font-size:12.5px}
 
-/* ---------- sheet ---------- */
-#scrim{position:fixed;inset:0;background:var(--scrim);z-index:40}
-#sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;background:var(--surface);border-radius:18px 18px 0 0;box-shadow:var(--shadow);max-height:86%;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom,0px)}
-#sheet .grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:8px auto 2px;flex:none}
-#sheet-body{overflow-y:auto;padding:4px max(18px,env(safe-area-inset-right,0px)) 20px max(18px,env(safe-area-inset-left,0px));max-width:720px;width:100%;margin:0 auto;box-sizing:border-box}
+/* ---------- floating window (word details, menus) ---------- */
+#scrim{position:fixed;inset:0;background:rgba(27,27,31,.72);z-index:40}
+#sheet{position:fixed;left:max(var(--gap),env(safe-area-inset-left,0px));right:max(var(--gap),env(safe-area-inset-right,0px));bottom:calc(var(--gap) + env(safe-area-inset-bottom,0px));z-index:41;max-height:calc(100% - 64px - env(safe-area-inset-top,0px));display:flex;flex-direction:column;padding:0}
+#sheet-body{overflow-y:auto;padding:6px 14px 16px}
 @media (min-width:800px){#sheet{left:50%;right:auto;width:720px;transform:translateX(-50%)}}
-.sh-head{display:flex;align-items:flex-start;gap:8px;padding-top:6px}
+.sh-head{display:flex;align-items:flex-start;gap:2px;padding-top:6px}
 .sh-head .t{flex:1;min-width:0}
-.sh-word{font-family:var(--f-read);font-size:28px;font-weight:600;line-height:1.2;overflow-wrap:anywhere}
-.sh-word.phrase{font-size:20px;font-weight:400;font-style:italic}
-.sh-sub{color:var(--muted);font-size:14px;margin-top:2px}
-.sh-sub .ipa{font-family:var(--f-read)}
-.sh-tr{font-size:21px;font-weight:600;margin:12px 0 2px;color:var(--accent);overflow-wrap:anywhere}
-.sh-other{color:var(--muted);font-size:14px}
+.sh-word{font-size:24px;font-weight:700;line-height:1.2;overflow-wrap:anywhere}
+.sh-word.phrase{font-size:17px;font-weight:400;font-style:italic}
+.sh-sub{color:var(--muted);font-size:12.5px;margin-top:2px}
+.sh-tr{font-size:19px;font-weight:700;margin:12px 0 2px;color:var(--pink);overflow-wrap:anywhere}
+.sh-other{color:var(--muted);font-size:13px}
 .sh-sec{margin-top:16px}
-.sh-sec h4{margin:0 0 4px}
+.sh-sec h4{margin:0 0 4px;font-weight:400}
 .sh-sec p{margin:0}
-.ctx{font-family:var(--f-read);font-size:16px;line-height:1.6}
-.ctx b{background:var(--hl2);font-weight:600;border-radius:3px;padding:0 2px}
-.ctx-tr{margin-top:6px!important;color:var(--muted);font-size:14.5px}
-.ex{font-family:var(--f-read);font-size:16px}
-.skel{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--line),var(--accent-soft),var(--line));background-size:200% 100%;animation:sh 1.2s linear infinite;margin:8px 0}
+.ctx{font-family:var(--f-read);font-size:15px;line-height:1.6}
+.ctx b{background:var(--pink);color:var(--on-acc);font-weight:700;padding:0 2px}
+.ex{font-family:var(--f-read);font-size:15px}
+.skel{height:12px;background:linear-gradient(90deg,var(--panel),var(--pink-20),var(--panel));background-size:200% 100%;animation:sh 1.2s linear infinite;margin:8px 0}
 @keyframes sh{to{background-position:-200% 0}}
 @media (prefers-reduced-motion:reduce){.skel{animation:none}.prog i{transition:none}}
-.status{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;align-items:center}
-.status button{height:38px;min-width:38px;padding:0 10px;border-radius:19px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-variant-numeric:tabular-nums}
-.status button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.status .sp{flex:1}
-.status .del{color:var(--danger);border-color:transparent;background:none}
-.status-cap{font-size:12.5px;color:var(--muted);margin-top:6px}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-top:8px}
-.pill i{width:8px;height:8px;border-radius:50%;background:var(--line)}
-.pill.st-known{color:var(--known);border-color:currentColor} .pill.st-known i{background:var(--known)}
-.pill.st-learning{color:var(--learning);border-color:currentColor} .pill.st-learning i{background:var(--learning)}
-.pill.st-trouble{color:var(--trouble);border-color:currentColor} .pill.st-trouble i{background:var(--trouble)}
-.states{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
-.states button{min-height:54px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);font-weight:700;font-size:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:6px 8px;text-align:center}
-.states button small{font-weight:500;font-size:12px;color:var(--muted)}
-.states .s-learning{color:var(--learning)} .states .s-trouble{color:var(--trouble)} .states .s-known{color:var(--known)} .states .s-ignored{color:var(--muted)}
-.states button[aria-pressed="true"]{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:2px 8px;border:1px solid var(--line);color:var(--muted);margin-top:8px}
+.pill i{width:8px;height:8px;background:var(--line)}
+.pill.st-new{color:var(--c-new);border-color:currentColor} .pill.st-new i{background:var(--c-new)}
+.pill.st-known{color:var(--c-known);border-color:currentColor} .pill.st-known i{background:var(--c-known)}
+.pill.st-learning{color:var(--c-learning);border-color:currentColor} .pill.st-learning i{background:var(--c-learning)}
+.pill.st-trouble{color:var(--c-trouble);border-color:currentColor} .pill.st-trouble i{background:var(--c-trouble)}
+.pill.st-ignored i{background:none;border:1px dashed var(--muted)}
+.states{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:16px}
+.states button{min-height:54px;border:1px solid var(--line);background:var(--panel);font-weight:700;font-size:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 8px;text-align:center;text-transform:lowercase}
+.states button small{font-weight:400;font-size:11.5px;color:var(--muted)}
+.states .s-learning{color:var(--c-learning)} .states .s-trouble{color:var(--c-trouble)} .states .s-known{color:var(--c-known)} .states .s-ignored{color:var(--muted)}
+.states button[aria-pressed="true"]{border:2px solid currentColor;background:var(--bg)}
 .states .wide{grid-column:1/-1}
 .unsave{margin-top:8px;text-align:center}
-.unsave button{background:none;border:0;color:var(--danger);font-weight:600;font-size:13.5px;padding:6px}
-.dict{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
+.unsave button{background:none;border:0;color:var(--danger);font-size:12.5px;padding:6px}
+.dict{margin-top:14px;padding:10px 12px;background:var(--panel);border:1px solid var(--line)}
 .dict .head{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .an{margin-top:8px}
 .an:first-of-type{margin-top:6px}
-.an .lem{font-family:var(--f-read);font-weight:600;font-size:17px}
-.an .tr{color:var(--accent);font-weight:600;font-size:16px}
-.an .tr .alt{color:var(--muted);font-weight:500}
-.an .gr{color:var(--muted);font-size:13.5px;margin-top:1px}
-.an .lang{font-size:10.5px;font-weight:700;letter-spacing:.06em;border:1px solid currentColor;border-radius:4px;padding:0 3px;margin-right:4px;vertical-align:1px}
+.an .lem{font-weight:700;font-size:15px}
+.an .tr{color:var(--pink);font-weight:700;font-size:14.5px}
+.an .tr .alt{color:var(--muted);font-weight:400}
+.an .gr{color:var(--muted);font-size:12.5px;margin-top:1px}
+.an .lang{font-size:10px;font-weight:700;border:1px solid currentColor;padding:0 3px;margin-right:4px;vertical-align:1px}
 .gloss{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px}
 .gloss span{display:inline-flex;flex-direction:column;line-height:1.25}
-.gloss b{font-family:var(--f-read);font-weight:400;font-size:16px}
-.gloss small{color:var(--accent);font-size:12.5px}
+.gloss b{font-family:var(--f-read);font-weight:400;font-size:15px}
+.gloss small{color:var(--lav);font-size:12px}
 .voices{list-style:none;margin:10px 0 0;padding:0}
 .voices li{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:10px 2px}
 .voices label{flex:1;min-width:0;display:flex;gap:10px;align-items:center}
+.voices input{accent-color:var(--pink)}
 .voices .vn{display:flex;flex-direction:column;min-width:0}
-.voices .vn b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.voices .vn b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .voices .vn small{color:var(--muted)}
-.tip{font-size:13.5px;color:var(--muted);margin-top:12px}
+.tip{font-size:12.5px;color:var(--muted);margin-top:12px}
 .tip ol{margin:6px 0 0;padding-left:20px}
-.err{color:var(--danger);font-size:14px;margin-top:10px}
-.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px;font-size:13.5px}
-.links a{color:var(--accent);font-weight:600}
+.err{color:var(--danger);font-size:13px;margin-top:10px}
 details.edit{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
-details.edit summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px}
+details.edit summary{cursor:pointer;color:var(--pink);font-size:13px;text-transform:lowercase}
 .field{display:flex;flex-direction:column;gap:5px;margin-top:10px;min-width:0}
-.field select,.field input,.field textarea{width:100%;max-width:100%;box-sizing:border-box}
-.row2>*{min-width:0}
-.field input,.field textarea,.field select{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px;min-height:22px}
+.field select,.field input,.field textarea{width:100%;max-width:100%}
+.field input,.field textarea,.field select,.vtools input,.quick select,#a-rate{border:1px solid var(--line);border-radius:0;background:var(--bg);color:var(--ink);padding:9px 10px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pink)}
+.field input[type=range]{accent-color:var(--pink);padding:0;border:0;background:none}
 .field textarea{min-height:90px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.row2>*{min-width:0}
+@media (max-width:520px){.row2{grid-template-columns:1fr}}
 .toc{list-style:none;margin:8px 0 0;padding:0}
-.toc button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 2px;display:flex;gap:12px;font-family:var(--f-read);font-size:16px}
-.toc button .n{color:var(--muted);font-family:var(--f-ui);font-size:13px;min-width:2.2em;font-variant-numeric:tabular-nums;padding-top:2px}
-.toc button[aria-current="true"]{color:var(--accent);font-weight:600}
+.toc button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 2px;display:flex;gap:12px;font-size:14px}
+.toc button .n{color:var(--muted);min-width:2.6em}
+.toc button[aria-current="true"]{color:var(--pink);font-weight:700}
 
 /* ---------- library ---------- */
-.lib-head{padding-block:28px 6px}
-.brand{font-family:var(--f-read);font-size:44px;font-weight:600;letter-spacing:-.02em;margin:0;line-height:1}
-.brand i{color:var(--accent);font-style:italic;font-weight:400}
-.tagline{margin:8px 0 0;color:var(--muted);font-size:15.5px;max-width:34em}
-.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-.sec{font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:30px 0 10px}
-.books{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.book{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;min-width:0}
-.cover{width:52px;height:74px;flex:none;border-radius:3px 6px 6px 3px;display:flex;align-items:flex-end;padding:6px;box-sizing:border-box;color:#fff;font-family:var(--f-read);font-size:9.5px;line-height:1.15;font-weight:600;overflow-wrap:anywhere;hyphens:auto;box-shadow:inset 4px 0 0 rgba(0,0,0,.18);overflow:hidden}
+.lib{grid-template-areas:"head" "books" "set" "bak" "foot"}
+.lib .t-head{grid-area:head} .lib .t-books{grid-area:books} .lib .t-set{grid-area:set} .lib .t-bak{grid-area:bak} .lib .foot{grid-area:foot}
+@media (min-width:900px){.lib{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-areas:"books head" "books set" "books bak" "foot foot";align-items:start}}
+.brand{font-size:30px;font-weight:800;color:var(--pink);margin:0;line-height:1.1}
+.brand .cur{display:inline-block;width:.5em;height:.95em;margin-left:6px;background:var(--pink);vertical-align:-.1em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.brand .cur{animation:none}}
+.tagline{margin:10px 0 0;font-size:13px}
+.legend{margin:6px 0 0;font-size:12.5px;color:var(--muted)}
+.legend b{font-weight:700}
+.actions{display:flex;gap:var(--gap);flex-wrap:wrap;margin-top:14px}
+.note{margin:0;font-size:13px}
+.books{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap)}
+.book{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:8px;min-width:0}
+.book.now{border-color:var(--pink)}
+.cover{width:52px;height:74px;flex:none;border:1px solid var(--line);background:var(--bg);object-fit:cover;display:block}
+.cover.gen{display:flex;flex-direction:column;justify-content:flex-end;padding:4px;border-top:3px solid var(--pink);color:var(--ink);font-size:7px;line-height:1.2;font-weight:700;overflow:hidden;overflow-wrap:normal;word-break:normal;hyphens:none}
 .book .info{flex:1;min-width:0;text-align:left;background:none;border:0;padding:0}
-.book .ti{font-family:var(--f-read);font-weight:600;font-size:16.5px;line-height:1.25;overflow-wrap:anywhere}
-.book .au{color:var(--muted);font-size:13px;margin-top:2px}
-.bar{height:4px;border-radius:2px;background:var(--line);margin-top:8px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--accent)}
-.book .pct{font-size:12px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
-.chip{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;padding:2px 7px;border-radius:999px;background:var(--accent-soft);color:var(--accent);vertical-align:2px;margin-left:4px;font-family:var(--f-ui)}
-.settings{display:grid;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 14px 14px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media (max-width:520px){.row2{grid-template-columns:1fr}}
-.sync{font-size:13px;color:var(--muted);margin-top:12px;display:flex;gap:8px;align-items:center}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
-.dot.on{background:var(--good)} .dot.err{background:var(--danger)}
-.foot{padding-block:28px 32px;color:var(--muted);font-size:12.5px}
+.book .ti{font-weight:700;font-size:14px;line-height:1.3;overflow-wrap:anywhere}
+.book .au{color:var(--lav);font-size:12px;margin-top:2px}
+.bar{height:4px;background:var(--pink-20);margin-top:8px}
+.bar i{display:block;height:100%;background:var(--pink)}
+.book .pct{font-size:11.5px;color:var(--muted);margin-top:4px}
+.chip{display:inline-block;font-size:10.5px;font-weight:400;padding:0 6px;border:1px solid var(--lav);color:var(--lav);vertical-align:2px;margin-left:6px}
+.settings{display:grid;gap:4px}
+.settings .field:first-child{margin-top:0}
+.foot{color:var(--muted);font-size:11.5px;margin:0;padding:2px 2px 6px}
 
-/* ---------- words ---------- */
-.v-head{padding-block:24px 4px}
-.v-head h1,.rv-head h1{font-family:var(--f-read);font-size:30px;margin:0;font-weight:600}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+/* ---------- dictionary ---------- */
+.words{grid-template-areas:"stats" "list" "quick"}
+.words .t-stats{grid-area:stats} .words .t-list{grid-area:list} .words .t-quick{grid-area:quick}
+@media (min-width:900px){.words{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"list stats" "list quick";align-items:start}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)}
 @media (max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}}
-.stat.known b{color:var(--known)} .stat.learning b{color:var(--learning)} .stat.trouble b{color:var(--trouble)}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
-.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums;line-height:1.1}
-.stat span{font-size:12.5px;color:var(--muted)}
-.vtools{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.vtools input{flex:1;min-width:160px;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:0 12px;height:42px}
+.stat{background:var(--panel);border:1px solid var(--line);padding:8px 10px}
+.stat b{display:block;font-size:22px;line-height:1.15}
+.stat span{font-size:11.5px;color:var(--muted)}
+.stat.known b{color:var(--c-known)} .stat.learning b{color:var(--c-learning)} .stat.trouble b{color:var(--c-trouble)} .stat.due b{color:var(--pink)}
+.vtools{display:flex;gap:var(--gap);flex-wrap:wrap}
+.vtools input{flex:1;min-width:160px;height:40px}
 .filters{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
-.filters button{height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--line);background:none;font-size:13px;font-weight:500}
-.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.wlist{list-style:none;margin:12px 0 0;padding:0}
-.wlist li button{width:100%;display:flex;gap:12px;align-items:baseline;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 2px}
-.wlist .lv{width:10px;height:10px;border-radius:3px;flex:none;align-self:center}
-.lv{background:none;border:2px solid var(--line)} .lv.st-known{background:var(--known);border-color:var(--known)} .lv.st-learning{background:var(--learning);border-color:var(--learning)} .lv.st-trouble{background:var(--trouble);border-color:var(--trouble)} .lv.st-ignored{border-style:dashed}
-.wlist .wl{color:var(--muted);font-size:13px;font-family:var(--f-ui)}
+.filters button{height:30px;padding:0 10px;border:1px solid var(--line);background:none;color:var(--muted);font-size:12px;text-transform:lowercase}
+.filters button[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:var(--on-acc);font-weight:700}
+.wlist{list-style:none;margin:10px 0 0;padding:0}
+.wlist li button{width:100%;display:flex;gap:10px;align-items:baseline;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 2px}
+.wlist .lv{width:10px;height:10px;flex:none;align-self:center}
+.lv{border:2px solid var(--line)} .lv.st-known{background:var(--c-known);border-color:var(--c-known)} .lv.st-learning{background:var(--c-learning);border-color:var(--c-learning)} .lv.st-trouble{background:var(--c-trouble);border-color:var(--c-trouble)} .lv.st-ignored{border-style:dashed}
+.wlist .ww{font-weight:700;font-size:14.5px;min-width:0;overflow-wrap:anywhere}
+.wlist .wl{color:var(--muted);font-size:12px;font-weight:400}
+.wlist .wt{flex:1;min-width:0;color:var(--muted);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
 .wlist li.more{text-align:center;padding:14px 0}
-.off-hits{margin-top:12px}
-.quick{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.quick p{margin:0 0 10px}
-.quick .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.quick select{border:1px solid var(--line);border-radius:10px;background:var(--paper);height:38px;padding:0 10px}
-.wlist .ww{font-family:var(--f-read);font-weight:600;font-size:17px;min-width:0;overflow-wrap:anywhere}
-.wlist .wt{flex:1;min-width:0;color:var(--muted);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
-.empty{padding:40px 8px;text-align:center;color:var(--muted)}
-.empty b{display:block;color:var(--ink);font-family:var(--f-read);font-size:19px;margin-bottom:6px}
+.off-hits .dict{margin-top:10px}
+.quick p{margin:0 0 10px;font-size:13px}
+.quick .row{display:flex;gap:var(--gap);flex-wrap:wrap;align-items:center}
+.quick select{height:36px;padding:0 8px}
+.empty{padding:32px 8px;text-align:center;color:var(--muted)}
+.empty b{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
 
 /* ---------- review ---------- */
-.rv-head{padding-block:24px 4px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.rv-count{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
-.rv-count b{color:var(--ink)}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 18px;margin-top:16px;min-height:260px;display:flex;flex-direction:column}
-.card .rv-word{font-family:var(--f-read);font-size:36px;font-weight:600;text-align:center;line-height:1.15;margin:8px 0 4px;overflow-wrap:anywhere}
-.card .rv-word.phrase{font-size:22px;font-weight:400;font-style:italic}
-.card .rv-ctx{font-family:var(--f-read);font-size:16px;line-height:1.6;color:var(--muted);text-align:center;margin-top:14px}
-.card .rv-ctx b{color:var(--ink);background:var(--hl3);border-radius:3px;padding:0 2px}
+.rev{max-width:760px}
+.rv-count{font-size:13px;color:var(--muted)}
+.rv-count .big{font-size:30px;font-weight:800;color:var(--pink);margin-right:6px}
+.card{background:var(--panel);border:1px solid var(--line);padding:20px 16px;margin-top:12px;min-height:240px;display:flex;flex-direction:column}
+.card .rv-word{font-size:30px;font-weight:700;text-align:center;line-height:1.15;margin:8px 0 4px;overflow-wrap:anywhere}
+.card .rv-word.phrase{font-size:19px;font-weight:400;font-style:italic}
+.card .rv-ctx{font-family:var(--f-read);font-size:14.5px;line-height:1.6;color:var(--muted);text-align:center;margin-top:14px}
+.card .rv-ctx b{background:var(--pink);color:var(--on-acc);padding:0 2px}
 .card .rv-ans{border-top:1px dashed var(--line);margin-top:18px;padding-top:16px;text-align:center}
-.card .rv-tr{font-size:24px;font-weight:600;color:var(--accent)}
-.card .rv-gr{font-size:14.5px;margin-top:8px;text-align:left}
+.card .rv-tr{font-size:21px;font-weight:700;color:var(--pink)}
+.card .rv-gr{font-size:13px;margin-top:8px;text-align:left}
 .card .speak{align-self:center;margin-top:4px}
-.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
-.grades button{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;font-weight:600;font-size:14px}
-.grades button small{font-weight:500;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
-.grades .g1{color:var(--danger)} .grades .g2{color:var(--warn)} .grades .g3{color:var(--good)} .grades .g4{color:var(--accent)}
-.reveal{width:100%;margin-top:14px;min-height:50px}
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);margin-top:12px}
+.grades button{border:1px solid var(--line);background:var(--panel);padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;font-weight:700;font-size:13px;text-transform:lowercase}
+.grades button small{font-weight:400;color:var(--muted);font-size:11.5px}
+.grades .g1{color:var(--c-new)} .grades .g2{color:var(--c-learning)} .grades .g3{color:var(--c-known)} .grades .g4{color:var(--pink)}
+.reveal{width:100%;margin-top:12px;min-height:48px}
 </style>
 </head>
 <body>
 <div id="app">
-  <!-- LIBRERIA -->
-  <section id="v-lib" class="view" hidden>
-    <div class="wrap">
-      <header class="lib-head">
-        <h1 class="brand">Legg<i>o</i></h1>
-        <p class="tagline">Leggi libri veri nella lingua che studi. Tocca una parola per capirla: <span style="color:var(--learning)">gialla</span> se la stai imparando, <span style="color:var(--trouble)">rossa</span> se ti dà problemi, <span style="color:var(--known)">verde</span> quando la sai.</p>
-        <div class="actions">
-          <label class="btn primary" for="f-book">Importa EPUB o TXT</label>
-          <input type="file" id="f-book" accept="application/epub+zip,text/plain,application/octet-stream" multiple hidden>
-          <button class="btn" id="b-paste">Incolla un testo</button>
-        </div>
-      </header>
-      <h2 class="sec">I tuoi libri</h2>
-      <ul class="books" id="books"></ul>
+  <nav id="nav" aria-label="Sezioni">
+    <div class="ws">
+      <button data-v="read" aria-current="page"><b>1</b>leggi</button>
+      <button data-v="lib"><b>2</b>libri</button>
+      <button data-v="words"><b>3</b>dizionario</button>
+      <button data-v="review"><b>4</b>ripasso<span class="badge" id="due-badge" hidden>0</span></button>
+    </div>
+    <span id="clock" aria-hidden="true"></span>
+  </nav>
 
-      <h2 class="sec">Impostazioni</h2>
-      <div class="settings">
-        <div class="row2">
-          <label class="field"><span class="label">Lingua che studi</span><select id="s-target"></select></label>
-          <label class="field"><span class="label">Traduzioni e spiegazioni in</span><select id="s-native"></select></label>
-        </div>
-        <div class="row2">
-          <div class="field"><span class="label">Voce</span><button class="btn" id="b-voices" style="justify-content:space-between"><span id="s-voice-name">Automatica</span><span aria-hidden="true">›</span></button></div>
-          <label class="field"><span class="label">Velocità voce · <span id="s-rate-v"></span></span><input type="range" id="s-rate" min="0.6" max="1.3" step="0.05"></label>
-        </div>
-        <div class="row2">
-          <label class="field"><span class="label">Tema</span><select id="s-theme"><option value="dark">Scuro</option><option value="light">Chiaro</option><option value="system">Come il telefono</option></select></label>
-          <div class="field"><span class="label">Prova</span><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn small" id="b-voice-test">Ascolta la voce</button></div></div>
+  <!-- LIBRI -->
+  <section id="v-lib" class="view" hidden>
+    <div class="tiles lib">
+      <div class="win active t-head">
+        <div class="wtitle">~/leggo</div>
+        <h1 class="brand">leggo<span class="cur" aria-hidden="true"></span></h1>
+        <p class="tagline">Leggi libri veri nella lingua che studi e tocca una parola per capirla.</p>
+        <p class="legend"><b class="c-new">rossa</b> nuova · <b class="c-learning">gialla</b> la stai studiando · <b class="c-trouble">lilla</b> ti dà problemi · <b class="c-known">bianca</b> la sai</p>
+        <div class="actions">
+          <label class="btn primary" for="f-book">› importa epub o txt</label>
+          <input type="file" id="f-book" accept="application/epub+zip,text/plain,application/octet-stream" multiple hidden>
+          <button class="btn" id="b-paste">› incolla un testo</button>
         </div>
       </div>
-
-      <h2 class="sec">Backup delle parole</h2>
-      <div class="settings">
-        <p style="margin:10px 0 0">Le parole e i ripassi sono salvati su questo telefono. Fai un backup ogni tanto, o per portarli su un altro dispositivo.</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+      <div class="win t-books"><div class="wtitle">libri</div><ul class="books" id="books"></ul></div>
+      <div class="win t-set"><div class="wtitle">impostazioni</div>
+        <div class="settings">
+          <div class="row2">
+            <label class="field"><span class="label">Lingua che studi</span><select id="s-target"></select></label>
+            <label class="field"><span class="label">Traduzioni e spiegazioni in</span><select id="s-native"></select></label>
+          </div>
+          <div class="row2">
+            <div class="field"><span class="label">Voce</span><button class="btn" id="b-voices" style="justify-content:space-between;text-transform:none"><span id="s-voice-name">Automatica</span><span aria-hidden="true">›</span></button></div>
+            <label class="field"><span class="label">Velocità voce · <span id="s-rate-v"></span></span><input type="range" id="s-rate" min="0.6" max="1.3" step="0.05"></label>
+          </div>
+          <div class="row2">
+            <label class="field"><span class="label">Carattere del testo</span><select id="s-face"><option value="mono">Mono · JetBrains Mono</option><option value="serif">Serif · Literata</option></select></label>
+            <div class="field"><span class="label">Prova</span><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn small" id="b-voice-test">Ascolta la voce</button></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="win t-bak"><div class="wtitle">backup</div>
+        <p class="note">Le parole e i ripassi sono salvati su questo telefono. Fai un backup ogni tanto, o per portarli su un altro dispositivo.</p>
+        <div class="actions" style="margin-top:12px">
           <button class="btn small" id="b-backup">Esporta backup</button>
           <label class="btn small" for="f-restore">Ripristina da backup</label>
           <input type="file" id="f-restore" accept="application/json,text/plain,application/octet-stream" hidden>
         </div>
       </div>
-      <p class="foot">Leggo 1.1 · I libri, gli audiolibri e il dizionario restano su questo telefono. Gli EPUB protetti da DRM non si possono aprire. Dizionario offline: Apertium (GPL) e FrequencyWords (MIT).</p>
+      <p class="foot">leggo <span id="ver">1.1</span> · Libri, audiolibri e dizionario restano su questo telefono: l'app non usa internet. Gli EPUB protetti da DRM non si possono aprire. Dizionario offline: Apertium (GPL) e FrequencyWords (MIT). Caratteri: JetBrains Mono e Literata (OFL).</p>
     </div>
   </section>
 
   <!-- LEGGI -->
-  <section id="v-read" class="view">
+  <section id="v-read" class="view win active">
     <div class="rd-bar">
-      <div class="wrap rd-bar-in">
+      <div class="rd-bar-in">
         <button class="icon-btn" id="b-toc" aria-label="Indice dei capitoli"></button>
         <div class="rd-meta"><div id="rd-title">Le avventure di Pinocchio</div><div id="rd-ch">Capitolo I</div></div>
-        <button class="icon-btn" id="b-font" aria-label="Dimensione del testo"></button>
+        <button class="icon-btn" id="b-font" aria-label="Testo e colori"></button>
         <button class="icon-btn" id="b-audio" aria-label="Audiolibro"></button>
         <button id="b-tts" aria-pressed="false"></button>
       </div>
       <div class="prog"><i id="rd-prog"></i></div>
     </div>
-    <article class="wrap">
-      <div class="hint" id="hint" hidden><p>Tocca una parola per traduzione, grammatica e pronuncia, anche senza internet. Bianca = non la sai ancora, <b style="color:var(--learning)">gialla</b> = la stai studiando, <b style="color:var(--trouble)">rossa</b> = ti dà problemi, <b style="color:var(--known)">verde</b> = la sai.</p><button class="btn ghost small" id="b-hint">Ok</button></div>
+    <article class="rd">
+      <div class="hint" id="hint" hidden><p>Tocca una parola per traduzione, grammatica e pronuncia, anche senza internet. <b class="c-new">Rossa</b> = nuova, <b class="c-learning">gialla</b> = la stai studiando, <b class="c-trouble">lilla</b> = ti dà problemi, <b class="c-known">bianca</b> = la sai.</p><button class="btn ghost small" id="b-hint">ok</button></div>
       <div class="page" id="page"></div>
-      <div class="ch-done"><button class="btn ghost small" id="b-allknown">Segna le parole bianche del capitolo come conosciute</button></div>
+      <div class="ch-done"><button class="btn ghost small" id="b-allknown">Segna le parole rosse del capitolo come conosciute</button></div>
       <nav class="ch-nav"><button class="btn" id="b-prev">‹ Precedente</button><button class="btn" id="b-next">Successivo ›</button></nav>
     </article>
   </section>
 
   <!-- DIZIONARIO -->
   <section id="v-words" class="view" hidden>
-    <div class="wrap">
-      <header class="v-head"><h1>Dizionario</h1></header>
-      <div class="stats">
-        <div class="stat known"><b id="st-known">0</b><span>conosciute</span></div>
-        <div class="stat learning"><b id="st-learn">0</b><span>in studio</span></div>
-        <div class="stat trouble"><b id="st-trouble">0</b><span>difficili</span></div>
-        <div class="stat"><b id="st-due">0</b><span>da ripassare</span></div>
+    <div class="tiles words">
+      <div class="win t-stats"><div class="wtitle">conteggio</div>
+        <div class="stats">
+          <div class="stat known"><b id="st-known">0</b><span>conosciute</span></div>
+          <div class="stat learning"><b id="st-learn">0</b><span>in studio</span></div>
+          <div class="stat trouble"><b id="st-trouble">0</b><span>difficili</span></div>
+          <div class="stat due"><b id="st-due">0</b><span>da ripassare</span></div>
+        </div>
       </div>
-      <div class="vtools">
-        <input type="search" id="w-q" placeholder="Cerca una parola italiana o una traduzione" aria-label="Cerca">
+      <div class="win active t-list"><div class="wtitle">dizionario</div>
+        <div class="vtools">
+          <input type="search" id="w-q" placeholder="Cerca una parola o una traduzione" aria-label="Cerca">
+        </div>
+        <div class="filters" id="w-filters">
+          <button data-f="all" aria-pressed="true">Tutte</button>
+          <button data-f="learning" aria-pressed="false">In studio</button>
+          <button data-f="trouble" aria-pressed="false">Difficili</button>
+          <button data-f="known" aria-pressed="false">Conosciute</button>
+          <button data-f="phrase" aria-pressed="false">Frasi</button>
+          <button data-f="ignored" aria-pressed="false">Ignorate</button>
+        </div>
+        <div class="off-hits" id="off-hits"></div>
+        <ul class="wlist" id="wlist"></ul>
       </div>
-      <div class="filters" id="w-filters">
-        <button data-f="all" aria-pressed="true">Tutte</button>
-        <button data-f="learning" aria-pressed="false">In studio</button>
-        <button data-f="trouble" aria-pressed="false">Difficili</button>
-        <button data-f="known" aria-pressed="false">Conosciute</button>
-        <button data-f="phrase" aria-pressed="false">Frasi</button>
-        <button data-f="ignored" aria-pressed="false">Ignorate</button>
-      </div>
-      <div class="off-hits" id="off-hits"></div>
-      <ul class="wlist" id="wlist"></ul>
-      <div class="quick" id="quick">
-        <p><b>Parti dal tuo livello.</b> Segna come conosciute (verdi) le parole italiane più comuni che sai già, così nel testo restano bianche solo quelle nuove.</p>
+      <div class="win t-quick quick" id="quick"><div class="wtitle">avvio rapido</div>
+        <p>Segna come conosciute (bianche) le parole italiane più comuni che sai già: nel testo resteranno rosse solo quelle nuove.</p>
         <div class="row">
           <select id="q-n" aria-label="Quante parole"><option value="250">Le 250 più comuni</option><option value="500">Le 500 più comuni</option><option value="1000" selected>Le 1.000 più comuni</option><option value="2000">Le 2.000 più comuni</option><option value="3000">Le 3.000 più comuni</option><option value="5000">Le 5.000 più comuni</option></select>
           <button class="btn small" id="b-quick">Segna come conosciute</button>
           <button class="btn ghost small" id="b-quick-undo" hidden>Annulla l'avvio rapido</button>
         </div>
+        <div class="row" style="margin-top:14px"><button class="btn small" id="b-export">Esporta per Anki</button></div>
       </div>
-      <div class="vtools" style="margin:18px 0 30px"><button class="btn small" id="b-export">Esporta per Anki</button></div>
     </div>
   </section>
 
   <!-- RIPASSO -->
   <section id="v-review" class="view" hidden>
-    <div class="wrap">
-      <header class="rv-head"><h1>Ripasso</h1><div class="rv-count" id="rv-count"></div></header>
-      <div id="rv-area"></div>
+    <div class="tiles rev">
+      <div class="win active"><div class="wtitle">ripasso</div>
+        <div class="rv-count" id="rv-count"></div>
+        <div id="rv-area"></div>
+      </div>
     </div>
   </section>
 
-  <div id="abar" hidden>
-    <div class="wrap">
+  <div id="abar" class="win" hidden>
+    <div class="abar-in">
       <button class="icon-btn" id="a-back" aria-label="Indietro 15 secondi"></button>
       <button class="icon-btn" id="a-play" aria-label="Riproduci"></button>
       <button class="icon-btn" id="a-fwd" aria-label="Avanti 15 secondi"></button>
@@ -388,20 +411,11 @@ details.edit summary{cursor:pointer;color:var(--accent);font-weight:600;font-siz
     </div>
     <audio id="aud" preload="metadata"></audio>
   </div>
-
-  <nav id="nav" aria-label="Sezioni">
-    <div class="wrap">
-      <button data-v="lib"><span class="ic" data-i="lib"></span>Libreria</button>
-      <button data-v="read" aria-current="page"><span class="ic" data-i="read"></span>Leggi</button>
-      <button data-v="words"><span class="ic" data-i="words"></span>Dizionario</button>
-      <button data-v="review"><span class="ic" data-i="review"></span>Ripasso<span class="badge" id="due-badge" hidden>0</span></button>
-    </div>
-  </nav>
 </div>
 
 <button class="btn primary" id="selchip" hidden>Traduci la selezione</button>
 <div id="scrim" hidden></div>
-<div id="sheet" role="dialog" aria-modal="true" hidden><div class="grab"></div><div id="sheet-body"></div></div>
+<div id="sheet" class="win active" role="dialog" aria-modal="true" hidden><div id="sheet-body"></div></div>
 <div id="toast" role="status" hidden></div>
 
 <script src="jszip.min.js"></script>
@@ -451,24 +465,27 @@ const LANGS = {
   de: { name: "Deutsch", en: "German", tts: "de" },
   pt: { name: "Português", en: "Portuguese", tts: "pt" },
 };
-const settings = Object.assign({ target: "it", native: "es", rate: 1, voice: "", font: 19, hint: true, theme: "dark" }, lsGet("leggo.settings", {}));
-delete settings.newPerDay;
+const settings = Object.assign({ target: "it", native: "es", rate: 1, voice: "", font: 19, face: "mono", hintSeen: 0 }, lsGet("leggo.settings", {}));
+delete settings.newPerDay; delete settings.theme; delete settings.hint;   // 1.2: the palette is fixed and dark
 const saveSettings = () => lsSet("leggo.settings", settings);
 const mono = () => settings.native === settings.target;
-function applyTheme() {
-  const r = document.documentElement;
-  if (settings.theme === "light" || settings.theme === "dark") r.setAttribute("data-theme", settings.theme); else r.removeAttribute("data-theme");
+/* reading font: JetBrains Mono (Hyprland style, the default) or Literata. The mono face is wide and has a tall
+   x-height, so it is set at 90% of the chosen size to read like the serif at full size. */
+function applyReadFont() {
+  const st = document.documentElement.style, isMono = settings.face !== "serif";
+  st.setProperty("--f-read", isMono ? "var(--f-mono)" : "var(--f-serif)");
+  st.setProperty("--read-size", (isMono ? Math.round(settings.font * 9) / 10 : settings.font) + "px");
 }
-applyTheme();
+applyReadFont();
 
 /* ---------------- personal dictionary (IndexedDB "words", in memory as `words`) ----------------
-   state: "learning" (yellow, in review) | "trouble" (red, in review) | "known" (green) | "ignored" (stays white)
-   A word that is not in `words` is unknown and stays white. */
+   state: "learning" (yellow, in review) | "trouble" (lavender, in review) | "known" (white) | "ignored" (white)
+   A word that is not in `words` is new and shows red. */
 let words = {};
 const STATE = {
   learning: { name: "In studio", short: "gialla" },
-  trouble: { name: "Difficile", short: "rossa" },
-  known: { name: "Conosciuta", short: "verde" },
+  trouble: { name: "Difficile", short: "lilla" },
+  known: { name: "Conosciuta", short: "bianca" },
   ignored: { name: "Ignorata", short: "bianca" },
 };
 const norm = s => s.normalize("NFC").toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
@@ -583,7 +600,12 @@ const cur = { book: SAMPLE, ch: 0 };
 
 /* ---------------- tokenizing & rendering the page ---------------- */
 const WORD_RE = /[\p{L}\p{M}]+(?:['’](?=\p{L}))?/gu;
-const clsFor = k => { const w = words[k]; return w && w.kind !== "phrase" && w.state && w.state !== "ignored" ? "w st-" + w.state : "w"; };
+// new word (not in the dictionary) = red, learning = yellow, trouble = lavender, known and ignored = plain white text
+const clsFor = k => {
+  const w = words[k];
+  if (!w || !w.state || w.kind === "phrase") return "w st-new";
+  return w.state === "learning" || w.state === "trouble" ? "w st-" + w.state : "w";
+};
 function tokenize(t) {
   let out = "", last = 0;
   for (const m of t.matchAll(WORD_RE)) {
@@ -613,6 +635,7 @@ function renderChapter(restore) {
   });
   posMap[b.id] = Object.assign(posMap[b.id] || {}, { ch: cur.ch }); lsSet("leggo.last", b.id); savePos();
   refreshAudioBar();
+  widgetUpdate();
 }
 function updateProgress() {
   const v = $("#v-read"), b = cur.book;
@@ -621,7 +644,7 @@ function updateProgress() {
   $("#rd-prog").style.width = (pct * 100).toFixed(1) + "%";
   posMap[b.id] = { ch: cur.ch, r, pct };
 }
-let posT; $("#v-read").addEventListener("scroll", () => { updateProgress(); clearTimeout(posT); posT = setTimeout(savePos, 400); }, { passive: true });
+let posT; $("#v-read").addEventListener("scroll", () => { updateProgress(); clearTimeout(posT); posT = setTimeout(() => { savePos(); widgetUpdate(); }, 400); }, { passive: true });
 function openBook(id, ch) {
   const b = books.find(x => x.id === id) || SAMPLE;
   cur.book = b;
@@ -632,8 +655,6 @@ function openBook(id, ch) {
 }
 $("#b-prev").onclick = () => { if (cur.ch > 0) { cur.ch--; renderChapter(false); } };
 $("#b-next").onclick = () => { if (cur.ch < cur.book.chapters.length - 1) { cur.ch++; renderChapter(false); } };
-$("#page").style.setProperty("--read-size", settings.font + "px");
-document.documentElement.style.setProperty("--read-size", settings.font + "px");
 
 /* sentence helpers */
 function sentenceAt(text, o) {
@@ -874,7 +895,7 @@ function boldIn(ctx, text) {
 const fmtDue = t => { const d = (t - Date.now()) / 864e5; return d <= 0 ? "oggi" : d < 1 ? "entro oggi" : d < 1.5 ? "domani" : d < 30 ? "tra " + Math.round(d) + " giorni" : "tra " + Math.round(d / 30) + " mesi"; };
 function stateLine(w) {
   const saved = !!words[w.key], s = saved ? w.state : null;
-  if (!s) return `<span class="pill"><i></i>Nuova · bianca</span>`;
+  if (!s) return `<span class="pill st-new"><i></i>Nuova · rossa</span>`;
   let extra = "";
   if ((s === "learning" || s === "trouble") && w.srs) extra = " · ripasso " + fmtDue(w.srs.due);
   if (s === "trouble" && w.srs && w.srs.lapses) extra += ` · sbagliata ${w.srs.lapses} ${w.srs.lapses === 1 ? "volta" : "volte"}`;
@@ -900,10 +921,10 @@ function stateButtons(w) {
   if (ph) return `<div class="states"><button class="s-learning wide" data-act="state" data-s="learning" aria-pressed="${s === "learning"}">${s ? "Nel ripasso" : "Salva la frase nel ripasso"}<small>la ripasserai con le schede</small></button></div>${saved ? `<div class="unsave"><button data-act="unsave">Togli dal dizionario</button></div>` : ""}`;
   return `<div class="states" role="group" aria-label="Quanto conosci questa parola">
     <button class="s-learning" data-act="state" data-s="learning" aria-pressed="${s === "learning"}">Non la so<small>gialla · va nel ripasso</small></button>
-    <button class="s-trouble" data-act="state" data-s="trouble" aria-pressed="${s === "trouble"}">Mi dà problemi<small>rossa · ripasso più spesso</small></button>
-    <button class="s-known" data-act="state" data-s="known" aria-pressed="${s === "known"}">La so<small>verde</small></button>
+    <button class="s-trouble" data-act="state" data-s="trouble" aria-pressed="${s === "trouble"}">Mi dà problemi<small>lilla · ripasso più spesso</small></button>
+    <button class="s-known" data-act="state" data-s="known" aria-pressed="${s === "known"}">La so<small>bianca</small></button>
     <button class="s-ignored" data-act="state" data-s="ignored" aria-pressed="${s === "ignored"}">Ignora<small>nomi propri, parole straniere</small></button>
-  </div>${saved ? `<div class="unsave"><button data-act="unsave">Togli dal dizionario (torna bianca)</button></div>` : ""}`;
+  </div>${saved ? `<div class="unsave"><button data-act="unsave">Togli dal dizionario (torna rossa)</button></div>` : ""}`;
 }
 function renderWordSheet() {
   const w = sheetWord; if (!w) return;
@@ -943,7 +964,7 @@ function setState(w, s) {
   if (w._off && w._off !== "loading") applyOffline(w);
   touch(w); recolor(w.key); refreshCounts();
   if (!$("#v-words").hidden) renderWords();
-  const msg = { learning: w.kind === "phrase" ? "Frase aggiunta al ripasso" : "Gialla · aggiunta al ripasso", trouble: "Rossa · la ripasserai più spesso", known: "Verde · la sai", ignored: "Ignorata" }[s];
+  const msg = { learning: w.kind === "phrase" ? "Frase aggiunta al ripasso" : "Gialla · aggiunta al ripasso", trouble: "Lilla · la ripasserai più spesso", known: "Bianca · la sai", ignored: "Ignorata" }[s];
   toast(msg);
 }
 $("#sheet-body").addEventListener("click", e => {
@@ -1116,18 +1137,18 @@ $("#b-toc").onclick = () => {
 };
 sheetAct.goch = b => { cur.ch = +b.dataset.i; closeSheet(); renderChapter(false); };
 $("#b-font").onclick = () => {
-  openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:22px">Testo</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
+  openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:20px">Testo</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
     <label class="field"><span class="label">Dimensione · <span id="fs-v">${settings.font}px</span></span><input type="range" id="fs" min="15" max="28" step="1" value="${settings.font}"></label>
+    <label class="field"><span class="label">Carattere</span><select id="fs-face"><option value="mono">Mono · JetBrains Mono</option><option value="serif">Serif · Literata</option></select></label>
     <p class="ctx" style="margin-top:14px">C'era una volta un pezzo di legno.</p>
-    <label class="field"><span class="label">Tema</span><select id="fs-theme"><option value="dark">Scuro</option><option value="light">Chiaro</option><option value="system">Come il telefono</option></select></label>
     <div class="sh-sec"><span class="label">Colori delle parole</span>
-    <p class="ctx" style="margin-top:6px"><span class="w">bianca: non la sai</span> · <span class="w st-learning">gialla: la stai studiando</span> · <span class="w st-trouble">rossa: ti dà problemi</span> · <span class="w st-known">verde: la sai</span></p></div>`);
-  $("#fs-theme").value = settings.theme;
-  $("#fs-theme").onchange = e => { settings.theme = e.target.value; saveSettings(); applyTheme(); };
-  $("#fs").oninput = e => { settings.font = +e.target.value; $("#fs-v").textContent = settings.font + "px"; document.documentElement.style.setProperty("--read-size", settings.font + "px"); $("#page").style.setProperty("--read-size", settings.font + "px"); saveSettings(); };
+    <p class="ctx" style="margin-top:6px"><span class="c-new">rossa: nuova</span> · <span class="c-learning">gialla: la stai studiando</span> · <span class="c-trouble">lilla: ti dà problemi</span> · <span class="c-known">bianca: la sai</span></p></div>`);
+  $("#fs-face").value = settings.face;
+  $("#fs-face").onchange = e => { settings.face = e.target.value; saveSettings(); applyReadFont(); };
+  $("#fs").oninput = e => { settings.font = +e.target.value; $("#fs-v").textContent = settings.font + "px"; saveSettings(); applyReadFont(); };
 };
-if (settings.hint) $("#hint").hidden = false;
-$("#b-hint").onclick = () => { $("#hint").hidden = true; settings.hint = false; saveSettings(); };
+if (settings.hintSeen !== 2) $("#hint").hidden = false;   // shown again once in 1.2: the word colours changed
+$("#b-hint").onclick = () => { $("#hint").hidden = true; settings.hintSeen = 2; saveSettings(); };
 
 /* ---------------- audiobook ---------------- */
 const aud = $("#aud"); let audUrl = null, audBook = null;
@@ -1206,7 +1227,7 @@ async function parseEpub(file) {
   const man = {}; let navHref = null, ncxHref = null;
   for (const it of opf.getElementsByTagNameNS("*", "item")) {
     const id = it.getAttribute("id"), href = it.getAttribute("href"), mt = it.getAttribute("media-type") || "", pr = it.getAttribute("properties") || "";
-    man[id] = { href, mt };
+    man[id] = { href, mt, pr };
     if (/\bnav\b/.test(pr)) navHref = href;
     if (mt === "application/x-dtbncx+xml") ncxHref = href;
   }
@@ -1241,7 +1262,51 @@ async function parseEpub(file) {
   }
   if (!chapters.length) throw new Error("Non ho trovato testo in questo EPUB.");
   chapters.forEach((c, i) => { if (!c.title) c.title = "Sezione " + (i + 1); });
-  return { title: firstNS(opf, "title") || file.name.replace(/\.epub$/i, ""), author: firstNS(opf, "creator"), lang: (firstNS(opf, "language") || "").slice(0, 2).toLowerCase(), chapters };
+  let cover = ""; try { cover = await epubCover(zip, opf, base, man); } catch {}
+  return { title: firstNS(opf, "title") || file.name.replace(/\.epub$/i, ""), author: firstNS(opf, "creator"), lang: (firstNS(opf, "language") || "").slice(0, 2).toLowerCase(), chapters, ...(cover ? { cover } : {}) };
+}
+/* cover image: EPUB 3 "cover-image", EPUB 2 <meta name="cover">, the image on the guide's cover page,
+   or an image whose file name says "cover". Stored small (JPEG, at most 360 × 540) inside the book record. */
+async function epubCover(zip, opf, base, man) {
+  const items = Object.values(man);
+  const isImg = x => /^image\/(jpe?g|png|gif|webp)$/i.test(x.mt) || /\.(jpe?g|png|gif|webp)$/i.test(x.href || "");
+  let it = items.find(x => /\bcover-image\b/.test(x.pr || "") && isImg(x));
+  if (!it) {
+    const m = [...opf.getElementsByTagNameNS("*", "meta")].find(x => x.getAttribute("name") === "cover");
+    const ref = m && man[m.getAttribute("content")];
+    if (ref && isImg(ref)) it = ref;
+  }
+  let path = it ? resolvePath(base, decodeURIComponent(it.href)) : "", mt = it ? it.mt : "";
+  if (!path) {
+    const ref = [...opf.getElementsByTagNameNS("*", "reference")].find(r => (r.getAttribute("type") || "").toLowerCase() === "cover");
+    const page = ref ? resolvePath(base, decodeURIComponent((ref.getAttribute("href") || "").split("#")[0])) : "";
+    if (page && zip.file(page)) {
+      const d = new DOMParser().parseFromString(await zip.file(page).async("string"), "text/html");
+      const img = d.querySelector("img[src]"), im = d.querySelector("image");
+      const src = img ? img.getAttribute("src") : im ? im.getAttribute("xlink:href") || im.getAttribute("href") : "";
+      if (src) path = resolvePath(page.replace(/[^/]*$/, ""), decodeURIComponent(src));
+    }
+  }
+  if (!path) { const c = items.find(x => isImg(x) && /cover/i.test(x.href || "")); if (c) { path = resolvePath(base, decodeURIComponent(c.href)); mt = c.mt; } }
+  const f = path && zip.file(path); if (!f) return "";
+  return shrinkImage(new Blob([await f.async("arraybuffer")], { type: mt || "" }), 360, 540);
+}
+// Shrinks an image Blob to fit maxW × maxH and returns a JPEG data URL ("" if the image can't be read).
+function shrinkImage(blob, maxW, maxH) {
+  return new Promise(res => {
+    const url = URL.createObjectURL(blob), img = new Image();
+    const done = v => { URL.revokeObjectURL(url); res(v); };
+    img.onload = () => {
+      try {
+        const s = Math.min(1, maxW / img.naturalWidth, maxH / img.naturalHeight), c = document.createElement("canvas");
+        c.width = Math.max(1, Math.round(img.naturalWidth * s)); c.height = Math.max(1, Math.round(img.naturalHeight * s));
+        const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+        done(c.toDataURL("image/jpeg", 0.86));
+      } catch { done(""); }
+    };
+    img.onerror = () => done("");
+    img.src = url;
+  });
 }
 function textToChapters(text) {
   text = text.replace(/\r\n?/g, "\n");
@@ -1269,17 +1334,22 @@ async function addBook(b) {
   books.push(b); renderLibrary(); return b;
 }
 $("#f-book").onchange = async e => {
-  const files = [...e.target.files]; e.target.value = ""; let last = null;
+  const files = [...e.target.files]; e.target.value = ""; let last = null, isNew = false, msg = "";
   for (const f of files) {
     toast("Importo «" + f.name + "»…", 60000);
     try {
       let b;
       if (/\.epub$/i.test(f.name) || f.type === "application/epub+zip") b = await parseEpub(f);
       else { const ch = textToChapters(await readTextFile(f)); if (!ch.length) throw new Error("Il file è vuoto."); b = { title: f.name.replace(/\.[^.]+$/, ""), author: "", chapters: ch }; }
-      last = await addBook(b);
+      // the same book imported again: keep its entry (and the reading position), take the cover if this file has one
+      const old = books.find(x => !x.sample && x.title === b.title && (x.author || "") === (b.author || "") && x.chapters.length === b.chapters.length);
+      if (old) {
+        if (b.cover && b.cover !== old.cover) { old.cover = b.cover; try { await idb.put("books", old); } catch {} if (cur.book === old) widgetUpdate(true); }
+        last = old; isNew = false; msg = "«" + old.title + (b.cover ? "»: copertina aggiornata" : "» è già nella tua libreria");
+      } else { last = await addBook(b); isNew = true; msg = "«" + last.title + "» è nella tua libreria"; }
     } catch (err) { toast((err && err.message) || "Importazione non riuscita.", 5000); last = null; }
   }
-  if (last) { toast("«" + last.title + "» è nella tua libreria"); openBook(last.id, 0); }
+  if (last) { toast(msg); renderLibrary(); openBook(last.id, isNew ? 0 : undefined); }
 };
 $("#b-paste").onclick = () => {
   openSheet(`<div class="sh-head"><div class="t"><div class="sh-word" style="font-size:22px">Incolla un testo</div><div class="sh-sub">Un articolo, un racconto, la pagina di un giornale.</div></div><button class="icon-btn" data-act="close" aria-label="Chiudi">${I.close}</button></div>
@@ -1294,12 +1364,12 @@ sheetAct.pastego = async () => {
 };
 
 /* ---------------- library ---------------- */
-function coverColor(s) { let h = 0; for (const c of s) h = (h * 37 + c.codePointAt(0)) % 360; return `hsl(${h} 38% 34%)`; }
 function renderLibrary() {
   const list = [...books].sort((a, b) => (b.sample ? -1 : 0) - (a.sample ? -1 : 0) || (b.added || 0) - (a.added || 0));
   $("#books").innerHTML = list.map(b => {
     const p = posMap[b.id]; const pct = Math.round(((p && p.pct) || 0) * 100);
-    return `<li class="book"><div class="cover" style="background:${coverColor(b.title)}">${esc(b.title.slice(0, 40))}</div>
+    const cover = b.cover ? `<img class="cover" src="${esc(b.cover)}" alt="">` : `<div class="cover gen" aria-hidden="true">${esc(b.title.slice(0, 40))}</div>`;
+    return `<li class="book${b.id === cur.book.id ? " now" : ""}">${cover}
       <button class="info" data-open="${esc(b.id)}"><div class="ti">${esc(b.title)}${b.sample ? '<span class="chip">esempio</span>' : ""}</div><div class="au">${esc(b.author || "")}${b.author ? " · " : ""}${b.chapters.length} ${b.chapters.length === 1 ? "capitolo" : "capitoli"}</div>
       <div class="bar"><i style="width:${pct}%"></i></div><div class="pct">${pct ? pct + "% letto" : "Da iniziare"}</div></button>
       ${b.sample ? "" : `<button class="icon-btn" data-delbook="${esc(b.id)}" aria-label="Elimina ${esc(b.title)}">${I.trash}</button>`}</li>`;
@@ -1316,23 +1386,101 @@ $("#books").addEventListener("click", async e => {
   renderLibrary(); toast("Libro eliminato");
 });
 
+/* ---------------- home-screen widget (Android) ----------------
+   LeggoWidget is the app's own native plugin (MainActivity registers it). It keeps the cover, title and progress
+   of the book you are reading in the app's private storage and redraws the "In lettura" widget. Nothing goes online. */
+const WidgetP = Plug("LeggoWidget");
+const wg = { book: null, sig: "", t: 0, cover: { key: "", url: "" } };
+function widgetUpdate(coverChanged) {
+  if (!WidgetP) return;
+  if (coverChanged) wg.book = null;
+  clearTimeout(wg.t); wg.t = setTimeout(pushWidget, 1200);
+}
+async function pushWidget() {
+  clearTimeout(wg.t);
+  const b = cur.book; if (!WidgetP || !b) return;
+  const p = posMap[b.id] || {};
+  const data = { bookId: b.id, title: b.title, author: (b.author || "").trim(), detail: `cap ${cur.ch + 1}/${b.chapters.length}`, progress: Math.round(Math.min(1, Math.max(0, p.pct || 0)) * 100) };
+  const sig = JSON.stringify(data);
+  if (wg.book === b.id && wg.sig === sig) return;
+  try {
+    if (wg.book !== b.id) data.cover = (await widgetCover(b)).split(",")[1] || "";   // the image only when the book changes
+    await WidgetP.update(data);
+    wg.book = b.id; wg.sig = sig;
+  } catch {}
+}
+const loadImg = src => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; });
+// the book's cover with a thin grey frame, or a cover drawn in the Hyprland style when the book has none
+async function widgetCover(b) {
+  const key = b.id + (b.cover ? ":c" + b.cover.length : ":g");
+  if (wg.cover.key === key) return wg.cover.url;
+  let url = "";
+  if (b.cover) {
+    try {
+      const img = await loadImg(b.cover), c = document.createElement("canvas");
+      c.width = img.naturalWidth; c.height = img.naturalHeight;
+      const g = c.getContext("2d"); g.drawImage(img, 0, 0);
+      g.strokeStyle = "#6A6878"; g.lineWidth = 4; g.strokeRect(2, 2, c.width - 4, c.height - 4);
+      url = c.toDataURL("image/jpeg", 0.88);
+    } catch {}
+  }
+  if (!url) url = await makeCover(b);
+  wg.cover = { key, url };
+  return url;
+}
+// Splits text into at most maxLines lines of width px, breaking only between words (null if it does not fit).
+function wrapLines(g, text, width, maxLines) {
+  const out = []; let line = "";
+  for (const w of String(text).split(/\s+/).filter(Boolean)) {
+    if (g.measureText(w).width > width) return null;
+    const t = line ? line + " " + w : w;
+    if (g.measureText(t).width <= width) line = t;
+    else { out.push(line); line = w; if (out.length === maxLines) return null; }
+  }
+  if (line) out.push(line);
+  return out;
+}
+async function makeCover(b) {
+  const W = 360, H = 540, P = 30, MONO = "'JetBrains Mono', monospace";
+  try { await Promise.all([document.fonts.load(`700 40px ${MONO}`), document.fonts.load(`400 20px ${MONO}`)]); } catch {}
+  const c = document.createElement("canvas"); c.width = W; c.height = H;
+  const g = c.getContext("2d");
+  const grad = g.createLinearGradient(0, 0, W, H); grad.addColorStop(0, "#F5C2E7"); grad.addColorStop(1, "#CBA6F7");
+  g.fillStyle = grad; g.fillRect(0, 0, W, H);
+  g.fillStyle = "#1B1B1F"; g.fillRect(6, 6, W - 12, H - 12);
+  g.textBaseline = "top";
+  g.fillStyle = "#A7A4B4"; g.font = `400 20px ${MONO}`; g.fillText("~/leggo", P, P);
+  let size = 40, lines = null;
+  for (; size >= 22 && !lines; size -= 2) { g.font = `700 ${size}px ${MONO}`; lines = wrapLines(g, b.title, W - 2 * P, 7); }
+  size += 2;
+  if (!lines) { size = 22; g.font = `700 22px ${MONO}`; lines = [String(b.title).slice(0, 18) + "…"]; }
+  let y = 92; g.fillStyle = "#ECEAF1";
+  for (const l of lines) { g.fillText(l, P, y); y += Math.round(size * 1.25); }
+  if (b.author) {
+    g.font = `400 20px ${MONO}`; g.fillStyle = "#CBA6F7"; y += 14;
+    for (const l of wrapLines(g, b.author, W - 2 * P, 2) || [String(b.author).slice(0, 20) + "…"]) { g.fillText(l, P, y); y += 26; }
+  }
+  g.fillStyle = "#F5C2E7"; g.fillRect(P, H - P - 24, 14, 24);   // the terminal cursor
+  return c.toDataURL("image/jpeg", 0.9);
+}
+
 /* settings */
 function fillSelect(sel, val, includeMono) {
   sel.innerHTML = Object.entries(LANGS).map(([k, v]) => `<option value="${k}"${k === val ? " selected" : ""}>${v.name}${includeMono && k === settings.target ? " (solo spiegazioni nella lingua che studi)" : ""}</option>`).join("");
 }
 function renderSettings() {
   fillSelect($("#s-target"), settings.target); fillSelect($("#s-native"), settings.native, true); updateVoiceName();
-  $("#s-rate").value = settings.rate; $("#s-rate-v").textContent = settings.rate.toFixed(2).replace(".", ",") + "×"; $("#s-theme").value = settings.theme;
+  $("#s-rate").value = settings.rate; $("#s-rate-v").textContent = settings.rate.toFixed(2).replace(".", ",") + "×"; $("#s-face").value = settings.face;
 }
 $("#s-target").onchange = e => { settings.target = e.target.value; settings.voice = ""; saveSettings(); renderSettings(); };
 $("#s-native").onchange = e => { settings.native = e.target.value; saveSettings(); renderSettings(); };
-$("#s-theme").onchange = e => { settings.theme = e.target.value; saveSettings(); applyTheme(); };
+$("#s-face").onchange = e => { settings.face = e.target.value; saveSettings(); applyReadFont(); };
 $("#s-rate").oninput = e => { settings.rate = +e.target.value; $("#s-rate-v").textContent = settings.rate.toFixed(2).replace(".", ",") + "×"; saveSettings(); };
 $("#b-voice-test").onclick = () => speak(SAMPLE_LINE());
 
 /* ---------------- spaced repetition ----------------
-   Yellow and red words are in the review. Two misses in a row (or three in total) turn a word red;
-   three right answers in a row turn a red word yellow again; an interval of 21 days or more turns it green. */
+   Yellow and lavender words are in the review. Two misses in a row (or three in total) turn a word lavender;
+   three right answers in a row turn it yellow again; an interval of 21 days or more turns it white (known). */
 const DAY = 864e5;
 const inReview = w => w.srs && (w.state === "learning" || w.state === "trouble" || (w.state === "known" && w.srs.seen));
 function dueList() {
@@ -1366,7 +1514,7 @@ function grade(w, g) {
     if (w.state === "learning" && s.iv >= 21) w.state = "known";
   }
   touch(w);
-  if (before !== w.state) toast({ trouble: `«${w.text}» è diventata rossa: la vedrai più spesso`, learning: `«${w.text}» torna gialla`, known: `«${w.text}» è diventata verde: la sai!` }[w.state]);
+  if (before !== w.state) toast({ trouble: `«${w.text}» è diventata lilla: la vedrai più spesso`, learning: `«${w.text}» torna gialla`, known: `«${w.text}» è diventata bianca: la sai!` }[w.state]);
 }
 const rv = { queue: [], cur: null, shown: false, done: 0 };
 function startReview() { rv.queue = dueList(); rv.cur = rv.queue.shift() || null; rv.shown = false; rv.done = 0; renderReview(); }
@@ -1379,7 +1527,7 @@ async function fillCardOffline(w) {
 function renderReview() {
   const due = dueList().length;
   const tr = Object.values(words).filter(w => w.state === "trouble").length;
-  $("#rv-count").innerHTML = `<b>${due}</b> da ripassare${tr ? ` · <b style="color:var(--trouble)">${tr}</b> difficili` : ""}`;
+  $("#rv-count").innerHTML = `<b class="big">${due}</b>da ripassare${tr ? ` · <b class="c-trouble">${tr}</b> difficili` : ""}`;
   const a = $("#rv-area"); const w = rv.cur;
   if (!w || !words[w.key] || !inReview(w)) {
     if (w && rv.queue.length) { rv.cur = rv.queue.shift(); return renderReview(); }
@@ -1394,7 +1542,7 @@ function renderReview() {
   }
   const ph = w.kind === "phrase";
   let h = `<div class="card"><div style="text-align:center">${stateLine(w)}</div>${w.ctx && !ph ? `<div class="rv-ctx">${boldIn(w.ctx, w.text)}</div>` : ""}
-    <div class="rv-word${ph ? " phrase" : ""}" style="color:var(--${w.state === "trouble" ? "trouble" : w.state === "known" ? "known" : "learning"})">${esc(w.text)}</div>
+    <div class="rv-word${ph ? " phrase" : ""}" style="color:var(--c-${w.state === "trouble" ? "trouble" : w.state === "known" ? "known" : "learning"})">${esc(w.text)}</div>
     <button class="btn ghost small speak" id="rv-say">${I.speak} Ascolta</button>`;
   if (rv.shown) {
     const rows = w.kind === "word" ? offRows(w._off && w._off !== "loading" ? w._off : null) : [];
@@ -1471,7 +1619,7 @@ $("#wlist").onclick = e => {
 $("#b-quick").onclick = async () => {
   const b = $("#b-quick"), n = +$("#q-n").value;
   if (!dictAvailable()) return toast("L'avvio rapido c'è per ora solo per l'italiano.");
-  if (b.dataset.confirm !== String(n)) { b.dataset.confirm = String(n); b.textContent = `Confermi? ${n.toLocaleString("it-IT")} parole diventano verdi`; setTimeout(() => { if (b.dataset.confirm) { b.dataset.confirm = ""; b.textContent = "Segna come conosciute"; } }, 6000); return; }
+  if (b.dataset.confirm !== String(n)) { b.dataset.confirm = String(n); b.textContent = `Confermi? ${n.toLocaleString("it-IT")} parole diventano bianche`; setTimeout(() => { if (b.dataset.confirm) { b.dataset.confirm = ""; b.textContent = "Segna come conosciute"; } }, 6000); return; }
   b.dataset.confirm = ""; b.textContent = "Segna come conosciute"; b.disabled = true;
   try {
     const list = (await (await fetch("dict/it-freq.txt")).text()).split("\n").filter(Boolean).slice(0, n);
@@ -1494,13 +1642,13 @@ $("#b-quick-undo").onclick = async () => {
   for (const w of Object.values(words)) if (w.src === "freq" && w.state === "known" && !w.srs) { removeWord(w.key); n++; }
   await flushWords(); recolor(); renderWords(); toast(`${n.toLocaleString("it-IT")} parole tolte`);
 };
-/* mark every white word of the chapter as known */
+/* mark every red (new) word of the chapter as known */
 $("#b-allknown").onclick = async () => {
   const b = $("#b-allknown");
   const keys = [...new Set($$("#page .w").map(s => s.dataset.k).filter(k => !words[k]))];
-  if (!keys.length) return toast("In questo capitolo non ci sono parole bianche.");
-  if (b.dataset.confirm !== "1") { b.dataset.confirm = "1"; b.textContent = `Confermi? ${keys.length} parole bianche diventano verdi`; setTimeout(() => { b.dataset.confirm = ""; b.textContent = "Segna le parole bianche del capitolo come conosciute"; }, 6000); return; }
-  b.dataset.confirm = ""; b.textContent = "Segna le parole bianche del capitolo come conosciute";
+  if (!keys.length) return toast("In questo capitolo non ci sono parole rosse.");
+  if (b.dataset.confirm !== "1") { b.dataset.confirm = "1"; b.textContent = `Confermi? ${keys.length} parole rosse diventano bianche`; setTimeout(() => { b.dataset.confirm = ""; b.textContent = "Segna le parole rosse del capitolo come conosciute"; }, 6000); return; }
+  b.dataset.confirm = ""; b.textContent = "Segna le parole rosse del capitolo come conosciute";
   const now = Date.now();
   for (const k of keys) { const sp = $(`#page .w[data-k="${CSS.escape(k)}"]`); const w = newEntry("word", sp ? sp.textContent : k, k, "", cur.book.title); w.state = "known"; w.src = "page"; w.added = w.updated = now; words[k] = w; persistWord(k); }
   await flushWords(); recolor(); refreshCounts(); toast(`${keys.length} parole segnate come conosciute`);
@@ -1563,6 +1711,15 @@ function show(v) {
   refreshCounts();
 }
 $("#nav").onclick = e => { const b = e.target.closest("[data-v]"); if (b) show(b.dataset.v); };
+// Hyprland focus: the window you touch gets the pink-to-lavender border, the others turn grey
+document.addEventListener("pointerdown", e => {
+  const w = e.target.closest && e.target.closest(".view .win"); if (!w) return;
+  w.closest(".view").querySelectorAll(".win.active").forEach(x => { if (x !== w) x.classList.remove("active"); });
+  w.classList.add("active");
+}, { passive: true });
+// waybar clock
+const tick = () => { const d = new Date(); $("#clock").textContent = String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); };
+tick(); setInterval(tick, 15000);
 function refreshAll() { recolor(); refreshCounts(); if (!$("#v-words").hidden) renderWords(); if (sheetWord && words[sheetWord.key]) { sheetWord = words[sheetWord.key]; renderWordSheet(); } }
 let toastT;
 function toast(msg, ms = 2600) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, ms); }
@@ -1577,13 +1734,15 @@ if (AppP) {
       if ($("#v-read").hidden) return show("read");
       AppP.minimizeApp().catch(() => AppP.exitApp());
     });
-    AppP.addListener("pause", () => { savePos(); stopRead(); flushWords(); });
+    AppP.addListener("pause", () => { savePos(); stopRead(); flushWords(); pushWidget(); });
+    AppP.getInfo().then(i => { if (i && i.version) $("#ver").textContent = i.version; }).catch(() => {});
   } catch {}
 }
 
 /* ---------------- boot ---------------- */
-document.addEventListener("visibilitychange", () => { if (document.hidden) flushWords(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) { flushWords(); pushWidget(); } });
 (async () => {
+  const last = lsGet("leggo.last", null);   // read it before the first render, which records the sample book as open
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch {}   // ask the WebView not to evict the data
   try { await loadWords(); } catch {}
   lsSet("leggo.dataVersion", 2);
@@ -1593,7 +1752,6 @@ document.addEventListener("visibilitychange", () => { if (document.hidden) flush
   if (dictAvailable()) dictMeta().catch(() => {});
   try { const stored = await idb.all("books"); books = [SAMPLE, ...(stored || [])]; }
   catch { idbOk = false; }
-  const last = lsGet("leggo.last", null);
   if (last && last !== SAMPLE.id && books.some(b => b.id === last)) openBook(last);
   if (!$("#v-lib").hidden) renderLibrary();
 })();

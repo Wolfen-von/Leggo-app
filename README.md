@@ -1,7 +1,8 @@
 # Leggo per Android
 
 Lettore immersivo per imparare le lingue: libri EPUB e TXT, traduzione al tocco con dizionario
-offline, parole colorate, ripasso a ripetizione dilazionata, sintesi vocale e audiolibri.
+offline, parole colorate, ripasso a ripetizione dilazionata, sintesi vocale, audiolibri e un widget
+per la schermata Home con la copertina del libro che stai leggendo.
 
 App Android nativa costruita con Capacitor 8 (Android 7.0 o successivo).
 
@@ -75,11 +76,32 @@ Capacitor usano ancora il DSL classico.
 
 ## Colori e dizionario
 
-- **Bianca**: parola che non hai ancora segnato. **Gialla**: «Non la so», è nel ripasso.
-  **Rossa**: ti dà problemi (la scegli tu, oppure succede da sola dopo 2 errori di fila o 3 in totale nel ripasso).
-  **Verde**: la sai (la scegli tu, oppure succede da sola quando il ripasso arriva a 21 giorni).
-- Tutte le parole stanno nel **Dizionario** (scheda in basso), salvate in IndexedDB sul telefono.
-- **Avvio rapido** nel Dizionario: segna come verdi le 250–5.000 parole italiane più frequenti.
+- **Rossa**: parola nuova, che non hai ancora segnato. **Gialla**: «Non la so», è nel ripasso.
+  **Lilla**: ti dà problemi (la scegli tu, oppure succede da sola dopo 2 errori di fila o 3 in totale nel ripasso).
+  **Bianca**: la sai (la scegli tu, oppure succede da sola quando il ripasso arriva a 21 giorni), oppure l'hai ignorata.
+- Tutte le parole stanno nel **Dizionario** (scheda in alto), salvate in IndexedDB sul telefono.
+- **Avvio rapido** nel Dizionario: segna come conosciute (bianche) le 250–5.000 parole italiane più frequenti.
+- Alla fine di ogni capitolo un pulsante segna come conosciute tutte le parole rosse rimaste.
+
+## Stile Hyprland
+
+L'interfaccia segue la «Guía de estilo Hyprland»: finestre in mosaico con angoli vivi su un fondo grigio
+scuro (`#1B1B1F`, finestre `#2A2A2F`), bordo di 2 px rosa → lilla (`#F5C2E7` → `#CBA6F7`) sulla finestra
+attiva e grigio (`#6A6878`) sulle altre, carattere JetBrains Mono e una barra in alto tipo waybar
+(`1 leggi`, `2 libri`, `3 dizionario`, `4 ripasso`). La palette è fissa e scura. Il testo dei libri
+può essere in JetBrains Mono (predefinito) o in Literata: pulsante **Aa** o Libreria › Impostazioni.
+
+## Widget «In lettura»
+
+Tieni premuto sulla schermata Home › Widget › Leggo › **In lettura**. Mostra la copertina del libro aperto,
+il titolo, l'autore e la percentuale letta; toccandolo si apre l'app. Da 3×2 in su c'è tutto,
+a 2×2 solo la copertina e la barra. Si aggiorna da solo quando leggi (nessun timer, nessuna connessione).
+
+- La copertina viene dall'EPUB al momento dell'importazione. Per i libri importati con la versione 1.1,
+  importa di nuovo lo stesso EPUB: l'app riconosce il libro, aggiunge la copertina e tiene la posizione.
+- I libri senza copertina (TXT, testi incollati) ne ricevono una disegnata nello stile Hyprland.
+- Codice: `LeggoWidget.java` (il widget), `LeggoWidgetPlugin.java` (riceve i dati dall'app web),
+  layout `res/layout/leggo_widget*.xml`.
 
 ## Dizionario offline
 
@@ -90,6 +112,6 @@ e grammatica (tempo, persona, genere, numero), preposizioni articolate e pronomi
 ## Struttura
 
 - `www/index.html`: tutta l'app (HTML, CSS, JavaScript), font e JSZip in locale
-- `capacitor.config.json`: id `app.leggo.reader`, schema `https` (non cambiare)
-- `android/`: progetto Android generato da Capacitor, con icona, splash e firma
+- `capacitor.config.json`: id `app.leggo.reader`, schema `https` (non cambiare), barre di sistema scure
+- `android/`: progetto Android generato da Capacitor, con icona, splash, firma e il widget «In lettura»
 - `.github/workflows/android.yml`: compilazione automatica e pubblicazione dell'APK

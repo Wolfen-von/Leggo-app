@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Square progress bar: pink for what you have read, pink at 20% for the rest.
+     Both layers are opaque pink; the layouts tint them (progressTint pink, progressBackgroundTint pink at 20%),
+     so the launcher's theme can't recolour the bar and the 20% is applied only once. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/leggo_pink" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <solid android:color="@color/leggo_pink" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

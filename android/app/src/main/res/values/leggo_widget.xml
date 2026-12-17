@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hyprland style palette and texts for the "In lettura" home-screen widget. -->
+<resources>
+    <color name="leggo_bg">#FF1B1B1F</color>
+    <color name="leggo_window">#FF2A2A2F</color>
+    <color name="leggo_line">#FF6A6878</color>
+    <color name="leggo_pink">#FFF5C2E7</color>
+    <color name="leggo_lavender">#FFCBA6F7</color>
+    <color name="leggo_pink_20">#33F5C2E7</color>
+    <color name="leggo_text">#FFECEAF1</color>
+    <color name="leggo_muted">#FFA7A4B4</color>
+
+    <!-- outer corner of the widget; Android 12+ uses the phone's own radius (values-v31) -->
+    <dimen name="leggo_widget_radius">16dp</dimen>
+
+    <string name="leggo_widget_name">In lettura</string>
+    <string name="leggo_widget_description">La copertina del libro che stai leggendo, con i progressi</string>
+    <string name="leggo_widget_label">in lettura</string>
+    <string name="leggo_widget_empty_title">leggo</string>
+    <string name="leggo_widget_empty_hint">› apri un libro</string>
+    <string name="leggo_widget_cover_desc">Copertina: %1$s</string>
+    <string name="leggo_widget_preview_title">Le avventure di Pinocchio</string>
+    <string name="leggo_widget_preview_author">Carlo Collodi</string>
+    <string name="leggo_widget_preview_pct">42%</string>
+    <string name="leggo_widget_preview_detail">cap 15/36</string>
+</resources>
